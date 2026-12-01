@@ -48,3 +48,9 @@ No terminal result for the final make check / make test invocation was provided 
 The publication is recorded, not certified closed. I185 remains in review pending reconciliation of the remaining acceptance evidence. PLAT079-C1 is already selected/ratified; its feasibility evidence is materially advanced, but formal closure still requires the outstanding coordination/coverage verification. INC005 remains broad incubation; I189 remains governed by D271. No website migration or parser completion is inferred.
 
 Coordination agent inspected the exact product commit, Maven version, changelog, package manifest/documentation, differential test and applicable root/coordination instructions, live related issues, project-record instructions, decision/registry records and CI status. No product tests or builds were executed by this agent.
+
+## Subsequent maintainer confirmation — 2026-12-01
+
+The maintainer explicitly confirmed: **"todos los tests han pasado en local"** (all tests passed locally). Record local test acceptance as PASS (maintainer report), following the requested final integrated validation. This supersedes the earlier lack of a local test-result report. The exact command transcript, per-suite totals, and separate make check result were not supplied; no specific command timings or non-test validation results are inferred. No tests were rerun by the coordinating agent.
+
+The published product revision remains 257ba17193a27f256466de1a661eac88c1f7adc5. The exact-revision CI run 46720395004 was still in progress at this follow-up capture. Cold/warm performance, allocation/throughput scaling, guest Tier-2 evidence and outstanding normative/coordination certification remain distinct from local functional test success. Preserve the existing review disposition until those acceptance boundaries are reconciled; do not repeat already-passed tests merely to obtain duplicate evidence.
