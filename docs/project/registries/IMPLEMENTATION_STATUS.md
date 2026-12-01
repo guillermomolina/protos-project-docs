@@ -1554,6 +1554,10 @@ Identifier shape alone is insufficient: incidental IDs from design ideas, tests,
 
 <!-- END AUTO-DISCOVERED WORK REGISTRY -->
 
+## I185 — Protos-native lexer publication (2026-12-01)
+
+[Published I185 #1208 implementation](https://github.com/guillermomolina/protos/commit/257ba17193a27f256466de1a661eac88c1f7adc5) in `0.4.259-SNAPSHOT`: first-party protos-source 1.0.0, lossless Lexer and Highlight in ordinary Protos, no production Java changes. [Publication and conformance evidence](../evidence/I185/2026-12-01-publication-and-lexer-conformance.md) records the maintainer's successful bounded and exhaustive differential gates, all-codepoint XID, 100,182 NFC cases, carrier identity, 69/69 contracts on JVM and installed Native, and 27-check Native smoke. This is a durable publication snapshot, not a CLOSED row: final integrated results and performance/guest Tier-2 evidence are unreported. PLAT079-C1 contract remains authoritative; WEB016 and D271/I189 remain independent consumers.
+
 ## Update protocol
 
 When publishing an implementation item:
