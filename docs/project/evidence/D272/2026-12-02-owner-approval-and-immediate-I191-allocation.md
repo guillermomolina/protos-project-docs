@@ -1,0 +1,13 @@
+# D272 — Owner approval, immediate I191 allocation and coordination
+
+Date: 2026-12-02.
+
+- PROTOS_REVISION=`c9c78f68882bc73c4b9920957ba9556f4133eaf2` (inspected published product; no product mutation).
+- PROJECT_RECORD_REVISION=`241ceaf07a9d03483f40739f6bcbf8774d94285c` — [exact D272-C1 durable decision](https://github.com/guillermomolina/protos-project-docs/blob/241ceaf07a9d03483f40739f6bcbf8774d94285c/docs/project/decisions/language/D272_C1_FRONTEND_STANDARD_LIBRARY_RATIFIED_2026_12_02.md), read back at exact revision.
+- [D272 #1251](https://github.com/guillermomolina/protos/issues/1251) selected and durable decision published, remains open pending Project routing verification.
+- [I191 #1252](https://github.com/guillermomolina/protos/issues/1252) created and re-read. I190 was greatest allocated I number in GitHub and durable paths; pre-allocation I191 search empty; post-allocation exact-title search one match. Top-level, family:I, status:ready, priority:p0, no assignee inferred. P0 follows explicit owner direction to correct immediately, not a status-based inference.
+- [I190 #1249](https://github.com/guillermomolina/protos/issues/1249) and [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241) updated with the revised canonical library ownership, immediate sequencing and exact decision cross-reference. Existing bootstrap approval and acceptance gates remain in force. I191 does not require I190 completion. No new native dependency is asserted: source-layout coordination is not an independently proven full-issue blocker.
+
+Owner authority: explicit approval of moving the whole frontend package to Libraries, prohibition on first-party packages, immediate correction, new I issue, and bounded direct documentation commit/push. Exact placement and normative delta recorded in decision. Historical published I185/I189 records remain unchanged.
+
+GITHUB015: formal identifier uniqueness PASS for I191; family and canonical status PASS; top-level parent absence confirmed by native parent endpoint returning no parent; effective priority explicitly P0. Issue-level routing metadata present, but Project routing itself is UNVERIFIED: current connector offers no Project read/mutation tool and issue Project endpoint returned 404. Do not equate allocation with complete formal Project publication. D272's design closure remains pending that coordination verification, not renewed design approval. Durable decision publication and readback PASS. Cross-references read back in live Issues. No builds, tests, benchmarks, product changes or local git diff --check performed. Submitted documentation checked for trailing whitespace; the connector does not expose a local checkout. Local unpublished I190 work is not inspected.
