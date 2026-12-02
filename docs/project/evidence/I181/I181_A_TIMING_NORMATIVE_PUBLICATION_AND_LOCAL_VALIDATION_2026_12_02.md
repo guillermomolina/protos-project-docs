@@ -32,3 +32,7 @@ Maintainer-supplied pre-finalization Maven transcripts (2026-12-02):
 ## Disposition
 
 Implementation and normative publication verified at the exact product revision. The selected F2/F2.1-B invariants above are reconciled in the published primary owner; the earlier whole-document audit caveat is not silently converted into a certified exhaustive audit. This record supplies publication and local acceptance evidence, not proof of every original acceptance checkbox. Native Project routing/dependency verification is unavailable through the current connector. Preserve the remaining acceptance qualifications rather than infer a benchmark result, distribution release, CI success or separate approval.
+
+## Owner-directed closure — 2026-12-02
+
+The maintainer explicitly directed closure of both D269 and I181 after confirming clean diff and all local tests green. The owner accepts the published implementation and normative contract at PROTOS_REVISION=94f4ef7dfef29445c1023bb4806e8af8410beef0 on that validation basis; additional quantitative performance measurements or installed-release archive evidence are not required as closure gates for this work. Historical acceptance wording and validation provenance above remain visible. No new measurements, CI result, or installed-archive execution are claimed. This supersedes the earlier Review disposition. The D269 decision record contains the revision-bound invariant reconciliation. Native Project routing/dependency verification remains unavailable through the connector; no priority or hierarchy is inferred.
