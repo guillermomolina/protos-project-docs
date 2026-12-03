@@ -24,3 +24,15 @@ This controlled change removes both observed bootstrap failures. Source-level ex
 ## JVM regression witness (same local registration change)
 
 Owner reports `mvn -Dtest=ProtosPackagedCoreEmbeddingTest test`: 5 tests, 0 failures, 0 errors, 0 skipped; class time 4.458 s; Maven BUILD SUCCESS, total 44.498 s, 2026-12-03T07:48:19Z. This validates the existing option-free packaged Core embedding, lazy binding acquisition, standard module imports, context sharing/isolation and Java argument admission under the changed resource registration. Product publication not yet reported; full implicit Native acceptance and poison remain outstanding. Do not repeat this focused JVM class merely to re-establish the same witness.
+
+## Implicit-Engine Native A09/A10 acceptance (2026-12-03)
+
+Owner executed the existing acceptance driver with `--phase native --phase native-poison --native-probe "$PWD/target/i190-a/native-registered/protos-i190-a-probe"`. Both selected phases passed; A09 and A10 passed, overall PARTIAL (unselected JVM/focused/exhaustive phases are not failures). Native A10 poison passed with the old Java source recognizer disabled on the candidate route. The reused ordinary image contained temporary test-only stack-trace instrumentation; this is feasibility evidence, not final shipping artifact certification. No seed regeneration outside the existing maintenance witness, no separate performance measurements. Exactly three compatibility differences remain in fresh-process Native root matrix, matching the prior JVM observations:
+
+| Scenario | Baseline | Candidate |
+| --- | --- | --- |
+| structural | value:structurally-changed, rootFrozen=true | value:1, rootFrozen=true |
+| missing | invalid CoreRoot error, rootFrozen=false | invalid CoreRoot error, rootFrozen=true |
+| malformed | ParseError: Expected a primary expression but found RPAREN, rootFrozen=false | value:1, rootFrozen=true |
+
+Owner reports clean `git diff --check`; the local product working tree contains only pom.xml, ProtosCoreResource.java and ProtosLanguage.java modifications. Product commit not yet reported. Native resource acquisition/implicit-engine feasibility is resolved by the provider-discovered resource registration; no exact runtime cache identity trace is asserted. Do not repeat A09/A10 without a changed precondition. Do not claim approval of CoreRoot deltas, complete production cutover or final installed distribution validation. PLAT083 remains open and I190-B remains gated by the exact integration/compatibility decision and ratification.
