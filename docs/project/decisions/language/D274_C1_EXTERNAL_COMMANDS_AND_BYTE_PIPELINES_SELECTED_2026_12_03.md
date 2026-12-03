@@ -1,0 +1,44 @@
+# D274-C1 — External command descriptions and Protos-first byte-pipeline composition
+
+**State:** OWNER-SELECTED (2026-12-03); exact normative reconciliation and final ratification pending. This non-normative record is not an executable or normative publication.
+
+- [D274 #1265](https://github.com/guillermomolina/protos/issues/1265) — independent design gate.
+- [LIB027 #1009](https://github.com/guillermomolina/protos/issues/1009) — existing consuming implementation; remains blocked pending ratification and normative prerequisites. Native blocked-by edge verified by GET of issue 1009 dependencies/blocked_by.
+- [INC002 #1004](https://github.com/guillermomolina/protos/issues/1004) — motivation, not a parent relationship.
+- PROTOS_REVISION (inspection only): [6c4f3070b1f5ff17867de276f534bf032d51a221](https://github.com/guillermomolina/protos/commit/6c4f3070b1f5ff17867de276f534bf032d51a221), specification 0.1.524.
+- [D229-B1 ratified decision](D229_B1_EXTERNAL_OS_EXECUTION_CAPABILITY_RATIFIED.md); [I166 publication evidence](../../evidence/I166/I166_EXTERNAL_OS_EXECUTION_IMPLEMENTATION_CLOSURE_2026_11_22.md).
+- [Comparative research, invariant and approval evidence](../../evidence/D274/D274_C1_RESEARCH_AND_OWNER_APPROVAL_2026_12_03.md).
+
+## Approval provenance
+
+After the D274-C1 comparison, the owner requested an explanation of the recommendation. The explanation restated the reusable command description, Array composition, explicit run, full result, same-Actor byte pumps, observation/stop distinction, strict broken-pipe policy and no new Core infrastructure, with the remaining normative audit explicitly identified. The owner then explicitly stated: “ok apruebo la recomendación.” The same message authorizes bounded direct publication in this project-record repository and Issue updates. Approval selects the presented recommendation, not any unpresented boundary refinement, implementation or normative revision.
+
+## Selected recommendation
+
+Ordinary Standard Library MODULE `std:io/commands`, proposed source `protos/lib/io/commands/module.protos`. No first-party package, grammar change, new Core primitive, new scheduler or production Java additions planned. The candidate public surface as presented (exact normalization still subject to the ratification audit):
+
+```text
+Commands.command(executable, arguments, environment, workingDirectory) -> description
+Commands.run(execution, commands, stdin, stdout, stderr) -> run
+run.wait() -> Future of result
+run.stop() -> run
+```
+
+1. Commands are authority-free ordinary reusable immutable descriptions of executable, argv, complete environment and cwd. Copy/freeze the description and fresh Array/Map snapshots without freezing caller objects. No launch, resolution or reservation at description creation. Snapshot command list and stderr routing at run invocation. Use existing transfer rules, not special value types.
+2. A linear pipeline is an ordered Array of descriptions, including a one-element command. Each run creates fresh children and local coordination state. Execution authority is caller-supplied; imported code obtains no ambient grant. D229 owns native validation, resolution and authentication; no implicit shell or expansion.
+3. Launch sequentially from right to left, observing each start before the next, recording each acquired child and starting applicable output/stderr management immediately. On partial failure stop further launches, recover committed pending starts, request termination and close owned endpoints for every acquired child. No transaction or rollback of external effects; no atomic multi-child reservation.
+4. Transport exact Bytes with same-Actor ordinary closure Tasks, one bounded chunk and one outstanding transfer per link. Await a write before the next read. Internal starting chunk suggestion 64 KiB, not public contract. No automatic retry of failed writes, implicit capture or transcoding. Separate stderr. Null stdin closes first child stdin; null output/stderr drains and discards. Explicit stderr Array has one destination per child. Caller-supplied ByteReadable/ByteWritable endpoints are borrowed, never implicitly closed, flushed or aborted. All child endpoints are managed by the run, with native custody remaining with Process. Shared output destination preserves each channel order, not a global ordering of independent writes.
+5. Result is a frozen ordinary object with frozen collections: started (Boolean Array), statuses (ExitStatus or null in descriptive order), failures, cancelledOperations, error (primary or null), stopped and success. Success requires all launched, normal zero exit for every child, successful required transport and library cleanup/observations, no failure or effective stop. Nonzero and signaled exits remain ordinary outcomes, never fabricated I/O errors or signal numbers. Expected operational failures are reported in the resolved result, unhandled library Errors fail the Future, structured Task cancellation follows ordinary unwind and cleanup precedence. Preserve observed Error identities.
+6. Proposed deterministic primary error order: launch, transfer, exit observation, termination request, close; within phase use descriptive stage index then fixed stream/operation order. Retain all observed failures. Failures contain stage, phase, stream and error. The stop trigger is not the primary error selection. Generic IOError cannot be silently reclassified as broken pipe, ignored because a downstream child exited, or retried. Early consumer exit can yield an unsuccessful run.
+7. Workers report failures and request stop through ordinary local state independently of aggregate waiting. Future.all has an argument-order frontier and is not race/select. Use it for gathering, not as the only failure detector. Structured Task ownership is unchanged. No Actor-per-child or transfer of live endpoints.
+8. Fresh independent wait observations return the same completed result; cancelling an observation does not stop the run or other observers. Explicit idempotent stop requests no new work, cancellation of pending operations where permitted, termination of acquired children and closing owned endpoints. Stop before start creates no child; stop after completion does not alter the result. Retain exact start Future and recover late committed acquisitions. Submit independent cleanup requests before waiting on any one. Do not equate cancel request with cancelled state, child exit with EOF, or logical close with physical host retirement.
+9. No guaranteed bounded stop or cleanup: committed writes, unresponsive children, descendants retaining writers, blocked borrowed endpoints and uncertain native creation/release may prevent terminal completion. D269 Timing is optional non-owning observation; D270 TCP abort is not a child pipe operation. No automatic termination on observer timeout, Actor death or lost reachability. Process terminal cutover and host-only custody remain D229.
+10. Defer shell syntax/expansion, native direct pipelines, generic pipes, raw signals, process groups, PTY, job control, distributed pipelines, bounded force termination and special broken-pipe classification. A native optimization is not presumed observationally equivalent.
+
+## Remaining ratification work — not delegated design choices
+
+Complete whole-document reads of cross-cutting normative owners as required by DESIGN.md, exact source feasibility and adversarial reconciliation before claiming final approval consistency or unblocking LIB027. In particular pin down the ordinary source-level validation/error channel and description recognition; exact result field and cancellation-entry schemas and stream ordering; stop-induced lifecycle failures versus independent failures; shared destination alias/admission; operation custody on borrowed endpoints and on parent cancellation; pre-start cancellation and late acquisition; coordinator wakeup/cleanup when a worker fails while launch or another link is pending. A committed read/write may still contribute its effect after stop. Do not promise bounded completion or claim physical release from logical close. No new substantive observable choice may be inferred from this approval: return to the owner if reconciliation requires one.
+
+Proposed normative owner: `spec/io/COMMANDS.md`, with main spec navigation and global specification changelog; update only genuinely affected normative owners and library documentation/registration. Existing LIB027 is the intended coherent implementation slice after applicable gates, with new source, tests, documentation and examples; no duplicate implementation Issue is warranted by this selection alone.
+
+No product files, tests, builds, normative changes or release are claimed. Exact PROJECT_RECORD_REVISION is the commit containing this record; the live Issues must link that actual revision after publication and re-read.
