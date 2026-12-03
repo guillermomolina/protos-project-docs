@@ -1,6 +1,6 @@
 # D274-C1 — External command descriptions and Protos-first byte-pipeline composition
 
-**State:** OWNER-SELECTED (2026-12-03); exact normative reconciliation and final ratification pending. This non-normative record is not an executable or normative publication.
+**Historical state:** OWNER-SELECTED (2026-12-03). Superseded for current design status by [the ratified D274-C1 contract](D274_C1_EXTERNAL_COMMANDS_AND_BYTE_PIPELINES_RATIFIED_2026_12_03.md); the remainder preserves the selection-stage record. This non-normative record is not an executable or normative publication.
 
 - [D274 #1265](https://github.com/guillermomolina/protos/issues/1265) — independent design gate.
 - [LIB027 #1009](https://github.com/guillermomolina/protos/issues/1009) — existing consuming implementation; remains blocked pending ratification and normative prerequisites. Native blocked-by edge verified by GET of issue 1009 dependencies/blocked_by.
