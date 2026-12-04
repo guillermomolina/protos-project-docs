@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [PERF054 — JSON tree parser publication and controlled Native throughput (2026-12-04)](PERF054/PERF054_JSON_TREE_PARSER_THROUGHPUT_2026_12_04.md) — [Protos `3458b6cc`](https://github.com/guillermomolina/protos/commit/3458b6ccb82d9c89f54f32a758d3d767a61838c4), 0.4.280-SNAPSHOT; 106/106 JSON PASS, dependent corpora and all local tests PASS reported, same-image Native overlay 21567 → 13769 ms (36.2% reduction), 4985 entries and 592 documents; [PERF054 #1277](https://github.com/guillermomolina/protos/issues/1277). Remaining parser cost and website cutover are not resolved.
+
 - [LIB033 — Filesystem and Path publication and local validation (2026-12-04)](LIB033/LIB033_FILESYSTEM_PATH_PUBLICATION_AND_LOCAL_VALIDATION_2026_12_04.md) — [Protos `7959aabc`](https://github.com/guillermomolina/protos/commit/7959aabcf3127bb88badb95ffdbcf9f63c49b6c9), 0.4.279-SNAPSHOT; 25 new operations across three commits, focal JVM and Native smoke PASS, owner-reported all-local-tests PASS. Global specification changelog and integrated archive timestamp fixture reconciliation pending; [LIB033 #1269](https://github.com/guillermomolina/protos/issues/1269).
 
 - [D276-L2-R1 — Filesystem and Path research and exact owner approval (2026-12-03)](D276/D276_L2_R1_RESEARCH_AND_OWNER_APPROVAL_2026_12_03.md) — [ratification](../decisions/language/D276_L2_R1_FILESYSTEM_PATH_LIBRARY_RATIFIED_2026_12_03.md), [D276 #1268](https://github.com/guillermomolina/protos/issues/1268); selected design, no implementation validation.
