@@ -15,7 +15,10 @@ The project deliberately separates:
 
 ```text
 implementation revision
-    exact development state tracked by the Maven implementation version
+    exact development state identified by its Git source revision
+
+implementation version
+    Maven version shared by the development cycle
 
 CI snapshot artifact
     transient build output for testing a development state
@@ -29,28 +32,39 @@ compiler/runtime code.
 
 ## Implementation snapshots are not releases
 
-During active `0.x` development, implementation work may advance through Maven
-versions such as:
+The per-implementation version policy is superseded by
+[GITHUB028 #1293](https://github.com/guillermomolina/protos/issues/1293),
+published in [Protos 8e0962968](https://github.com/guillermomolina/protos/commit/8e0962968d9e7cb317cbed0db5b343bfda4eafc5).
+A canonical `V-SNAPSHOT` Maven version is shared across ordinary changes in
+a development cycle. Git identifies the exact source revision; distribution
+metadata additionally records dirty-source state and verified content checksums.
+A version is not a unique development artifact identity.
 
-```text
-0.2.217-SNAPSHOT
-0.2.218-SNAPSHOT
-0.2.219-SNAPSHOT
-...
-```
+Ordinary implementation and normative changes record independent Markdown
+fragments under `changelog/pending/` and `spec/changelog/pending/` respectively.
+The specification retains an independent global consolidated revision;
+normative authority takes effect upon accepted integration, not consolidation.
+The human consolidates the relevant fragments before selecting a release
+baseline. Public-prerelease builds reject a selected baseline with pending
+fragments; the specification revision is read from the selected baseline,
+not from a moving checkout. The candidate remains the exact release-only
+`V-SNAPSHOT` to `V` transition. After public release, an explicit ordinary
+change opens the next development cycle. Later source changes do not mutate
+the selected baseline or candidate.
 
-These versions provide exact implementation traceability. They do **not** create
-an obligation to publish a corresponding GitHub Release, tag, downloadable
-distribution, compatibility promise, or support window.
+Local Native SNAPSHOT installations use `vV-SNAPSHOT+ID`, where ID is the
+first 12 hexadecimal digits of SHA-256 of the verified `SHA256SUMS`
+inventory. Full inventory and existing safety checks remain authoritative;
+older bare SNAPSHOT installations remain manageable. Maven coordinates,
+archive naming and public release installation identities remain unchanged.
 
-There is no requirement for every implementation version to have a public
-release. Public releases may therefore have gaps between their numeric
-implementation revisions.
+Historical development revisions used incrementing SNAPSHOT versions; the
+historical release and evidence records below retain that original context.
+Neither a development change nor a version increment authorizes a public
+release, tag, support window or compatibility promise.
 
-For example, a selected public milestone may derive from the implementation
-state around `0.2.231-SNAPSHOT`, while the next selected release may derive from
-a substantially later implementation revision. Intermediate snapshots remain
-valid historical implementation states without becoming releases.
+See the [revision-bound publication evidence](../../evidence/GITHUB028/GITHUB028_RELEASE_CYCLE_CHANGELOG_PUBLICATION_2026_12_05.md)
+and the canonical [release instructions](https://github.com/guillermomolina/protos/blob/8e0962968d9e7cb317cbed0db5b343bfda4eafc5/AGENTS.work/RELEASE.md).
 
 The exact release-version transition used by the first public bundle must ensure
 that the version reported by the distributed toolchain, the release metadata,
@@ -241,7 +255,7 @@ publish release assets
 ```
 
 Creating a public release requires an explicit release decision for a specific
-revision. An implementation-version bump, a green build, closure of an
+revision. Opening a development cycle, a green build, closure of an
 implementation slice, or passage of time does not provide that authorization.
 
 Release automation may eventually perform the mechanical steps, but it must
