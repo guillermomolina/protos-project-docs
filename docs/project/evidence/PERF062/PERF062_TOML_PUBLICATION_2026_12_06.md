@@ -18,7 +18,7 @@ Date: 2026-12-06. Non-normative evidence for the TOML implementation slice of [P
 
 ## Validation
 
-Maintainer-supplied local logs: `git diff --check HEAD` clean; all 24 library/test modules load; duplicate Test selectors resolved; TOML focal validation 1,013/1,013 PASS, including 129 library cases and 884 official corpus cases (442 invalid, 221 valid parser and 221 encoder cases); final `make check-all` PASS, including 1,614/1,614 Core and tool cases, zero failed, Protos tests total time 29 s. Local tests were not independently rerun. Two existing PE risks remain baselined; no new unbaselined risk was reported.
+Maintainer-supplied local logs: `git diff --check HEAD` clean; all 24 library/test modules load; duplicate Test selectors resolved; TOML focal validation 1,013/1,013 PASS, including 129 library cases and 884 official corpus cases (456 invalid, 214 valid parser and 214 encoder cases); final `make check-all` PASS, including 1,614/1,614 Core and tool cases, zero failed, Protos tests total time 29 s. Local tests were not independently rerun. Two existing PE risks remain baselined; no new unbaselined risk was reported.
 
 [Required PR CI 47626831657 (#2611)](https://github.com/guillermomolina/protos/actions/runs/47626831657) for the final PR head completed successfully; all 20 listed jobs passed, including Java parallel and serial, compilerability, Native Image, foreign providers, both Core shards, all six library shards and [protos-pr-exhaustive](https://github.com/guillermomolina/protos/actions/runs/47626831657/job/146013204000).
 
