@@ -30,3 +30,7 @@ The earlier [run 47601636344, Java parallel shard 3](https://github.com/guillerm
 ## Disposition
 
 XML implementation and publication complete. PERF062 remains open for its wider String/Bytes/collection representation investigation, inventory and remaining library work, consistent with the earlier Markdown slice and owner clarification separating PERF063. No controlled XML benchmark, allocation profile, numeric speedup or deployed release improvement is claimed.
+
+## Post-publication verification — 2026-12-06
+
+The post-merge push [CI 47617089941](https://github.com/guillermomolina/protos/actions/runs/47617089941) at the integrated XML revision ended cancelled (no job records returned), not failed and not a completed acceptance run. A subsequent main push [CI 47617321787](https://github.com/guillermomolina/protos/actions/runs/47617321787) at `f098fe0fdea659e42a43e02fd2018b356f79d234` completed successfully; GitHub comparison confirms that revision is a descendant of the XML integration (three commits ahead, zero behind). No cancellation cause is asserted. The exact XML candidate's mandatory pre-merge exhaustive gate remains 20/20 PASS, with the tested and integrated trees and ordered parents verified identical. The XML slice remains published and complete; the wider PERF062 issue remains open/Ready.
