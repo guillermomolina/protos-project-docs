@@ -1,6 +1,6 @@
 # D279 — C2-R2: Strict observation for confined live read-only Filesystem grants
 
-**Status: owner-selected and durably ratified design, 2026-12-07.** Normative publication and implementation remain pending in [BUG052 #1370](https://github.com/guillermomolina/protos/issues/1370). This record is non-normative; the owning specification is `spec/io/FILESYSTEM.md`.
+**Status: owner-selected and durably ratified design, 2026-12-07.** Normative reconciliation and implementation remain pending together in [I193 #1372](https://github.com/guillermomolina/protos/issues/1372). [BUG052 #1370](https://github.com/guillermomolina/protos/issues/1370) is diagnostic provenance, not the implementation owner. This record is non-normative; the owning specification is `spec/io/FILESYSTEM.md`.
 
 - Decision: [D279 #1371](https://github.com/guillermomolina/protos/issues/1371).
 - Approval provenance: after the initial C2-R1 evaluation and further investigation of native root custody, the project owner expressly stated **"apruebo D279-C2-R2"** on 2026-12-07 and authorized Issue updates and direct publication in this repository. Approval is of the exact refined semantic contract, not a concrete Java patch.
@@ -40,6 +40,6 @@ The explicit deltas above were surfaced in the refined candidate before the owne
 
 ## Publication and acceptance
 
-BUG052 owns the bounded normative §20.5 amendment and affected Test Tool guide, plus the corresponding pending specification changelog fragment, before dependent production edits. Reconcile genuinely affected normative owners without expanding scope. Preserve the approved current Core and Standard Library surface. Formal design closure does not constitute normative publication, security proof or implementation acceptance.
+I193 owns the bounded normative §20.5 amendment, affected Test Tool guide, corresponding pending specification changelog fragment and production implementation in one coherent slice and one PR, as explicitly directed by the owner after ratification. The normative contract governs the implementation; both are published together. Reconcile genuinely affected normative owners without expanding scope. Preserve the approved current Core and Standard Library surface. Formal design closure does not constitute normative publication, security proof or implementation acceptance. BUG052 diagnosed a limitation conforming to the previous specification and must not own capability expansion.
 
 Preserve the independent 14-Case reproduction and require 14/14 after repair; website repository 24/24 and functional 91/91 without weakening checks. Add deterministic adversarial provider tests, verify unaffected provider and Test Tool behavior, actual JVM and rebuilt installed Native execution, focused local checks, then make check-all and ordinary exhaustive PR CI. The human-executor workflow governs product publication. No benchmark was requested. See the evidence record for explicit risks and limits.
