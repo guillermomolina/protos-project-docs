@@ -1,10 +1,10 @@
-# BUG038 — Owner-directed closure after recurrent HTTP EOF timeout
+# BUG038 — Completion reconciliation after recurrent HTTP EOF timeout
 
 Date: 2026-12-07
 
 ## Disposition and provenance
 
-The project owner explicitly requested closure of [BUG038 / protos#1132](https://github.com/guillermomolina/protos/issues/1132) on 2026-12-07. Close as not planned: this is a coordination decision to stop tracking the current investigation, not acceptance of an unverified repair or a finding that the recurrence was harmless.
+On 2026-12-07 the project owner explicitly requested closure of [BUG038 / protos#1132](https://github.com/guillermomolina/protos/issues/1132) and clarified that the issue was reopened, a solution implemented, and the work closed again. Record completion, not cancellation. This statement supersedes the erroneous not-planned disposition in the preceding documentation revision. The later implementation is owner-confirmed; its exact product revision and validation transcript have not been independently identified.
 
 ## Preserved evidence
 
@@ -16,6 +16,6 @@ The project owner explicitly requested closure of [BUG038 / protos#1132](https:/
 
 ## Acceptance boundary
 
-No new product change, runtime fix, specification change, timeout relaxation, skipped test, or validation run is claimed for this closure. The root cause of the recurrence remains unproven, and the original strict connection-retirement and EOF requirements remain unchanged. The historical acceptance evidence and outstanding defect criteria are preserved, not retroactively marked satisfied. Any future recurrence can be evaluated on its own evidence and the existing issue reopened if the owner elects to resume investigation.
+The owner confirms that the recurrence was addressed by an implementation, not merely a successful rerun. Read-only inspection found the original BUG038 commit and an identical HTTP Host factory test blob at the PERF060 integration revision and current main. Subsequent BUG050 commits concern HTTP/HTTPS client fixture close observation; no direct attribution of those changes to BUG038 has been established. Do not invent the later fix's mechanism, commit, test counts or root cause. No new product change or validation run was performed for this reconciliation. The original strict connection-retirement and EOF requirements and the historical failure evidence remain intact. Closure is based on explicit maintainer confirmation, not independently verified acceptance of the later implementation.
 
 This is non-normative project evidence. The owning GitHub issue remains the live coordination authority.
