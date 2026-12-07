@@ -1,6 +1,7 @@
 # D279 — C2-R2: Strict observation for confined live read-only Filesystem grants
 
 **Status: owner-selected and durably ratified design, 2026-12-07.** Normative reconciliation and implementation remain pending together in [I193 #1372](https://github.com/guillermomolina/protos/issues/1372). [BUG052 #1370](https://github.com/guillermomolina/protos/issues/1370) is diagnostic provenance, not the implementation owner. This record is non-normative; the owning specification is `spec/io/FILESYSTEM.md`.
+> **Current disposition (2026-12-07):** [D280-P1](D280_P1_PORTABLE_FILESYSTEM_AUTHORITY_RATIFIED_2026_12_07.md) explicitly supersedes the mandatory reinforced native fixture acquisition, descendant-mount exclusion and per-Case Landlock/worker requirements for ordinary external-project fixtures. This record remains the original D279 approval evidence; its other guarantees are preserved as reconciled in D280. Normative reconciliation and implementation remain pending in I193. Do not implement the superseded reinforced fixture route from the historical text below.
 
 - Decision: [D279 #1371](https://github.com/guillermomolina/protos/issues/1371).
 - Approval provenance: after the initial C2-R1 evaluation and further investigation of native root custody, the project owner expressly stated **"apruebo D279-C2-R2"** on 2026-12-07 and authorized Issue updates and direct publication in this repository. Approval is of the exact refined semantic contract, not a concrete Java patch.
