@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [D282-B1 — Network and Resolver comparative research and owner approval (2026-12-07)](D282/D282_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md) — exact owner selection, revision-bound source evidence and bounded one-slice implementation; no product validation claimed.
+
 - [I193 — Portable live read-only Filesystem fixture publication and acceptance (2026-12-07)](I193/I193_PORTABLE_FIXTURE_PUBLICATION_2026_12_07.md) — [main `c5e7099f`](https://github.com/guillermomolina/protos/commit/c5e7099f5038fe4c38521899debaa4413f94cd43), [PR #1378](https://github.com/guillermomolina/protos/pull/1378), 176 focal PASS (3 skipped), check-all 1,614/1,614 PASS, Native PASS including 38 TLS tests, original reproduction 5/14 → 14/14, [FULL CI 47826641502](https://github.com/guillermomolina/protos/actions/runs/47826641502) 20/20 PASS; downstream website acceptance delegated, Windows/macOS and exact provider race unverified.
 
 - [D279-C2-R2 — strict live read-only fixtures: research and owner approval (2026-12-07)](D279/D279_C2_R2_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md) — independent 5/14 PASS reproduction, exact owner-selected contract, native custody/Package Tool separation, GITHUB021 review; normative reconciliation, implementation and security proof pending together in [I193 #1372](https://github.com/guillermomolina/protos/issues/1372); [BUG052 #1370](https://github.com/guillermomolina/protos/issues/1370) retains diagnostic provenance.
