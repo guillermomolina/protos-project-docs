@@ -1,5 +1,7 @@
 # PLAT001 — Truffle runtime hosting topology
 
+> **2026-12-07 — bounded supersession:** [PLAT084-C](PLAT084_C_SHARED_EXECUTABLE_OWNERSHIP_RATIFIED_2026_12_07.md) supersedes mandatory Context-local physical executable ownership and the deferral of `ContextPolicy.SHARED`. Compatible Contexts may share language-owned executable code; distinct Engines/incompatible sharing layers and independent guest state, authority and resources remain separate. The original topology and historical acceptance records below are preserved.
+
 Status: **RATIFIED**
 
 Nature: durable non-normative platform/runtime architecture decision
