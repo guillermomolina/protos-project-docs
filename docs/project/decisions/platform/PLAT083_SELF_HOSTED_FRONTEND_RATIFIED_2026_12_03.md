@@ -1,5 +1,7 @@
 # PLAT083 — Self-hosted Protos execution and tooling frontend
 
+> **2026-12-07 — ownership reconciliation:** [PLAT084-C](PLAT084_C_SHARED_EXECUTABLE_OWNERSHIP_RATIFIED_2026_12_07.md) explicitly supersedes only the mandatory Context-local executable restriction in PLAT083-C-R1. Prepared-code reconstruction and the remaining frontend/bootstrap obligations are unchanged; this is not evidence that I190-B is complete.
+
 **Owner-approved and ratified, 2026-12-03. Selected candidate B: generated Surface AST seed and private, process-free compiler Context.** This is a non-normative platform integration decision; it does not assert that I190-B has been implemented or change normative guest semantics.
 
 Live owners: [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241) (architecture), [I190 #1249](https://github.com/guillermomolina/protos/issues/1249) (implementation, exactly A and B).
