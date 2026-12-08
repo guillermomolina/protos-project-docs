@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [I196 — Explicit Network and Resolver grants: implementation and closure (2026-12-08)](I196/I196_D282_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) — [main `4f340f8d`](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d), [PR #1394](https://github.com/guillermomolina/protos/pull/1394), local check-all PASS reported, [FULL CI 47972394749](https://github.com/guillermomolina/protos/actions/runs/47972394749) 20/20 PASS; Native smoke expectation repair, downstream website validation separate.
+
 - [INC001 — Widget model exploration and clipboard intake (2026-12-07)](INC001/INC001_WIDGET_MODEL_EXPLORATION_2026_12_07.md) — owner discussion, lightweight dialog-to-multidocument objectives, optional backends, semantic layout without mandatory CSS, clipboard intake D287; no approved architecture or product validation.
 
 - [D282-B1 — Network and Resolver comparative research and owner approval (2026-12-07)](D282/D282_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md) — exact owner selection, revision-bound source evidence and bounded one-slice implementation; no product validation claimed.

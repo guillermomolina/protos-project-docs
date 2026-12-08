@@ -42,3 +42,7 @@ The downstream website at [95f61a637eeaa11a4340ac0bccd8c86f1f091917](https://git
 ## Deferrals
 
 Loopback-only/destination policies, per-Case network namespaces, declarative capability requirements, external process execution, generic fixture orchestration, forced Case interruption/watchdogs, global Resolver pool changes and distributed host-placement policy remain unselected. They can be added independently if demonstrated needs arise. The strongest objection is that the explicitly broad ordinary Network grant exceeds the needs of the numeric loopback fixture; this is intentionally disclosed, not misrepresented as confinement. Tests receiving the grant must be trusted with its actual host-authorized scope.
+
+## Implementation handoff — 2026-12-08
+
+The selected contract has been integrated by [I196 #1384](https://github.com/guillermomolina/protos/issues/1384) in [PR #1394](https://github.com/guillermomolina/protos/pull/1394), at exact product revision [`4f340f8d`](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d). See [implementation and closure evidence](../../evidence/I196/I196_D282_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) for final exhaustive CI and the separate downstream acceptance boundary. The original owner selection and deferrals above remain unchanged.
