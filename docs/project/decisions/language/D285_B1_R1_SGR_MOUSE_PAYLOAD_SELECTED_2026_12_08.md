@@ -1,6 +1,6 @@
 # D285-B1-R1 — Deadline-preserving SGR terminal mouse input
 
-Date: 2026-12-08. Status: OWNER SELECTED; normative publication and implementation pending.
+Date: 2026-12-08. Status: OWNER SELECTED; IMPLEMENTED AND NORMATIVELY PUBLISHED.
 Owner: [D285 #1392](https://github.com/guillermomolina/protos/issues/1392). Implementation: [I198 #1401](https://github.com/guillermomolina/protos/issues/1401).
 
 The owner explicitly approved the exact revision with "apruebo D285-B1-R1". [Revision-pinned native feasibility evidence and invariant/delta review](https://github.com/guillermomolina/protos-project-docs/blob/155fa9b19161bd90d9e29f66c31384fd076fad47/docs/project/evidence/D285/D285_B1_R1_NATIVE_MOUSE_DEADLINE_AND_OWNER_APPROVAL_2026_12_08.md).
@@ -26,4 +26,8 @@ No change to the selected public event vocabulary; hover, continuous motion/drag
 
 The isolated ncurses 6.5 PTY experiment establishes the specific native prefix-routing behavior, not full Protos acceptance. Target ncurses 6.4, FFM and installed Native Image/JVM integration, partial-prefix and malformed-payload behavior, all event fields and lifecycle tests remain outstanding. Complete relevant normative/source preflight, focal validation, final check-all and exact-candidate exhaustive PR CI, then publish revision-bound acceptance evidence. If a concrete incompatibility is found, surface it rather than introducing fallback or weakening the approved invariant. Prior incomplete cross-domain normative reading remains disclosed.
 
-D285 remains open until normative publication and closure verification; no product implementation or test success is claimed.
+The preceding paragraph records the pre-implementation state at selection.
+
+## Publication reconciliation (2026-12-08)
+
+The exact owner-selected delta is normatively published through [I198 / PR #1421](https://github.com/guillermomolina/protos/pull/1421) at [PROTOS_REVISION a3dcef59c70ba7433fbdda4ec884ab90c5a3fe29](https://github.com/guillermomolina/protos/commit/a3dcef59c70ba7433fbdda4ec884ab90c5a3fe29). [TERMINAL.md](https://github.com/guillermomolina/protos/blob/a3dcef59c70ba7433fbdda4ec884ab90c5a3fe29/spec/io/TERMINAL.md) is authoritative. The [implementation and closure evidence](https://github.com/guillermomolina/protos-project-docs/blob/7e48b9a26339d2e473adb719df3426a52e1c3d3e/docs/project/evidence/I198/I198_D285_B1_R1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) records local focal acceptance and final exhaustive PR CI, all 20 jobs successful. The public contract and approved invariant delta are unchanged; the historical selection and feasibility evidence remain distinct from product acceptance. No outstanding in-scope work identified.
