@@ -1,6 +1,8 @@
 # D283-B1 — Bounded modern Hangul grapheme admission for terminal Screen
 
-**Status: EXACT OWNER-SELECTED DESIGN, 2026-12-08. Normative publication and implementation pending.**
+**Status: OWNER-APPROVED AND IMPLEMENTED, 2026-12-08. Normative publication and bounded acceptance complete.**
+
+Published in [PR #1404](https://github.com/guillermomolina/protos/pull/1404), product revision [`fe734dcfccf33d24d9782f9163dab65be399a61d`](https://github.com/guillermomolina/protos/commit/fe734dcfccf33d24d9782f9163dab65be399a61d). See [I197 implementation and closure evidence](../../evidence/I197/I197_D283_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) for verified CI and the limits of maintainer-reported visual acceptance. The original selected contract and pre-integration gates below are retained.
 
 This is a non-normative decision record. [D283 #1390](https://github.com/guillermomolina/protos/issues/1390) owns design coordination; observable semantics remain under the product specification. The owner explicitly approved D283-B1 after the exact contract was presented and separately authorized this durable publication.
 
@@ -35,4 +37,4 @@ A single I-family work item owns implementation and normative reconciliation of 
 
 Reuse the existing segmentation and cell model. Verify the exact selected repertoire, positive/negative boundaries and width conditions, intact scalar output, atomic admission, clipping/overwrite and lifecycle regressions. Real JVM and installed Native Image PTY acceptance plus representative real terminal emulator evidence are mandatory; PTY bytes alone do not prove cell occupancy. If native storage or representative emulator width falsifies feasibility, stop before integration and obtain a new decision rather than relaxing the contract or swapping backends. Maintainer executes focal checks and check-all, followed by required exhaustive PR CI and merged main. No new tests or product implementation are asserted here.
 
-D283-B1 is selected on exact owner approval; product normative publication, implementation and native acceptance remain pending.
+D283-B1 was selected on exact owner approval. The integration and acceptance outcome is recorded above and in the linked I197 evidence.
