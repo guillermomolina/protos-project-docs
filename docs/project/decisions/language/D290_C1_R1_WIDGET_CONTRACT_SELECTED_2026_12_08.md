@@ -1,7 +1,7 @@
 # D290-C1-R1 — Selected initial semantic widget and terminal contract
 
-**Owner-approved and design-ratified on 2026-12-08. Product normative
-publication, implementation and final Issue closure verification pending.**
+**Owner-approved, design-ratified and product-published on 2026-12-08.
+I201 merged; final Project verification remains pending.**
 
 This is a non-normative selection record, owned by
 [D290 #1399](https://github.com/guillermomolina/protos/issues/1399).
@@ -84,3 +84,7 @@ D290 remains open pending product normative publication and final closure
 verification. Project routing and native dependency state are not certified
 by this connector. No product edits, executable conformance, tests, benchmarks
 or browser validation are claimed.
+
+## Product publication — 2026-12-08
+
+D290-C1-R1 is published with I201 in [PR #1425](https://github.com/guillermomolina/protos/pull/1425), exact PROTOS_REVISION `b79ab8c1baa5c0e5724c09ed6a7b0bdd7c8c3368`. The [normative owner](https://github.com/guillermomolina/protos/blob/b79ab8c1baa5c0e5724c09ed6a7b0bdd7c8c3368/spec/ui/WIDGETS.md) and implementation are integrated together. [Publication and validation evidence](../../evidence/D290/D290_I201_WIDGETS_PUBLICATION_AND_VALIDATION_2026_12_08.md) records local acceptance and 20/20 successful CI jobs. This supersedes the earlier pending-product checkpoint; it does not extend the selected design or certify the unavailable Project verification.
