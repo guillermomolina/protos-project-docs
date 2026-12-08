@@ -1,0 +1,29 @@
+# D285-B1-R1 — Deadline-preserving SGR terminal mouse input
+
+Date: 2026-12-08. Status: OWNER SELECTED; normative publication and implementation pending.
+Owner: [D285 #1392](https://github.com/guillermomolina/protos/issues/1392). Implementation: [I198 #1401](https://github.com/guillermomolina/protos/issues/1401).
+
+The owner explicitly approved the exact revision with "apruebo D285-B1-R1". [Revision-pinned native feasibility evidence and invariant/delta review](https://github.com/guillermomolina/protos-project-docs/blob/155fa9b19161bd90d9e29f66c31384fd076fad47/docs/project/evidence/D285/D285_B1_R1_NATIVE_MOUSE_DEADLINE_AND_OWNER_APPROVAL_2026_12_08.md).
+
+This is a non-normative selected decision record. It supersedes only the internal native mouse decoding assumption, blanket prohibition on a mouse payload decoder and initial backend admission in [D285-B1](https://github.com/guillermomolina/protos-project-docs/blob/51f1d198ab379a626471f14725c9e93b7f3a4cde/docs/project/decisions/language/D285_B1_TERMINAL_MOUSE_EVENTS_SELECTED_2026_12_08.md). That record remains historical. The normative owner remains TERMINAL.md. D260-B1, PLAT078-A1 and the LIB032 baseline remain in force.
+
+## Public contract preserved
+
+Screen.openControlling(mouse: "none") admits exactly "none" (default, unchanged behavior and no mouse-specific binding/allocation/reporting) and "buttons" (elementary reporting). The synchronous nextEvent(timeoutMs) additionally answers one fresh frozen ordinary transferable event with exactly eight slots: kind "mouse", action "press"/"release"/"scrollUp"/"scrollDown", row and column (exact zero-based Integer Screen cells), button "left"/"middle"/"right" or null for scroll/unidentified release, shift/alt/ctrl Booleans. No invented identity, clipping, gestures or synthetic events. Use logical geometry at delivery; discard out-of-bounds reports. Preserve ordering, timeout budget, existing text/key/resize/error semantics, RootActor and Process custody, authority, pending/present isolation and restoration, including failed acquisition. Known unsupported explicit capture signals the existing unsupported ScreenError; no downgrade.
+
+## Exact approved internal revision
+
+- Retain ncursesw for rendering, ordinary keyboard decoding, resize, mouse activation and deactivation. Retain the independent input pad, wget_wch, wtimeout, capped escape disambiguation and monotonic deadline/poll machinery.
+- Use ncurses's public define_key extension to associate the recognized SGR mouse prefix with an unused private key code, preventing the blocking KEY_MOUSE payload read. Verify compatibility, collision freedom, successful replacement and restoration. Select only compatible SGR terminals; no X10 or other legacy fallback.
+- In the existing synchronous input operation, decode incrementally in ordinary Protos only the SGR payload following the recognized prefix. Preserve bounded partial-report state between calls; do not emit its payload as ordinary text. No second general keyboard/escape decoder or direct replacement input reader. No new event loop, queue, thread, timer, Core type, C adapter, native provider or terminal-specific Java infrastructure.
+- Preserve the existing single monotonic deadline including zero polling and disambiguation. Existing ncurses behavior before recognition of the complete prefix remains unchanged; do not claim identification of a mouse report before that recognition. After recognition, never wait for the remaining payload beyond the existing budget. Preserve backend-recognized events and existing failure semantics. Validate malformed-report recovery and bounds rather than silently weaken the contract.
+- Restore all mouse activation/key mapping changes owned by the Screen on normal close or failed acquisition, using existing cleanup/lifecycle rules. No arbitrary external terminal state restoration promise. Verify render/resize interaction and repeated acquisition.
+- Reuse existing generic FFM. Native mousemask/compatible terminfo and define_key admission are required; the production strategy no longer needs MEVENT/getmouse payload decoding or its layout. The direct native probe used mouseinterval(0) for comparison; it is not itself the deadline mechanism. Verify target ABI, symbols, physical signatures and Native Image admission. No production Java changes selected; any genuinely necessary production Java change still requires verified equivalent method, annotation and behavior in another Truffle language (prefer GraalPy), guest long/double/boolean and preservation of existing Truffle infrastructure. No issue identifiers or other-language references in production names/comments.
+
+## Scope and publication
+
+No change to the selected public event vocabulary; hover, continuous motion/drag, horizontal wheel, click recognition, device identity, dynamic capture and async input remain deferred. No new implementation issue: I198 owns one Protos-first implementation and normative reconciliation slice, including guide, specification and appropriate changelog fragments.
+
+The isolated ncurses 6.5 PTY experiment establishes the specific native prefix-routing behavior, not full Protos acceptance. Target ncurses 6.4, FFM and installed Native Image/JVM integration, partial-prefix and malformed-payload behavior, all event fields and lifecycle tests remain outstanding. Complete relevant normative/source preflight, focal validation, final check-all and exact-candidate exhaustive PR CI, then publish revision-bound acceptance evidence. If a concrete incompatibility is found, surface it rather than introducing fallback or weakening the approved invariant. Prior incomplete cross-domain normative reading remains disclosed.
+
+D285 remains open until normative publication and closure verification; no product implementation or test success is claimed.
