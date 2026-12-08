@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [D284-B1 — Screen styling comparative research and owner approval (2026-12-08)](D284/D284_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md) — five-system comparison, GITHUB021 invariant check, native 2600/2600 cell round trips and termios restoration 5/5; Protos integration validation pending.
+
 - [D283-B1 — Modern Hangul terminal grapheme comparative research and owner approval (2026-12-08)](D283/D283_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md) — exact selected repertoire, invariant review, native/emulator validation pending; [I197 #1400](https://github.com/guillermomolina/protos/issues/1400).
 
 - [I196 — Explicit Network and Resolver grants: implementation and closure (2026-12-08)](I196/I196_D282_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) — [main `4f340f8d`](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d), [PR #1394](https://github.com/guillermomolina/protos/pull/1394), local check-all PASS reported, [FULL CI 47972394749](https://github.com/guillermomolina/protos/actions/runs/47972394749) 20/20 PASS; Native smoke expectation repair, downstream website validation separate.
