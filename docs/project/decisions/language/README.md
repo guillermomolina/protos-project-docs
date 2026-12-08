@@ -1,6 +1,6 @@
 # Language decision records
 
-- [D290-C1-R1 — selected exact initial widget contract (2026-12-08)](D290_C1_R1_WIDGET_CONTRACT_SELECTED_2026_12_08.md) — [approval and invariant/delta evidence](../../evidence/D290/D290_C1_R1_EXACT_OWNER_APPROVAL_AND_INVARIANT_REVIEW_2026_12_08.md); exact R1 owner-selected, exhaustive normative review and formal ratification pending. [D290 #1399](https://github.com/guillermomolina/protos/issues/1399).
+- [D290-C1-R1 — selected exact initial widget contract (2026-12-08)](D290_C1_R1_WIDGET_CONTRACT_SELECTED_2026_12_08.md) — [approval and invariant/delta evidence](../../evidence/D290/D290_C1_R1_EXACT_OWNER_APPROVAL_AND_INVARIANT_REVIEW_2026_12_08.md); exact R1 design-ratified; [final normative review](../../evidence/D290/D290_C1_R1_FINAL_NORMATIVE_REVIEW_AND_RATIFICATION_2026_12_08.md); product normative publication and implementation pending. [D290 #1399](https://github.com/guillermomolina/protos/issues/1399).
 
 - [D290-C1 — selected minimal semantic widgets and specialized presentation (2026-12-08)](D290_C1_MINIMAL_WIDGET_LIBRARY_SELECTED_2026_12_08.md) — [comparative research and approval evidence](../../evidence/D290/D290_C1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md), [D290 #1399](https://github.com/guillermomolina/protos/issues/1399); owner-selected, exact contract completion and normative publication pending.
 

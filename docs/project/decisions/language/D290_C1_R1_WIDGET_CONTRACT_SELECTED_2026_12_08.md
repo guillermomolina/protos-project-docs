@@ -1,7 +1,7 @@
 # D290-C1-R1 — Selected initial semantic widget and terminal contract
 
-**Owner-selected on 2026-12-08. Outstanding exhaustive normative review,
-formal ratification, product specification and implementation pending.**
+**Owner-approved and design-ratified on 2026-12-08. Product normative
+publication, implementation and final Issue closure verification pending.**
 
 This is a non-normative selection record, owned by
 [D290 #1399](https://github.com/guillermomolina/protos/issues/1399).
@@ -60,24 +60,24 @@ Product revision rechecked:
 
 This summary is navigation only, not a second or extended exact contract.
 
-## Remaining gate and dependency
+## Completed design review and remaining product gate
 
-The owner selected both C1 and R1. The previous packet explicitly disclosed
-that whole-document coverage of larger cross-domain normative owners was
-still incomplete under AGENTS.work/DESIGN.md. That gate remains outstanding;
-do not infer ratification, implementation release or conformance from
-selection. Complete the remaining review, preserving the approved exact
-contract; return to the owner only for materially new or conflicting choices.
-No additional decision is requested merely to reapprove the unchanged R1.
+The exact owner-approved R1 is unchanged. The previously outstanding scoped
+whole-document normative review and GITHUB021 invariant/delta check are now
+complete at [Protos 2465200b](https://github.com/guillermomolina/protos/commit/2465200bf0b31db07d5e94d893cb56f2de44ce17).
+See [final normative review and design ratification evidence](../../evidence/D290/D290_C1_R1_FINAL_NORMATIVE_REVIEW_AND_RATIFICATION_2026_12_08.md).
+D283-B1 and LIB034 are integrated and compatible with the selected contract.
+No repeat owner approval is required unless an actual new decision emerges.
 
 [D286-A1 #1393](https://github.com/guillermomolina/protos/issues/1393) /
 [I199 #1402](https://github.com/guillermomolina/protos/issues/1402) remains the
-only concrete identified first-TUI-slice foundation publication dependency.
-No changes to I199 scope or state. No blanket dependency on other Screen,
-localization, observables or incubation work. INC001 retains its independent
+sole identified first-TUI foundation dependency. The implementation and
+normative specification must be published together in one independent I-family
+follow-up; keep implementation blocked until that prerequisite is published
+and required coordination gates are satisfied. INC001 retains its independent
 exploratory identity.
 
-D290 stays open for the outstanding review. No implementation identifier,
-native dependency or hierarchy edge, priority or assignee is allocated
-by this selection record. No product files, tests, builds, benchmarks,
-native or browser validation are claimed.
+D290 remains open pending product normative publication and final closure
+verification. Project routing and native dependency state are not certified
+by this connector. No product edits, executable conformance, tests, benchmarks
+or browser validation are claimed.
