@@ -1,6 +1,6 @@
 # Work-item records
 
-- [D290-C1-R1 — pending exact widget contract completion proposal (2026-12-08)](D290/D290_C1_R1_CONTRACT_COMPLETION_PROPOSAL_2026_12_08.md) — selected C1 architecture preserved; proposed ordinary role/callback, ASCII TUI editing, layout and modal rules; owner approval and outstanding normative review remain pending.
+- [D290-C1-R1 — historical exact widget contract completion proposal (2026-12-08)](D290/D290_C1_R1_CONTRACT_COMPLETION_PROPOSAL_2026_12_08.md) — subsequently [owner-selected](../decisions/language/D290_C1_R1_WIDGET_CONTRACT_SELECTED_2026_12_08.md); preserved proposal snapshot, outstanding exhaustive normative review and ratification pending.
 
 - [AUD024 — Owner-approved and completed runtime representation correctness audit (2026-11-23)](AUD024/AUD024_RUNTIME_VALUE_REPRESENTATION_CORRECTNESS_AUDIT_2026_11_23.md) — findings explicitly approved by owner; AUD024 independently closed, source-verified at [Protos `89028494`](https://github.com/guillermomolina/protos/commit/89028494587d4d22309a5c048e37da3518170b18); Bytes `List<Object>` and invalid-host-state boundary, Vector/Matrix specialization asymmetry, preserved Array model and exact Truffle precedents. [Immutable evidence](../evidence/AUD024/AUD024_RUNTIME_REPRESENTATION_SOURCE_TRACE_2026_11_23.md); [AUD024 #1159](https://github.com/guillermomolina/protos/issues/1159), implementation [I171 #1160](https://github.com/guillermomolina/protos/issues/1160) READY / [I172 #1161](https://github.com/guillermomolina/protos/issues/1161) BLOCKED. No product edits or tests run.
 

@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [D290-C1-R1 — exact owner approval and invariant/delta evidence (2026-12-08)](D290/D290_C1_R1_EXACT_OWNER_APPROVAL_AND_INVARIANT_REVIEW_2026_12_08.md) — selection of residual widget contract including printable-ASCII initial TUI editing; exhaustive normative review and implementation allocation pending.
+
 - [D290-C1 — widget-library comparative research and owner approval (2026-12-08)](D290/D290_C1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md) — six-system comparison, selected bounded hybrid, invariant review, I199 layout prerequisite and outstanding normative/contract gates.
 
 - [D284-B1 — Screen styling comparative research and owner approval (2026-12-08)](D284/D284_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md) — five-system comparison, GITHUB021 invariant check, native 2600/2600 cell round trips and termios restoration 5/5; Protos integration validation pending.
