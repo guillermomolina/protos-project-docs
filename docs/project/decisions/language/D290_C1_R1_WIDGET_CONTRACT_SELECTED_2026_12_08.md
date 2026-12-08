@@ -74,8 +74,11 @@ No repeat owner approval is required unless an actual new decision emerges.
 sole identified first-TUI foundation dependency. The implementation and
 normative specification must be published together in one independent I-family
 follow-up; keep implementation blocked until that prerequisite is published
-and required coordination gates are satisfied. INC001 retains its independent
-exploratory identity.
+and required coordination gates are satisfied. [I201 #1413](https://github.com/guillermomolina/protos/issues/1413)
+now owns that follow-up; its unique identifier, blocked status, family and
+independent top-level placement were reread. The exact native blocked-by
+I199 edge is still pending (the read returned an empty list). INC001 retains
+its independent exploratory identity.
 
 D290 remains open pending product normative publication and final closure
 verification. Project routing and native dependency state are not certified
