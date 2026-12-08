@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [LIB034 — physical terminal resize independent of SIGWINCH: implementation and closure (2026-12-08)](LIB034/LIB034_PHYSICAL_TERMINAL_RESIZE_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) — [PR #1405](https://github.com/guillermomolina/protos/pull/1405), [main `2465200b`](https://github.com/guillermomolina/protos/commit/2465200bf0b31db07d5e94d893cb56f2de44ce17), active host-handler PTY PASS on JVM and installed Native, final check-all PASS and [FULL CI 20/20 PASS](https://github.com/guillermomolina/protos/actions/runs/47988124578); I197 inventory reconciliation and independent I166 timing observation recorded.
+
 - [I197 / D283-B1 — modern Hangul terminal grapheme admission: implementation and closure (2026-12-08)](I197/I197_D283_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) — [PR #1404](https://github.com/guillermomolina/protos/pull/1404), [main `fe734dcf`](https://github.com/guillermomolina/protos/commit/fe734dcfccf33d24d9782f9163dab65be399a61d), focal/PTY/check-all PASS, maintainer visual acceptance and [FULL CI 20/20 PASS](https://github.com/guillermomolina/protos/actions/runs/47983928731).
 
 - [D290-C1-R1 — exact owner approval and invariant/delta evidence (2026-12-08)](D290/D290_C1_R1_EXACT_OWNER_APPROVAL_AND_INVARIANT_REVIEW_2026_12_08.md) — selection of residual widget contract including printable-ASCII initial TUI editing; exhaustive normative review and implementation allocation pending.
