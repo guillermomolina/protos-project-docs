@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [I197 / D283-B1 — modern Hangul terminal grapheme admission: implementation and closure (2026-12-08)](I197/I197_D283_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) — [PR #1404](https://github.com/guillermomolina/protos/pull/1404), [main `fe734dcf`](https://github.com/guillermomolina/protos/commit/fe734dcfccf33d24d9782f9163dab65be399a61d), focal/PTY/check-all PASS, maintainer visual acceptance and [FULL CI 20/20 PASS](https://github.com/guillermomolina/protos/actions/runs/47983928731).
+
 - [D290-C1-R1 — exact owner approval and invariant/delta evidence (2026-12-08)](D290/D290_C1_R1_EXACT_OWNER_APPROVAL_AND_INVARIANT_REVIEW_2026_12_08.md) — selection of residual widget contract including printable-ASCII initial TUI editing; exhaustive normative review and implementation allocation pending.
 
 - [D290-C1 — widget-library comparative research and owner approval (2026-12-08)](D290/D290_C1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md) — six-system comparison, selected bounded hybrid, invariant review, I199 layout prerequisite and outstanding normative/contract gates.
