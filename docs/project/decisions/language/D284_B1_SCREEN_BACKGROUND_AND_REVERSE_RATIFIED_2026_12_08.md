@@ -1,6 +1,6 @@
 # D284-B1 — Interactive Screen background colors and reverse video
 
-Owner-selected 2026-12-08. Durable non-normative decision; the product specification and implementation remain pending. [D284 #1391](https://github.com/guillermomolina/protos/issues/1391). [Comparative research, native evidence and exact owner approval](../../evidence/D284/D284_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md).
+Owner-selected 2026-12-08. Durable non-normative decision; the product specification and implementation were published through I200 on 2026-12-08 (see final publication below). [D284 #1391](https://github.com/guillermomolina/protos/issues/1391). [Comparative research, native evidence and exact owner approval](../../evidence/D284/D284_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md).
 
 Owner approval in the active conversation: “Apruebo D284-B1.” The owner also explicitly authorized bounded publication of the project-docs record. The researched Protos source baseline is [4f340f8d22278587e12f03e24e03367f367e692d](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d).
 
@@ -37,7 +37,9 @@ Use native attributes and pair IDs through the existing generic FFM and system n
 
 ## Delivery and acceptance
 
-One separate implementation Issue shall own normative reconciliation of spec/io/TERMINAL.md sections 1, 4 and 6 and relevant cross-references/changelog, ordinary Protos edits in terminal/screen/internal/Resources.protos, Cells.protos and Abi.protos, documentation/example and focal tests. Test all 81 semantic pairs and reverse flags, existing calls, exact argument rejection, styled spaces, independent defaulting, no style leakage, wide and combining glyphs, overwrite/clip/clear/resize, rejected extra pairs and mandatory acquisition failures, monochrome reverse, present/input isolation, failure and restoration. Actual Protos JVM and installed Native Image PTY checks, focal exhaustive tests, make check-all and the exact FULL PR gate are required. No implementation or product publication is claimed here.
+One separate implementation Issue shall own normative reconciliation of spec/io/TERMINAL.md sections 1, 4 and 6 and relevant cross-references/changelog, ordinary Protos edits in terminal/screen/internal/Resources.protos, Cells.protos and Abi.protos, documentation/example and focal tests. Test all 81 semantic pairs and reverse flags, existing calls, exact argument rejection, styled spaces, independent defaulting, no style leakage, wide and combining glyphs, overwrite/clip/clear/resize, rejected extra pairs and mandatory acquisition failures, monochrome reverse, present/input isolation, failure and restoration. Actual Protos JVM and installed Native Image PTY checks, focal exhaustive tests, make check-all and the exact FULL PR gate are required. The original selection and feasibility gate is recorded below as a historical snapshot; final product publication is recorded separately.
+
+### Historical selection-time markers
 
 ```text
 D284_CANDIDATE=B1
@@ -62,4 +64,16 @@ NEW_PLAT_REQUIRED=NO
 NATIVE_FEASIBILITY_PROBE=PASS
 PROTOS_INTEGRATION_VALIDATION=NOT_RUN
 PRODUCT_NORMATIVE_PUBLICATION=PENDING
+```
+
+## Final product publication (2026-12-08)
+
+The exact selected B1 contract is now normatively reconciled in [TERMINAL.md](https://github.com/guillermomolina/protos/blob/4b4af43d33854a1de23f86d488e2ad99b9289067/spec/io/TERMINAL.md) through [I200 #1403](https://github.com/guillermomolina/protos/issues/1403), [PR #1408](https://github.com/guillermomolina/protos/pull/1408), merged to main as [4b4af43d33854a1de23f86d488e2ad99b9289067](https://github.com/guillermomolina/protos/commit/4b4af43d33854a1de23f86d488e2ad99b9289067). [Final implementation and closure evidence](../../evidence/I200/I200_D284_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) documents the I197/LIB034 integration, final local focal/check-all acceptance and [exact-candidate FULL CI](https://github.com/guillermomolina/protos/actions/runs/47994443932) (20/20 green; tested and published Git trees identical). No change to owner-approved semantics, no new platform decision, and no new public release.
+
+```text
+PROTOS_INTEGRATION_VALIDATION=PASS
+PRODUCT_NORMATIVE_PUBLICATION=PASS
+PRODUCT_IMPLEMENTATION_PUBLICATION=PASS
+EXACT_CANDIDATE_REMOTE_FULL=PASS
+PROTOS_REVISION=4b4af43d33854a1de23f86d488e2ad99b9289067
 ```
