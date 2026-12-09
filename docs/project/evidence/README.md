@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [D289-C1-R1 — final normative review and design ratification (2026-12-09)](D289/D289_C1_R1_FINAL_NORMATIVE_REVIEW_AND_RATIFICATION_2026_12_09.md) — exact owner approval, scoped invariant consistency, pinned CLDR 49 data-parent verification; product publication pending; [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
+
 - [D289-C1-R1 — exact residual internationalization decision proposal (2026-12-09)](D289/D289_C1_R1_RESIDUAL_DECISION_PACKET_2026_12_09.md) — canonical String locale identifiers, bounded catalogs/templates, pinned CLDR 49 source and all 39 cardinal rule groups, analytical domain coverage; exact owner approval pending; [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
 
 - [D289-C1 — internationalization direction approval and residual research (2026-12-09)](D289/D289_C1_DIRECTION_APPROVAL_AND_RESIDUAL_RESEARCH_2026_12_09.md) — explicit owner selection of the incremental Protos-first direction; exact API, CLDR scope, exhaustive research and ratification pending; [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
