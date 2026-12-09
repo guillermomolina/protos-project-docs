@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [D289-C1 — internationalization direction approval and residual research (2026-12-09)](D289/D289_C1_DIRECTION_APPROVAL_AND_RESIDUAL_RESEARCH_2026_12_09.md) — explicit owner selection of the incremental Protos-first direction; exact API, CLDR scope, exhaustive research and ratification pending; [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
+
 - [I198 / D285-B1-R1 — Deadline-preserving terminal mouse input: implementation and closure (2026-12-08)](I198/I198_D285_B1_R1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) — [PR #1421](https://github.com/guillermomolina/protos/pull/1421), [main `a3dcef59`](https://github.com/guillermomolina/protos/commit/a3dcef59c70ba7433fbdda4ec884ab90c5a3fe29), 41 private mouse cases, JVM and Native terminal acceptance 6/6 each, check-all PASS and [FULL CI 20/20 PASS](https://github.com/guillermomolina/protos/actions/runs/48006894521).
 
 - [I200 / D284-B1 — Screen background colors and reverse video: implementation and closure (2026-12-08)](I200/I200_D284_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) — [PR #1408](https://github.com/guillermomolina/protos/pull/1408), [main `4b4af43d`](https://github.com/guillermomolina/protos/commit/4b4af43d33854a1de23f86d488e2ad99b9289067), I197/LIB034 reconciliation, 69 private cases and JVM/Native PTY PASS, check-all PASS, [FULL CI 20/20 PASS](https://github.com/guillermomolina/protos/actions/runs/47994443932), tested and published Git trees identical.
