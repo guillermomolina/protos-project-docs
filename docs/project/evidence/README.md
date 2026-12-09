@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [I202 / D292-C1-R1 — Interactive Test Tool publication and closure (2026-12-09)](I202/I202_D292_C1_R1_PUBLICATION_AND_CLOSURE_2026_12_09.md) — [PR #1444](https://github.com/guillermomolina/protos/pull/1444), [main `9f79bb5b`](https://github.com/guillermomolina/protos/commit/9f79bb5b0b16fdb73bd46c13bfa094e0ab7dd296), JVM and Native terminal acceptance 21/21 each, eight interruption scenarios, check-all PASS and [FULL CI 20/20 PASS](https://github.com/guillermomolina/protos/actions/runs/48311840419).
+
 - [D289-C1-R1 — final normative review and design ratification (2026-12-09)](D289/D289_C1_R1_FINAL_NORMATIVE_REVIEW_AND_RATIFICATION_2026_12_09.md) — exact owner approval, scoped invariant consistency, pinned CLDR 49 data-parent verification; product publication pending; [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
 
 - [D289-C1-R1 — exact residual internationalization decision proposal (2026-12-09)](D289/D289_C1_R1_RESIDUAL_DECISION_PACKET_2026_12_09.md) — canonical String locale identifiers, bounded catalogs/templates, pinned CLDR 49 source and all 39 cardinal rule groups, analytical domain coverage; exact owner approval pending; [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
