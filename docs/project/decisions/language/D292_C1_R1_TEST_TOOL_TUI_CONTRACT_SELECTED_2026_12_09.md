@@ -1,6 +1,6 @@
 # D292-C1-R1 — Selected minimal Test Tool TUI and Screen redraw contract
 
-**Owner-selected on 2026-12-09; final design ratification and normative product publication pending.**
+**Owner-selected and design-ratified on 2026-12-09; normative product publication and implementation pending.**
 
 Owning issue: [D292 #1428](https://github.com/guillermomolina/protos/issues/1428).
 This non-normative decision record belongs in the language decision role because
@@ -55,19 +55,19 @@ the historical proposal.
   semantics. Product exit code 3 retains precedence over a known presentation
   failure. Unexpected runtime failures retain existing handling.
 
-## Approval does not imply implementation or normative publication
+## Final normative review and ratification
 
-See [approval and invariant/delta evidence](../../evidence/D292/D292_C1_R1_EXACT_OWNER_APPROVAL_AND_INVARIANT_REVIEW_2026_12_09.md).
-The investigated Protos baseline is
-[`f706f6b9725f87493138831e60461f1d77c61202`](https://github.com/guillermomolina/protos/commit/f706f6b9725f87493138831e60461f1d77c61202).
-The proposal expressly recorded incomplete whole-document review and outstanding
-method-specific production Java precedent verification. Exact selection does not
-fabricate completion of those gates. D292 remains open for final review,
-ratification, and subsequent normative publication through the implementation
-follow-up. No repeat owner approval is required for unchanged R1; genuinely
-new substantive choices must be surfaced.
+The [final normative review and ratification evidence](../../evidence/D292/D292_C1_R1_FINAL_NORMATIVE_REVIEW_AND_RATIFICATION_2026_12_09.md) completes the previously outstanding scoped whole-document and invariant review at product baseline [f706f6b9725f87493138831e60461f1d77c61202](https://github.com/guillermomolina/protos/commit/f706f6b9725f87493138831e60461f1d77c61202). The exact R1 candidate is unchanged; the existing owner approval is sufficient. The [earlier approval and invariant/delta evidence](../../evidence/D292/D292_C1_R1_EXACT_OWNER_APPROVAL_AND_INVARIANT_REVIEW_2026_12_09.md) remains historical.
 
-No product source, specification, changelog, version or implementation has been
-changed by this selection. No runtime tests, benchmarks or PTY checks were
-executed. INC001 remains independent and exploratory. No implementation
-identifier is allocated by this record.
+- DECISION_APPROVAL_PROVENANCE=PASS
+- DECISION_INVARIANT_CONSISTENCY=PASS
+- RATIFICATION_WHOLE_DOCUMENT_REVIEW=PASS
+- DESIGN_RATIFICATION=COMPLETE
+- PRODUCT_NORMATIVE_PUBLICATION=PENDING
+- PRODUCT_IMPLEMENTATION=PENDING
+
+## Implementation handoff
+
+The owner directed that one I-family issue own implementation and normative reconciliation together, including specification, documentation, tutorials, examples, tests and pending changelog fragments. No separate normative issue. Implementation allocation and its link are recorded after the identifier uniqueness check. Exact per-change production Java precedent verification remains a prerequisite to those changes, not a pending design decision. D292 remains open until the product reconciliation is merged and closure evidence verified.
+
+No product source, specification, changelog, version or implementation was changed by selection or ratification. No runtime tests, benchmarks, local git diff --check or PTY checks were executed. INC001 remains independent and exploratory.
