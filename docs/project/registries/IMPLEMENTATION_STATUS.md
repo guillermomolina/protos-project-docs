@@ -1558,6 +1558,22 @@ Identifier shape alone is insufficient: incidental IDs from design ideas, tests,
 
 [Published I185 #1208 implementation](https://github.com/guillermomolina/protos/commit/257ba17193a27f256466de1a661eac88c1f7adc5) in `0.4.259-SNAPSHOT`: first-party protos-source 1.0.0, lossless Lexer and Highlight in ordinary Protos, no production Java changes. [Publication and conformance evidence](../evidence/I185/2026-12-01-publication-and-lexer-conformance.md) records the maintainer's successful bounded and exhaustive differential gates, all-codepoint XID, 100,182 NFC cases, carrier identity, 69/69 contracts on JVM and installed Native, and 27-check Native smoke. This is a durable publication snapshot, not a CLOSED row: the maintainer subsequently confirmed all local tests PASS; the separate make check result and performance/guest Tier-2 evidence remain unreported. PLAT079-C1 contract remains authoritative; WEB016 and D271/I189 remain independent consumers.
 
+## I206 / D293 — Rich Test Tool TUI publication (2026-12-10)
+
+I206 and the product reconciliation of D293-C1-R1 are published by
+[PR #1467](https://github.com/guillermomolina/protos/pull/1467),
+merged product revision
+[`3f1cf091d9534c67edda5e8a92a9dcc01caf2241`](https://github.com/guillermomolina/protos/commit/3f1cf091d9534c67edda5e8a92a9dcc01caf2241).
+[Publication and validation evidence](../evidence/D293/D293_I206_RICH_TEST_TOOL_TUI_PUBLICATION_AND_VALIDATION_2026_12_10.md)
+records the owner-selected contract, normative publication, final local
+validation and exact-candidate [CI 48601608900](https://github.com/guillermomolina/protos/actions/runs/48601608900)
+(20/20 jobs, required exhaustive gate included). Reusable Panel/ProgressBar,
+borrowed regional terminal presentation, admission controls and bounded live/final
+failure inspection are implemented. The version remains `0.4.287-SNAPSHOT`
+with product/spec pending changelog fragments. Visual refinement belongs to
+[D295 #1466](https://github.com/guillermomolina/protos/issues/1466), independently
+of this publication.
+
 ## Update protocol
 
 When publishing an implementation item:
