@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [D294-C1-R4 — final design audit and exact selection (2026-12-10)](D294/D294_C1_R4_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_10.md) — [D294 #1462](https://github.com/guillermomolina/protos/issues/1462); R3 preserved except approved opt-in Screen representability correction. Normative product delivery remains with I207/I208/TOOL019.
+
 - [D294-C1-R4 — Screen representability falsification and proposed minimal correction (2026-12-10)](D294/D294_C1_R4_SCREEN_REPRESENTABILITY_FALSIFICATION_2026_12_10.md) — [D294 #1462](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7587460917); pending owner selection, not ratification.
 
 - [D294-C1-R3 — exact candidate and owner approval (2026-12-10)](D294/D294_C1_R3_EXACT_CANDIDATE_AND_OWNER_APPROVAL_2026_12_10.md) — [decision record](../decisions/language/D294_C1_R3_EDITOR_CONTRACT_SELECTED_2026_12_10.md); [D294 #1462](https://github.com/guillermomolina/protos/issues/1462). Selected design; no product validation or formal closure claimed.
