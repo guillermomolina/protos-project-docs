@@ -70,3 +70,10 @@ investigation explicitly did not complete the entire transversal normative
 audit. That limitation remains visible; this record must not be used to
 declare GITHUB015 complete or release dependent work prematurely. No builds,
 tests, product code/spec edits, or product publication performed.
+
+## Subsequent audit checkpoint
+
+The [R4 falsification record](../../evidence/D294/D294_C1_R4_SCREEN_REPRESENTABILITY_FALSIFICATION_2026_12_10.md) explicitly
+reopens only the R3 clause 2 representability-error discrimination. R3
+remains owner-selected; R4 is a proposal awaiting exact approval. No
+implementation release or formal closure is asserted.

@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [D294-C1-R4 — Screen representability falsification and proposed minimal correction (2026-12-10)](D294/D294_C1_R4_SCREEN_REPRESENTABILITY_FALSIFICATION_2026_12_10.md) — [D294 #1462](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7587460917); pending owner selection, not ratification.
+
 - [D294-C1-R3 — exact candidate and owner approval (2026-12-10)](D294/D294_C1_R3_EXACT_CANDIDATE_AND_OWNER_APPROVAL_2026_12_10.md) — [decision record](../decisions/language/D294_C1_R3_EDITOR_CONTRACT_SELECTED_2026_12_10.md); [D294 #1462](https://github.com/guillermomolina/protos/issues/1462). Selected design; no product validation or formal closure claimed.
 
 - [I202 / D292-C1-R1 — Interactive Test Tool publication and closure (2026-12-09)](I202/I202_D292_C1_R1_PUBLICATION_AND_CLOSURE_2026_12_09.md) — [PR #1444](https://github.com/guillermomolina/protos/pull/1444), [main `9f79bb5b`](https://github.com/guillermomolina/protos/commit/9f79bb5b0b16fdb73bd46c13bfa094e0ab7dd296), JVM and Native terminal acceptance 21/21 each, eight interruption scenarios, check-all PASS and [FULL CI 20/20 PASS](https://github.com/guillermomolina/protos/actions/runs/48311840419).
