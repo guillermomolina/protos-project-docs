@@ -97,8 +97,11 @@ navigation and the regional wide-glyph limitation.
 
 ## Implementation boundary
 
-Allocate one independent I-family follow-up, following the D290/D292 handoff
-model. It owns all product changes in the approved clauses, normative
+[I206 #1460](https://github.com/guillermomolina/protos/issues/1460) is the
+independent, ready I-family follow-up, following the D290/D292 handoff model.
+Identifier uniqueness was verified before and after allocation; no native
+hierarchy or blocking edge is inferred. It owns all product changes in the
+approved clauses, normative
 reconciliation, both applicable pending changelog fragments, tests, help,
 documentation, tutorials and examples. Do not allocate a separate specification,
 library or Tool issue for this work. D293 remains open until the corresponding
