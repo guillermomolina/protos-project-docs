@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [GITHUB033 — Artifact reuse and mandatory Wayland interoperability closure (2026-12-10)](GITHUB033/GITHUB033_ARTIFACT_REUSE_AND_WAYLAND_CI_CLOSURE_2026_12_10.md) — [PR #1461](https://github.com/guillermomolina/protos/pull/1461), [main `b9580744`](https://github.com/guillermomolina/protos/commit/b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d); [FULL CI 31/31 PASS](https://github.com/guillermomolina/protos/actions/runs/48614134811), real Wayland JVM/Native PASS, 133 foreign cases accounted for, exact producer and tested/published tree identity.
+
 - [D294-C1-R4 — final design audit and exact selection (2026-12-10)](D294/D294_C1_R4_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_10.md) — [D294 #1462](https://github.com/guillermomolina/protos/issues/1462); R3 preserved except approved opt-in Screen representability correction. Normative product delivery remains with I207/I208/TOOL019.
 
 - [D294-C1-R4 — Screen representability falsification and proposed minimal correction (2026-12-10)](D294/D294_C1_R4_SCREEN_REPRESENTABILITY_FALSIFICATION_2026_12_10.md) — [D294 #1462](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7587460917); historical proposed delta; subsequently [owner-approved](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7587645548).
