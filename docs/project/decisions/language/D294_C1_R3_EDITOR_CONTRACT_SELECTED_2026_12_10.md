@@ -1,4 +1,4 @@
-# D294-C1-R3 — Owner-selected Protos-first Editor Tool contract
+# D294-C1-R4 — Owner-selected Protos-first Editor Tool contract
 
 Date: 2026-12-10
 Decision: [D294 #1462](https://github.com/guillermomolina/protos/issues/1462)
@@ -38,7 +38,7 @@ search/replace, navigation and explicit dirty-state confirmation.
 | R1 verified access profile or refusal, conflict and publication/cleanup distinction | Retained |
 | R2 explicit host guarantee for ordinary access profile | Only approved change to R1 proof/admission boundary; no confinement downgrade |
 | KISS / Protos-first | Retained; representation private |
-| D041/D042, D276, D280, D293, scalar String and existing Future semantics | Intended unchanged; exact transversal normative audit remains required |
+| D041/D042, D276, D280, D293, scalar String and existing Future semantics | Preserved; see concluding normative review below |
 
 R3 explicitly selects names, bounds, cursor/selection semantics, receipt
 outcome, CLI opt-in and application behavior. No general CAS, namespace
@@ -64,19 +64,18 @@ implementation gate, not established by this record.
 
 ## Closure limits
 
-Research inspected the filesystem, terminal, UI, text, source analysis,
-clipboard, Process and relevant Future/IO clauses. The preceding
-investigation explicitly did not complete the entire transversal normative
-audit. That limitation remains visible; this record must not be used to
-declare GITHUB015 complete or release dependent work prematurely. No builds,
-tests, product code/spec edits, or product publication performed.
+The initial R3 selection record left the transversal audit outstanding.
+The subsequent R4 approval and concluding review below address the reviewed
+contract interactions. Formal coordination and literal local diff validation
+remain separate; no builds, tests, product code/spec edits, or product
+publication performed.
 
 ## Subsequent audit checkpoint
 
 The [R4 falsification record](../../evidence/D294/D294_C1_R4_SCREEN_REPRESENTABILITY_FALSIFICATION_2026_12_10.md) explicitly
-reopens only the R3 clause 2 representability-error discrimination. R3
-remains owner-selected; R4 is a proposal awaiting exact approval. No
-implementation release or formal closure is asserted.
+reopened only the R3 clause 2 representability-error discrimination at
+that historical checkpoint. The owner subsequently selected R4 as recorded
+below. No implementation release or formal closure is asserted.
 
 ## Owner-selected R4 and concluding design audit
 
