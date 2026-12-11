@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [I207 / D294-C1-R3 — Safe byte publication and bounded reads (2026-12-11)](I207/I207_D294_C1_R3_SAFE_BYTE_PUBLICATION_AND_VALIDATION_2026_12_11.md) — [PR #1474](https://github.com/guillermomolina/protos/pull/1474), [main `dca3f309`](https://github.com/guillermomolina/protos/commit/dca3f309ede4aa12218aa9fedc7cff05b5bcd7e6), 93/93 Native JUnit, check-all 1617/1617 Protos cases, [FULL CI 30/30 PASS](https://github.com/guillermomolina/protos/actions/runs/48780558475); identical tested/published trees.
+
 - [PERF080 — Shared numeric execution and frame admission publication (2026-12-11)](PERF080/PERF080_SHARED_NUMERIC_EXECUTION_AND_FRAME_ADMISSION_2026_12_11.md) — [PR #1472](https://github.com/guillermomolina/protos/pull/1472), [main `39ac8499`](https://github.com/guillermomolina/protos/commit/39ac84993e81eec7df8391a293b27286ac407c63), 347 focal PASS, check-all PASS, 279 verified digests, [CI 30/30 PASS](https://github.com/guillermomolina/protos/actions/runs/48775000475); matched Native throughput and residual mechanisms remain open.
 
 - [D294/D295 — design closure and implementation release reconciliation (2026-12-11)](D294/D294_D295_DESIGN_CLOSURE_AND_IMPLEMENTATION_RELEASE_2026_12_11.md) — owner-directed separation of completed design and active technical prerequisites; native dependency limitations explicitly retained.
