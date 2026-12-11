@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [PERF080 — Shared numeric execution and frame admission publication (2026-12-11)](PERF080/PERF080_SHARED_NUMERIC_EXECUTION_AND_FRAME_ADMISSION_2026_12_11.md) — [PR #1472](https://github.com/guillermomolina/protos/pull/1472), [main `39ac8499`](https://github.com/guillermomolina/protos/commit/39ac84993e81eec7df8391a293b27286ac407c63), 347 focal PASS, check-all PASS, 279 verified digests, [CI 30/30 PASS](https://github.com/guillermomolina/protos/actions/runs/48775000475); matched Native throughput and residual mechanisms remain open.
+
 - [D294/D295 — design closure and implementation release reconciliation (2026-12-11)](D294/D294_D295_DESIGN_CLOSURE_AND_IMPLEMENTATION_RELEASE_2026_12_11.md) — owner-directed separation of completed design and active technical prerequisites; native dependency limitations explicitly retained.
 
 - [D295-C1-R1 — concluding normative and invariant audit (2026-12-11)](D295/D295_C1_R1_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_11.md) — exact six approved clauses, GITHUB010/GITHUB021 review, pinned product revision; [D295 #1466](https://github.com/guillermomolina/protos/issues/1466).
