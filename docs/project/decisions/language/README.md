@@ -1,5 +1,7 @@
 # Language decision records
 
+- [D295-C1-R1 — selected modern terminal appearance and bounded adaptive composition (2026-12-11)](D295_C1_R1_MODERN_TERMINAL_APPEARANCE_SELECTED_2026_12_11.md) — [exact contract and concluding audit](../../evidence/D295/D295_C1_R1_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_11.md); [D295 #1466](https://github.com/guillermomolina/protos/issues/1466). Owner-selected; product implementation and normative publication pending.
+
 - [D294-C1-R3 — owner-selected Protos-first editor and safe publication contract (2026-12-10)](D294_C1_R3_EDITOR_CONTRACT_SELECTED_2026_12_10.md) — [exact candidate and approval evidence](../../evidence/D294/D294_C1_R3_EXACT_CANDIDATE_AND_OWNER_APPROVAL_2026_12_10.md); [D294 #1462](https://github.com/guillermomolina/protos/issues/1462). [R4 and final design audit](../../evidence/D294/D294_C1_R4_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_10.md); exact owner selection complete, governed formal closure and product delivery separate.
 
 - [D289-C1-R1 — ratified explicit portable Protos-first internationalization (2026-12-09)](D289_C1_R1_PORTABLE_INTERNATIONALIZATION_RATIFIED_2026_12_09.md) — [review and approval evidence](../../evidence/D289/D289_C1_R1_FINAL_NORMATIVE_REVIEW_AND_RATIFICATION_2026_12_09.md); [D289 #1397](https://github.com/guillermomolina/protos/issues/1397). Design ratified; [I204 #1436](https://github.com/guillermomolina/protos/issues/1436) integrated; [merge and validation evidence](../../evidence/I204/I204_D289_C1_R1_INTERNATIONALIZATION_MERGE_VALIDATION_2026_12_09.md).
