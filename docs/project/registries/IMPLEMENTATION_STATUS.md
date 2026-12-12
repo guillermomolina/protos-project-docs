@@ -1574,6 +1574,10 @@ with product/spec pending changelog fragments. Visual refinement belongs to
 [D295 #1466](https://github.com/guillermomolina/protos/issues/1466), independently
 of this publication.
 
+## GITHUB032 — Maven build reuse closure
+
+GITHUB032 [#1418](https://github.com/guillermomolina/protos/issues/1418) is CLOSED after [PR #1481](https://github.com/guillermomolina/protos/pull/1481) integrated at [`a8a683239da2c89f7142a66e81d07804c0635929`](https://github.com/guillermomolina/protos/commit/a8a683239da2c89f7142a66e81d07804c0635929). One JVM package preparation in integrated validation, content-based Core resource reuse, and preserved standalone and exhaustive CI checks. Maintainer reports focal tests and `make check-all` PASS; [PR CI](https://github.com/guillermomolina/protos/actions/runs/49010803722) succeeded. Independent Maven recompilation remains an owner-accepted limitation; no build cache or package/toolchain migration was adopted. [Durable evidence](../evidence/GITHUB032/GITHUB032_BUILD_REUSE_CLOSURE_2026_12_12.md).
+
 ## GITHUB033 — Artifact reuse and mandatory Wayland interoperability closure
 
 GITHUB033 [#1458](https://github.com/guillermomolina/protos/issues/1458) was integrated by [PR #1461](https://github.com/guillermomolina/protos/pull/1461) at [`b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d`](https://github.com/guillermomolina/protos/commit/b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d). [Exact FULL acceptance](https://github.com/guillermomolina/protos/actions/runs/48614134811): 31/31 jobs PASS, 8403/8403 Protos cases, 7752 Java test invocations reported with 28 skipped and no failures/errors, 132 foreign cases PASS plus one optional UNSUPPORTED in the ordinary environment, both mandatory real Wayland profiles PASS. Reuse verified JVM and Native producer artifacts; nine independent foreign partitions. Tested and integrated Git trees identical. [Durable evidence](../evidence/GITHUB033/GITHUB033_ARTIFACT_REUSE_AND_WAYLAND_CI_CLOSURE_2026_12_10.md) records exact run, artifact, image and revision identities. No new release or semantic change.
