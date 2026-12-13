@@ -399,3 +399,18 @@ publication. Static added-line whitespace and conflict-marker checks and
 reference verification are used for the bounded direct project-docs edit;
 a literal local checkout git diff --check has not been run by the agent.
 No application build or tests have been claimed.
+
+## Subsequent owner clarification (2026-12-13)
+
+The owner approved ordinary repository-local shell launch scripts in
+`protos-tools/bin/`, specifically `bin/protos-editor`. This clarifies the
+launch-convenience boundary of clauses 2–4: a shell script that invokes the
+existing public package entry with explicit host grants is not an alternate
+execution path. No new installer, global registration, runtime privilege,
+Java wrapper, guest authority, public API or work identity is selected.
+The ordinary package and all R3/R4 safety contracts remain authoritative.
+The detailed current grant policy and Native-only application acceptance
+routing are maintained in the [TOOL019 scope](../../work/TOOL019/TOOL019_STANDALONE_EDITOR_SCOPE.md).
+Historical selection and integration evidence above is retained unchanged.
+The companion working-tree policy and launcher integration remain subject to
+maintainer validation and publication; this record is not release evidence.
