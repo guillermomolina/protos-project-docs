@@ -17,6 +17,23 @@ duplicate editor/lexer/segmentation/terminal/filesystem facilities, bypass,
 installer or speculative framework. The historical bundled deliverables are
 superseded, not a second implementation route.
 
+Owner clarification (2026-12-13): ordinary repository-local shell launch
+scripts in `bin/` are permitted. `bin/protos-editor` is a convenience
+entry point to the existing public `protos run Main` route, not a new
+execution mechanism, installer, bundled command or privileged bootstrap.
+The script may resolve the package root and the requested document directory,
+construct explicit host grants and forward guest arguments. Its grant policy
+must be documented: the requested file's parent (or the current directory
+when no file is supplied), independent Entropy and native-library grants,
+and an explicitly named clipboard socket and seat when selected by the host
+script. The host script is responsible for any ordinary-access-profile
+assertion; it must not claim safe publication from a guest argument, bypass
+provider admission, silently downgrade confinement or infer authority from
+package identity. Host-side session discovery does not change the guest
+clipboard contract. All application functionality remains in Protos.
+The user approved this bounded clarification; no new work identity or
+runtime contract is introduced.
+
 I207 #1463 and I208 #1464 are delivered; I209 is independent. D294 governance
 integration is verified at
 [Protos PR #1489](https://github.com/guillermomolina/protos/pull/1489) and
@@ -49,7 +66,9 @@ help after ordinary host preparation, guest invalid args 1 and host usage 2,
 missing/unused independent grants, safe publication refusal, exact byte
 fidelity, conflict/no-clobber, cleanup and cancellation before/after commit,
 small/resized terminal, optional clipboard, and real PTY restoration on
-JVM and rebuilt Native. Keep application documentation, launch instructions,
+Native distributions only. The main Protos repository owns runtime JVM/Native
+compatibility validation. Validate the repository launch script separately
+for argument forwarding, path/grant scope, and actual ordinary Native execution. Keep application documentation, launch instructions,
 tutorials and examples in the application repository, including capabilities,
 supported distribution and negative cases; document public library/runtime
 changes in the respective upstream I issues. No separate normative Issue.
