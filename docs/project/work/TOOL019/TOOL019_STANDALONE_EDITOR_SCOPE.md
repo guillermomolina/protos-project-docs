@@ -18,7 +18,9 @@ installer or speculative framework. The historical bundled deliverables are
 superseded, not a second implementation route.
 
 Owner clarification (2026-12-13): ordinary repository-local shell launch
-scripts in `bin/` are permitted. `bin/protos-editor` is a convenience
+scripts in `bin/` are permitted. The final owner-selected application name is
+ProtosEdit, package `protosedit`; `bin/pedit` (previously proposed as
+`bin/protos-editor`) is a convenience
 entry point to the existing public `protos run Main` route, not a new
 execution mechanism, installer, bundled command or privileged bootstrap.
 The script may resolve the package root and the requested document directory,
@@ -74,3 +76,15 @@ supported distribution and negative cases; document public library/runtime
 changes in the respective upstream I issues. No separate normative Issue.
 No version or release publication before required validation. No tests after
 a final version-only bump under the applicable repository policy.
+
+## Integrated implementation checkpoint (2026-12-13)
+
+The 0.1.0 source implementation, application documentation and launch policy
+were integrated in [Protos Tools PR #2](https://github.com/guillermomolina/protos-tools/pull/2)
+at [fe89f1612145f3472bedcb905f43e0e56ca2ee6c](https://github.com/guillermomolina/protos-tools/commit/fe89f1612145f3472bedcb905f43e0e56ca2ee6c).
+See [revision-bound validation evidence](../../evidence/TOOL019/TOOL019_PROTOS_EDIT_0_1_0_MERGE_AND_VALIDATION_2026_12_13.md).
+Integrated Native validation passed, including all 33 live PTY scenarios and
+38 observer tests, with KDE Wayland clipboard exercised. Separate GitHub
+release tagging was not verified at this checkpoint. The initial scope does
+not include permanent menus, mouse interaction, windows, scrollbars or a
+performance improvement claim. No new formal work identity is allocated.
