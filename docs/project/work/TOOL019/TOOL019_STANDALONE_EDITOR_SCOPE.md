@@ -18,11 +18,15 @@ installer or speculative framework. The historical bundled deliverables are
 superseded, not a second implementation route.
 
 I207 #1463 and I208 #1464 are delivered; I209 is independent. D294 governance
-integration/closure and the eventual general implementations derived from
+integration is verified at
+[Protos PR #1489](https://github.com/guillermomolina/protos/pull/1489) and
+[Protos Tools PR #1](https://github.com/guillermomolina/protos-tools/pull/1);
+see the linked decision's final integration checkpoint. The remaining
+prerequisites are the eventual general implementations derived from
 [D296 #1487](https://github.com/guillermomolina/protos/issues/1487) and
-[D297 #1488](https://github.com/guillermomolina/protos/issues/1488) are required
-before complete application delivery. Do not implement upstream authority
-or interruption in TOOL019 or treat design closure as capability delivery.
+[D297 #1488](https://github.com/guillermomolina/protos/issues/1488).
+Do not implement upstream authority or interruption in TOOL019 or treat
+design closure as capability delivery.
 
 ## Acceptance and documentation
 

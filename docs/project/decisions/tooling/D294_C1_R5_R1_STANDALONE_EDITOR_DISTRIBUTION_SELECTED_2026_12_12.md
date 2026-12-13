@@ -3,9 +3,10 @@
 Owner selections: 2026-12-12. Durable evidence publication: 2026-12-13.
 Decision: [D294 #1462](https://github.com/guillermomolina/protos/issues/1462).
 
-**Owner-selected amendment; governance integration and formal closure remain pending.**
+**Owner-selected amendment; both governance integrations verified on 2026-12-13.
+This record supplies the durable ratification evidence for formal D294 closure.**
 This is a non-normative decision record, not a shipped application, product
-specification, implementation acceptance or GITHUB015 closure. The owner
+specification or application implementation acceptance. The owner
 explicitly authorized bounded direct commit/push of this project-documentation
 record on 2026-12-13, including the exception to the human-executor publication
 restriction. This is not a standing exception for other repositories or work.
@@ -281,10 +282,11 @@ Forced termination is not a graceful cleanup guarantee. Large documents,
 recovery, multiple documents/views, GUI, richer distribution, external
 dependencies and other applications remain deferred.
 
-## Governance reconciliation and remaining closure gates
+## Historical pre-integration handoff (2026-12-13)
 
-Product and companion main still match the research baselines above. This
-publication records the approved decision and audit, not integrated policy:
+At the original evidence publication, product and companion main matched the
+research baselines above. The following preserves the then-pending handoff;
+the subsequent integrated-governance checkpoint below supersedes it.
 
 - In Protos, reconcile root `AGENTS.md` first-party paragraph and TOOL routing
   row, `AGENTS.work/TOOL.md` scope and boundaries, and
@@ -327,3 +329,73 @@ publication records the approved decision and audit, not integrated policy:
 `DECISION_APPROVAL_PROVENANCE=PASS`; bounded R5/R5-R1 invariant/delta review
 completed. The approved decision is being recorded before the remaining
 governance integration; full cross-repository closure is pending.
+
+## Integrated governance and final ratification evidence (2026-12-13)
+
+The owner reported the PR integration and authorized direct publication to
+project-docs for this bounded closure. Independent GitHub readback establishes
+both merges and their exact validated trees. No additional substantive
+decision or production implementation is introduced.
+
+| Repository | Integrated revision and PR | Validated PR head | Git tree |
+|---|---|---|---|
+| Protos | [8516a4c508730336caf23ace2ef52a5a73dd11af](https://github.com/guillermomolina/protos/commit/8516a4c508730336caf23ace2ef52a5a73dd11af), [PR #1489](https://github.com/guillermomolina/protos/pull/1489) | e6386ea3229c95a5809d5960556c766a11435eb4 | e246671a592c79f7b43bf029244b15dafcf8dec5 |
+| Protos Tools | [1ee3308488c6ed227b5568aa4543bc0c459a8e1f](https://github.com/guillermomolina/protos-tools/commit/1ee3308488c6ed227b5568aa4543bc0c459a8e1f), [PR #1](https://github.com/guillermomolina/protos-tools/pull/1) | 9490d32edc2eeec325c7e232023239cb6c514f92 | 30db86e5766914a59c286eea331ae9d7fb5ee62b |
+
+Protos merged at 04:24:46 UTC and Protos Tools at 04:25:12 UTC on
+2026-12-13. Both merge revisions were main heads at verification, and
+each merged Git tree equals its tested PR head tree.
+
+### Validation and cross-references
+
+- Protos [exhaustive CI run 49065506146](https://github.com/guillermomolina/protos/actions/runs/49065506146):
+  all 31 reported check runs completed successfully, including the mandatory
+  [protos-pr-exhaustive gate](https://github.com/guillermomolina/protos/actions/runs/49065506146/job/150929609401),
+  Java, Protos Core and library suites, compilerability, Native and JVM/Native
+  external interoperability. This is remote CI evidence, not a claim that the
+  coordinating agent ran local tests.
+- Protos Tools [repository-hygiene check](https://github.com/guillermomolina/protos-tools/actions/runs/49065538675/job/150926865179)
+  completed successfully. This includes the repository's required-file and
+  PR-diff whitespace validation; it does not establish application behavior.
+- Exact integrated files reread:
+  [root policy](https://github.com/guillermomolina/protos/blob/8516a4c508730336caf23ace2ef52a5a73dd11af/AGENTS.md),
+  [TOOL policy](https://github.com/guillermomolina/protos/blob/8516a4c508730336caf23ace2ef52a5a73dd11af/AGENTS.work/TOOL.md),
+  [tools guide](https://github.com/guillermomolina/protos/blob/8516a4c508730336caf23ace2ef52a5a73dd11af/docs/guide/tools/README.md),
+  [application policy](https://github.com/guillermomolina/protos-tools/blob/1ee3308488c6ed227b5568aa4543bc0c459a8e1f/AGENTS.md),
+  [application README](https://github.com/guillermomolina/protos-tools/blob/1ee3308488c6ed227b5568aa4543bc0c459a8e1f/README.md).
+  The README references the exact prior durable decision revision
+  [c5f775f40096c581814c55bae01a5f7fad726a52](https://github.com/guillermomolina/protos-project-docs/commit/c5f775f40096c581814c55bae01a5f7fad726a52).
+  Both PRs reference D294 #1462; the guide references TOOL019.
+- Only three Markdown files in Protos and two Markdown files in Protos Tools
+  changed. Ordinary Protos-first orchestration, exact bundled acquisition,
+  public-only standalone applications, no runtime dependency on applications,
+  explicit authority, upstream ownership and corrected launch Markdown are
+  retained. No Java, Protos sources, normative specification, version, license,
+  or executable application artifact changed. No implementation or specification
+  changelog fragment was added for this documentation/governance-only slice;
+  no version bump or tutorial/example application implementation is claimed.
+- The previous R5/R5-R1 provenance and GITHUB021 audit were reread against
+  the merged scope; the governance changes introduce no additional semantic
+  delta. I207 and I208 remain completed. I209 remains independent and ready.
+
+### Remaining work and closure boundary
+
+D294's selected application distribution and governance scope is complete.
+D296 #1487 and D297 #1488 remain independent unresolved design work.
+TOOL019 #1465 is still blocked on their actual general capability delivery,
+including subsequent I-family implementations when approved. No editor
+release, application acceptance, new CLI option, or interrupt policy is
+selected by this checkpoint. The verified native dependency graph before
+D294 closure contained #1462, #1487 and #1488; retain the completed D294 edge
+as history and register the applicable delivery successors when allocated.
+No separate normative Issue. Each owning I implementation includes its
+normative reconciliation, tests, documentation/tutorials/examples and
+applicable changelog fragments.
+
+The prior audit and this integration checkpoint provide the required durable
+decision evidence. The exact publication SHA, readback, live Issue/Project
+verification and final closure comment are recorded in the owning Issue after
+publication. Static added-line whitespace and conflict-marker checks and
+reference verification are used for the bounded direct project-docs edit;
+a literal local checkout git diff --check has not been run by the agent.
+No application build or tests have been claimed.
