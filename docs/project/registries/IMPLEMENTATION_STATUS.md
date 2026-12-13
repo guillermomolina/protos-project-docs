@@ -1586,6 +1586,10 @@ GITHUB033 [#1458](https://github.com/guillermomolina/protos/issues/1458) was int
 
 CLOSED publication evidence: [I211 #1493](https://github.com/guillermomolina/protos/issues/1493), [PR #1502](https://github.com/guillermomolina/protos/pull/1502), product revision [`4895fea9d5c79114f4c595ff836b1f9db797d7d3`](https://github.com/guillermomolina/protos/commit/4895fea9d5c79114f4c595ff836b1f9db797d7d3). Local JVM and rebuilt Native acceptance each 16/16, Python 235/235, final make check-all PASS; [FULL CI](https://github.com/guillermomolina/protos/actions/runs/49093097849) 30/30 successful, identical tested/published Git root tree. [Durable record](../evidence/I211/I211_D297_C1_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md). I210 and I211 general capability delivery satisfied; TOOL019's application obligations remain separate. No version bump or release.
 
+## BUG057 / D298-C2-R1 persistent REPL closure — 2026-12-13
+
+CLOSED publication evidence: [BUG057 #1496](https://github.com/guillermomolina/protos/issues/1496), [PR #1504](https://github.com/guillermomolina/protos/pull/1504), product revision [`a5e9e157f73d519949a0bbfe4d4f9139e90ce033`](https://github.com/guillermomolina/protos/commit/a5e9e157f73d519949a0bbfe4d4f9139e90ce033). Post-I211-rebase local JVM 393/393, BUG057 acceptance 22/22, I211 acceptance 32/32, Protos conformance 1617/1617 and make check-all exit 0. [PR CI](https://github.com/guillermomolina/protos/actions/runs/49096959324) successful, 30/30 returned jobs successful. [Durable evidence](../evidence/BUG057/BUG057_D298_C2_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md). Persistent CLI REPL scope only; D299 standard embedding remains separate. No version bump or release.
+
 ## Update protocol
 
 When publishing an implementation item:
