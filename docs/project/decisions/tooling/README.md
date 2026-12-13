@@ -78,3 +78,5 @@ DOC002-F0 ratified this role by explicit project-owner approval on 2026-09-10.\n
 - [`D258_UNBOUND_DOCUMENT_LOCAL_GO_TO_DEFINITION_AUTHORITY.md`](D258_UNBOUND_DOCUMENT_LOCAL_GO_TO_DEFINITION_AUTHORITY.md) — 2026-11-18 owner-ratified Candidate B: only complete same-URI/current-snapshot D110 definitions for open unbound Protos buffers; express D209-C Definition-only and D110-B′ clauses 11–12 scoped amendments, with D085/D089/D124 and cross-file authority unchanged. Implementation: [I168 #1135](https://github.com/guillermomolina/protos/issues/1135).
 
 - [D282-B1 — Explicit external project Case Network and Resolver grants](D282_B1_EXPLICIT_EXTERNAL_PROJECT_TEST_NETWORK_RESOLVER.md) — owner-selected 2026-12-07; independent ordinary opt-in grants, no new fixture infrastructure; implementation pending.
+
+- [D297-C1-R1 — Standalone cooperative interruption](D297_C1_R1_STANDALONE_COOPERATIVE_INTERRUPTION_SELECTED_2026_12_13.md) — owner-selected 2026-12-13; default-off executable-only host policy, existing RootTask cooperative cancellation, no new guest API. Implementation: [I211 #1493](https://github.com/guillermomolina/protos/issues/1493).

@@ -1,8 +1,11 @@
 # D297 — General standalone cooperative interruption
 
 Issue: [D297 #1488](https://github.com/guillermomolina/protos/issues/1488).
-**Unresolved research scope**, not a selected decision or implementation
-authorization. Established by the approved
+**Historical research scope; exact decision selected on 2026-12-13.** See the
+[owner-selected decision](../../decisions/tooling/D297_C1_R1_STANDALONE_COOPERATIVE_INTERRUPTION_SELECTED_2026_12_13.md) and
+[implementation I211 #1493](https://github.com/guillermomolina/protos/issues/1493).
+The original unresolved research questions below are preserved as history.
+Established by the approved
 [D294-C1-R5/R5-R1 amendment](../../decisions/tooling/D294_C1_R5_R1_STANDALONE_EDITOR_DISTRIBUTION_SELECTED_2026_12_12.md).
 Product research baseline:
 [506a12257ce8afa541cfd869ef08dd9080b3a2a2](https://github.com/guillermomolina/protos/commit/506a12257ce8afa541cfd869ef08dd9080b3a2a2).
@@ -18,7 +21,7 @@ Investigate reuse of existing RootTask/Task cancellation and unwind contracts;
 no new Actor, scheduler, public signal subsystem or default behavior change
 is preselected. Preserve embedding and Process ownership boundaries.
 
-## Research and delivery
+## Original research and delivery requirements
 
 Compare ordinary host termination, asynchronous exception, event/polling,
 cancellation request and signal subscription approaches under GITHUB010.
@@ -28,7 +31,8 @@ These are semantic research leads, not verified per-edit Java equivalence.
 Determine supported invocation modes and hosts, startup/completion races,
 repeated interrupt, terminal restoration, cleanup failure precedence,
 exact publication custody and exit status; do not assume platform portability.
-No option spelling, implementation technique or exact contract is selected.
+At original allocation no option spelling, implementation technique or exact
+contract was selected. D297-C1-R1 supersedes that unresolved disposition.
 
 After ratification, allocate the appropriate I-family implementation, with
 normative reconciliation in that same Issue (no separate normative Issue),

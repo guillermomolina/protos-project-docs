@@ -22,9 +22,14 @@ integration is verified at
 [Protos PR #1489](https://github.com/guillermomolina/protos/pull/1489) and
 [Protos Tools PR #1](https://github.com/guillermomolina/protos-tools/pull/1);
 see the linked decision's final integration checkpoint. The remaining
-prerequisites are the eventual general implementations derived from
-[D296 #1487](https://github.com/guillermomolina/protos/issues/1487) and
-[D297 #1488](https://github.com/guillermomolina/protos/issues/1488).
+prerequisites are the general implementations
+[I210 #1492](https://github.com/guillermomolina/protos/issues/1492) (D296-C1
+[publication assurance](../../decisions/language/D296_C1_STANDALONE_FILESYSTEM_PUBLICATION_ASSURANCE_SELECTED_2026_12_13.md)) and
+[I211 #1493](https://github.com/guillermomolina/protos/issues/1493) (D297-C1-R1
+[cooperative interruption](../../decisions/tooling/D297_C1_R1_STANDALONE_COOPERATIVE_INTERRUPTION_SELECTED_2026_12_13.md)).
+Both capabilities must actually be delivered. Native dependency registration
+of their delivery Issues is tracked in TOOL019; the links here do not claim
+that the native edges have already been established.
 Do not implement upstream authority or interruption in TOOL019 or treat
 design closure as capability delivery.
 
