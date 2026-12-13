@@ -72,3 +72,7 @@ DISTRIBUTION_PRODUCT_TEST_EXECUTION=NONE_REQUESTED
 NEXT_CYCLE_INTEGRATION=PENDING_AT_RECORD_CREATION
 PROJECT_RECORD_REVISION=SEE_PUBLISHING_COMMIT_AND_LIVE_ISSUE
 ```
+
+## Owner-directed closure scope clarification (2026-12-13)
+
+The maintainer explicitly directed that the new development-cycle PR is independent of DIST031 and must not delay its closure. The earlier handoff snapshot above remains historical evidence; integration of the next cycle is not claimed or required for this work-item closure. DIST031's public release, exact authorization, artifact verification and durable evidence are complete. No mutation of the next-cycle PR or other open technical work is implied. The public release remains unchanged.
