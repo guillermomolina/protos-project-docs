@@ -310,11 +310,13 @@ publication records the approved decision and audit, not integrated policy:
   [Ready synchronization](https://github.com/guillermomolina/protos/actions/runs/49028724853/job/150807369336)
   verified intake PASS, Ready and unchanged unset priority. Work queue view
   unavailable to the token. No priority/assignee invented.
-- Native TOOL019 direct blockers require reconciliation; the earlier GET was
-  empty, connector has no mutation action. No native parent intended. Register
-  exact open direct blockers D294/D296/D297 and later their applicable delivery
-  successors, without duplicating transitive edges or treating design closure
-  as implementation delivery.
+- Native TOOL019 direct blocker reconciliation is verified on 2026-12-13.
+  The live blocked-by GET after the evidence publication returned exactly
+  open Issues #1462 (D294), #1487 (D296) and #1488 (D297). The earlier empty
+  GET is historical; no dependency mutation was performed by the agent.
+  No native parent intended. Register the applicable delivery successors
+  when allocated, without duplicating transitive edges or treating design
+  closure as implementation delivery.
 - No product/companion publication, application build, test, PTY execution
   or validation of a checkout is claimed here. The exact project-docs commit
   and readback results must be recorded in the Issue after publication.
