@@ -1,5 +1,7 @@
 # Language decision records
 
+- [D296-C1 — selected explicit standalone Filesystem publication assurance (2026-12-13)](D296_C1_STANDALONE_FILESYSTEM_PUBLICATION_ASSURANCE_SELECTED_2026_12_13.md) — [D296 #1487](https://github.com/guillermomolina/protos/issues/1487); exact owner selection and bounded invariant review, independent host assertion on an existing reinforced grant; product delivery and live coordination separate.
+
 - [D295-C1-R1 — selected modern terminal appearance and bounded adaptive composition (2026-12-11)](D295_C1_R1_MODERN_TERMINAL_APPEARANCE_SELECTED_2026_12_11.md) — [exact contract and concluding audit](../../evidence/D295/D295_C1_R1_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_11.md); [D295 #1466](https://github.com/guillermomolina/protos/issues/1466). Owner-selected; product implementation and normative publication pending.
 
 - [D294-C1-R3 — owner-selected Protos-first editor and safe publication contract (2026-12-10)](D294_C1_R3_EDITOR_CONTRACT_SELECTED_2026_12_10.md) — [exact candidate and approval evidence](../../evidence/D294/D294_C1_R3_EXACT_CANDIDATE_AND_OWNER_APPROVAL_2026_12_10.md); [D294 #1462](https://github.com/guillermomolina/protos/issues/1462). [R4 and final design audit](../../evidence/D294/D294_C1_R4_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_10.md); exact owner selection complete, governed formal closure and product delivery separate.
