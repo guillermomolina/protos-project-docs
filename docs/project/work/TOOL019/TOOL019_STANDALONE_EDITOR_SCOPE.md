@@ -26,7 +26,10 @@ see the linked decision's final integration checkpoint. The general Filesystem p
 by [PR #1498](https://github.com/guillermomolina/protos/pull/1498); see
 [revision-bound evidence](../../evidence/I210/I210_D296_C1_PUBLICATION_AND_VALIDATION_2026_12_13.md).
 The independent upstream delivery of [I211 #1493](https://github.com/guillermomolina/protos/issues/1493)
-(D297-C1-R1 [cooperative interruption](../../decisions/tooling/D297_C1_R1_STANDALONE_COOPERATIVE_INTERRUPTION_SELECTED_2026_12_13.md)) remains required.
+(D297-C1-R1 [cooperative interruption](../../decisions/tooling/D297_C1_R1_STANDALONE_COOPERATIVE_INTERRUPTION_SELECTED_2026_12_13.md)) is delivered by [PR #1502](https://github.com/guillermomolina/protos/pull/1502); see
+[revision-bound evidence](../../evidence/I211/I211_D297_C1_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md).
+Both independent general capabilities are now integrated and validated. TOOL019
+retains its own application acceptance obligations; live readiness is Issue-owned.
 Native dependency registration and live status remain Issue-owned; these links
 do not themselves establish native edges.
 Do not implement upstream authority or interruption in TOOL019 or treat

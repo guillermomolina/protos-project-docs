@@ -1582,6 +1582,10 @@ GITHUB032 [#1418](https://github.com/guillermomolina/protos/issues/1418) is CLOS
 
 GITHUB033 [#1458](https://github.com/guillermomolina/protos/issues/1458) was integrated by [PR #1461](https://github.com/guillermomolina/protos/pull/1461) at [`b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d`](https://github.com/guillermomolina/protos/commit/b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d). [Exact FULL acceptance](https://github.com/guillermomolina/protos/actions/runs/48614134811): 31/31 jobs PASS, 8403/8403 Protos cases, 7752 Java test invocations reported with 28 skipped and no failures/errors, 132 foreign cases PASS plus one optional UNSUPPORTED in the ordinary environment, both mandatory real Wayland profiles PASS. Reuse verified JVM and Native producer artifacts; nine independent foreign partitions. Tested and integrated Git trees identical. [Durable evidence](../evidence/GITHUB033/GITHUB033_ARTIFACT_REUSE_AND_WAYLAND_CI_CLOSURE_2026_12_10.md) records exact run, artifact, image and revision identities. No new release or semantic change.
 
+## I211 / D297-C1-R1 standalone cooperative interruption closure — 2026-12-13
+
+CLOSED publication evidence: [I211 #1493](https://github.com/guillermomolina/protos/issues/1493), [PR #1502](https://github.com/guillermomolina/protos/pull/1502), product revision [`4895fea9d5c79114f4c595ff836b1f9db797d7d3`](https://github.com/guillermomolina/protos/commit/4895fea9d5c79114f4c595ff836b1f9db797d7d3). Local JVM and rebuilt Native acceptance each 16/16, Python 235/235, final make check-all PASS; [FULL CI](https://github.com/guillermomolina/protos/actions/runs/49093097849) 30/30 successful, identical tested/published Git root tree. [Durable record](../evidence/I211/I211_D297_C1_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md). I210 and I211 general capability delivery satisfied; TOOL019's application obligations remain separate. No version bump or release.
+
 ## Update protocol
 
 When publishing an implementation item:

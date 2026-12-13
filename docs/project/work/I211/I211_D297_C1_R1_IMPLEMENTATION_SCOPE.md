@@ -31,4 +31,10 @@ tests after the version-only bump.
 TOOL019 #1465 needs actual I211 delivery alongside independent I210 #1492.
 Retain existing design dependency history; native direct delivery blocker
 registration is not established by this text. No priority/assignee or native
-parent inferred. No code, tests, release or implementation acceptance claimed.
+parent inferred. At allocation, no code, tests, release or implementation acceptance was claimed.
+
+## Delivery checkpoint — 2026-12-13
+
+[PR #1502](https://github.com/guillermomolina/protos/pull/1502) integrated I211 at
+[`4895fea9d5c79114f4c595ff836b1f9db797d7d3`](https://github.com/guillermomolina/protos/commit/4895fea9d5c79114f4c595ff836b1f9db797d7d3).
+[Revision-bound publication and validation evidence](../../evidence/I211/I211_D297_C1_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md) records FULL CI and both JVM/Native acceptance results. The direct native delivery edge to TOOL019 was verified before I211 closure. No separate Editor implementation or release is claimed.
