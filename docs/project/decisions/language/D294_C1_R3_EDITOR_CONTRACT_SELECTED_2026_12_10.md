@@ -88,3 +88,16 @@ R3 and earlier invariants remain selected. See the [final design audit](../../ev
 for normative interactions, comparative scoring, provenance and remaining
 implementation/coordination gates. No further substantive design decision
 identified; formal Issue closure/implementation release subject to GITHUB015.
+
+## Subsequent owner-selected standalone distribution amendment
+
+The owner selected R5 and R5-R1 on 2026-12-12. See the
+[standalone editor distribution and launch amendment](../tooling/D294_C1_R5_R1_STANDALONE_EDITOR_DISTRIBUTION_SELECTED_2026_12_12.md).
+It explicitly supersedes only the affected bundled application acquisition,
+launch, provisioning, Save admission, help/argument status and governance
+portions of the R3 application contract. R3 clauses 1–3, R4 and all other
+unchanged invariants remain authoritative. I207 and I208 are completed.
+TOOL019 retains its identity for the independent application; D296 and D297
+own the unresolved general capabilities. The prior bundled routing in this
+document is historical. This cross-reference is not a claim of product or
+companion governance integration, implementation delivery or formal closure.

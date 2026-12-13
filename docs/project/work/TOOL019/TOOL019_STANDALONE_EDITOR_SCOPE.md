@@ -1,0 +1,46 @@
+# TOOL019 — Standalone Protos source Editor application
+
+Issue: [TOOL019 #1465](https://github.com/guillermomolina/protos/issues/1465).
+Authority: [selected D294-C1-R5/R5-R1 amendment](../../decisions/tooling/D294_C1_R5_R1_STANDALONE_EDITOR_DISTRIBUTION_SELECTED_2026_12_12.md),
+retaining the unchanged [R3/R4 contract](../../decisions/language/D294_C1_R3_EDITOR_CONTRACT_SELECTED_2026_12_10.md).
+This record defines scope and acceptance routing, not implementation release.
+Live lifecycle and blockers remain Issue-owned.
+
+## Scope
+
+Retain the existing TOOL019 identity. Implement an ordinary independently
+released Protos application in [protos-tools](https://github.com/guillermomolina/protos-tools),
+using an ordinary package, `protos run Main`, documented public APIs only,
+explicit host grants, and the repository's exact APL source notice.
+No bundled editor command, production Java, private toolchain modules,
+duplicate editor/lexer/segmentation/terminal/filesystem facilities, bypass,
+installer or speculative framework. The historical bundled deliverables are
+superseded, not a second implementation route.
+
+I207 #1463 and I208 #1464 are delivered; I209 is independent. D294 governance
+integration/closure and the eventual general implementations derived from
+[D296 #1487](https://github.com/guillermomolina/protos/issues/1487) and
+[D297 #1488](https://github.com/guillermomolina/protos/issues/1488) are required
+before complete application delivery. Do not implement upstream authority
+or interruption in TOOL019 or treat design closure as capability delivery.
+
+## Acceptance and documentation
+
+Retain R3/R4 single-document/UTF-8/Unicode and history budgets; one ordinary
+event loop with borrowed presentation, Escape menu, New/Open/Save/Save As,
+Find/Replace/Go to line/mark/internal clipboard/Undo/Redo/Quit, optional
+explicit Wayland clipboard, dirty confirmation and exact conflict/commit
+outcomes. Application owns Screen and cleanup. No silent discard, fallback,
+automatic retry, CAS or crash-durable namespace promise.
+
+Validate actual matching manifest/lock, compatible runtime, argument split,
+help after ordinary host preparation, guest invalid args 1 and host usage 2,
+missing/unused independent grants, safe publication refusal, exact byte
+fidelity, conflict/no-clobber, cleanup and cancellation before/after commit,
+small/resized terminal, optional clipboard, and real PTY restoration on
+JVM and rebuilt Native. Keep application documentation, launch instructions,
+tutorials and examples in the application repository, including capabilities,
+supported distribution and negative cases; document public library/runtime
+changes in the respective upstream I issues. No separate normative Issue.
+No version or release publication before required validation. No tests after
+a final version-only bump under the applicable repository policy.
