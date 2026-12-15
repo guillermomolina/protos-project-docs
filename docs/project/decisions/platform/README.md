@@ -38,4 +38,6 @@ separate platform decision registry to
 
 - [`PLAT083_SELF_HOSTED_FRONTEND_RATIFIED_2026_12_03.md`](PLAT083_SELF_HOSTED_FRONTEND_RATIFIED_2026_12_03.md) — 2026-12-03 owner-ratified candidate B: generated Surface AST seed, process-free private frontend, distribution-defined Object and complete Java lexer/parser removal through I190-B.
 
+- [`PLAT084_HYBRID_LEXICAL_STORAGE_RATIFIED_2026_12_15.md`](PLAT084_HYBRID_LEXICAL_STORAGE_RATIFIED_2026_12_15.md) — owner-ratified hybrid lexical storage and selective materialization; preserves the original 0–10 phase sequence and existing PLAT084-C shared executable ownership. [Phase 1 evidence](../../evidence/PLAT084/2026-12-15-phase1/phase1-viability-and-closure.md).
+
 PLAT014 was created directly at the canonical role-first path before F3; F3 preserves it in place. Identifier gaps or future additions do not imply missing migration work by themselves. This list records the post-F3 execution-time set and is not a closed manifest for future platform decisions.
