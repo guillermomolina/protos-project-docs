@@ -36,3 +36,10 @@ Local evidence identities (not uploaded): `results/local/tool020/batch-7a/editor
 The owner explicitly separated functional delivery from this upstream optimization; see the owner-selected delivery boundary in TOOL020. The native dependency was removed and verified empty. Both acceptance scenarios and the public limit remain unchanged. PERF081 must retain the correction and retest obligations. TOOL020 closure requires confirmation of actual application integration under the selected delivery boundary.
 
 This record preserves the evidence and its limits; it does not assert release, full validation or design ratification.
+
+## Final publication verification (2026-12-15)
+
+- Application `main` was advanced by the maintainer using a fast-forward push to [`a44cc7aff2276d6aede7abdc44e2e33fa8fbd6fd`](https://github.com/guillermomolina/protos-tools/commit/a44cc7aff2276d6aede7abdc44e2e33fa8fbd6fd). The live branch and merged PR #3 were independently re-read.
+- The reconciled tree is exactly `60c925c36dacf0bb0d0b4bb3f3a8a9c05fa28976`, identical to the finalized candidate. The sole merge conflict was in the PTY harness; the candidate blob was retained. The maintainer reported no staged differences against the candidate and a clean checkout after publication. No tests were rerun after finalization.
+- Published ProtosEdit version: 0.2.0. The installed Protos 0.4.297-SNAPSHOT is the baseline for subsequent I215 adoption, not a retroactive acceptance runtime for TOOL020.
+- The owner-selected functional delivery exception above remains controlling: 39/41 PTY, both long-line failures retained under PERF081, no full check-all PASS claimed. I215 adoption is a separate application follow-up, not part of this closure.
