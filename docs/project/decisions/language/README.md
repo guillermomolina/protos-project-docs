@@ -1,5 +1,7 @@
 # Language decision records
 
+- [D304-A — ratified explicit default and cancel Buttons for desktop overlays (2026-12-17)](D304_A_OVERLAY_DEFAULT_AND_CANCEL_BUTTONS_RATIFIED_2026_12_17.md) — [decision packet](../../work/D304/D304_EXPLICIT_OVERLAY_DEFAULT_AND_CANCEL_BUTTONS_PACKET.md); [D304 #1552](https://github.com/guillermomolina/protos/issues/1552), [LIB035 #1551](https://github.com/guillermomolina/protos/issues/1551). Part A ratified; Part B (color-coded diagnostic severity) undecided; normative reconciliation and implementation pending in LIB035.
+
 - [D296-C1 — selected explicit standalone Filesystem publication assurance (2026-12-13)](D296_C1_STANDALONE_FILESYSTEM_PUBLICATION_ASSURANCE_SELECTED_2026_12_13.md) — [D296 #1487](https://github.com/guillermomolina/protos/issues/1487); exact owner selection and bounded invariant review, independent host assertion on an existing reinforced grant; product delivery and live coordination separate.
 
 - [D295-C1-R1 — selected modern terminal appearance and bounded adaptive composition (2026-12-11)](D295_C1_R1_MODERN_TERMINAL_APPEARANCE_SELECTED_2026_12_11.md) — [exact contract and concluding audit](../../evidence/D295/D295_C1_R1_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_11.md); [D295 #1466](https://github.com/guillermomolina/protos/issues/1466). Owner-selected; product implementation and normative publication pending.
