@@ -1,5 +1,7 @@
 # Language decision records
 
+- [D304-C — ratified widget-owned enablement for Button and CheckBox (2026-12-17)](D304_C_WIDGET_OWNED_ENABLEMENT_RATIFIED_2026_12_17.md) — [decision packet](../../work/D304/D304_C_WIDGET_OWNED_ENABLEMENT_PACKET.md); [D304 #1552](https://github.com/guillermomolina/protos/issues/1552), [LIB035 #1551](https://github.com/guillermomolina/protos/issues/1551). Part C ratified; normative reconciliation and implementation pending in LIB035.
+
 - [D304-A — ratified explicit default and cancel Buttons for desktop overlays (2026-12-17)](D304_A_OVERLAY_DEFAULT_AND_CANCEL_BUTTONS_RATIFIED_2026_12_17.md) — [decision packet](../../work/D304/D304_EXPLICIT_OVERLAY_DEFAULT_AND_CANCEL_BUTTONS_PACKET.md); [D304 #1552](https://github.com/guillermomolina/protos/issues/1552), [LIB035 #1551](https://github.com/guillermomolina/protos/issues/1551). Part A ratified; Part B (color-coded diagnostic severity) undecided; normative reconciliation and implementation pending in LIB035.
 
 - [D296-C1 — selected explicit standalone Filesystem publication assurance (2026-12-13)](D296_C1_STANDALONE_FILESYSTEM_PUBLICATION_ASSURANCE_SELECTED_2026_12_13.md) — [D296 #1487](https://github.com/guillermomolina/protos/issues/1487); exact owner selection and bounded invariant review, independent host assertion on an existing reinforced grant; product delivery and live coordination separate.
