@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [BUG059 — Rich TextBox history popup publication (2026-12-16)](BUG059/BUG059_PUBLICATION_AND_VALIDATION_2026_12_16.md) — [PR #1549](https://github.com/guillermomolina/protos/pull/1549), 0.4.300-SNAPSHOT, 782/782 UI per runtime, FULL CI 30/30 PASS; TOOL022 unblocked.
+
 - [PLAT084 F08F — Boolean boxing policy investigation (2026-12-16)](PLAT084/2026-12-16-f08f/boolean-boxing-policy.md) — [ratified F08F-R1](../decisions/platform/PLAT084_F08F_R1_BOOLEAN_BOXING_POLICY_RATIFIED_2026_12_16.md); fixed Protos `e52bf22e`, 147/147 focal, 13/13 timing/stability, PE guards and javap PASS. Four owner archive digests recorded; no production change or A/B/Native acceptance.
 
 - [I216 / D303-C1-R2 — Reusable terminal editing publication (2026-12-16)](I216/I216_D303_C1_R2_PUBLICATION_AND_VALIDATION_2026_12_16.md) — [PR #1542](https://github.com/guillermomolina/protos/pull/1542), [main `34c32d5ae`](https://github.com/guillermomolina/protos/commit/34c32d5ae282bb260e7133294e4cbf2f2fa8cd76), 0.4.299-SNAPSHOT; 762/762 UI, [FULL CI 30/30 PASS](https://github.com/guillermomolina/protos/actions/runs/49786506671), [exhaustive acceptance](https://github.com/guillermomolina/protos/actions/runs/49788881995); owner-approved cursor-only single-line feedback and deferred double-click latency.
