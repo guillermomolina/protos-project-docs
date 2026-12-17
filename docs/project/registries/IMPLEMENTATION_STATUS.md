@@ -1643,3 +1643,7 @@ closure.
   and closure-evidence ledger.
 
 <!-- END DURABLE IMPLEMENTATION REGISTRY -->
+
+## BUG059 closure — 2026-12-16
+
+CLOSED: [BUG059 #1548](https://github.com/guillermomolina/protos/issues/1548), [PR #1549](https://github.com/guillermomolina/protos/pull/1549), [integrated revision](https://github.com/guillermomolina/protos/commit/bb50d23b16c8313b03c461c99e380c202d4afda7), 0.4.300-SNAPSHOT. [Publication and validation evidence](../evidence/BUG059/BUG059_PUBLICATION_AND_VALIDATION_2026_12_16.md): JVM and Native UI 782/782 each, real PTY PASS, check-all PASS, FULL CI 30/30 and finalized acceptance PASS. TOOL022 remains open for application acceptance.
