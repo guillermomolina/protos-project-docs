@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [AUD026 — Agent instruction audit and publication (2026-12-18)](AUD026/2026-12-18-agent-instructions.md) — [PR #1557](https://github.com/guillermomolina/protos/pull/1557), Protos 0.4.303, instruction sizes and validation evidence.
+
 - [PLAT084 — Phase 2 Prelude and execution state: gate and closure (2026-12-18)](PLAT084/2026-12-18-phase2/phase2-gate-and-closure.md) — [PR #1541](https://github.com/guillermomolina/protos/pull/1541), [main `d62f0227`](https://github.com/guillermomolina/protos/commit/d62f0227aea35da02f9977baab22d87f98d4b100), 0.4.302-SNAPSHOT; 7-position invocation header (effective Prelude and dynamic-control owner), `NEEDS_CALLER_PRELUDE` and the Error-path caller demand removed. Gate: bubble-sort, integer-mixing-loop and integer-mixing-loop-staged equivalent; integer-mixing-closure IR increase justified by a baseline partial-evaluation OOM; method-call Tier 1 minimum +4.5%, owner-accepted. Phase 3B/7A deferrals and three open owner decisions recorded. [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366).
 
 - [BUG059 — Rich TextBox history popup publication (2026-12-16)](BUG059/BUG059_PUBLICATION_AND_VALIDATION_2026_12_16.md) — [PR #1549](https://github.com/guillermomolina/protos/pull/1549), 0.4.300-SNAPSHOT, 782/782 UI per runtime, FULL CI 30/30 PASS; TOOL022 unblocked.
