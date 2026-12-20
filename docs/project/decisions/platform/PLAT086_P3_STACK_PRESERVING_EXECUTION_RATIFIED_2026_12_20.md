@@ -1,0 +1,41 @@
+# PLAT086 — Stack-preserving resumable execution (P3)
+
+- Decision: [PLAT086 / #1563](https://github.com/guillermomolina/protos/issues/1563). Successor investigation to the administratively cancelled [D305 / #1562](https://github.com/guillermomolina/protos/issues/1562).
+- Selection: **P3 — TruffleRuby-style stack-preserving execution on Truffle virtual threads.**
+- Approval: 2026-12-20. The project owner first selected the TruffleRuby model and waived the F0/F1/F2 measurement phases ("decido copiar a truffle ruby ... no hay nada que medir ... es pay as you grow"). After the invariant consequences below were presented, the owner explicitly approved the exact candidate ("sí, apruebo P3"). This is a report of approval in the active interaction, recorded in the [approval comment](https://github.com/guillermomolina/protos/issues/1563#issuecomment-7879938443). It is not a fabricated owner comment.
+- Product revision at approval: [a3f3ad97d0d463c06ffb46e1deb11d67e4d13049](https://github.com/guillermomolina/protos/tree/a3f3ad97d0d463c06ffb46e1deb11d67e4d13049); Graal/Truffle 25.6.5.1.
+- Implementation: [I217 / #1564](https://github.com/guillermomolina/protos/issues/1564).
+- This is a non-normative architecture record. It makes no normative change and claims no performance measurement.
+
+## Selected architecture
+
+- Each started resumable unit runs on its own Truffle thread created with the public `env.newTruffleThreadBuilder(...).virtual(true)` API. The thread is created lazily on first execution. The handoff uses a queue plus `leaveAndEnter` at a `@TruffleBoundary`, following TruffleRuby [ThreadManager.createFiberJavaThread](https://github.com/truffleruby/truffleruby/blob/9c129173b0a6ee918ad60952f9216df99af4634b/src/main/java/org/truffleruby/core/thread/ThreadManager.java#L135-L152) and [FiberManager.resumeAndWait](https://github.com/truffleruby/truffleruby/blob/9c129173b0a6ee918ad60952f9216df99af4634b/src/main/java/org/truffleruby/core/fiber/FiberManager.java#L296-L320).
+- Observing a pending Future parks the logical thread, which keeps its Java stack. It no longer composes a C′ continuation. The suspension-result protocol, continuation composition and yield sites on ordinary operations are removed, so non-suspending code pays no suspension cost. A suspension cost is paid only when a suspension actually happens (pay-as-you-grow).
+- One architectural model on JVM and Native Image. There is no dual backend and no C′ fallback engine.
+
+## Rationale and accepted costs
+
+The owner judged it established that the C′ suspension-result protocol penalizes Protos ordinary paths, whereas TruffleRuby's model does not. The owner accepted any per-suspension cost as pay-as-you-grow and waived the matched baseline and attribution phases. The inherited [D305 research packet](https://github.com/guillermomolina/protos/issues/1562#issuecomment-7879331419) remains historical context, not evidence of a selection.
+
+On Graal 25.6.5.1, Native Image with Truffle runtime compilation backs `virtual(true)` threads with platform threads (`ContinuationsFeature` excludes runtime deoptimization; [oracle/graal#7520](https://github.com/oracle/graal/issues/7520)). On Native Image, each suspended execution therefore retains one OS thread until upstream supports continuations together with runtime compilation. On the JVM, suspended executions are unmounted virtual threads. The owner accepted this cost explicitly and treats future upstream support as a strategic assumption, not an existing capability.
+
+## Invariant/delta consistency (GITHUB021)
+
+| Prior platform invariant | Disposition |
+|---|---|
+| PLAT014: rejection of a thread per resumable unit; C′ capture/release topology | **Superseded** by this decision. |
+| PLAT010/011: P bounds all physical carriers, including suspended work | **Replaced**: P bounds the carriers that execute guest code at the same time. Parked executions do not count against P. A P permit is released on park and re-acquired on resume, which preserves nested progress at all-carriers-occupied, including width one. |
+| PLAT019/030 continuation and lifecycle ownership | Ownership is carried by the logical thread. Release semantics are retained: cancelled Task vs taskless/host/REPL, and committed release only during TERMINATING. |
+| PLAT035 one standard DSL backend; PLAT084 shared roots and primitive/boxing shape; I115 internal messages; PLAT070 independent unwind | Retained unchanged. |
+
+All normative semantics are unchanged, so no D gate applies. The following remain binding:
+
+- arbitrary-depth pending Future observation through ordinary calls;
+- no async/await and no new callable category;
+- no hidden Task/thread identity;
+- exactly-once effects, Error/NLR identity and handler precedence;
+- cancellation, and cleanup that suspends again;
+- Actor serialization and isolation, FIFO/backpressure, and no hidden guest preemption;
+- the D204/I107, D251, HOST-FUT-1 and D298 host/init/REPL/foreign/I/O rules.
+
+Every production Java change still requires a verified equivalent method, annotation and behavior in TruffleRuby, GraalJS Bytecode DSL or GraalPy.
