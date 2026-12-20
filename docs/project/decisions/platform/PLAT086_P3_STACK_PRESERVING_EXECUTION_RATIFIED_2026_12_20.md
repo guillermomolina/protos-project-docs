@@ -39,3 +39,12 @@ All normative semantics are unchanged, so no D gate applies. The following remai
 - the D204/I107, D251, HOST-FUT-1 and D298 host/init/REPL/foreign/I/O rules.
 
 Every production Java change still requires a verified equivalent method, annotation and behavior in TruffleRuby, GraalJS Bytecode DSL or GraalPy.
+
+## Amendment A1 — platform Task threads (2026-12-20)
+
+- Approval: the project owner explicitly approved this amendment in the active interaction ("sí, apruebo virtual(false), publica la enmienda") after the evidence below was presented.
+- Change: Task threads are created with `virtual(false)`, so they are platform Truffle threads on both the JVM and Native Image. This replaces the `virtual(true)` choice above. Everything else in the selected architecture and the invariant/delta table is unchanged.
+- Evidence: during I217-B1 focal validation, all 9 tests of `ProtosTerminationCleanupCloseTest` failed on HotSpot with `UnsupportedOperationException: OptimizedFrameInstance#getFrame(READ_WRITE|MATERIALIZE) is not yet supported on virtual threads on HotSpot`. The failing access is Protos' caller-frame materialization in `ProtosReadCallerFrameNode`, reached while compact activations are materialized for builtins.
+- Precedent: TruffleRuby uses the same kind of access in [ReadCallerVariablesNode](https://github.com/truffleruby/truffleruby/blob/9c129173b0a6ee918ad60952f9216df99af4634b/src/main/java/org/truffleruby/language/arguments/ReadCallerVariablesNode.java#L46-L48) (`FrameAccess.MATERIALIZE` fallback), and its fibers use platform threads by default ([`virtual-thread-fibers=false`](https://github.com/truffleruby/truffleruby/blob/9c129173b0a6ee918ad60952f9216df99af4634b/src/options.yml#L108)).
+- Accepted cost: each suspended execution retains one platform thread on the JVM as well as on Native Image. P still bounds the threads that execute guest code at the same time.
+- Re-evaluation trigger: when Truffle supports write/materialize frame access on virtual threads (and, for Native Image, continuations together with runtime compilation), switching back to `virtual(true)` is a one-line change, subject to the same gates.
