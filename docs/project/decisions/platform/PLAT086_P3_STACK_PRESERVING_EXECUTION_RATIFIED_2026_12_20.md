@@ -54,3 +54,11 @@ Every production Java change still requires a verified equivalent method, annota
 - [D306-A](../language/D306_A_SUSPENSION_WITHOUT_GUEST_THREADS_RATIFIED_2026_12_20.md) narrows the binding "arbitrary-depth pending Future observation through ordinary calls" in one case. In a Process whose host does not permit guest thread creation, an actual suspension outside a host-initiated entry signals a fresh `Error` and does not wait. This is a normative change approved by the owner through D306, not a change to this platform architecture.
 - Contexts of the standalone host now permit thread creation, so their Tasks use the Task threads selected here (owner-approved prerequisite P0, delivered as I217-B4).
 - The single-model rule is unchanged: C′ remains only until I217-C removes it.
+
+## Scope note — internal waits of runtime I/O drivers (2026-12-20)
+
+- Owner decision during I217-C2: the five runtime-owned I/O drivers (TextReader, TextWriter, BufferedReader, BufferedWriter flush and lifecycle release) become re-entrant step functions driven by callbacks on their lower Futures. They keep no Bytecode DSL `Yield` and no continuation. The owner first chose to keep `Yield` ("mantenemos yield"), then switched after a comparison was presented ("sí, opción 2, empieza por el TextReader").
+- Rationale: one suspension model. Guest code waits on its own thread, and runtime drivers are callback state machines, as in libuv, Go's netpoller, Tokio and .NET I/O. `enableYield` on the single shared root class can then be disabled after I217-C3. A driver whose source is native needs no Task thread, so an I/O wait costs a Future registration rather than a platform thread.
+- Unchanged: guest code invoked by a driver waits on a thread where guest threads are permitted, and signals the D306-A `Error` where they are not.
+- Rejected alternative: keeping `Yield` for the drivers' internal waits. It costs less to implement, but it keeps two mechanisms, keeps continuation support on every guest root and keeps one platform thread per waiting I/O execution.
+- Delivery: TextReader first (I217-C2a), the other four after (I217-C2b), and `enableYield` disabled at the end of I217-C3.
