@@ -28,6 +28,10 @@ Waits that are internal to the runtime are not governed by these rules. Callback
 
 Normative owner: `spec/concurrency/FUTURES_AND_TASKS.md` §29, "Suspension in a Process without guest thread creation". `ACTORS.md` §5 and `PROCESS_IO.md` §22 reference it.
 
+## Clarification approved during I217-C1 (2026-12-20)
+
+Whether a particular observation actually suspends depends on the unspecified execution order of independent work (ACTORS §7). A program without guest threads may therefore complete under one conforming order and signal the Error under another. Implementation surfaced this consequence: a Task waiting on a sibling Task that had not yet run. The owner asked for it to be stated explicitly in §29 rule 5 ("Agrega a §29 la frase que deja explícito que el resultado depende del orden de ejecución").
+
 ## GITHUB021 invariant and delta audit
 
 | Invariant or earlier decision | Selected result |
