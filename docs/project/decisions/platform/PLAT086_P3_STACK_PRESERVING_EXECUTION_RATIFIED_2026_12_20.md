@@ -48,3 +48,9 @@ Every production Java change still requires a verified equivalent method, annota
 - Precedent: TruffleRuby uses the same kind of access in [ReadCallerVariablesNode](https://github.com/truffleruby/truffleruby/blob/9c129173b0a6ee918ad60952f9216df99af4634b/src/main/java/org/truffleruby/language/arguments/ReadCallerVariablesNode.java#L46-L48) (`FrameAccess.MATERIALIZE` fallback), and its fibers use platform threads by default ([`virtual-thread-fibers=false`](https://github.com/truffleruby/truffleruby/blob/9c129173b0a6ee918ad60952f9216df99af4634b/src/options.yml#L108)).
 - Accepted cost: each suspended execution retains one platform thread on the JVM as well as on Native Image. P still bounds the threads that execute guest code at the same time.
 - Re-evaluation trigger: when Truffle supports write/materialize frame access on virtual threads (and, for Native Image, continuations together with runtime compilation), switching back to `virtual(true)` is a one-line change, subject to the same gates.
+
+## Delta D306-A — suspension without guest threads (2026-12-20)
+
+- [D306-A](../language/D306_A_SUSPENSION_WITHOUT_GUEST_THREADS_RATIFIED_2026_12_20.md) narrows the binding "arbitrary-depth pending Future observation through ordinary calls" in one case. In a Process whose host does not permit guest thread creation, an actual suspension outside a host-initiated entry signals a fresh `Error` and does not wait. This is a normative change approved by the owner through D306, not a change to this platform architecture.
+- Contexts of the standalone host now permit thread creation, so their Tasks use the Task threads selected here (owner-approved prerequisite P0, delivered as I217-B4).
+- The single-model rule is unchanged: C′ remains only until I217-C removes it.
