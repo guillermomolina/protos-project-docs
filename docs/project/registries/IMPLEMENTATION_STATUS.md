@@ -8,7 +8,7 @@ state, and closure evidence. It is **not** the live repository-level status,
 scheduling, readiness, priority, assignment, or blocking view.
 
 Live actionable coordination and canonical current work status belong to
-[GitHub Issues](https://github.com/guillermomolina/protos/issues); the
+[GitHub Issues](https://github.com/protoslang/protos/issues); the
 [`Protos Development` Project](https://github.com/users/guillermomolina/projects/1)
 is the automatically derived scheduling/status dashboard.
 Normative language authority remains under `spec/`; durable `Bxxx` unblock
@@ -1556,39 +1556,39 @@ Identifier shape alone is insufficient: incidental IDs from design ideas, tests,
 
 ## I185 — Protos-native lexer publication (2026-12-01)
 
-[Published I185 #1208 implementation](https://github.com/guillermomolina/protos/commit/257ba17193a27f256466de1a661eac88c1f7adc5) in `0.4.259-SNAPSHOT`: first-party protos-source 1.0.0, lossless Lexer and Highlight in ordinary Protos, no production Java changes. [Publication and conformance evidence](../evidence/I185/2026-12-01-publication-and-lexer-conformance.md) records the maintainer's successful bounded and exhaustive differential gates, all-codepoint XID, 100,182 NFC cases, carrier identity, 69/69 contracts on JVM and installed Native, and 27-check Native smoke. This is a durable publication snapshot, not a CLOSED row: the maintainer subsequently confirmed all local tests PASS; the separate make check result and performance/guest Tier-2 evidence remain unreported. PLAT079-C1 contract remains authoritative; WEB016 and D271/I189 remain independent consumers.
+[Published I185 #1208 implementation](https://github.com/protoslang/protos/commit/257ba17193a27f256466de1a661eac88c1f7adc5) in `0.4.259-SNAPSHOT`: first-party protos-source 1.0.0, lossless Lexer and Highlight in ordinary Protos, no production Java changes. [Publication and conformance evidence](../evidence/I185/2026-12-01-publication-and-lexer-conformance.md) records the maintainer's successful bounded and exhaustive differential gates, all-codepoint XID, 100,182 NFC cases, carrier identity, 69/69 contracts on JVM and installed Native, and 27-check Native smoke. This is a durable publication snapshot, not a CLOSED row: the maintainer subsequently confirmed all local tests PASS; the separate make check result and performance/guest Tier-2 evidence remain unreported. PLAT079-C1 contract remains authoritative; WEB016 and D271/I189 remain independent consumers.
 
 ## I206 / D293 — Rich Test Tool TUI publication (2026-12-10)
 
 I206 and the product reconciliation of D293-C1-R1 are published by
-[PR #1467](https://github.com/guillermomolina/protos/pull/1467),
+[PR #1467](https://github.com/protoslang/protos/pull/1467),
 merged product revision
-[`3f1cf091d9534c67edda5e8a92a9dcc01caf2241`](https://github.com/guillermomolina/protos/commit/3f1cf091d9534c67edda5e8a92a9dcc01caf2241).
+[`3f1cf091d9534c67edda5e8a92a9dcc01caf2241`](https://github.com/protoslang/protos/commit/3f1cf091d9534c67edda5e8a92a9dcc01caf2241).
 [Publication and validation evidence](../evidence/D293/D293_I206_RICH_TEST_TOOL_TUI_PUBLICATION_AND_VALIDATION_2026_12_10.md)
 records the owner-selected contract, normative publication, final local
-validation and exact-candidate [CI 48601608900](https://github.com/guillermomolina/protos/actions/runs/48601608900)
+validation and exact-candidate [CI 48601608900](https://github.com/protoslang/protos/actions/runs/48601608900)
 (20/20 jobs, required exhaustive gate included). Reusable Panel/ProgressBar,
 borrowed regional terminal presentation, admission controls and bounded live/final
 failure inspection are implemented. The version remains `0.4.287-SNAPSHOT`
 with product/spec pending changelog fragments. Visual refinement belongs to
-[D295 #1466](https://github.com/guillermomolina/protos/issues/1466), independently
+[D295 #1466](https://github.com/protoslang/protos/issues/1466), independently
 of this publication.
 
 ## GITHUB032 — Maven build reuse closure
 
-GITHUB032 [#1418](https://github.com/guillermomolina/protos/issues/1418) is CLOSED after [PR #1481](https://github.com/guillermomolina/protos/pull/1481) integrated at [`a8a683239da2c89f7142a66e81d07804c0635929`](https://github.com/guillermomolina/protos/commit/a8a683239da2c89f7142a66e81d07804c0635929). One JVM package preparation in integrated validation, content-based Core resource reuse, and preserved standalone and exhaustive CI checks. Maintainer reports focal tests and `make check-all` PASS; [PR CI](https://github.com/guillermomolina/protos/actions/runs/49010803722) succeeded. Independent Maven recompilation remains an owner-accepted limitation; no build cache or package/toolchain migration was adopted. [Durable evidence](../evidence/GITHUB032/GITHUB032_BUILD_REUSE_CLOSURE_2026_12_12.md).
+GITHUB032 [#1418](https://github.com/protoslang/protos/issues/1418) is CLOSED after [PR #1481](https://github.com/protoslang/protos/pull/1481) integrated at [`a8a683239da2c89f7142a66e81d07804c0635929`](https://github.com/protoslang/protos/commit/a8a683239da2c89f7142a66e81d07804c0635929). One JVM package preparation in integrated validation, content-based Core resource reuse, and preserved standalone and exhaustive CI checks. Maintainer reports focal tests and `make check-all` PASS; [PR CI](https://github.com/protoslang/protos/actions/runs/49010803722) succeeded. Independent Maven recompilation remains an owner-accepted limitation; no build cache or package/toolchain migration was adopted. [Durable evidence](../evidence/GITHUB032/GITHUB032_BUILD_REUSE_CLOSURE_2026_12_12.md).
 
 ## GITHUB033 — Artifact reuse and mandatory Wayland interoperability closure
 
-GITHUB033 [#1458](https://github.com/guillermomolina/protos/issues/1458) was integrated by [PR #1461](https://github.com/guillermomolina/protos/pull/1461) at [`b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d`](https://github.com/guillermomolina/protos/commit/b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d). [Exact FULL acceptance](https://github.com/guillermomolina/protos/actions/runs/48614134811): 31/31 jobs PASS, 8403/8403 Protos cases, 7752 Java test invocations reported with 28 skipped and no failures/errors, 132 foreign cases PASS plus one optional UNSUPPORTED in the ordinary environment, both mandatory real Wayland profiles PASS. Reuse verified JVM and Native producer artifacts; nine independent foreign partitions. Tested and integrated Git trees identical. [Durable evidence](../evidence/GITHUB033/GITHUB033_ARTIFACT_REUSE_AND_WAYLAND_CI_CLOSURE_2026_12_10.md) records exact run, artifact, image and revision identities. No new release or semantic change.
+GITHUB033 [#1458](https://github.com/protoslang/protos/issues/1458) was integrated by [PR #1461](https://github.com/protoslang/protos/pull/1461) at [`b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d`](https://github.com/protoslang/protos/commit/b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d). [Exact FULL acceptance](https://github.com/protoslang/protos/actions/runs/48614134811): 31/31 jobs PASS, 8403/8403 Protos cases, 7752 Java test invocations reported with 28 skipped and no failures/errors, 132 foreign cases PASS plus one optional UNSUPPORTED in the ordinary environment, both mandatory real Wayland profiles PASS. Reuse verified JVM and Native producer artifacts; nine independent foreign partitions. Tested and integrated Git trees identical. [Durable evidence](../evidence/GITHUB033/GITHUB033_ARTIFACT_REUSE_AND_WAYLAND_CI_CLOSURE_2026_12_10.md) records exact run, artifact, image and revision identities. No new release or semantic change.
 
 ## I211 / D297-C1-R1 standalone cooperative interruption closure — 2026-12-13
 
-CLOSED publication evidence: [I211 #1493](https://github.com/guillermomolina/protos/issues/1493), [PR #1502](https://github.com/guillermomolina/protos/pull/1502), product revision [`4895fea9d5c79114f4c595ff836b1f9db797d7d3`](https://github.com/guillermomolina/protos/commit/4895fea9d5c79114f4c595ff836b1f9db797d7d3). Local JVM and rebuilt Native acceptance each 16/16, Python 235/235, final make check-all PASS; [FULL CI](https://github.com/guillermomolina/protos/actions/runs/49093097849) 30/30 successful, identical tested/published Git root tree. [Durable record](../evidence/I211/I211_D297_C1_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md). I210 and I211 general capability delivery satisfied; TOOL019's application obligations remain separate. No version bump or release.
+CLOSED publication evidence: [I211 #1493](https://github.com/protoslang/protos/issues/1493), [PR #1502](https://github.com/protoslang/protos/pull/1502), product revision [`4895fea9d5c79114f4c595ff836b1f9db797d7d3`](https://github.com/protoslang/protos/commit/4895fea9d5c79114f4c595ff836b1f9db797d7d3). Local JVM and rebuilt Native acceptance each 16/16, Python 235/235, final make check-all PASS; [FULL CI](https://github.com/protoslang/protos/actions/runs/49093097849) 30/30 successful, identical tested/published Git root tree. [Durable record](../evidence/I211/I211_D297_C1_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md). I210 and I211 general capability delivery satisfied; TOOL019's application obligations remain separate. No version bump or release.
 
 ## BUG057 / D298-C2-R1 persistent REPL closure — 2026-12-13
 
-CLOSED publication evidence: [BUG057 #1496](https://github.com/guillermomolina/protos/issues/1496), [PR #1504](https://github.com/guillermomolina/protos/pull/1504), product revision [`a5e9e157f73d519949a0bbfe4d4f9139e90ce033`](https://github.com/guillermomolina/protos/commit/a5e9e157f73d519949a0bbfe4d4f9139e90ce033). Post-I211-rebase local JVM 393/393, BUG057 acceptance 22/22, I211 acceptance 32/32, Protos conformance 1617/1617 and make check-all exit 0. [PR CI](https://github.com/guillermomolina/protos/actions/runs/49096959324) successful, 30/30 returned jobs successful. [Durable evidence](../evidence/BUG057/BUG057_D298_C2_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md). Persistent CLI REPL scope only; D299 standard embedding remains separate. No version bump or release.
+CLOSED publication evidence: [BUG057 #1496](https://github.com/protoslang/protos/issues/1496), [PR #1504](https://github.com/protoslang/protos/pull/1504), product revision [`a5e9e157f73d519949a0bbfe4d4f9139e90ce033`](https://github.com/protoslang/protos/commit/a5e9e157f73d519949a0bbfe4d4f9139e90ce033). Post-I211-rebase local JVM 393/393, BUG057 acceptance 22/22, I211 acceptance 32/32, Protos conformance 1617/1617 and make check-all exit 0. [PR CI](https://github.com/protoslang/protos/actions/runs/49096959324) successful, 30/30 returned jobs successful. [Durable evidence](../evidence/BUG057/BUG057_D298_C2_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md). Persistent CLI REPL scope only; D299 standard embedding remains separate. No version bump or release.
 
 ## Update protocol
 
@@ -1632,7 +1632,7 @@ closure.
 
 ## Related coordination and durable records
 
-- [GitHub Issues](https://github.com/guillermomolina/protos/issues) — canonical
+- [GitHub Issues](https://github.com/protoslang/protos/issues) — canonical
   live actionable-work coordination.
 - [`Protos Development` Project](https://github.com/users/guillermomolina/projects/1)
   — canonical live scheduling/status/priority/roadmap view.
@@ -1646,4 +1646,4 @@ closure.
 
 ## BUG059 closure — 2026-12-16
 
-CLOSED: [BUG059 #1548](https://github.com/guillermomolina/protos/issues/1548), [PR #1549](https://github.com/guillermomolina/protos/pull/1549), [integrated revision](https://github.com/guillermomolina/protos/commit/bb50d23b16c8313b03c461c99e380c202d4afda7), 0.4.300-SNAPSHOT. [Publication and validation evidence](../evidence/BUG059/BUG059_PUBLICATION_AND_VALIDATION_2026_12_16.md): JVM and Native UI 782/782 each, real PTY PASS, check-all PASS, FULL CI 30/30 and finalized acceptance PASS. TOOL022 remains open for application acceptance.
+CLOSED: [BUG059 #1548](https://github.com/protoslang/protos/issues/1548), [PR #1549](https://github.com/protoslang/protos/pull/1549), [integrated revision](https://github.com/protoslang/protos/commit/bb50d23b16c8313b03c461c99e380c202d4afda7), 0.4.300-SNAPSHOT. [Publication and validation evidence](../evidence/BUG059/BUG059_PUBLICATION_AND_VALIDATION_2026_12_16.md): JVM and Native UI 782/782 each, real PTY PASS, check-all PASS, FULL CI 30/30 and finalized acceptance PASS. TOOL022 remains open for application acceptance.

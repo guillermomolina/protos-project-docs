@@ -1,9 +1,9 @@
 # Incubator issue family — adoption and validation evidence
 
 This is a non-normative project-governance record. The authoritative instructions
-are in [Protos `AGENTS.md`](https://github.com/guillermomolina/protos/blob/73bd9fe9/AGENTS.md),
-[`AGENTS.work/INCUBATOR.md`](https://github.com/guillermomolina/protos/blob/73bd9fe9/AGENTS.work/INCUBATOR.md),
-and [`AGENTS.work/COORDINATION.md`](https://github.com/guillermomolina/protos/blob/73bd9fe9/AGENTS.work/COORDINATION.md).
+are in [Protos `AGENTS.md`](https://github.com/protoslang/protos/blob/73bd9fe9/AGENTS.md),
+[`AGENTS.work/INCUBATOR.md`](https://github.com/protoslang/protos/blob/73bd9fe9/AGENTS.work/INCUBATOR.md),
+and [`AGENTS.work/COORDINATION.md`](https://github.com/protoslang/protos/blob/73bd9fe9/AGENTS.work/COORDINATION.md).
 Live Issue identity and state remain authoritative in GitHub, not in this record.
 
 ## Adoption — 2026-10-31
@@ -28,7 +28,7 @@ implementable work.
 
 ## Published product change
 
-**Exact Protos revision:** [`73bd9fe9`](https://github.com/guillermomolina/protos/commit/73bd9fe9)
+**Exact Protos revision:** [`73bd9fe9`](https://github.com/protoslang/protos/commit/73bd9fe9)
 (`INC: introduce the INCxxx incubator issue family`), published on `main`.
 
 The commit changed seven files:
@@ -68,7 +68,7 @@ unexecuted PyYAML check passed.
 
 ## First incubated idea: native Issue continuity
 
-The existing [Issue #994](https://github.com/guillermomolina/protos/issues/994)
+The existing [Issue #994](https://github.com/protoslang/protos/issues/994)
 was reclassified from its historical identifier `D226` to:
 
 **`INC001 — Universal UI widgets across TUI, WUI and GUI`**

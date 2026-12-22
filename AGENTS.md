@@ -6,12 +6,12 @@ This repository is the canonical durable, non-normative project-record store
 for Protos.
 
 Operational project authority remains in
-[`guillermomolina/protos`](https://github.com/guillermomolina/protos).
+[`protoslang/protos`](https://github.com/protoslang/protos).
 
 ## Authority delegation
 
 Before performing substantive project work, follow the canonical project policy
-in the root `AGENTS.md` of `guillermomolina/protos`.
+in the root `AGENTS.md` of `protoslang/protos`.
 
 This local file does not duplicate or supersede that policy.
 
@@ -24,7 +24,7 @@ In particular:
 - do not move live Issue, scheduling, priority, assignment, or approval
   authority into this repository;
 - when a substantive decision is required, coordinate and obtain approval
-  through the authoritative workflow in `guillermomolina/protos`.
+  through the authoritative workflow in `protoslang/protos`.
 
 ## Direct repository publication
 
@@ -40,7 +40,7 @@ this repository's documentation change.
 This standing authorization changes the execution/handoff boundary only. It does
 not authorize unrelated edits, semantic decisions, formal-work allocation,
 approval claims, destructive history rewrites, force-pushes, or bypassing the
-authority and validation rules delegated from `guillermomolina/protos`.
+authority and validation rules delegated from `protoslang/protos`.
 
 ## Local documentation rules
 
@@ -72,4 +72,4 @@ git diff --check
 ```
 
 Run any additional link, reference, or repository-policy checks required by the
-corresponding work item in `guillermomolina/protos`.
+corresponding work item in `protoslang/protos`.

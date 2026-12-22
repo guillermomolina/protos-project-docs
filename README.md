@@ -1,7 +1,7 @@
 # Protos Project Documentation
 
 This repository contains the durable, non-normative project documentation for
-[Protos](https://github.com/guillermomolina/protos).
+[Protos](https://github.com/protoslang/protos).
 
 The canonical project-document corpus is preserved under
 [`docs/project/`](docs/project/README.md), including durable work records,
@@ -14,7 +14,7 @@ This repository is a project-record store. It is **not** the operational
 governance or control plane for Protos.
 
 The authoritative operational surfaces remain in
-[`guillermomolina/protos`](https://github.com/guillermomolina/protos):
+[`protoslang/protos`](https://github.com/protoslang/protos):
 
 - GitHub Issues own live work state;
 - the Protos Development Project owns scheduling and prioritization;
