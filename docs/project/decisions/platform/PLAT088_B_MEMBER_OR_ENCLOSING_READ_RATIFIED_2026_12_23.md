@@ -105,6 +105,17 @@ The owner approved extending candidate B to module names read directly inside an
 - **Precedent:** GraalPy `vm-ee-25.6.5.1`, `PBytecodeDSLRootNode.LoadFromDictOrGlobals`.
 - **Difference from section 1:** the module is read only when the member is absent. A module binding can be removed, so an earlier read could fail where the member answers.
 - **Invariants:** the results of section 2 still hold. Reads that an observed `context` could shadow keep live lexical selection.
-- **Still deferred:** the items of section 8, and prelude names read inside an object body.
+- **Still deferred:** the items of section 8. Prelude names read inside an object body were also deferred here; section 10 covers them.
 
 Measurements: [PERF086 evidence](../../evidence/PERF086/2026-12-23-prelude-and-object-body-module-reads.md).
+
+## 10. Ratified extension: bindings outside the module (2026-12-23)
+
+The owner approved extending the read of section 9 to prelude names ([approval record](https://github.com/protoslang/protos/issues/1588#issuecomment-7999282024)). [PR #1628](https://github.com/protoslang/protos/pull/1628) implements it, integrated as [`4584dc90`](https://github.com/protoslang/protos/commit/4584dc90edaa413f898a3b713060f9108a151cff).
+
+- **Rule:** `LoadMemberOrGlobal` selects the member while it is present, otherwise the module binding, otherwise the nearest binding in the scopes outside the module. When all are absent, or the module has no property storage, live lexical selection completes the lookup.
+- **Precedent:** GraalPy `vm-ee-25.6.5.1`, `PBytecodeDSLRootNode.LoadFromDictOrGlobals` with `ReadGlobalOrBuiltinNode`, which continues from globals to builtins.
+- **Invariants:** the results of section 2 still hold. Reads that an observed `context` could shadow keep live lexical selection.
+- **Still deferred:** the items of section 8.
+
+Measurements: [PERF086 evidence](../../evidence/PERF086/2026-12-23-object-body-prelude-reads.md).
