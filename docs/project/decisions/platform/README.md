@@ -41,5 +41,6 @@ separate platform decision registry to
 - [`PLAT084_HYBRID_LEXICAL_STORAGE_RATIFIED_2026_12_15.md`](PLAT084_HYBRID_LEXICAL_STORAGE_RATIFIED_2026_12_15.md) — owner-ratified hybrid lexical storage and selective materialization; preserves the original 0–10 phase sequence and existing PLAT084-C shared executable ownership. [Phase 1 evidence](../../evidence/PLAT084/2026-12-15-phase1/phase1-viability-and-closure.md).
 
 - [`PLAT084_F08F_R1_BOOLEAN_BOXING_POLICY_RATIFIED_2026_12_16.md`](PLAT084_F08F_R1_BOOLEAN_BOXING_POLICY_RATIFIED_2026_12_16.md) — owner-ratified retention of the I115 boolean boxing policy; [F08F evidence](../../evidence/PLAT084/2026-12-16-f08f/boolean-boxing-policy.md). No production changes.
+- [`PLAT088_B_MEMBER_OR_ENCLOSING_READ_RATIFIED_2026_12_23.md`](PLAT088_B_MEMBER_OR_ENCLOSING_READ_RATIFIED_2026_12_23.md) — owner-ratified candidate B: reads such as `{ x: x }` no longer materialize the Closure root frame; [implementation evidence](../../evidence/PLAT088/2026-12-23-member-or-enclosing-read-publication.md)
 
 PLAT014 was created directly at the canonical role-first path before F3; F3 preserves it in place. Identifier gaps or future additions do not imply missing migration work by themselves. This list records the post-F3 execution-time set and is not a closed manifest for future platform decisions.
