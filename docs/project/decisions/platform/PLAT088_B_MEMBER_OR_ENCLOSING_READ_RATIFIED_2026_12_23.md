@@ -96,3 +96,15 @@ The alternative that branches in bytecode produced 0.6–0.7 % less Tier 1 code.
 - The cause of the growth in section 6.
 
 Deferral is safe: each item keeps its current behavior or does not depend on B.
+
+## 9. Ratified extension: module bindings (2026-12-23)
+
+The owner approved extending candidate B to module names read directly inside an object body ([approval record](https://github.com/protoslang/protos/issues/1588#issuecomment-7987702762)). [PR #1614](https://github.com/protoslang/protos/pull/1614) implements it, integrated as [`4785bf4b`](https://github.com/protoslang/protos/commit/4785bf4b6290ccec01d898b936e83f358b24dfae).
+
+- **Rule:** `LoadMemberOrGlobal(name, lexicalDepth, construction)` selects the member while it is present, otherwise the module binding. When both are absent, live lexical selection completes the lookup.
+- **Precedent:** GraalPy `vm-ee-25.6.5.1`, `PBytecodeDSLRootNode.LoadFromDictOrGlobals`.
+- **Difference from section 1:** the module is read only when the member is absent. A module binding can be removed, so an earlier read could fail where the member answers.
+- **Invariants:** the results of section 2 still hold. Reads that an observed `context` could shadow keep live lexical selection.
+- **Still deferred:** the items of section 8, and prelude names read inside an object body.
+
+Measurements: [PERF086 evidence](../../evidence/PERF086/2026-12-23-prelude-and-object-body-module-reads.md).
