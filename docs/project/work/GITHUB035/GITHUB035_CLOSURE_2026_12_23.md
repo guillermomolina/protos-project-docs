@@ -112,7 +112,8 @@ these files mention `github.com/guillermomolina`:
   historical provenance of a fixture.
 
 Historical evidence and decision records in this repository keep their original
-links. GitHub redirects them.
+links. Repository, pull request and release-download links redirect, but issue
+links do not: see the correction below.
 
 Companion repositories:
 
@@ -143,6 +144,22 @@ Companion repositories:
   the owner and left unchanged.
 - **Deployed website:** it still links to the old repository. Redeployment is
   the owner's follow-up described above.
+
+## Correction (2026-12-23, after closure)
+
+Checked anonymously after closure:
+
+- These old-namespace URLs redirect: the repository root, `/pull/<n>` and
+  `/releases/download/...`.
+- Old issue URLs such as `https://github.com/guillermomolina/protos/issues/15`
+  and `/issues/1577` return **404**. The same issues return 200 under
+  `protoslang/protos`.
+
+Old issue links in historical records are therefore broken for anonymous
+readers. They are not covered by a redirect, as the previous section implied.
+The transfer redirects are managed by GitHub, cannot be configured, and would
+end permanently if a repository named `protos` were ever created in the
+personal account again.
 
 ## Closure evidence
 
