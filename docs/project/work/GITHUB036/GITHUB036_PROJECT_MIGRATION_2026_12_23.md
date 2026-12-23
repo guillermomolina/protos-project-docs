@@ -1,6 +1,6 @@
 # GITHUB036 — Project migration to the protoslang organization
 
-Date: 2026-12-23. Checkpoint; the work item is still open.
+Date: 2026-12-23. Closure record.
 
 Owning work: [GITHUB036 #1602](https://github.com/protoslang/protos/issues/1602).
 Follows [GITHUB035 #1577](https://github.com/protoslang/protos/issues/1577),
@@ -47,7 +47,7 @@ after #1603, run
 [51263471441](https://github.com/protoslang/protos/actions/runs/51263471441)
 added #1604 to it. The secret was not replaced.
 
-Two full reconciliations did not complete:
+The first two full reconciliations did not complete:
 
 1. [51263473938](https://github.com/protoslang/protos/actions/runs/51263473938)
    stopped at Issue intake, before the Project step, on older identifier
@@ -70,9 +70,20 @@ approved these repairs, and the simulation then reported none:
 
 Older records may still cite #690 and #692 by their previous titles.
 
-## Pending before closure
+## Final state
 
-- A full reconciliation that succeeds with #1608, and #1602 present in the
-  organization Project.
-- A final comparison of both Projects.
-- Closing, not deleting, the personal Project.
+- Full reconciliation
+  [51281557027](https://github.com/protoslang/protos/actions/runs/51281557027)
+  passed at `8b8d889d531e4392ef49c16bd73b538231331e93` in about four minutes.
+  It processed 33 open Issues, added #1602 and needed no closed-item writes.
+- The final comparison found every source item in the organization Project,
+  every closed item in `Done`, and every open Issue matching its status label.
+  The only differences are updates made after the cutover: #1604 and #1606
+  were added, and #1563 changed status and priority.
+- The personal Project is closed, not deleted.
+
+## Known limitation
+
+The synchronization script looks for a view named `Work queue`, but the view is
+named `Work Queue`. The script therefore cannot verify or repair its filter.
+The current filter is correct. This predates the migration.
