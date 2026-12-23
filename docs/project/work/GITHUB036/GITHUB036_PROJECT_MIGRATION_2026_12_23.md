@@ -82,8 +82,10 @@ Older records may still cite #690 and #692 by their previous titles.
   were added, and #1563 changed status and priority.
 - The personal Project is closed, not deleted.
 
-## Known limitation
+## Work queue view
 
-The synchronization script looks for a view named `Work queue`, but the view is
-named `Work Queue`. The script therefore cannot verify or repair its filter.
-The current filter is correct. This predates the migration.
+The synchronization script looks for a view named `Work queue`, but the view was
+named `Work Queue`, so the script could not verify its filter. This predated the
+migration. After closure the owner renamed the view, and full reconciliation
+[51284669538](https://github.com/protoslang/protos/actions/runs/51284669538)
+passed and reported `PROJECT_VIEW_FILTER: Work queue -> canonical`.
