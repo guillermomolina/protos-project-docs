@@ -1,6 +1,6 @@
 # PERF048 — Implementation and local validation
 
-Date: 2026-11-29. Live owner: [PERF048 #1227](https://github.com/guillermomolina/protos/issues/1227).
+Date: 2026-11-29. Live owner: [PERF048 #1227](https://github.com/protoslang/protos/issues/1227).
 
 PROTOS_REVISION=ed4e0bd01bd8b10df34b4af6bca1b278d049a38a
 

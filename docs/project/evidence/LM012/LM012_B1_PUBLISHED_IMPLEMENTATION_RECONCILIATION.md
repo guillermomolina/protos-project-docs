@@ -2,7 +2,7 @@
 
 **Status:** PRODUCT IMPLEMENTATION PUBLISHED; HUMAN TEST RESULTS NOT SUPPLIED IN THIS HANDOFF.
 
-**Evidence date:** 2026-10-08. **Owner:** [LM012/#671](https://github.com/guillermomolina/protos/issues/671). **Decision:** [D194/#842](https://github.com/guillermomolina/protos/issues/842), modified B ratified; [LM012-B1 owner rule selection](../../work/LM012/LM012_B1_INITIAL_LINT_RULES_OWNER_APPROVAL.md).
+**Evidence date:** 2026-10-08. **Owner:** [LM012/#671](https://github.com/protoslang/protos/issues/671). **Decision:** [D194/#842](https://github.com/protoslang/protos/issues/842), modified B ratified; [LM012-B1 owner rule selection](../../work/LM012/LM012_B1_INITIAL_LINT_RULES_OWNER_APPROVAL.md).
 
 ```text
 PRODUCT_REPOSITORY=guillermomolina/protos

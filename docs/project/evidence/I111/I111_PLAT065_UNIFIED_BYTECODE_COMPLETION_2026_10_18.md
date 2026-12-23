@@ -1,8 +1,8 @@
 # I111 — PLAT065-A unified Bytecode DSL implementation completion
 
 **Date:** 2026-10-18
-**Formal implementation:** [I111/#919](https://github.com/guillermomolina/protos/issues/919)
-**Ratified owner decision:** [PLAT065/#918](https://github.com/guillermomolina/protos/issues/918), Candidate A
+**Formal implementation:** [I111/#919](https://github.com/protoslang/protos/issues/919)
+**Ratified owner decision:** [PLAT065/#918](https://github.com/protoslang/protos/issues/918), Candidate A
 **Product repository:** `guillermomolina/protos`
 **Durable record repository:** `guillermomolina/protos-project-docs`
 

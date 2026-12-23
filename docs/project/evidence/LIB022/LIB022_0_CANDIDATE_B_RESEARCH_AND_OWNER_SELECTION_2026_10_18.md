@@ -2,8 +2,8 @@
 
 **Date:** 2026-10-18  
 **Product:** [guillermomolina/protos](https://github.com/guillermomolina/protos), observed `63a178e3ea19af1caf3e2e43e947130c5bcfc792` (`0.3.375-SNAPSHOT`)  
-**Work item:** [LIB022 / #921](https://github.com/guillermomolina/protos/issues/921)  
-**Public contract decision:** [D205 / #922](https://github.com/guillermomolina/protos/issues/922)  
+**Work item:** [LIB022 / #921](https://github.com/protoslang/protos/issues/921)  
+**Public contract decision:** [D205 / #922](https://github.com/protoslang/protos/issues/922)  
 **Document role:** durable investigation and owner-selection evidence; non-normative; no product code or specification change
 
 ## Approval provenance and exact scope

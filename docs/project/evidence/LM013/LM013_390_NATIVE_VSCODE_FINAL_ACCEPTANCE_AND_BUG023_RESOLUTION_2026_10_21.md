@@ -1,8 +1,8 @@
 # LM013 and BUG023 — final real VS Code Native LSP acceptance
 
 **Evidence date:** 2026-10-21.
-**Owner:** [LM013 #861](https://github.com/guillermomolina/protos/issues/861) (CLOSED, Completed).
-**Related independently closed defect:** [BUG023 #937](https://github.com/guillermomolina/protos/issues/937) (CLOSED, Completed).
+**Owner:** [LM013 #861](https://github.com/protoslang/protos/issues/861) (CLOSED, Completed).
+**Related independently closed defect:** [BUG023 #937](https://github.com/protoslang/protos/issues/937) (CLOSED, Completed).
 **Evidence class:** maintainer-reported real VS Code observations, maintainer-reported local test and Git diff checks, and independently fetched GitHub product commits/Issue outcomes. No raw suite output or fresh binary/PID attestation accompanied this final confirmation.
 
 ## Exact published identities

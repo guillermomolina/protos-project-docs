@@ -1,7 +1,7 @@
 # I092-NATIVE — published native control checkpoint (70ee9504)
 
 **Date:** 2026-10-10.
-**Issue:** [I092 / guillermomolina/protos#870](https://github.com/guillermomolina/protos/issues/870).
+**Issue:** [I092 / guillermomolina/protos#870](https://github.com/protoslang/protos/issues/870).
 **Published product revision:** [`70ee9504224c59c033c647f9185bf8fb9b266b93`](https://github.com/guillermomolina/protos/commit/70ee9504224c59c033c647f9185bf8fb9b266b93).
 **Previous product revision:** [`7b609c4ad0e146d6f02a7a3d036c6ff938ccad08`](https://github.com/guillermomolina/protos/commit/7b609c4ad0e146d6f02a7a3d036c6ff938ccad08).
 **Previous benchmark evidence:** [`protos-benchmarks@8c91b495ac82ebe4a345ef02aa0db43fa5afe8c1`](https://github.com/guillermomolina/protos-benchmarks/tree/8c91b495ac82ebe4a345ef02aa0db43fa5afe8c1/results/i092-7b609c4a-graphs).

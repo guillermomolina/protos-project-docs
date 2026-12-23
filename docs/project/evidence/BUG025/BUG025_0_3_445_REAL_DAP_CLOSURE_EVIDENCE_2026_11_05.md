@@ -3,7 +3,7 @@
 ## Source identity and authority
 
 - **Date:** 2026-11-05.
-- **Owning issue:** [BUG025 / #940](https://github.com/guillermomolina/protos/issues/940).
+- **Owning issue:** [BUG025 / #940](https://github.com/protoslang/protos/issues/940).
 - **Exact published Protos revision:** [`5fc18249ea425d99fcfcfe387be950678b7ac5c5`](https://github.com/guillermomolina/protos/commit/5fc18249ea425d99fcfcfe387be950678b7ac5c5); commit subject: `BUG025: add real DAP exception-classification matrix and full-example closure tests (0.3.445)`. Confirmed on `main`, parent `6787089691803824d7596e02c98ab69c4d3c92e3`.
 - **Runtime implementation fix:** [PLAT070, `6787089691803824d7596e02c98ab69c4d3c92e3`](https://github.com/guillermomolina/protos/commit/6787089691803824d7596e02c98ab69c4d3c92e3) adopted Truffle 25.5 direct `unwindExceptions` and removed the private control-transfer bridge; this BUG025 revision contains no production-code fix.
 - **Version metadata:** `pom.xml` updated to `0.3.445-SNAPSHOT`; matching root `CHANGELOG.md` section was included in the same commit.
@@ -46,7 +46,7 @@ The maintainer previously provided the following **actual real-DAP log** for the
 | D producer InvalidReturn, consumer handles Future observation | 0 | 2 | 2 | completed, returns InvalidReturn Error |
 | E producer ordinary Error, consumer handles Future observation | 0 | 2 | 2 | completed, returns ordinary Error |
 
-The handled guest Error problem C/D/E belongs to independent [PLAT071 / #1054](https://github.com/guillermomolina/protos/issues/1054), documented by [PLAT071 pre-publication research](../PLAT071/PLAT071_DYNAMIC_ERROR_HANDLER_DAP_CLASSIFICATION_INVESTIGATION_2026_11_05.md). The product commit above now makes the matrix source durable; the prior PLAT071 research record remains an historical snapshot, not a statement that the tests remain unpublished. PLAT071 stays open and not yet ratified. A producer failure is one exception occurrence; `Future.value()` re-signals the *same guest Error object* as a separate consumer occurrence, so the producer's legitimate uncaught exception cannot be ignored or globally filtered.
+The handled guest Error problem C/D/E belongs to independent [PLAT071 / #1054](https://github.com/protoslang/protos/issues/1054), documented by [PLAT071 pre-publication research](../PLAT071/PLAT071_DYNAMIC_ERROR_HANDLER_DAP_CLASSIFICATION_INVESTIGATION_2026_11_05.md). The product commit above now makes the matrix source durable; the prior PLAT071 research record remains an historical snapshot, not a statement that the tests remain unpublished. PLAT071 stays open and not yet ratified. A producer failure is one exception occurrence; `Future.value()` re-signals the *same guest Error object* as a separate consumer occurrence, so the producer's legitimate uncaught exception cannot be ignored or globally filtered.
 
 ## Limits and closure boundary
 

@@ -1,7 +1,7 @@
 # PERF040 — Published 0.3.342 numeric timing and compiled graph evidence
 
 Date: 2026-10-12
-Issue: [PERF040/#862](https://github.com/guillermomolina/protos/issues/862)
+Issue: [PERF040/#862](https://github.com/protoslang/protos/issues/862)
 Classification: non-normative post-implementation measurement checkpoint; **PERF040 remains open**.
 
 ## Revisions and source identity
@@ -38,9 +38,9 @@ The current `primitive-integer-add` IR still has one `IntegerAddExactNode`, one 
 
 - Historical October 8 Protos `primitive-integer-add` (2,932 nodes) was captured at product `d59da442`, not immediate PERF040 parent `1fc6899b`. The decrease to 2,771 cannot be credited causally to PERF040-A/B/C.
 - The directory name `perf040-integer-ab` does not establish a two-revision experiment: the new retained results contain only the `0.3.342-SNAPSHOT` product revision. No matching predecessor timing or allocation A/B was executed here.
-- Historical peer cases can fold `1+2` away entirely in their selected graph. They are not an isolated cost comparator for nonconstant Integer arithmetic; [PERF043/#877](https://github.com/guillermomolina/protos/issues/877) investigates guarded constant folding separately.
+- Historical peer cases can fold `1+2` away entirely in their selected graph. They are not an isolated cost comparator for nonconstant Integer arithmetic; [PERF043/#877](https://github.com/protoslang/protos/issues/877) investigates guarded constant folding separately.
 - No further source, test, specification or harness change was made for this evidence publication, and the human reports clean `git diff --check` and local tests PASS without an independent rerun.
 
-PERF040 remains under [#862](https://github.com/guillermomolina/protos/issues/862); this record is publication evidence, not full comparative/performance acceptance or closure.
+PERF040 remains under [#862](https://github.com/protoslang/protos/issues/862); this record is publication evidence, not full comparative/performance acceptance or closure.
 
 This document was prepared with ChatGPT assistance using exact retained benchmark results and earlier published PERF040 evidence.

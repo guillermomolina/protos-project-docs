@@ -1,8 +1,8 @@
 # D198 — Owner approval: Float-bearing Complex divided by exact Integer zero
 
 **Date:** 2026-10-12
-**Live decision:** [D198 #876](https://github.com/guillermomolina/protos/issues/876)
-**Implementation consumer:** [I090 #868](https://github.com/guillermomolina/protos/issues/868)
+**Live decision:** [D198 #876](https://github.com/protoslang/protos/issues/876)
+**Implementation consumer:** [I090 #868](https://github.com/protoslang/protos/issues/868)
 **Status:** Explicit, bounded semantic decision **APPROVED**, not a claim of normative-spec publication or runtime implementation.
 **Product HEAD at approval coordination:** `18f71b2a664c56ac808e2f508b6369984de02280`. The product diff in progress is local to the human executor and is not claimed to be present on GitHub.
 

@@ -1,6 +1,6 @@
 # BUG035 — Canonical Bytes prototype in Actor and Group value transfer (0.3.452)
 
-**Evidence date:** 2026-11-07. **Work item:** [BUG035 #1081](https://github.com/guillermomolina/protos/issues/1081). **Affected application:** [I153 RealWorld #1068](https://github.com/guillermomolina/protos/issues/1068).
+**Evidence date:** 2026-11-07. **Work item:** [BUG035 #1081](https://github.com/protoslang/protos/issues/1081). **Affected application:** [I153 RealWorld #1068](https://github.com/protoslang/protos/issues/1068).
 
 This is a **non-normative publication and validation record**, not a change to Actor or Bytes semantics. The normative owners remain `spec/concurrency/ACTORS.md` §§16–18 and `spec/io/BYTE_IO.md` §3 in `guillermomolina/protos`.
 

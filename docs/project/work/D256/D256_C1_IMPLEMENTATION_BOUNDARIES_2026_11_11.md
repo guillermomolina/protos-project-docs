@@ -1,6 +1,6 @@
 # D256-C1 — Bounded implementation handoff and unresolved design gates
 
-**Owner-approved architecture:** [D256-C1](../../decisions/language/D256_C1_PROTOS_FIRST_SQLITE_ARCHITECTURE_APPROVED_2026_11_11.md), explicitly approved in the active conversation on 2026-11-11. Research/approval evidence: [GITHUB010/GITHUB021](../../evidence/D256/D256_C1_GITHUB010_GITHUB021_APPROVAL_EVIDENCE_2026_11_11.md). Live design issue: [D256 #1118](https://github.com/guillermomolina/protos/issues/1118).
+**Owner-approved architecture:** [D256-C1](../../decisions/language/D256_C1_PROTOS_FIRST_SQLITE_ARCHITECTURE_APPROVED_2026_11_11.md), explicitly approved in the active conversation on 2026-11-11. Research/approval evidence: [GITHUB010/GITHUB021](../../evidence/D256/D256_C1_GITHUB010_GITHUB021_APPROVAL_EVIDENCE_2026_11_11.md). Live design issue: [D256 #1118](https://github.com/protoslang/protos/issues/1118).
 
 **Important:** An architectural direction has been selected. The exact durable-provider confinement and Actor blocking/cancellation policies were expressly reserved in the decision packet and need concrete design resolution. Implementation ownership is only allocated where independently executable without making either assumption.
 
@@ -32,8 +32,8 @@
 ### After library and provider viability
 
 - Consumer-independent SQLite acceptance: two independent Protos processes, same DB, reopen across restart, exact copied parameterized TEXT/BLOB/NULL/i64, commit/rollback, contention, SIGKILL recovery, WAL sidecars, denial and malicious path/SQL operations; all existing LIB029 tests preserved.
-- [D255 #1107](https://github.com/guillermomolina/protos/issues/1107) must separately select RealWorld's SQLite persistence architecture: schema/versioning, RootActor custody, data identity and JWT revocation, recovery before HTTP listen and disposition of journal branch. D256 cannot approve that consumer contract.
-- [I153 #1068](https://github.com/guillermomolina/protos/issues/1068) remains blocked for SQLite durability until the necessary LIB/provider work is tested and D255's application migration is approved. The journal tests may be retained as historical evidence but never count as SQLite proof.
+- [D255 #1107](https://github.com/protoslang/protos/issues/1107) must separately select RealWorld's SQLite persistence architecture: schema/versioning, RootActor custody, data identity and JWT revocation, recovery before HTTP listen and disposition of journal branch. D256 cannot approve that consumer contract.
+- [I153 #1068](https://github.com/protoslang/protos/issues/1068) remains blocked for SQLite durability until the necessary LIB/provider work is tested and D255's application migration is approved. The journal tests may be retained as historical evidence but never count as SQLite proof.
 
 ## Public-surface triage
 
@@ -68,8 +68,8 @@ Only then can D256 be considered fully ratified/closed and durable implementatio
 
 ## Live coordination established 2026-11-11
 
-- [LIB030 #1119](https://github.com/guillermomolina/protos/issues/1119) created OPEN / `family:LIB`, `status:ready`, unassigned, priority unset: safe TEXT/BLOB input and reusable single-statements, independently verifiable in memory, without claiming durable access.
-- [LIB031 #1120](https://github.com/guillermomolina/protos/issues/1120) created OPEN / `family:LIB`, `status:blocked`, unassigned, priority unset: durable SQLite authority, transactions and restart acceptance **only after** D256's unresolved gate and LIB030 prerequisites.
-- [D256 #1118](https://github.com/guillermomolina/protos/issues/1118) remains OPEN / `status:ready` with exact owner approval recorded and explicit unresolved authority and cancellation gates. [D255 #1107](https://github.com/guillermomolina/protos/issues/1107) and [I153 #1068](https://github.com/guillermomolina/protos/issues/1068) remain OPEN; their current coordination prose was updated to distinguish SQLite from historical journal H1.
+- [LIB030 #1119](https://github.com/protoslang/protos/issues/1119) created OPEN / `family:LIB`, `status:ready`, unassigned, priority unset: safe TEXT/BLOB input and reusable single-statements, independently verifiable in memory, without claiming durable access.
+- [LIB031 #1120](https://github.com/protoslang/protos/issues/1120) created OPEN / `family:LIB`, `status:blocked`, unassigned, priority unset: durable SQLite authority, transactions and restart acceptance **only after** D256's unresolved gate and LIB030 prerequisites.
+- [D256 #1118](https://github.com/protoslang/protos/issues/1118) remains OPEN / `status:ready` with exact owner approval recorded and explicit unresolved authority and cancellation gates. [D255 #1107](https://github.com/protoslang/protos/issues/1107) and [I153 #1068](https://github.com/protoslang/protos/issues/1068) remain OPEN; their current coordination prose was updated to distinguish SQLite from historical journal H1.
 - **Native GitHub dependency links and Project routing were not verified** because the available coordination connector does not expose those relationships. Pending exact edges: LIB031 `blocked_by` D256 and LIB030. Do not treat prose as an established native GITHUB009 relation. Issues have no invented native parent: D256 is a standalone design and the LIB deliverables are independently closable.
 - No source/test/build executions or `git diff --check` were performed as part of connector publication; record-content round-trip verification was performed by fetching each document at its exact published commit.

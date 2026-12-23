@@ -2,7 +2,7 @@
 
 **Status:** RATIFIED — Candidate B (conservative, semantics-preserving canonical/Bytecode DSL inline lowering).
 **Project-owner approval:** 2026-10-13, exact active owner statement: “ok apruebo B” after the second investigation incorporating SOMns, TruffleSqueak, Dolphin and Protos's existing lexical authorities.
-**Decision issue:** [PLAT057/#881](https://github.com/guillermomolina/protos/issues/881).
+**Decision issue:** [PLAT057/#881](https://github.com/protoslang/protos/issues/881).
 **Product source checkpoint:** [`guillermomolina/protos@57a43b6d94697f9a6256e36c7a775dfa4a1218d7`](https://github.com/guillermomolina/protos/commit/57a43b6d94697f9a6256e36c7a775dfa4a1218d7), `0.3.343-SNAPSHOT` (published I095 checkpoint).
 **Comparative research / evidence:** [PLAT057 Candidate B evidence](../../evidence/PLAT057/PLAT057_CANDIDATE_B_RESEARCH_APPROVAL_AND_FALSIFICATION_2026_10_13.md).
 **Previously ratified platform boundaries:** PLAT035 (single Bytecode DSL backend); PLAT036 (binding identity/presence and authority); PLAT040 F′ (guarded dispatch, compact call ABI, conditional guest materialization); PLAT041–044 (semantic source roots and approved narrow inline callback RootTag exception).

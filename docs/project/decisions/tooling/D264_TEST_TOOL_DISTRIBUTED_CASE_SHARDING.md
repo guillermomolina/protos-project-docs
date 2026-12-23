@@ -2,7 +2,7 @@
 
 Status: **Owner-selected and ratified tooling contract — Candidate B′**.
 
-Decision issue: [guillermomolina/protos#1180](https://github.com/guillermomolina/protos/issues/1180).
+Decision issue: [guillermomolina/protos#1180](https://github.com/protoslang/protos/issues/1180).
 Decision research baseline: `guillermomolina/protos@0561cf229766373af4f3d2dc6ce8a70a93c2904f`.
 Ratification review baseline: [28d3c1df6531e31fd795ed9673b31e18bb13fc82](https://github.com/guillermomolina/protos/commit/28d3c1df6531e31fd795ed9673b31e18bb13fc82).
 Upstream decision-record review baseline: `guillermomolina/protos-project-docs@908a7b60f8e6e7ba03531dbc9b8405420036e07a`.

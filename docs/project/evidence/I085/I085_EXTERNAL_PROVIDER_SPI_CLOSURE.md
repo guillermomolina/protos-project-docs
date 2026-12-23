@@ -2,8 +2,8 @@
 
 Date: 2026-10-08
 
-- Product issue: https://github.com/guillermomolina/protos/issues/839
-- Audit parent (research, already closed): https://github.com/guillermomolina/protos/issues/818
+- Product issue: https://github.com/protoslang/protos/issues/839
+- Audit parent (research, already closed): https://github.com/protoslang/protos/issues/818
 - Prior work: I082/#830 (runtime/substrate), LIB021/#835 (explicit std:interop), both closed
 - Distinct ongoing work: I086 (standard Polyglot embedding, **not** part of I085)
 - I085-A published: https://github.com/guillermomolina/protos/commit/b1b86e46d84a07cdbd8aa405277d534fc3731fd8

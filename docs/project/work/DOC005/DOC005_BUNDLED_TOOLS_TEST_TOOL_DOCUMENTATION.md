@@ -1,6 +1,6 @@
 # DOC005 — Bundled Tools and Test Tool documentation
 
-GitHub coordination: Issue [#448](https://github.com/guillermomolina/protos/issues/448), labelled `family:DOC`.
+GitHub coordination: Issue [#448](https://github.com/protoslang/protos/issues/448), labelled `family:DOC`.
 
 Status: **IN_PROGRESS**
 
@@ -137,7 +137,7 @@ What is missing is the public plan-side attachment step that makes those
 requirements reach the scheduler.
 
 This is tracked by
-[`TOOL006 / #473`](https://github.com/guillermomolina/protos/issues/473).
+[`TOOL006 / #473`](https://github.com/protoslang/protos/issues/473).
 DOC005-C was therefore **BLOCKED_BY_TOOL006** at that audit checkpoint and could
 not provide the issue-required complete resource-backed runnable example while
 the wiring was absent.

@@ -1,8 +1,8 @@
 # I152 — D242 package.toml and ContentIdentity v2 implementation publication (0.3.450)
 
 **Date:** 2026-11-07. **Role:** revision-bound implementation/publication and maintainer-reported validation evidence (non-normative).
-**Implementation owner:** [I152 #1067](https://github.com/guillermomolina/protos/issues/1067).
-**Approved design:** [D242 #1060](https://github.com/guillermomolina/protos/issues/1060), [ratified D242 decision](../../decisions/language/D242_MODULE_SOURCE_PUBLIC_EXPORTS_AND_PACKAGE_MANIFEST_RATIFIED.md). **Prerequisite:** [I151 #1066](https://github.com/guillermomolina/protos/issues/1066), [published I151 implementation record](../I151/I151_D242_MODULE_SOURCE_0_3_449_IMPLEMENTATION_PUBLICATION_2026_11_06.md).
+**Implementation owner:** [I152 #1067](https://github.com/protoslang/protos/issues/1067).
+**Approved design:** [D242 #1060](https://github.com/protoslang/protos/issues/1060), [ratified D242 decision](../../decisions/language/D242_MODULE_SOURCE_PUBLIC_EXPORTS_AND_PACKAGE_MANIFEST_RATIFIED.md). **Prerequisite:** [I151 #1066](https://github.com/protoslang/protos/issues/1066), [published I151 implementation record](../I151/I151_D242_MODULE_SOURCE_0_3_449_IMPLEMENTATION_PUBLICATION_2026_11_06.md).
 
 ## Exact product publication
 

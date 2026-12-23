@@ -1,6 +1,6 @@
 # BUG032 — TOOL010 caret non-local-return comment repair and closure evidence
 
-- **Work item:** [BUG032 #1024](https://github.com/guillermomolina/protos/issues/1024).
+- **Work item:** [BUG032 #1024](https://github.com/protoslang/protos/issues/1024).
 - **Product:** `guillermomolina/protos`, exact published [commit `9a7234e4bd0f96293fb864b7249fc2dead770c6c`](https://github.com/guillermomolina/protos/commit/9a7234e4bd0f96293fb864b7249fc2dead770c6c) on `main`.
 - **Implementation version:** `0.3.439-SNAPSHOT` (verified in the published `pom.xml` and `CHANGELOG.md`).
 - **Date:** 2026-11-02.

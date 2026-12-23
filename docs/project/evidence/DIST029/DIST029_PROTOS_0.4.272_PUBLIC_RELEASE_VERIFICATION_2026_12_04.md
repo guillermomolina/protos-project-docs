@@ -1,13 +1,13 @@
 # DIST029 — Protos v0.4.272 public JVM + Native prerelease verification (2026-12-04)
 
-Formal owner: [DIST029 #1271](https://github.com/guillermomolina/protos/issues/1271). Public release: [v0.4.272](https://github.com/guillermomolina/protos/releases/tag/v0.4.272). Consumer: [WEB016-E #12](https://github.com/guillermomolina/protos-website/issues/12). This record is immutable evidence, not live issue state.
+Formal owner: [DIST029 #1271](https://github.com/protoslang/protos/issues/1271). Public release: [v0.4.272](https://github.com/guillermomolina/protos/releases/tag/v0.4.272). Consumer: [WEB016-E #12](https://github.com/guillermomolina/protos-website/issues/12). This record is immutable evidence, not live issue state.
 
 ## Exact identity and authorization
 
 - Selected development baseline: [5b17d8c6f936c8c815deacb6abbd81a452c42483](https://github.com/guillermomolina/protos/commit/5b17d8c6f936c8c815deacb6abbd81a452c42483), 0.4.272-SNAPSHOT.
 - Public release-only candidate: [e40f28f4f257056560d6eadfc615c510d23852b9](https://github.com/guillermomolina/protos/commit/e40f28f4f257056560d6eadfc615c510d23852b9).
 - Core specification 0.1.524; JVM_PLUS_NATIVE; GitHub Release ID 468642260; published 2026-12-04T03:16:34Z; prerelease=true; draft=false.
-- The maintainer explicitly selected the exact baseline, version, tag and channel, and subsequently explicitly authorized publication of the exact candidate and manifest SHA-256 `29b355d8eec6e10fd5b9a1d4f9fe95f016fbaaad41622ec10ea4180121cad2e4`. See [issue publication checkpoint](https://github.com/guillermomolina/protos/issues/1271#issuecomment-7399921194).
+- The maintainer explicitly selected the exact baseline, version, tag and channel, and subsequently explicitly authorized publication of the exact candidate and manifest SHA-256 `29b355d8eec6e10fd5b9a1d4f9fe95f016fbaaad41622ec10ea4180121cad2e4`. See [issue publication checkpoint](https://github.com/protoslang/protos/issues/1271#issuecomment-7399921194).
 - Independent GitHub tag and compare inspection confirms the lightweight public tag points at the authorized candidate and the baseline-to-candidate delta is one commit modifying only pom.xml (one insertion and one deletion); the harness reported exact POM transition, single-parent lineage and clean detached candidate. Later development main commits were not included.
 
 ## Existing validation and distribution execution

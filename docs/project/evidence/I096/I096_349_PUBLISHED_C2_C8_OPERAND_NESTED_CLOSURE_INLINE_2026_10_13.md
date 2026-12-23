@@ -2,9 +2,9 @@
 
 **Evidence date:** 2026-10-13
 
-**Formal implementation owner:** [I096/#884](https://github.com/guillermomolina/protos/issues/884)
+**Formal implementation owner:** [I096/#884](https://github.com/protoslang/protos/issues/884)
 
-**Architecture authority:** [PLAT057/#881](https://github.com/guillermomolina/protos/issues/881), owner-ratified Candidate B
+**Architecture authority:** [PLAT057/#881](https://github.com/protoslang/protos/issues/881), owner-ratified Candidate B
 
 **PROTOS_REVISION:** `ffd6da2fb265f4d999ee26ddbfc19369f0f0403a` — [published implementation commit](https://github.com/guillermomolina/protos/commit/ffd6da2fb265f4d999ee26ddbfc19369f0f0403a)
 
@@ -45,7 +45,7 @@ The published implementation is **source-level/Bytecode lowering**: an admitted 
 
 Remaining fallbacks include C9+, unproved defaults/rest/spread, dynamic method sends/extracted methods, changed `call` selection and unapproved ReturnHome/tooling shapes. They are intentional PLAT057-B limits, not evidence of missing functionality in this published patch.
 
-**I096/#884 remains OPEN / READY** because its Issue also carries an independent compiled-graph/CodeSize/timing acceptance gate. [PERF042/#871](https://github.com/guillermomolina/protos/issues/871) owns the canonical ordinary `primitive-closure-call` compilation/stability and quantitative cost attribution. [I095/#878](https://github.com/guillermomolina/protos/issues/878) and [PERF041/#863](https://github.com/guillermomolina/protos/issues/863) own Boolean-control policy and graphs; PLAT057's ratification is already closed. Earlier [I096 0.3.347 publication evidence](I096_PUBLISHED_GENERIC_CLOSURE_INLINE_VALIDATION_2026_10_13.md) remains historical and unchanged.
+**I096/#884 remains OPEN / READY** because its Issue also carries an independent compiled-graph/CodeSize/timing acceptance gate. [PERF042/#871](https://github.com/protoslang/protos/issues/871) owns the canonical ordinary `primitive-closure-call` compilation/stability and quantitative cost attribution. [I095/#878](https://github.com/protoslang/protos/issues/878) and [PERF041/#863](https://github.com/protoslang/protos/issues/863) own Boolean-control policy and graphs; PLAT057's ratification is already closed. Earlier [I096 0.3.347 publication evidence](I096_PUBLISHED_GENERIC_CLOSURE_INLINE_VALIDATION_2026_10_13.md) remains historical and unchanged.
 
 ```text
 FORMAL_IDENTIFIER=I096

@@ -1,8 +1,8 @@
 # I117-A — Published single-selector loop protocol (D210-Q1)
 
 **Date:** 2026-10-21  
-**Formal work:** [I117 / #942](https://github.com/guillermomolina/protos/issues/942) (open; I117-B pending)  
-**Ratified authority:** [D210 / #941](https://github.com/guillermomolina/protos/issues/941) and [D210 decision](../../decisions/language/D210_CLOSURE_WHILE_SELECTOR_AND_CONTEXTUAL_SYNTAX.md)  
+**Formal work:** [I117 / #942](https://github.com/protoslang/protos/issues/942) (open; I117-B pending)  
+**Ratified authority:** [D210 / #941](https://github.com/protoslang/protos/issues/941) and [D210 decision](../../decisions/language/D210_CLOSURE_WHILE_SELECTOR_AND_CONTEXTUAL_SYNTAX.md)  
 **Exact published product revision:** [`5c76e4a633c9aa44067fe0b4fd68cafea365750d`](https://github.com/guillermomolina/protos/commit/5c76e4a633c9aa44067fe0b4fd68cafea365750d)  
 **Commit:** `I117-A: remove standard Object.while and keep whileTrue as the single loop protocol`  
 **Evidence scope:** read-only GitHub commit/file inspection and maintainer-reported local validation; no validation rerun by the documentation author.

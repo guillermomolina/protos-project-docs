@@ -1,8 +1,8 @@
 # D265-D — Explicit resolved module references
 
 Date: 2026-11-26.
-Decision: [D265 #1193](https://github.com/guillermomolina/protos/issues/1193).
-Consuming implementation: [I180 #1199](https://github.com/guillermomolina/protos/issues/1199).
+Decision: [D265 #1193](https://github.com/protoslang/protos/issues/1193).
+Consuming implementation: [I180 #1199](https://github.com/protoslang/protos/issues/1199).
 Trigger: [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12).
 Research and approval review product baseline: [1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70).
 Project-record review baseline: `78a961d87374219ef32c017653e73acef627af63`.
@@ -104,13 +104,13 @@ I180 acceptance:
 
 ## Evidence boundaries
 
-Initial live evidence: [D265 investigation comment](https://github.com/guillermomolina/protos/issues/1193#issuecomment-7199352216). Inspected governing files: root AGENTS.md; AGENTS.work/DESIGN.md, COORDINATION.md, REFERENCE.md; normative owners linked above; HTTP Host and worker sources, core import, ProtosModuleRuntime, ProtosStandardActorProtocol, ProtosStandardImportProtocol, package-resolution implementation, and relevant D053/D216/D225/D242/I154/PLAT075/I167 records. Some large source fetches were inspected through relevant sections rather than exhaustive unrelated line-by-line reads. No product code, specification, release or runtime test has been changed or run for this selection. GITHUB010 research is comparative, not measured performance or a proof of implementation feasibility.
+Initial live evidence: [D265 investigation comment](https://github.com/protoslang/protos/issues/1193#issuecomment-7199352216). Inspected governing files: root AGENTS.md; AGENTS.work/DESIGN.md, COORDINATION.md, REFERENCE.md; normative owners linked above; HTTP Host and worker sources, core import, ProtosModuleRuntime, ProtosStandardActorProtocol, ProtosStandardImportProtocol, package-resolution implementation, and relevant D053/D216/D225/D242/I154/PLAT075/I167 records. Some large source fetches were inspected through relevant sections rather than exhaustive unrelated line-by-line reads. No product code, specification, release or runtime test has been changed or run for this selection. GITHUB010 research is comparative, not measured performance or a proof of implementation feasibility.
 
 ## Normative publication and I180 implementation evidence — 2026-11-27
 
 - PROTOS_REVISION: [facde992e6f6d9f11ae1a3ed64e9140a70976e50](https://github.com/guillermomolina/protos/commit/facde992e6f6d9f11ae1a3ed64e9140a70976e50), published to main, commit subject `I180: Add resolved module references and complete HTTP Host composition`.
 - Implementation version: `0.4.231-SNAPSHOT` ([implementation changelog](https://github.com/guillermomolina/protos/blob/facde992e6f6d9f11ae1a3ed64e9140a70976e50/CHANGELOG.md)); normative revision: `0.1.517` ([specification changelog](https://github.com/guillermomolina/protos/blob/facde992e6f6d9f11ae1a3ed64e9140a70976e50/spec/PROTOS_SPEC_CHANGELOG.md)).
-- Owner approval provenance: the exact D265-D selection above, also recorded in [the approval comment](https://github.com/guillermomolina/protos/issues/1193#issuecomment-7199992242). The later implementation slices reconcile the selected contract without changing the existing String routes or expanding the approved transfer scope.
+- Owner approval provenance: the exact D265-D selection above, also recorded in [the approval comment](https://github.com/protoslang/protos/issues/1193#issuecomment-7199992242). The later implementation slices reconcile the selected contract without changing the existing String routes or expanding the approved transfer scope.
 - Human-executor report after publication: "el git diff check esta limpio. todos los tests pasan en local." Earlier focal tests were also reported passing. This is the maintainer's aggregate validation report, not a connector-executed test run. No individual final test counts, JVM/Native smoke terminal transcripts or CI run ID were supplied; the agent does not assert independent per-command verification. The earlier Native smoke attempt failed during Core bootstrap with the previous single-call import-facility diagnostic, consistent with a stale executable loading newer Core source. The requested corrective validation was to rebuild Native before repeating the smoke, not to change the runtime or weaken the assertion.
 
 ### Published contract and invariant reconciliation

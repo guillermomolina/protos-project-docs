@@ -4,7 +4,7 @@
 
 **TYPE: IMPLEMENTATION (DOCUMENTATION AND RUNNABLE PROTOS MATERIAL), NOT INVESTIGATION.**
 **PRODUCT REPOSITORY: `guillermomolina/protos` ONLY.**
-**FORMAL ISSUE: https://github.com/guillermomolina/protos/issues/1020.**
+**FORMAL ISSUE: https://github.com/protoslang/protos/issues/1020.**
 **BASE: assume the local product checkout is already at its intended current HEAD.** The recorded I137 product commit `c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5` (0.3.431-SNAPSHOT; spec 0.1.486) is historical verified context, not an instruction to checkout or reset. All task-relevant source and normative rules are in the local product checkout. Never inspect another repository, browse the web, or revisit an earlier cross-language design investigation.
 
 **You are an EDIT-ONLY agent:** read local task-owned files and local instruction files; edit or create exactly the files enumerated below; inspect the resulting text. **Never** run shell commands, programs, linters, builds, Maven, tests, formatters, validation scripts, Git status/add/commit/push/pull/fetch/checkout, or deploy. Those actions belong to the human executor. Do not create or update any GitHub issue. Do not request credentials. No external tool/source/repository is needed.

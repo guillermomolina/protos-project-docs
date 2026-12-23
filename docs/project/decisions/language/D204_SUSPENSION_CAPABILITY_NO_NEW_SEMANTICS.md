@@ -3,11 +3,11 @@
 **Decision:** D204, implementation-independent language question.
 **Outcome:** **Candidate A — NO_NEW_SEMANTIC_DECISION_REQUIRED** (owner approved).
 **Exact owner approval, 2026-10-16:** “entonces apruebo A, para este ISSUE, pero quiero implementar esta falencia, y que el lowerer lo utilice, (no solo el PLAT), que sea un caso general.”
-**Authoritative issue:** [D204/#905](https://github.com/guillermomolina/protos/issues/905).
+**Authoritative issue:** [D204/#905](https://github.com/protoslang/protos/issues/905).
 **Research:** [D204 exhaustive evidence](../../evidence/D204/D204_EXHAUSTIVE_RESEARCH_2026_10_16.md).
 **Research source baseline:** [guillermomolina/protos@d1697153256dc3952008cb40e507f09aea0f7101](https://github.com/guillermomolina/protos/commit/d1697153256dc3952008cb40e507f09aea0f7101), 0.3.369-SNAPSHOT, checked 2026-10-16.
-**Implementation consumer:** [I107/#906](https://github.com/guillermomolina/protos/issues/906).
-**Ratified architecture:** [PLAT061-B/#903](https://github.com/guillermomolina/protos/issues/903), [I106/#904](https://github.com/guillermomolina/protos/issues/904).
+**Implementation consumer:** [I107/#906](https://github.com/protoslang/protos/issues/906).
+**Ratified architecture:** [PLAT061-B/#903](https://github.com/protoslang/protos/issues/903), [I106/#904](https://github.com/protoslang/protos/issues/904).
 **Scope:** semantic interpretation and proof boundary; this document is non-normative decision/evidence, not a new Protos specification clause.
 
 ## Selected semantic answer
@@ -29,7 +29,7 @@ Error signaling, nonlocal ReturnHome, cooperative cancellation, blocking host wo
 
 The owner explicitly requested that this be **general functionality of the composable compilation-fact contract**, not just a platform document or a narrow `identity(1)` special case.
 
-[I107/#906](https://github.com/guillermomolina/protos/issues/906) must implement, within the **already-ratified PLAT061-B architecture**:
+[I107/#906](https://github.com/protoslang/protos/issues/906) must implement, within the **already-ratified PLAT061-B architecture**:
 
 - A bounded, reusable **pre-emission producer/consumer proof model** usable by any eligible phase that can establish a sound fact, keyed by canonical definition, exact lexical analysis, scope and other validity assumptions. The facts must be consumed by the actual lowerer, not merely recorded for consumers after `builder.endRoot()`.
 - Compositional non-suspension reasoning over real canonical expressions, sequences, nested branching/control and known targets, scaling to many safe conditionals without a hard-coded branch count or mandatory whole-program effect analysis. Unresolved dynamic operations conservatively remain UNKNOWN. Creating/returning a Future must not be confused with observing a pending one.

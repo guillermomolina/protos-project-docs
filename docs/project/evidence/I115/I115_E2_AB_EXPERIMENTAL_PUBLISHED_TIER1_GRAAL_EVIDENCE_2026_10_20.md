@@ -1,7 +1,7 @@
 # I115-E2-A/B — experimental source publication, focal acceptance and paired Tier-1 BGV evidence
 
 **Date:** 2026-10-20. **Classification:** historical experimental implementation and measured IR evidence; not a product release or a decision ratification.  
-**Owners:** historical [I115/#931](https://github.com/guillermomolina/protos/issues/931) (closed for C/D), physical follow-up [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930), parent [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924) and performance tracking [PERF042/#871](https://github.com/guillermomolina/protos/issues/871).  
+**Owners:** historical [I115/#931](https://github.com/protoslang/protos/issues/931) (closed for C/D), physical follow-up [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930), parent [PLAT066/#924](https://github.com/protoslang/protos/issues/924) and performance tracking [PERF042/#871](https://github.com/protoslang/protos/issues/871).  
 **Product commit:** [`guillermomolina/protos@2d98a4156e2636884783d042634697faf26487ea`](https://github.com/guillermomolina/protos/commit/2d98a4156e2636884783d042634697faf26487ea), **`experimental/i115`**, message `I115-E2: specialize published Closure creation and materialized lexical capture`.  
 **Parent commit:** [`61b94c874c80ed88259051146d00afc0ca14be54`](https://github.com/guillermomolina/protos/commit/61b94c874c80ed88259051146d00afc0ca14be54), I115-E1; this publication builds on E1.  
 **Product `main` at verification:** [`e2200088d42d0d8be90626a79b373ddad64978f5`](https://github.com/guillermomolina/protos/commit/e2200088d42d0d8be90626a79b373ddad64978f5). E2 is **not merged into `main`**.

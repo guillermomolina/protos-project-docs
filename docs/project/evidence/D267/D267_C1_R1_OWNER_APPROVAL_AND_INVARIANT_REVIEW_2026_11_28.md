@@ -1,6 +1,6 @@
 # D267-C1-R1 — Approval and invariant review
 
-2026-11-28. [D267 #1195](https://github.com/guillermomolina/protos/issues/1195), [I179 #1198](https://github.com/guillermomolina/protos/issues/1198), B013.
+2026-11-28. [D267 #1195](https://github.com/protoslang/protos/issues/1195), [I179 #1198](https://github.com/protoslang/protos/issues/1198), B013.
 
 ## Exact selection and provenance
 

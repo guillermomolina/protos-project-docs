@@ -1,6 +1,6 @@
 # UPSTREAM004-H — Protos impact resolved and owner-authorized tracking closure (2026-11-17)
 
-**Classification:** `UPSTREAM_IMPACT=ACTION_REQUIRED_FULFILLED`; **tracking disposition:** `COMPLETED_FOR_PROTOS`. Non-normative closure evidence. The project owner expressly authorized closing [UPSTREAM004/#753](https://github.com/guillermomolina/protos/issues/753) in the active 2026-11-17 interaction after the evidence-backed recommendation to finish upstream tracking. This authorization is confined to **UPSTREAM004**; it does not ratify a new PLAT decision, close I115, or claim a generic upstream compiler fix.
+**Classification:** `UPSTREAM_IMPACT=ACTION_REQUIRED_FULFILLED`; **tracking disposition:** `COMPLETED_FOR_PROTOS`. Non-normative closure evidence. The project owner expressly authorized closing [UPSTREAM004/#753](https://github.com/protoslang/protos/issues/753) in the active 2026-11-17 interaction after the evidence-backed recommendation to finish upstream tracking. This authorization is confined to **UPSTREAM004**; it does not ratify a new PLAT decision, close I115, or claim a generic upstream compiler fix.
 
 ## External coordination and historical boundary
 
@@ -11,7 +11,7 @@
 ## Product resolution, with exact source revision
 
 - Published Protos repair: [`guillermomolina/protos@50a7d3b6924c8a2a87e0488f909d8fa98316dc66`](https://github.com/guillermomolina/protos/commit/50a7d3b6924c8a2a87e0488f909d8fa98316dc66), version `0.4.155-SNAPSHOT`, subject `I115: Require Native guest Tier-2 JIT and initialize the shared test Polyglot context at run time in the Native TLS JUnit image`.
-- [I115/#931](https://github.com/guillermomolina/protos/issues/931) owns the product change and remains independently **open**. UPSTREAM004 is not an alternate I115 implementation or release owner.
+- [I115/#931](https://github.com/protoslang/protos/issues/931) owns the product change and remains independently **open**. UPSTREAM004 is not an alternate I115 implementation or release owner.
 - Maintainer-supplied actual Native Image run, GraalVM/Truffle **25.5.5.0.3**, shows `NATIVE_GUEST_JIT=PASS`, `OPT_DONE=4`, **2** Tier-2 compilations of `ProtosBytecodeRootNodeGen`, **2** of `ProtosBuiltinCallRootNode`, guest result `1`, and **0** opt/compilation/`FrameWithoutBoxing` failures and fallback-runtime markers; `NATIVE_REGRESSION_SUITE=PASS`.
 - The Native TLS JUnit image also builds after moving test-only `ProtosTestExecutionSupport` initialization to image **run time**; **38/38** native TLS tests pass. Production Native initialization policy is unaffected by that test-image correction.
 - The detailed terminal transcript describes `0.4.154-SNAPSHOT` and has no local checkout SHA; the published product commit increments to `0.4.155-SNAPSHOT`. The owner independently reported that all tests pass locally and `git diff --check` is clean after pushing the commit. **This is not an immutable post-commit test transcript.** Exact revision identity describes the source publication, not the provenance of every local command.
@@ -38,7 +38,7 @@ NEW_PROTOS_RELEASE=NOT_AUTHORIZED_OR_PUBLISHED_HERE
 
 **Reason for ending tracking:** the external report is closed, Protos has removed the previously blocking interpreter-only dependency **for the supported and exercised Native paths**, and the product-owned fail-closed JIT test now guards that capability. Keeping UPSTREAM004 open solely as a standing monitor is no longer required by the owner. The previously declared owner-directed open tracking policy is explicitly superseded **for UPSTREAM004** by this closure authorization.
 
-This does **not** assert that Oracle merged a compiler patch, that every Truffle Bytecode DSL root has been exercised, or that future native compilation failures cannot occur. A future distinct reproducible failure must be routed through its own product/upstream owner; closing this issue does not preapprove new implementation, change [PLAT045/#772](https://github.com/guillermomolina/protos/issues/772) historical ratification, reopen [BUG013/#749](https://github.com/guillermomolina/protos/issues/749), or finish [I115/#931](https://github.com/guillermomolina/protos/issues/931).
+This does **not** assert that Oracle merged a compiler patch, that every Truffle Bytecode DSL root has been exercised, or that future native compilation failures cannot occur. A future distinct reproducible failure must be routed through its own product/upstream owner; closing this issue does not preapprove new implementation, change [PLAT045/#772](https://github.com/protoslang/protos/issues/772) historical ratification, reopen [BUG013/#749](https://github.com/protoslang/protos/issues/749), or finish [I115/#931](https://github.com/protoslang/protos/issues/931).
 
 ## Closure protocol
 

@@ -1,7 +1,7 @@
 # PLAT065 — Baseline and architectural research handoff (2026-10-17)
 
 **Status:** Research intake / owner-approved *objective*, not ratification of an implementation mechanism.
-**Work owner:** [PLAT065/#918](https://github.com/guillermomolina/protos/issues/918).
+**Work owner:** [PLAT065/#918](https://github.com/protoslang/protos/issues/918).
 **Product revision inspected:** [`30b5c617fd135f7cc0759a34bb726fa30238f274`](https://github.com/guillermomolina/protos/tree/30b5c617fd135f7cc0759a34bb726fa30238f274).
 **Graal/Truffle source revision inspected:** [`oracle/graal@95ce1499c8c96ab7d5a6697c5b4bf42160f3b68b`](https://github.com/oracle/graal/tree/95ce1499c8c96ab7d5a6697c5b4bf42160f3b68b). Project runtime target: 25.4.4.1.1. Exact identity of packaged processor bytecode to that Git revision not independently established.
 **Restrictions:** source reading only; no builds, tests, benchmarking or product modifications were performed for this record.

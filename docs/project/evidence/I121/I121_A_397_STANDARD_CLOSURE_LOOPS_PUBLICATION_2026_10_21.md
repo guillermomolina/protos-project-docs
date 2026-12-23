@@ -1,7 +1,7 @@
 # I121-A — Standard Closure loop polarities: verified product publication
 
-**Work item:** [I121 #948](https://github.com/guillermomolina/protos/issues/948), first of two planned implementation slices.
-**Governing design:** [D212 #947](https://github.com/guillermomolina/protos/issues/947), [ratified decision](../../decisions/language/D212_POST_TEST_UNTIL_AND_WHILE_FALSE.md).
+**Work item:** [I121 #948](https://github.com/protoslang/protos/issues/948), first of two planned implementation slices.
+**Governing design:** [D212 #947](https://github.com/protoslang/protos/issues/947), [ratified decision](../../decisions/language/D212_POST_TEST_UNTIL_AND_WHILE_FALSE.md).
 **Publication date:** 2026-10-21.
 **Product revision (verified GitHub commit):** [`dafee2cb0c145fb6ed8a2a33ba8854526a448631`](https://github.com/guillermomolina/protos/commit/dafee2cb0c145fb6ed8a2a33ba8854526a448631).
 **Verified commit subject:** `I121-A: add standard Closure loops whileFalse, untilTrue and untilFalse (0.3.397)`.

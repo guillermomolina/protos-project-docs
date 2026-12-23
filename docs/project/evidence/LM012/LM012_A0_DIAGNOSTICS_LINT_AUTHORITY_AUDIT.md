@@ -2,8 +2,8 @@
 
 Status: **COMPLETED INVESTIGATION — D194 PUBLIC-POLICY CHECKPOINT REQUIRED**
 Evidence date: **2026-10-08**
-Owner: [LM012/#671](https://github.com/guillermomolina/protos/issues/671)
-Public-policy decision (open, not approved): [D194/#842](https://github.com/guillermomolina/protos/issues/842)
+Owner: [LM012/#671](https://github.com/protoslang/protos/issues/671)
+Public-policy decision (open, not approved): [D194/#842](https://github.com/protoslang/protos/issues/842)
 
 ```text
 PROTOS_REVISION=3bb1278d91ee5cea98031462be2a5c4dd3c89019

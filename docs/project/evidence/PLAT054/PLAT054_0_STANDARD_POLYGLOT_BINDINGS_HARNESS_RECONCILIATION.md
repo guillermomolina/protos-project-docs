@@ -2,9 +2,9 @@
 
 Date: 2026-10-08
 Status: RESEARCH EVIDENCE — NOT A RATIFIED DECISION
-Decision owner: https://github.com/guillermomolina/protos/issues/838
-Parent causal/performance owner: https://github.com/guillermomolina/protos/issues/831
-Related closed callable-interop owner: https://github.com/guillermomolina/protos/issues/832
+Decision owner: https://github.com/protoslang/protos/issues/838
+Parent causal/performance owner: https://github.com/protoslang/protos/issues/831
+Related closed callable-interop owner: https://github.com/protoslang/protos/issues/832
 
 ## Exact source identities inspected
 
@@ -52,7 +52,7 @@ Source evidence:
 
 ## Owner-approved direction preserved, not reopened
 
-The eight recorded owner directions in [PLAT054/#838](https://github.com/guillermomolina/protos/issues/838) are carried forward: (1) lazy Process per embedder Context; (2) Core from installed distribution/language home with explicit override; (3) Env-governed stdio/args/environment/filesystem and denied-by-default network; (4) persistent Process and ordinary module-instance eval, not REPL, with bindings of last successful entry; (5) host read-only bindings/ordinary guest mutation; (6) no universal per-call serialization and reject unsafe concurrent entry; (7) captured Closure identity survives later eval; (8) PAY AS YOU GROW with no universal per-execute bootstrap, RootTask, Task, rich activation or scheduler.
+The eight recorded owner directions in [PLAT054/#838](https://github.com/protoslang/protos/issues/838) are carried forward: (1) lazy Process per embedder Context; (2) Core from installed distribution/language home with explicit override; (3) Env-governed stdio/args/environment/filesystem and denied-by-default network; (4) persistent Process and ordinary module-instance eval, not REPL, with bindings of last successful entry; (5) host read-only bindings/ordinary guest mutation; (6) no universal per-call serialization and reject unsafe concurrent entry; (7) captured Closure identity survives later eval; (8) PAY AS YOU GROW with no universal per-execute bootstrap, RootTask, Task, rich activation or scheduler.
 
 Proposed public embedding shape (NOT YET IMPLEMENTED):
 

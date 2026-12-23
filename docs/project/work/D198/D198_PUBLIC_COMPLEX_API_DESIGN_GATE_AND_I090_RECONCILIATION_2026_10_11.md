@@ -239,9 +239,9 @@ PRODUCT_OR_NORMATIVE_CHANGES=NONE
 ## Original 2026-10-11 intake (historical; superseded where selection state differs)
 
 **Recorded:** 2026-10-11  
-**Formal design issue:** [D198 / #876](https://github.com/guillermomolina/protos/issues/876) — **OPEN, not selected or ratified**  
-**Preceding ratified model:** [D197 / #865](https://github.com/guillermomolina/protos/issues/865) — **CLOSED / RATIFIED**  
-**Consuming implementation:** [I090 / #868](https://github.com/guillermomolina/protos/issues/868) — **OPEN**, remaining public Complex design/implementation gate  
+**Formal design issue:** [D198 / #876](https://github.com/protoslang/protos/issues/876) — **OPEN, not selected or ratified**  
+**Preceding ratified model:** [D197 / #865](https://github.com/protoslang/protos/issues/865) — **CLOSED / RATIFIED**  
+**Consuming implementation:** [I090 / #868](https://github.com/protoslang/protos/issues/868) — **OPEN**, remaining public Complex design/implementation gate  
 **Verified product baseline:** [`guillermomolina/protos@c75dea75b8db045eb6833aeab1d5b8710eaa0556`](https://github.com/guillermomolina/protos/commit/c75dea75b8db045eb6833aeab1d5b8710eaa0556)  
 **Implementation version / global specification revision:** `0.3.338-SNAPSHOT` / `0.1.455`  
 **Previous human validation:** `git diff --check` clean; local focused 20 tests PASS; integrated `make test` PASS; pushed. The coordinator did not execute tests. [Pinned C1 publication evidence](../../evidence/I090/I090_C1_PUBLISHED_CANONICAL_COMPLEX_2026_10_11.md).
@@ -282,7 +282,7 @@ After that explicit approval and durable publication, **the existing I090** impl
 ```text
 D197_DECISION=RATIFIED_AND_CLOSED
 D198_DECISION=OPEN_UNSELECTED
-D198_GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/876
+D198_GITHUB_ISSUE=https://github.com/protoslang/protos/issues/876
 I090_A=PRODUCT_PUBLISHED
 I090_B=PRODUCT_PUBLISHED
 I090_C1=PRODUCT_PUBLISHED_HUMAN_SUITE_REPORTED_PASS

@@ -4,7 +4,7 @@ Date: 2026-12-04. Non-normative performance evidence.
 
 ## Publication
 
-- Owning issue: [PERF054 #1277](https://github.com/guillermomolina/protos/issues/1277).
+- Owning issue: [PERF054 #1277](https://github.com/protoslang/protos/issues/1277).
 - Product revision: [3458b6ccb82d9c89f54f32a758d3d767a61838c4](https://github.com/guillermomolina/protos/commit/3458b6ccb82d9c89f54f32a758d3d767a61838c4), 0.4.280-SNAPSHOT; matching POM and changelog verified.
 - Published scope: three private JSON implementation files (TreeParser, TreeParserTokens, Numbers), seven existing JSON conformance files and version/changelog. No production Java, Core, public API, normative specification or incremental event parser changes.
 
@@ -41,4 +41,4 @@ Tree parsing saved 7798 ms (36.2% lower elapsed time, 1.57x throughput; approxim
 
 ## Closure boundary
 
-The bounded implementation and material measured improvement are published and locally accepted by the maintainer. The remaining 13.769 s parse time is substantial; closure does not assert that JSON is no longer a bottleneck, that the production website is accelerated by the same amount, or that a new public Native release has been verified. A full release artifact, remote CI, and WEB016 deployment/cutover are separate. [PERF055 #1278](https://github.com/guillermomolina/protos/issues/1278) HTTP/TLS and [PERF050 #1235](https://github.com/guillermomolina/protos/issues/1235) Actor/P transfer remain independent. No broader benchmark campaign, new semantic decision or speculative Java change is authorized by this result.
+The bounded implementation and material measured improvement are published and locally accepted by the maintainer. The remaining 13.769 s parse time is substantial; closure does not assert that JSON is no longer a bottleneck, that the production website is accelerated by the same amount, or that a new public Native release has been verified. A full release artifact, remote CI, and WEB016 deployment/cutover are separate. [PERF055 #1278](https://github.com/protoslang/protos/issues/1278) HTTP/TLS and [PERF050 #1235](https://github.com/protoslang/protos/issues/1235) Actor/P transfer remain independent. No broader benchmark campaign, new semantic decision or speculative Java change is authorized by this result.

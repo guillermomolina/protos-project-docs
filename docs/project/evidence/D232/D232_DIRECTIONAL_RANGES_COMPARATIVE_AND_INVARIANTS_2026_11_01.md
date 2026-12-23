@@ -1,6 +1,6 @@
 # D232 — Directed Range / InvertedRange research and owner-invariant evidence (2026-11-01)
 
-**Authority:** non-normative comparative/design evidence for [D232 #1014](https://github.com/guillermomolina/protos/issues/1014). Owner's selected invariants are recorded in the active conversation and the D232 Issue; this file does not by itself authorize implementation. **Product baseline:** [guillermomolina/protos@fba47c40c4b79b6e580df1c1f78a3fcecbd067e2](https://github.com/guillermomolina/protos/commit/fba47c40c4b79b6e580df1c1f78a3fcecbd067e2). No code/tests/benchmarks executed for this evidence publication.
+**Authority:** non-normative comparative/design evidence for [D232 #1014](https://github.com/protoslang/protos/issues/1014). Owner's selected invariants are recorded in the active conversation and the D232 Issue; this file does not by itself authorize implementation. **Product baseline:** [guillermomolina/protos@fba47c40c4b79b6e580df1c1f78a3fcecbd067e2](https://github.com/guillermomolina/protos/commit/fba47c40c4b79b6e580df1c1f78a3fcecbd067e2). No code/tests/benchmarks executed for this evidence publication.
 
 ## Evidence and compatibility baseline
 
@@ -70,4 +70,4 @@ These are *reasoned estimates*, not runtime measurements. Confidence H=high, M=m
 
 ## Status / provenance
 
-Owner's **“ok apruebo esto último”** selected both `invert()` and `reverse()` after their exact illustrated outputs; earlier conversation established direct `InvertedRange` construction and signed step semantics. [Live D232](https://github.com/guillermomolina/protos/issues/1014) owns any remaining contract questions. Normative spec and implementation remain unchanged until separately authorized. No test run, version bump or product publication is claimed.
+Owner's **“ok apruebo esto último”** selected both `invert()` and `reverse()` after their exact illustrated outputs; earlier conversation established direct `InvertedRange` construction and signed step semantics. [Live D232](https://github.com/protoslang/protos/issues/1014) owns any remaining contract questions. Normative spec and implementation remain unchanged until separately authorized. No test run, version bump or product publication is claimed.

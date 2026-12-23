@@ -2,14 +2,14 @@
 
 Date: 2026-12-03. Non-normative, revision-bound implementation and validation evidence.
 
-- Owning issue: [BUG048 #1255](https://github.com/guillermomolina/protos/issues/1255).
+- Owning issue: [BUG048 #1255](https://github.com/protoslang/protos/issues/1255).
 - Discovery and downstream acceptance: [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12).
 - Reproduced Native baseline: [e7d6cb355f7a3b418f7aafb86e250ceb802cf6c8](https://github.com/guillermomolina/protos/commit/e7d6cb355f7a3b418f7aafb86e250ceb802cf6c8), 0.4.266-SNAPSHOT.
 - PROTOS_REVISION: [11e7b764597fa7387bc9297fe96efaa2db419342](https://github.com/guillermomolina/protos/commit/11e7b764597fa7387bc9297fe96efaa2db419342), `BUG048: Restore method return homes for factory-created Closure slots`, 0.4.268-SNAPSHOT (POM and changelog verified).
 
 ## Defect and published repair
 
-A Closure stored in an object slot by a factory retained the factory's lexical return home. An immediate method send incorrectly selected that captured home after the factory had completed. The existing [CALLABLES §§10–14](https://github.com/guillermomolina/protos/blob/11e7b764597fa7387bc9297fe96efaa2db419342/spec/semantics/CALLABLES.md) contract instead establishes an invocation-owned method home; ordinary invocation of an extracted Closure retains its lexical capture. [D254-A #1103](https://github.com/guillermomolina/protos/issues/1103) remains unchanged.
+A Closure stored in an object slot by a factory retained the factory's lexical return home. An immediate method send incorrectly selected that captured home after the factory had completed. The existing [CALLABLES §§10–14](https://github.com/guillermomolina/protos/blob/11e7b764597fa7387bc9297fe96efaa2db419342/spec/semantics/CALLABLES.md) contract instead establishes an invocation-owned method home; ordinary invocation of an extracted Closure retains its lexical capture. [D254-A #1103](https://github.com/protoslang/protos/issues/1103) remains unchanged.
 
 The published 17-file delta contains seven production Java files, five Protos conformance files, three Java test files, POM and changelog. No specification change, new production class, node, exception type or B5 layout change. Selection, ownership, Task binding and transfer consumption use the existing invocation role. An observable method gets a fresh physical home; a source executable with the existing unobservability proof can use the marker, regardless of its captured home. Ordinary capture, receiver binding, ensure, continuation and foreign-Task behavior retain their existing mechanisms. Identity caching distinguishes the B5 role; shared-target and indirect dispatch select the home for the actual invocation. The original I115 admission helper and lowering remain unchanged. No blanket prohibition of non-local-return inlining or new recovery path was introduced.
 

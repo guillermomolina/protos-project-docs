@@ -1,7 +1,7 @@
 # DOC023-S1 — Revision-bound public `std:ffi` teaching publication and local validation
 
 **Date:** 2026-11-10
-**Owning Issue:** [DOC023 #1114](https://github.com/guillermomolina/protos/issues/1114)
+**Owning Issue:** [DOC023 #1114](https://github.com/protoslang/protos/issues/1114)
 **PROTOS_REVISION:** `fcae8c544347d53841b35e4cdebf69d168ca9f05`
 **Product commit:** https://github.com/guillermomolina/protos/commit/fcae8c544347d53841b35e4cdebf69d168ca9f05
 **Maintained work record:** [DOC023 completion](../../work/DOC023/DOC023_PUBLIC_STD_FFI_LEARNING_PATH_COMPLETION_2026_11_10.md)

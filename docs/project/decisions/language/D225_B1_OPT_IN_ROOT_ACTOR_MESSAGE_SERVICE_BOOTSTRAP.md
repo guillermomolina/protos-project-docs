@@ -4,9 +4,9 @@
 **State:** **OWNER SELECTED / NORMATIVELY PUBLISHED / IMPLEMENTED.** D225-B1 is published in Protos `0.3.426-SNAPSHOT`, specification `0.1.483`, at the exact product revision linked below. The original 2026-10-30 selection checkpoint is preserved as historical evidence.
 **Approval date:** 2026-10-30.
 **Exact owner approval:** “Apruebo D225-B1: bootstrap explícito opt-in del RootActor como servicio de mensajes y GroupRef de comunicación, con las condiciones y límites del informe. Procede con la ratificación según AGENTS.md.”
-**Live coordination:** [D225 #992](https://github.com/guillermomolina/protos/issues/992).
+**Live coordination:** [D225 #992](https://github.com/protoslang/protos/issues/992).
 **Protos product baseline inspected:** [`e88f4f0e510320ede0ec61bd67dfd671f30fc2cb`](https://github.com/guillermomolina/protos/commit/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb) (`0.3.422-SNAPSHOT`, spec `0.1.481`).
-**Previously implemented slice:** [D225-A selected record](D225_EXPLICIT_HTTP_HOST_WORKER_FACTORY.md), [I133 #995](https://github.com/guillermomolina/protos/issues/995), [I133 publication evidence](../../evidence/I133/I133_0_3_422_HTTP_HOST_WORKER_FACTORY_COMPLETION_2026_10_30.md).
+**Previously implemented slice:** [D225-A selected record](D225_EXPLICIT_HTTP_HOST_WORKER_FACTORY.md), [I133 #995](https://github.com/protoslang/protos/issues/995), [I133 publication evidence](../../evidence/I133/I133_0_3_422_HTTP_HOST_WORKER_FACTORY_COMPLETION_2026_10_30.md).
 **Authority boundary:** This remains durable **non-normative decision/approval provenance** in `guillermomolina/protos-project-docs`. The authoritative B1 semantics were subsequently published under `guillermomolina/protos/spec/` at **PROTOS_REVISION=0ff5c9828e64b9a127d945f4e2cb98053dcb7c23**; the earlier I133 baseline above remains historical.
 
 ## Published B1 outcome and revision-bound closure reconciliation — 2026-10-30
@@ -100,6 +100,6 @@ This record ratifies the **selected design decision as project provenance**, not
 
 ## References
 
-- [D225 issue](https://github.com/guillermomolina/protos/issues/992); [D225-A selected record](D225_EXPLICIT_HTTP_HOST_WORKER_FACTORY.md); [I133 closure](../../evidence/I133/I133_0_3_422_HTTP_HOST_WORKER_FACTORY_COMPLETION_2026_10_30.md)
+- [D225 issue](https://github.com/protoslang/protos/issues/992); [D225-A selected record](D225_EXPLICIT_HTTP_HOST_WORKER_FACTORY.md); [I133 closure](../../evidence/I133/I133_0_3_422_HTTP_HOST_WORKER_FACTORY_COMPLETION_2026_10_30.md)
 - [Protos ACTORS.md](https://github.com/guillermomolina/protos/blob/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb/spec/concurrency/ACTORS.md), [PROCESS_IO.md](https://github.com/guillermomolina/protos/blob/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb/spec/io/PROCESS_IO.md), [MODULES.md](https://github.com/guillermomolina/protos/blob/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb/spec/semantics/MODULES.md), [DISTRIBUTED_RUNTIME.md](https://github.com/guillermomolina/protos/blob/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb/spec/concurrency/DISTRIBUTED_RUNTIME.md), [HTTP.md §15.13](https://github.com/guillermomolina/protos/blob/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb/spec/io/HTTP.md)
 - [ProtosActorBootstrap.java (implementation evidence only)](https://github.com/guillermomolina/protos/blob/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb/src/main/java/com/guillermomolina/protos/execution/runtime/concurrency/ProtosActorBootstrap.java), [ProtosEmbeddedProcess.java (implementation evidence only)](https://github.com/guillermomolina/protos/blob/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb/src/main/java/com/guillermomolina/protos/execution/host/resources/ProtosEmbeddedProcess.java)

@@ -2,7 +2,7 @@
 
 **Record type:** immutable source-backed architecture/implementation evidence. **Decision status:** CANDIDATE B RECOMMENDED, **NOT OWNER-RATIFIED**. **Date:** 2026-10-19.
 **Product baseline:** [guillermomolina/protos@27cb31d20e517d8377e58963ea595e5ec16bfd15](https://github.com/guillermomolina/protos/commit/27cb31d20e517d8377e58963ea595e5ec16bfd15).
-**GitHub:** [PLAT067/#933](https://github.com/guillermomolina/protos/issues/933), [D208/#934](https://github.com/guillermomolina/protos/issues/934), [I116/#935](https://github.com/guillermomolina/protos/issues/935).
+**GitHub:** [PLAT067/#933](https://github.com/protoslang/protos/issues/933), [D208/#934](https://github.com/protoslang/protos/issues/934), [I116/#935](https://github.com/protoslang/protos/issues/935).
 **Reference runtime:** GraalVM / Truffle 25.4.4.1.1 (same target as Protos baseline); code citations below use exact Git commit hashes where available. **Validation:** read-only source inspection and comparative reasoning; no source edits, compilation, tests, benchmark, profile run, native run or debugger invocation were performed by the coordinating agent. No performance improvement is established.
 
 ## 1. Request and result
@@ -86,7 +86,7 @@ Retain PLAT058's one canonical lowerer, proof-based minimum emission, handwritte
 
 Current [MODULES.md §73@27cb31d](https://github.com/guillermomolina/protos/blob/27cb31d20e517d8377e58963ea595e5ec16bfd15/spec/semantics/MODULES.md) promises exactly **five** frozen own String slots in `std:runtime.info()`, including `executionMode = NORMAL|DEBUG`. This contract cannot be silently deleted or set to fake constant NORMAL.
 
-[D208/#934](https://github.com/guillermomolina/protos/issues/934) proposes option A: remove `executionMode` and return exactly **four** own String slots (other four retained with full freshness/immutability/authority guarantees); retire language `protos.Debug` option while retaining a truthful **host DAP** service and its CLI endpoint/readiness. Alternatives (constant compatibility field, new debugger field, status quo) and trade-offs are on D208. Do not edit normative `spec/` or change the public API before explicit D208 choice and publication.
+[D208/#934](https://github.com/protoslang/protos/issues/934) proposes option A: remove `executionMode` and return exactly **four** own String slots (other four retained with full freshness/immutability/authority guarantees); retire language `protos.Debug` option while retaining a truthful **host DAP** service and its CLI endpoint/readiness. Alternatives (constant compatibility field, new debugger field, status quo) and trade-offs are on D208. Do not edit normative `spec/` or change the public API before explicit D208 choice and publication.
 
 ## 7. Implementation plan and acceptance (I116, BLOCKED)
 

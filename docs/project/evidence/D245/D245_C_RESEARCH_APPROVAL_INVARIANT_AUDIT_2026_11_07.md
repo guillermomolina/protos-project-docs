@@ -2,9 +2,9 @@
 
 **Date:** 2026-11-07. **Research/approval evidence, not normative specification, runtime audit, benchmark, or passed tests.**
 
-- Owning decision: [D245 #1071](https://github.com/guillermomolina/protos/issues/1071).
+- Owning decision: [D245 #1071](https://github.com/protoslang/protos/issues/1071).
 - Ratification: [D245-C](../../decisions/language/D245_ARGON2ID_PASSWORD_STORAGE_C_RATIFIED_2026_11_07.md).
-- Subsequent implementation allocation: [I160 #1093](https://github.com/guillermomolina/protos/issues/1093).
+- Subsequent implementation allocation: [I160 #1093](https://github.com/protoslang/protos/issues/1093).
 - Exact inspected product HEAD: [`08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe) (`0.3.453-SNAPSHOT`, Java 25); no claim about uncommitted local work or later product state.
 - Owner approval: active D245 conversation on 2026-11-07; after a full D245 design packet comparing A (pure Protos), B (JCA/PBKDF2), C (narrow Argon2id private backend), D (general crypto platform) and E (defer), exact public contract, 64 MiB/3/4 profile, NFC/UTF8 policy, PHC versioned records, security and failure semantics were presented, owner responded **“apruebo D245-C”** and requested Issues/evidence publication and an I-family implementation prompt. This is the approval provenance, not an invented GitHub owner comment.
 

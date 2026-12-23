@@ -4,7 +4,7 @@ Date: 2026-12-08.
 
 ## Stable identities
 
-- [I196 #1384](https://github.com/guillermomolina/protos/issues/1384), native child of [D282 #1382](https://github.com/guillermomolina/protos/issues/1382).
+- [I196 #1384](https://github.com/protoslang/protos/issues/1384), native child of [D282 #1382](https://github.com/protoslang/protos/issues/1382).
 - [D282-B1 owner-selected contract](https://github.com/guillermomolina/protos-project-docs/blob/cfe29f68a4081d73fae2a81fa2d1d2f0e6c32bf0/docs/project/decisions/tooling/D282_B1_EXPLICIT_EXTERNAL_PROJECT_TEST_NETWORK_RESOLVER.md) and [approval evidence](https://github.com/guillermomolina/protos-project-docs/blob/cfe29f68a4081d73fae2a81fa2d1d2f0e6c32bf0/docs/project/evidence/D282/D282_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md).
 - [PR #1394](https://github.com/guillermomolina/protos/pull/1394), merged 2026-12-08 02:50:19 UTC.
 - PROTOS_REVISION: [4f340f8d22278587e12f03e24e03367f367e692d](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d), verified reachable from main.

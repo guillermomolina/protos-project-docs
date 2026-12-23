@@ -2,8 +2,8 @@
 
 Status: **RATIFIED DESIGN — C2, selected by the project owner on 2026-12-03.**
 
-- Decision: [D275 #1266](https://github.com/guillermomolina/protos/issues/1266).
-- Consuming work: [PERF050 #1235](https://github.com/guillermomolina/protos/issues/1235).
+- Decision: [D275 #1266](https://github.com/protoslang/protos/issues/1266).
+- Consuming work: [PERF050 #1235](https://github.com/protoslang/protos/issues/1235).
 - PROTOS_REVISION=6c4f3070b1f5ff17867de276f534bf032d51a221 (inspection baseline, not a new product publication).
 - Project-record base: 82135f08230a48ef5ffbb9b388760c629000d0c5.
 - Approval provenance: after receiving the comparison of C1–C8 and the detailed explanation of C2, the owner explicitly stated “ok me gusta apruebo C2.” The owner separately authorized direct publication to the project-record repository and requested Issue reconciliation without unnecessary review states.
@@ -26,7 +26,7 @@ All citations below are at the product inspection revision above:
 - [VALUES_AND_COLLECTIONS §21](https://github.com/guillermomolina/protos/blob/6c4f3070b1f5ff17867de276f534bf032d51a221/spec/semantics/VALUES_AND_COLLECTIONS.md#L243-L320): closed value-identity set Number, String, Boolean, null; individual object identity otherwise, no identity collapse through physical sharing. Bytes, Array, Map, IdentityMap, Vector, Matrix retain existing family-specific contracts including keys, ordering, state and contents.
 - [DISTRIBUTED_RUNTIME](https://github.com/guillermomolina/protos/blob/6c4f3070b1f5ff17867de276f534bf032d51a221/spec/concurrency/DISTRIBUTED_RUNTIME.md#L797-L863): GroupRef semantic capability identity preserved; no target heap/control authority copied; routing and transport remain transparent. ActorRef and other explicit capability contracts remain unchanged.
 - [FUTURES_AND_TASKS](https://github.com/guillermomolina/protos/blob/6c4f3070b1f5ff17867de276f534bf032d51a221/spec/concurrency/FUTURES_AND_TASKS.md), [CALLABLES](https://github.com/guillermomolina/protos/blob/6c4f3070b1f5ff17867de276f534bf032d51a221/spec/semantics/CALLABLES.md), [BYTE_IO §6](https://github.com/guillermomolina/protos/blob/6c4f3070b1f5ff17867de276f534bf032d51a221/spec/io/BYTE_IO.md#L150-L235) retain Future identity, task ownership, capture and I/O commitment/admission/snapshot rules. No hidden borrow/pin or I/O retry semantics.
-- [D161 Candidate B](D161_EXCLUSIVE_WRITABLE_BYTE_REGION_CAPABILITY.md), [I057 #660](https://github.com/guillermomolina/protos/issues/660), [AUD009-C2 #624](https://github.com/guillermomolina/protos/issues/624): preserve isolated P, ordinary Bytes, safe invisible sharing, absence of ByteRegion/parallelRange/reservations, arbitrary shared mutable state and general borrowing. D161 explicitly deferred other models. No invariant reopened.
+- [D161 Candidate B](D161_EXCLUSIVE_WRITABLE_BYTE_REGION_CAPABILITY.md), [I057 #660](https://github.com/protoslang/protos/issues/660), [AUD009-C2 #624](https://github.com/protoslang/protos/issues/624): preserve isolated P, ordinary Bytes, safe invisible sharing, absence of ByteRegion/parallelRange/reservations, arbitrary shared mutable state and general borrowing. D161 explicitly deferred other models. No invariant reopened.
 - DECISION_APPROVAL_PROVENANCE=PASS; DECISION_INVARIANT_CONSISTENCY=PASS for exact C2. Observable normative delta: NONE. No syntax, selector, prototype, error, public API, compatibility or capability delta. Normative owners remain unchanged.
 
 ## Research and alternatives

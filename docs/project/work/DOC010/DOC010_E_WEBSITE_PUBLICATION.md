@@ -1,7 +1,7 @@
 # DOC010-E — Website synchronized to Protos v0.3.312
 
 Date: 2026-10-09
-Issue: https://github.com/guillermomolina/protos/issues/848
+Issue: https://github.com/protoslang/protos/issues/848
 
 ## Verified publication
 

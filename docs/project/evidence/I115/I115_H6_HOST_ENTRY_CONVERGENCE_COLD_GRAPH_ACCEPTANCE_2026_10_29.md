@@ -4,7 +4,7 @@
 
 **Product:** [`guillermomolina/protos@493cf1394fd88efa07c5740541a5873d1ba45e44`](https://github.com/guillermomolina/protos/commit/493cf1394fd88efa07c5740541a5873d1ba45e44), subject `I115-H6: collapse polyglot host entry to a single compact guest call`, on the experimental **I115** branch; no merge to `main` is asserted. The version remains `0.3.403-SNAPSHOT`; H6 does not change `pom.xml` or `CHANGELOG.md`.
 
-**Formal owners:** [I115 #931](https://github.com/guillermomolina/protos/issues/931) and [PLAT066-C #930](https://github.com/guillermomolina/protos/issues/930). **Historical comparison:** [I115-H5 graph evidence](I115_H5_FACTORIAL_PHYSICAL_CONVERGENCE_AND_HOST_ENTRY_RESIDUAL_2026_10_29.md).
+**Formal owners:** [I115 #931](https://github.com/protoslang/protos/issues/931) and [PLAT066-C #930](https://github.com/protoslang/protos/issues/930). **Historical comparison:** [I115-H5 graph evidence](I115_H5_FACTORIAL_PHYSICAL_CONVERGENCE_AND_HOST_ENTRY_RESIDUAL_2026_10_29.md).
 
 ## Publication and correctness
 

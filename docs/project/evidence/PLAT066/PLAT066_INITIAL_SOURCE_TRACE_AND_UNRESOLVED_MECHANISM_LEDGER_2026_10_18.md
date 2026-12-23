@@ -1,7 +1,7 @@
 # PLAT066 — Initial source trace, open physical-path ledger and implementation-readiness gate
 
 **Status:** INITIAL EVIDENCE / INVESTIGATION INCOMPLETE / NOT A RATIFICATION.  
-**Issue:** [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924), `family:PLAT`, `status:ready`.  
+**Issue:** [PLAT066/#924](https://github.com/protoslang/protos/issues/924), `family:PLAT`, `status:ready`.  
 **Research baseline:** [Protos `edcb758fadb0e749cd45711cd664044d0b6db6bd`](https://github.com/guillermomolina/protos/commit/edcb758fadb0e749cd45711cd664044d0b6db6bd), `0.3.377-SNAPSHOT`.  
 **Peer source:** [GraalPy `graal-25.4.4`](https://github.com/oracle/graalpython/tree/graal-25.4.4); exact tag-commit SHA and matching toolchain still to be pinned in the full investigation.  
 **Evidence type:** read-only existing source and existing project-record review. **No new BGV run, tests, patch, or compiler execution.**  
@@ -17,7 +17,7 @@ Canonical benchmark:
 - [GraalPy counterpart](https://github.com/guillermomolina/protos-benchmarks/blob/main/truffle/workloads/primitive-closure-call/primitive-closure-call.py): a `run` function creates a new inner `identity` function on each invocation.
 - An alternative two-statement bare Protos source `identity: (value) => { value }\nidentity(1)` is **not** interchangeable with the wrapped benchmark for whole-graph comparisons.
 
-Historical, matched `After TruffleTier` selected graphs: Protos **4,533** and GraalPy **50** nodes (~90.7x) at an older Protos revision, with source and framework conditions recorded in [PERF042/#871](https://github.com/guillermomolina/protos/issues/871) and benchmark data. The bare-source local 4,804/4,970-node observations were experimental, prior to the 0.3.376 cleaned publication and **not same-root clean-current-HEAD benchmark evidence**. Counts of nodes by source ancestry overlap and do **not** prove hot reachability, survival under a proposed patch or 99% removability. The owner's «~110x» and «remove 99%» language specifies the desired correction scale, not an established source-to-IR causal fraction.
+Historical, matched `After TruffleTier` selected graphs: Protos **4,533** and GraalPy **50** nodes (~90.7x) at an older Protos revision, with source and framework conditions recorded in [PERF042/#871](https://github.com/protoslang/protos/issues/871) and benchmark data. The bare-source local 4,804/4,970-node observations were experimental, prior to the 0.3.376 cleaned publication and **not same-root clean-current-HEAD benchmark evidence**. Counts of nodes by source ancestry overlap and do **not** prove hot reachability, survival under a proposed patch or 99% removability. The owner's «~110x» and «remove 99%» language specifies the desired correction scale, not an established source-to-IR causal fraction.
 
 I112's 11+5 = 16 **FULL Bytecode instructions** across two roots is a separate metric from surviving optimized Graal IR nodes. Do not conclude compilation convergence from this number.
 
@@ -82,7 +82,7 @@ A source difference by itself is **not** proof of an extra *surviving Graal IR n
 
 ## Research-completion contract
 
-The live Issue [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924) defines the definitive diff-to-replacement row template and GITHUB010/GITHUB021 gates. Every row must include literal `BEFORE -> AFTER` code-shaped pseudocode, exact methods/guards to replace, rationale including negative evidence, semantic tests, invalidation paths and BGV mapping (or honestly state missing graph artifact). A concrete file-level editing plan is mandatory. A proposal saying only “cache the root”, “use @InliningCutoff” or “isolate the fallback” does **not** discharge this investigation.
+The live Issue [PLAT066/#924](https://github.com/protoslang/protos/issues/924) defines the definitive diff-to-replacement row template and GITHUB010/GITHUB021 gates. Every row must include literal `BEFORE -> AFTER` code-shaped pseudocode, exact methods/guards to replace, rationale including negative evidence, semantic tests, invalidation paths and BGV mapping (or honestly state missing graph artifact). A concrete file-level editing plan is mandatory. A proposal saying only “cache the root”, “use @InliningCutoff” or “isolate the fallback” does **not** discharge this investigation.
 
 **At the time of this publication:**
 ```text

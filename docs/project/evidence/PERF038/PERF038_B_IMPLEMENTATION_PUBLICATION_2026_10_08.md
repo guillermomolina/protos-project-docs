@@ -1,7 +1,7 @@
 # PERF038-B — Compact method-call specialization: publication checkpoint
 
 Date: 2026-10-08
-Issue: https://github.com/guillermomolina/protos/issues/852
+Issue: https://github.com/protoslang/protos/issues/852
 Product commit: https://github.com/guillermomolina/protos/commit/248b097e968219452b1663b9ed0fce597a719a79
 Product revision: `248b097e968219452b1663b9ed0fce597a719a79`
 Product version: `0.3.313-SNAPSHOT`

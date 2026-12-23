@@ -4,7 +4,7 @@
 
 ## Exact product publication
 
-- **Implementation owner:** [I115 / guillermomolina/protos#931](https://github.com/guillermomolina/protos/issues/931).
+- **Implementation owner:** [I115 / guillermomolina/protos#931](https://github.com/protoslang/protos/issues/931).
 - **Verified published product commit:** [`2df251847ead94012f8d5a87c2b81d2d981882c7`](https://github.com/guillermomolina/protos/commit/2df251847ead94012f8d5a87c2b81d2d981882c7), dated 2026-11-20.
 - **Commit subject:** `I115: Cache Closure Preludes and lexical selections, profile indexed error paths and refresh the BCI PE baseline`.
 - **Published product version:** `0.4.186-SNAPSHOT`, in `pom.xml` and `CHANGELOG.md`.
@@ -85,10 +85,10 @@ The successful approach caches proven FROZEN values and guards mutable negative 
 ## Scope and remaining acceptance
 
 - **Bubble Sort physical graph target:** exceeded in both tiers, *for the recorded workload, root and capture phase*. This is structural evidence only; no CPU throughput, code-size, warmup or benchmark speedup is inferred.
-- [PLAT066-C / #930](https://github.com/guillermomolina/protos/issues/930) retains its independently specified `run → identity` / terminal Closure-call PE graph and exact ABI/Context/Task/ReturnHome research. Bubble Sort parity does not close that investigation.
-- [PLAT066 / #924](https://github.com/guillermomolina/protos/issues/924) remains the open broader physical-convergence investigation. The historical native child-parent reconciliation issue is not claimed repaired here.
-- [PERF040 / #862](https://github.com/guillermomolina/protos/issues/862) remains independently responsible for full numeric-family and performance acceptance; the regressions added by this I115 commit are supporting evidence, not its closure.
-- [PLAT069 / #1048](https://github.com/guillermomolina/protos/issues/1048) has a separate owner-paused research/approval gate; this evidence does not automatically restart it.
-- [I115 / #931](https://github.com/guillermomolina/protos/issues/931) receives this published slice checkpoint. Any issue-level closure decision must separately reconcile its full acceptance scope rather than equating the single Bubble Sort comparator with universal Closure convergence.
+- [PLAT066-C / #930](https://github.com/protoslang/protos/issues/930) retains its independently specified `run → identity` / terminal Closure-call PE graph and exact ABI/Context/Task/ReturnHome research. Bubble Sort parity does not close that investigation.
+- [PLAT066 / #924](https://github.com/protoslang/protos/issues/924) remains the open broader physical-convergence investigation. The historical native child-parent reconciliation issue is not claimed repaired here.
+- [PERF040 / #862](https://github.com/protoslang/protos/issues/862) remains independently responsible for full numeric-family and performance acceptance; the regressions added by this I115 commit are supporting evidence, not its closure.
+- [PLAT069 / #1048](https://github.com/protoslang/protos/issues/1048) has a separate owner-paused research/approval gate; this evidence does not automatically restart it.
+- [I115 / #931](https://github.com/protoslang/protos/issues/931) receives this published slice checkpoint. Any issue-level closure decision must separately reconcile its full acceptance scope rather than equating the single Bubble Sort comparator with universal Closure convergence.
 
 **Source of truth:** product commit `2df251847ead94012f8d5a87c2b81d2d981882c7` for implementation, maintainer-supplied terminal outputs for local validation and graph measurements, and GitHub Issues for live state. No Protos product repository source, specification, tests, release or version were changed as part of this evidence publication.

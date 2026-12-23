@@ -9,8 +9,8 @@
 The original agent/human instructions below are retained as a historical handoff; their earlier `PRODUCT_EDIT=NOT_YET_APPLIED` and test-pending markers describe the **pre-publication** state, not the current state.
 
 **Type:** IMPLEMENTATION, **not** investigation.
-**Owning Issue:** [LM013/#861](https://github.com/guillermomolina/protos/issues/861).
-**Selected decision:** [D209 Candidate C](../../decisions/tooling/D209_UNBOUND_DOCUMENT_LOCAL_LSP_INTELLIGENCE_AUTHORITY.md), owner-approved 2026-10-20 and recorded in [D209/#936](https://github.com/guillermomolina/protos/issues/936).
+**Owning Issue:** [LM013/#861](https://github.com/protoslang/protos/issues/861).
+**Selected decision:** [D209 Candidate C](../../decisions/tooling/D209_UNBOUND_DOCUMENT_LOCAL_LSP_INTELLIGENCE_AUTHORITY.md), owner-approved 2026-10-20 and recorded in [D209/#936](https://github.com/protoslang/protos/issues/936).
 **Implementation repository:** `guillermomolina/protos` (exact spelling, two occurrences of "mo").
 **Project evidence repository:** `guillermomolina/protos-project-docs`. This handoff is recorded here by task-specific owner authorization; it does **not** permit agent publication to the product repository.
 **Baseline note:** Source audit initially observed `d32524bd1dec045966dc33f3a3f58abc4dcf0278`; latest observed product `main` was `0bceacdfc0127453729f346382152bd9908f3de1` after the separate BUG022 publication. **The implementation agent must assume the local checkout is already the correct HEAD and must use its actual files**, never reset/check out a historical SHA.

@@ -1,7 +1,7 @@
 # D221 — Brace/Closure shorthand: source audit, alternatives and falsification
 
 **Research:** 2026-10-29. **Owner selection:** D221-A, existing grammar unchanged.
-**Owning Issue:** [D221/#984](https://github.com/guillermomolina/protos/issues/984).
+**Owning Issue:** [D221/#984](https://github.com/protoslang/protos/issues/984).
 **Decision record:** [D221 — preserve explicit zero-argument Closures](../../decisions/language/D221_PRESERVE_EXPLICIT_ZERO_ARGUMENT_CLOSURES.md).
 **Exact Protos source baseline:** [ce6cdec09a615a31edf668e22bd022be6cac2626](https://github.com/guillermomolina/protos/commit/ce6cdec09a615a31edf668e22bd022be6cac2626) (2026-10-28).
 **Evidence class:** static source/specification comparison and cross-language references, **not** executable or test evidence.

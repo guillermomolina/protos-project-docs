@@ -2,7 +2,7 @@
 
 Date: 2026-12-03
 
-- Owning issue: [DOC030 #1259](https://github.com/guillermomolina/protos/issues/1259).
+- Owning issue: [DOC030 #1259](https://github.com/protoslang/protos/issues/1259).
 - PROTOS_REVISION: [91be82fb223f7039fbc04360bdade52f5da1ed3b](https://github.com/guillermomolina/protos/commit/91be82fb223f7039fbc04360bdade52f5da1ed3b).
 - Prior implementation baseline: [bff70d72df721082226ed284d4ae64c3dd9b95df](https://github.com/guillermomolina/protos/commit/bff70d72df721082226ed284d4ae64c3dd9b95df).
 - Published product source version: 0.4.271-SNAPSHOT; latest distribution at closure: [v0.4.252](https://github.com/guillermomolina/protos/releases/tag/v0.4.252).

@@ -1,6 +1,6 @@
 # AUD022 — Post-0.3.428 language syntax and tooling audit
 
-**Owner:** [AUD022 #1035](https://github.com/guillermomolina/protos/issues/1035). **Date:** 2026-11-01. **Classification:** retrospective compatibility and regression audit; no new language design.
+**Owner:** [AUD022 #1035](https://github.com/protoslang/protos/issues/1035). **Date:** 2026-11-01. **Classification:** retrospective compatibility and regression audit; no new language design.
 
 **Baseline:** [Protos `7879eeedd6dc07d87bd9c459d2fd762d0524eb3d`](https://github.com/guillermomolina/protos/commit/7879eeedd6dc07d87bd9c459d2fd762d0524eb3d), `0.3.436-SNAPSHOT` (I142). **Published final product revision:** [`7ded55154dd8ee80eb54bc3dd29dfd438dbff6d3`](https://github.com/guillermomolina/protos/commit/7ded55154dd8ee80eb54bc3dd29dfd438dbff6d3), `0.3.437-SNAPSHOT`. All code and test links below are pinned to that published revision. This is a non-normative evidence record; the specifications remain authoritative.
 
@@ -53,4 +53,4 @@ The Protos test changes and the one reproduced stale Test Tool test were resolve
 
 **Validation provenance:** all focal, `make check`, and final `make test` PASS claims are human-executor reports in the AUD022 conversation; the first full-suite failure and its focal repair are retained rather than hidden. Maven tests were not run following the `pom.xml` and `CHANGELOG.md` edits. The modified source files retained their existing APL Part 5 notice; `LICENSE.TXT` was not modified.
 
-This report binds the completed Protos product delta to **`7ded55154dd8ee80eb54bc3dd29dfd438dbff6d3`**. Its own durable project-record revision is the commit that publishes this document; the live [AUD022 issue](https://github.com/guillermomolina/protos/issues/1035) owns the final cross-reference and closure status.
+This report binds the completed Protos product delta to **`7ded55154dd8ee80eb54bc3dd29dfd438dbff6d3`**. Its own durable project-record revision is the commit that publishes this document; the live [AUD022 issue](https://github.com/protoslang/protos/issues/1035) owns the final cross-reference and closure status.

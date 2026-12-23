@@ -1,12 +1,12 @@
 # I135 — Core Integer bitwise messages, Protos 0.3.429
 
-**Date:** 2026-11-01. **Role:** immutable, non-normative implementation/publication and validation-provenance record for [I135 #1012](https://github.com/guillermomolina/protos/issues/1012). The live Issue controls closure; normative authority belongs only to the product's `spec/`.
+**Date:** 2026-11-01. **Role:** immutable, non-normative implementation/publication and validation-provenance record for [I135 #1012](https://github.com/protoslang/protos/issues/1012). The live Issue controls closure; normative authority belongs only to the product's `spec/`.
 
 - **Exact product revision:** [`guillermomolina/protos@fba47c40c4b79b6e580df1c1f78a3fcecbd067e2`](https://github.com/guillermomolina/protos/commit/fba47c40c4b79b6e580df1c1f78a3fcecbd067e2), confirmed as product `main` HEAD when this record was prepared.
 - **Exact parent/baseline:** [`73bd9fe913421ff493146b546869f9a1f0d2b34e`](https://github.com/guillermomolina/protos/commit/73bd9fe913421ff493146b546869f9a1f0d2b34e); one product commit ahead, zero behind.
 - **Commit subject:** `I135: implement Core Integer bitwise messages (0.3.429)`.
 - **Maven implementation version:** `0.3.429-SNAPSHOT`; **global normative specification revision:** `0.1.484` dated 2026-11-01.
-- **Design authority:** owner-approved D230-C1, [D230 #1011](https://github.com/guillermomolina/protos/issues/1011), [durable ratification](../../decisions/language/D230_CORE_INTEGER_BITWISE_OPERATIONS_C1.md) and [comparative investigation](../D230/D230_C1_COMPARATIVE_RESEARCH_2026_11_01.md). No new semantic design approved by I135.
+- **Design authority:** owner-approved D230-C1, [D230 #1011](https://github.com/protoslang/protos/issues/1011), [durable ratification](../../decisions/language/D230_CORE_INTEGER_BITWISE_OPERATIONS_C1.md) and [comparative investigation](../D230/D230_C1_COMPARATIVE_RESEARCH_2026_11_01.md). No new semantic design approved by I135.
 
 ## Exact product delta verified from GitHub
 
@@ -52,7 +52,7 @@ The final executable-impact classification is **FULL** because I135 changes shar
 ```text
 WORK_ITEM=I135
 PARENT_DECISION=D230-C1
-ISSUE=https://github.com/guillermomolina/protos/issues/1012
+ISSUE=https://github.com/protoslang/protos/issues/1012
 PRODUCT_REPOSITORY=guillermomolina/protos
 PRODUCT_REVISION=fba47c40c4b79b6e580df1c1f78a3fcecbd067e2
 PRODUCT_PARENT_REVISION=73bd9fe913421ff493146b546869f9a1f0d2b34e

@@ -1,8 +1,8 @@
 # D261-R2-P3-S2 — C scalar ABI, unions, ordinary snapshots and callback scope
 
 **Decision:** OWNER-SELECTED S2, 2026-11-24. Exact public signatures and normative source publication remain pending.
-**Owner work item:** [D261 #1158](https://github.com/guillermomolina/protos/issues/1158).
-**Approval provenance:** [Recorded explicit owner acceptance](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7128811603). The owner answered **“ok lo apruebo”** directly to a concise recommendation to approve S2 as a whole, explicitly covering f32 narrowing, union selection, ordinary slot semantics and callback deferral.
+**Owner work item:** [D261 #1158](https://github.com/protoslang/protos/issues/1158).
+**Approval provenance:** [Recorded explicit owner acceptance](https://github.com/protoslang/protos/issues/1158#issuecomment-7128811603). The owner answered **“ok lo apruebo”** directly to a concise recommendation to approve S2 as a whole, explicitly covering f32 narrowing, union selection, ordinary slot semantics and callback deferral.
 **Research provenance:** [P3-S full GITHUB010/GITHUB021 evidence](../../evidence/D261/D261_R2_P3_S_GITHUB010_GITHUB021_SCALARS_UNIONS_CALLBACKS_RESEARCH_2026_11_24.md), published at [revision `e859c083ef7bcc8b46330aad4c311a5b7067a87a`](https://github.com/guillermomolina/protos-project-docs/commit/e859c083ef7bcc8b46330aad4c311a5b7067a87a), comparing six candidates across twelve criteria, ten ecosystems and three design routes.
 **Product revision audited for the underlying recommendation:** [`8c3be22391db29bd4ff1abd102884d07d3b2a50e`](https://github.com/guillermomolina/protos/commit/8c3be22391db29bd4ff1abd102884d07d3b2a50e).
 **Preserved earlier decisions:** [G2](D261_R2_G2_GENERAL_JAVA_FFM_ROOT_ACTOR_ARCHITECTURE_SELECTED_2026_11_23.md), [P2](D261_R2_P2_PROTOS_VALUE_AND_NATIVE_REGION_INTERFACE_SELECTED_2026_11_24.md), [P3-C1](D261_R2_P3_C1_SEPARATE_ABI_LAYOUT_AND_PROTOS_PROTOTYPE_SELECTED_2026_11_24.md), [P3-M3](D261_R2_P3_M3_BOUNDED_NATIVE_MEMORY_AND_TRUSTED_POINTER_ASSERTION_SELECTED_2026_11_24.md).

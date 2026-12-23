@@ -1,8 +1,8 @@
 # PERF034 — Local-read priority and measured graph progress (2026-10-08)
 
-**Role:** non-normative evidence and owner-priority checkpoint. Live status and scope remain in [PERF034 / protos#845](https://github.com/guillermomolina/protos/issues/845). This record does not define a target node count or authorize a semantics change.
+**Role:** non-normative evidence and owner-priority checkpoint. Live status and scope remain in [PERF034 / protos#845](https://github.com/protoslang/protos/issues/845). This record does not define a target node count or authorize a semantics change.
 
-**Project-owner sequencing:** continue the `primitive-local-read` repair/investigation before resuming [PERF032/#831](https://github.com/guillermomolina/protos/issues/831) graph-node research. The latter is paused voluntarily, not technically blocked by a normative dependency. No cross-language parity or performance victory is inferred from structural changes alone.
+**Project-owner sequencing:** continue the `primitive-local-read` repair/investigation before resuming [PERF032/#831](https://github.com/protoslang/protos/issues/831) graph-node research. The latter is paused voluntarily, not technically blocked by a normative dependency. No cross-language parity or performance victory is inferred from structural changes alone.
 
 ## Exact published implementation checkpoints
 

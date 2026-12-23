@@ -1,9 +1,9 @@
 # I095 — PERF041 explicit-control lowering handoff and A–E experimental checkpoint
 
 **Recorded:** 2026-10-13 (Europe/Madrid)  
-**Canonical coordination:** [I095/#878](https://github.com/guillermomolina/protos/issues/878)  
-**Causal investigation:** [PERF041/#863](https://github.com/guillermomolina/protos/issues/863)  
-**Prior implemented foundation:** [I092/#870](https://github.com/guillermomolina/protos/issues/870), closed by owner, not reopened  
+**Canonical coordination:** [I095/#878](https://github.com/protoslang/protos/issues/878)  
+**Causal investigation:** [PERF041/#863](https://github.com/protoslang/protos/issues/863)  
+**Prior implemented foundation:** [I092/#870](https://github.com/protoslang/protos/issues/870), closed by owner, not reopened  
 **Product checkpoint:** [`guillermomolina/protos@1416302695bdcbf00145778ef1eae036f5ab8a18`](https://github.com/guillermomolina/protos/commit/1416302695bdcbf00145778ef1eae036f5ab8a18)  
 **Checkpoint parent:** `18f71b2a664c56ac808e2f508b6369984de02280`  
 **Branch:** `experiment/perf041-iftrue-abcd-e1-20261012` (non-main; exact revision above is authoritative)  

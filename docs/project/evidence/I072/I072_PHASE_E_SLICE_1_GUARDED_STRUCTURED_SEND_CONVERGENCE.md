@@ -3,7 +3,7 @@
 FORMAL_IDENTIFIER=I072
 PHASE=Phase E — structured-control convergence and closure
 SLICE=1
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/719
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/719
 IMPLEMENTATION_REPOSITORY=guillermomolina/protos
 BASE_PROTOS_REVISION=c907978a507a9dde8c7d8dad56bcc54513326316
 PROTOS_REVISION=e11ca30fd3345da8813114bcffbb76ba0c0f234d

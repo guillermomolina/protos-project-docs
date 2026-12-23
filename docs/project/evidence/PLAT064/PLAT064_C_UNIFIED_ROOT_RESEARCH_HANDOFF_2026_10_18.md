@@ -2,8 +2,8 @@
 
 Date: 2026-10-18
 Type: **INVESTIGATION ONLY**; no commands, edits, builds, tests, benchmark, or repository mutation.
-Issue: https://github.com/guillermomolina/protos/issues/915
-Parent: https://github.com/guillermomolina/protos/issues/911
+Issue: https://github.com/protoslang/protos/issues/915
+Parent: https://github.com/protoslang/protos/issues/911
 Product repository: `guillermomolina/protos`
 Evidence repository: `guillermomolina/protos-project-docs`
 Product starting baseline: [`edcb758fadb0e749cd45711cd664044d0b6db6bd`](https://github.com/guillermomolina/protos/commit/edcb758fadb0e749cd45711cd664044d0b6db6bd) (`0.3.377-SNAPSHOT`); refresh actual product HEAD when investigating.

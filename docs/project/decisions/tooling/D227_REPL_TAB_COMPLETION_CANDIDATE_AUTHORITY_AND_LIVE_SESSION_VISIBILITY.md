@@ -2,8 +2,8 @@
 
 **Status: RATIFIED — owner-approved D227-A1 (revised), 2026-10-31.**
 
-- Formal decision: [D227/#999](https://github.com/guillermomolina/protos/issues/999).
-- Implementation consumer: [CLI011/#988](https://github.com/guillermomolina/protos/issues/988).
+- Formal decision: [D227/#999](https://github.com/protoslang/protos/issues/999).
+- Implementation consumer: [CLI011/#988](https://github.com/protoslang/protos/issues/988).
 - Owner approval provenance: in the active 2026-10-31 conversation, immediately following the investigation and revised proposal, the project owner stated **"si apruebo D227-A1"** and authorized GitHub coordination plus publication in `guillermomolina/protos-project-docs`. This approves the **revised A1** packet, including the names-only and ownership conditions and the limited first-release incomplete-source behavior. It does not approve speculative receiver/import completion, a new language-server integration, public code publication, or a new language semantic rule.
 - Investigation and invariant/delta review: [D227-A1 approval and source audit](../../evidence/D227/D227_A1_OWNER_APPROVAL_AND_SOURCE_AUDIT_2026_10_31.md).
 - Reviewed product source: [`guillermomolina/protos@0ff5c9828e64b9a127d945f4e2cb98053dcb7c23`](https://github.com/guillermomolina/protos/commit/0ff5c9828e64b9a127d945f4e2cb98053dcb7c23). This is an **inspection baseline**, not a D227/CLI011 implementation commit.

@@ -1,6 +1,6 @@
 # I091-F5 — Adversarial per-occurrence audit of the 73 Java BigInteger references
 
-**Date:** 2026-10-11. **Formal work:** [I091/#869](https://github.com/guillermomolina/protos/issues/869). **Product revision:** [`ced3746f9664ec5ceb562461c077bdf0627e5663`](https://github.com/guillermomolina/protos/commit/ced3746f9664ec5ceb562461c077bdf0627e5663), `0.3.331-SNAPSHOT`.
+**Date:** 2026-10-11. **Formal work:** [I091/#869](https://github.com/protoslang/protos/issues/869). **Product revision:** [`ced3746f9664ec5ceb562461c077bdf0627e5663`](https://github.com/guillermomolina/protos/commit/ced3746f9664ec5ceb562461c077bdf0627e5663), `0.3.331-SNAPSHOT`.
 **Input independently confirmed by owner:** `python3 tools/numeric_dependency_census.py`; 436 Java production files, 20 files matching three numeric symbols, 171 combined tokens, **73 Java BigInteger tokens** in 16 Java production files, current source fingerprint `52cb776b3931489ecd237b172ef958d575f580b606bab8e7c74b7beeeba8e817`.
 
 This report **supersedes the earlier architectural verdict** in [the complete lexical F5 report](I091_F5_COMPLETE_NUMERIC_DEPENDENCY_RECONCILIATION_2026_10_11.md). That report's counts remain valid; the old blanket assertion that every surviving reference is justified is not valid.

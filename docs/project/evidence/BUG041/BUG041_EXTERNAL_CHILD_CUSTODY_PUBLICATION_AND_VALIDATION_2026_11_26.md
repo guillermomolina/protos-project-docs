@@ -2,9 +2,9 @@
 
 Date: 2026-11-26
 
-- Owning issue: [BUG041 #1183](https://github.com/guillermomolina/protos/issues/1183).
-- Related: [I166 #1111](https://github.com/guillermomolina/protos/issues/1111), [D229 #1008](https://github.com/guillermomolina/protos/issues/1008).
-- Blocks acceptance of [GITHUB026 #1176](https://github.com/guillermomolina/protos/issues/1176) and [PR #1182](https://github.com/guillermomolina/protos/pull/1182).
+- Owning issue: [BUG041 #1183](https://github.com/protoslang/protos/issues/1183).
+- Related: [I166 #1111](https://github.com/protoslang/protos/issues/1111), [D229 #1008](https://github.com/protoslang/protos/issues/1008).
+- Blocks acceptance of [GITHUB026 #1176](https://github.com/protoslang/protos/issues/1176) and [PR #1182](https://github.com/guillermomolina/protos/pull/1182).
 - PROTOS_REVISION: [28d3c1df6531e31fd795ed9673b31e18bb13fc82](https://github.com/guillermomolina/protos/commit/28d3c1df6531e31fd795ed9673b31e18bb13fc82), verified on main; 0.4.224-SNAPSHOT.
 - Commit: BUG041: Correct external child custody completion ordering in host close reclamation.
 

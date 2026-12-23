@@ -4,9 +4,9 @@ Status: ratified and implemented, 2026-12-07. This is a non-normative platform d
 
 ## Authority and bounded invariant delta
 
-- [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366)
-- [Exact owner approval](https://github.com/guillermomolina/protos/issues/1366#issuecomment-7474909102): “apruebo PLAT084-C, incluyendo la revisión de la restricción Context-local de PLAT001 y PLAT083-C-R1”.
-- [Technical audit checkpoint](https://github.com/guillermomolina/protos/issues/1366#issuecomment-7475476289)
+- [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366)
+- [Exact owner approval](https://github.com/protoslang/protos/issues/1366#issuecomment-7474909102): “apruebo PLAT084-C, incluyendo la revisión de la restricción Context-local de PLAT001 y PLAT083-C-R1”.
+- [Technical audit checkpoint](https://github.com/protoslang/protos/issues/1366#issuecomment-7475476289)
 - Product research baseline: [0ba1c746a229a90b6bbf11eb38cf0ef354c24d2d](https://github.com/guillermomolina/protos/tree/0ba1c746a229a90b6bbf11eb38cf0ef354c24d2d).
 - Release-aligned comparative baseline: [GraalPy 8315e7d6ba8203d81e1c444400f2644b2793e406](https://github.com/oracle/graalpython/tree/8315e7d6ba8203d81e1c444400f2644b2793e406), graal-25.6.5.1.
 

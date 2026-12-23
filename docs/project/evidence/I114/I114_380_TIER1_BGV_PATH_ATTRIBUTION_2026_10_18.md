@@ -1,6 +1,6 @@
 # I114 — Tier-1 BGV physical-path attribution for 0.3.380
 
-Date: 2026-10-18. Owner: [I114/#928](https://github.com/guillermomolina/protos/issues/928). Related: [PERF042/#871](https://github.com/guillermomolina/protos/issues/871), [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924).
+Date: 2026-10-18. Owner: [I114/#928](https://github.com/protoslang/protos/issues/928). Related: [PERF042/#871](https://github.com/protoslang/protos/issues/871), [PLAT066/#924](https://github.com/protoslang/protos/issues/924).
 
 **Product source revision:** [fcc5c405413d70df546c5a9e5fa2c57b78c8ec91](https://github.com/guillermomolina/protos/commit/fcc5c405413d70df546c5a9e5fa2c57b78c8ec91), `0.3.380-SNAPSHOT`.
 

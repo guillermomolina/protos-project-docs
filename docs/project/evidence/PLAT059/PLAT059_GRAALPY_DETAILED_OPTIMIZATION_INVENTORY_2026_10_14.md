@@ -2,7 +2,7 @@
 
 **Type:** historical upstream static-source audit; non-normative evidence, not an approved Protos platform decision.
 **Source:** [oracle/graalpython](https://github.com/oracle/graalpython/tree/a099d006438942d54c1856c2cce7b6c2839b0c85) at exact commit `a099d006438942d54c1856c2cce7b6c2839b0c85`.
-**Protos owner:** [PLAT059/#894](https://github.com/guillermomolina/protos/issues/894).
+**Protos owner:** [PLAT059/#894](https://github.com/protoslang/protos/issues/894).
 **Companion:** [GraalJS detailed inventory](PLAT059_GRAALJS_DETAILED_OPTIMIZATION_INVENTORY_2026_10_14.md).
 **Protos baseline reviewed separately:** `guillermomolina/protos@8c1a54c9bfff2b09deb693eab8ad8fa11b18f0ff`.
 
@@ -125,7 +125,7 @@ Classification: `FOLD`/ `AST` = pre-bytecode semantic rewriting, `OPTIONAL` = co
 
 ## Implications / restrictions for Protos
 
-GraalPy is a useful reference for early literal operations, conservative resource-safe evaluators, representations of immutable fact analyses, and specialized bytecode emission. Its `+` is **not** automatically equivalent to Protos' ordinary, overridable message `+`. A local with statically known `1` does not prove that dispatch of `x + 2` may be replaced by `3`. Retain D013 selection/overrides, D179 binding presence and capture, Context/Prelude authority, numeric overflow and mixed-family rules, ReturnHome/Task suspension and NORMAL/DEBUG semantics. [Ratified PLAT058](https://github.com/guillermomolina/protos/issues/891) additionally requires **independent handwritten Bytecode DSL Builder oracle** comparisons of full instructions, constant operands and root-group topology.
+GraalPy is a useful reference for early literal operations, conservative resource-safe evaluators, representations of immutable fact analyses, and specialized bytecode emission. Its `+` is **not** automatically equivalent to Protos' ordinary, overridable message `+`. A local with statically known `1` does not prove that dispatch of `x + 2` may be replaced by `3`. Retain D013 selection/overrides, D179 binding presence and capture, Context/Prelude authority, numeric overflow and mixed-family rules, ReturnHome/Task suspension and NORMAL/DEBUG semantics. [Ratified PLAT058](https://github.com/protoslang/protos/issues/891) additionally requires **independent handwritten Bytecode DSL Builder oracle** comparisons of full instructions, constant operands and root-group topology.
 
 ## Verification and limits
 

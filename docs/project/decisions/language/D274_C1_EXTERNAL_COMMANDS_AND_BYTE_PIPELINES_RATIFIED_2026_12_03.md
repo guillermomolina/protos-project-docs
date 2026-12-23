@@ -2,7 +2,7 @@
 
 State: RATIFIED DESIGN; normative text and implementation to be published in LIB027. This is a revision-bound project decision, not a normative specification or an assertion of implementation validation.
 
-- D274 [#1265](https://github.com/guillermomolina/protos/issues/1265); consuming LIB027 [#1009](https://github.com/guillermomolina/protos/issues/1009).
+- D274 [#1265](https://github.com/protoslang/protos/issues/1265); consuming LIB027 [#1009](https://github.com/protoslang/protos/issues/1009).
 - PROTOS_REVISION=6c4f3070b1f5ff17867de276f534bf032d51a221, specification baseline 0.1.524 (inspection revision, not a new product publication).
 - [Original selected contract](D274_C1_EXTERNAL_COMMANDS_AND_BYTE_PIPELINES_SELECTED_2026_12_03.md); owner approval: “ok apruebo la recomendación.” Selection was published at 3781ea31069de27d71884cf0e671bdb6cb476d94. The subsequent instruction “pues hazlo!” authorizes completion of the previously requested reconciliation and publication, not an unrelated semantic change.
 - [Comparative research and approval evidence](../../evidence/D274/D274_C1_RESEARCH_AND_OWNER_APPROVAL_2026_12_03.md); [reconciliation and implementation feasibility](../../evidence/D274/D274_C1_NORMATIVE_RECONCILIATION_2026_12_03.md).

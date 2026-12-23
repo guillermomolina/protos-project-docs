@@ -4,7 +4,7 @@ Date: 2026-12-14.
 
 ## Publication identity
 
-- [GITHUB034 #1510](https://github.com/guillermomolina/protos/issues/1510); [PR #1515](https://github.com/guillermomolina/protos/pull/1515), merged 2026-12-14 04:16:02 UTC.
+- [GITHUB034 #1510](https://github.com/protoslang/protos/issues/1510); [PR #1515](https://github.com/guillermomolina/protos/pull/1515), merged 2026-12-14 04:16:02 UTC.
 - PROTOS_REVISION: [`792fc6f437647936f772c2f1690d9485f71de00c`](https://github.com/guillermomolina/protos/commit/792fc6f437647936f772c2f1690d9485f71de00c).
 - Base: `3e1625d67dbcdb026cc7032ab7e7833b794ff080`; substantive head: `81bef298172d504fac9078239259ccb3c55f62f7`; finalized PR head: `848de35ad7307555f284cac9a94c05fae66488c1`; validated synthetic candidate: `654c12b9c25058a55dfef46a6bd868840953a1ff`.
 - GitHub Git commit API independently confirms the synthetic candidate parents are the stated base and finalized head. Synthetic candidate, finalized head and integrated revision share tree `fba109d07c507d9162dd1c11fbbc3d7ca25d9cd0`. Integrated commit has the stated base as its sole parent. Distinct revision identities are preserved.

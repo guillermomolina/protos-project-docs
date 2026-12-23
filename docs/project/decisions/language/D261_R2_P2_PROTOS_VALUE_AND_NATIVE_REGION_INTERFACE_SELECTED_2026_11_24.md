@@ -1,8 +1,8 @@
 # D261-R2-P2 — Ordinary Protos values and live native regions
 
 **Status:** OWNER-SELECTED PUBLIC INTERFACE MODEL, 2026-11-24. Detailed API spellings and additional lifetime/ABI rules remain PENDING.
-**Owner:** [D261 #1158](https://github.com/guillermomolina/protos/issues/1158).
-**Approval:** [proposed P2 contract](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7125603303) and [owner's explicit “sí lo apruebo” recorded in D261](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7125716070).
+**Owner:** [D261 #1158](https://github.com/protoslang/protos/issues/1158).
+**Approval:** [proposed P2 contract](https://github.com/protoslang/protos/issues/1158#issuecomment-7125603303) and [owner's explicit “sí lo apruebo” recorded in D261](https://github.com/protoslang/protos/issues/1158#issuecomment-7125716070).
 **Architecture retained:** [D261-R2-G2](D261_R2_G2_GENERAL_JAVA_FFM_ROOT_ACTOR_ARCHITECTURE_SELECTED_2026_11_23.md).
 **Product source inspected:** [`c98be4618fa5e8dc7a89f5092d3712616803e501`](https://github.com/guillermomolina/protos/commit/c98be4618fa5e8dc7a89f5092d3712616803e501).
 **Authority:** Non-normative project decision record; `guillermomolina/protos/spec/` remains the normative owner.
@@ -48,13 +48,13 @@ This is **not** executable/validated source, and it does not approve these exact
 | D261-R2-G2 RootActor-only native FFM entry | PRESERVED; import of `std:ffi` stays inert from all Actors |
 | D262-A `Object.createSlot` / `Object.updateSlot` | INDEPENDENT; can simplify snapshot object construction, not a requirement for native memory and downcalls |
 
-After independent [D262-A selection](https://github.com/guillermomolina/protos/issues/1163), the source-level `FFI.readAs(prototype, region)` adapter can use existing `(prototype) {}` object construction followed by D262 `createSlot(name,value)` to fill local snapshot fields **without invoking `init`**. This ergonomic adapter therefore may depend on [I173 #1164](https://github.com/guillermomolina/protos/issues/1164), but generic native layouts, memory regions and downcalls **must not be blocked by I173**. A native field named `call` may naturally shadow an ordinary object's inherited invocation behavior if copied into its local slots; P2 does not redefine ordinary method semantics.
+After independent [D262-A selection](https://github.com/protoslang/protos/issues/1163), the source-level `FFI.readAs(prototype, region)` adapter can use existing `(prototype) {}` object construction followed by D262 `createSlot(name,value)` to fill local snapshot fields **without invoking `init`**. This ergonomic adapter therefore may depend on [I173 #1164](https://github.com/protoslang/protos/issues/1164), but generic native layouts, memory regions and downcalls **must not be blocked by I173**. A native field named `call` may naturally shadow an ordinary object's inherited invocation behavior if copied into its local slots; P2 does not redefine ordinary method semantics.
 
 ## Pending exact contract
 
 Not selected by P2: `FFI.struct` prototype-versus-descriptor representation, precise public signatures and ABI scalar set; padding and union handling; C struct-by-value linker allocation; region ownership, slices and release; pointer bounds/lifetime assertions for C-returned unknown-size addresses; cross-library pointer custody; scalar narrowing and f32 rounding; partial copy failure rules; synchronous upcall scope; Native Image descriptor registration. No numeric address forgery or foreign-thread-to-Protos callback ingress is implied.
 
-See the [P3 proposed public contract, ABI risks and test matrix](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7126509008) for **unapproved** detail candidates.
+See the [P3 proposed public contract, ABI risks and test matrix](https://github.com/protoslang/protos/issues/1158#issuecomment-7126509008) for **unapproved** detail candidates.
 
 ## Next gates
 

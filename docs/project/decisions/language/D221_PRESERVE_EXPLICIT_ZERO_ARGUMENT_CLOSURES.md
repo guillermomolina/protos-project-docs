@@ -1,7 +1,7 @@
 # D221 — Preserve explicit zero-argument Closure syntax
 
 **Status:** RATIFIED / CLOSED — Candidate A (no syntax change), owner-approved 2026-10-29.
-**Issue:** [D221/#984](https://github.com/guillermomolina/protos/issues/984).
+**Issue:** [D221/#984](https://github.com/protoslang/protos/issues/984).
 **Research evidence:** [D221 comparative grammar and compatibility audit](../../evidence/D221/D221_BRACE_CLOSURE_SHORTHAND_RESEARCH_2026_10_29.md).
 **Observed Protos revision:** [ce6cdec09a615a31edf668e22bd022be6cac2626](https://github.com/guillermomolina/protos/commit/ce6cdec09a615a31edf668e22bd022be6cac2626) (source baseline only; no D221 product commit).
 **Authority:** Non-normative decision record; unchanged normative syntax and semantics remain in `guillermomolina/protos/spec/`.

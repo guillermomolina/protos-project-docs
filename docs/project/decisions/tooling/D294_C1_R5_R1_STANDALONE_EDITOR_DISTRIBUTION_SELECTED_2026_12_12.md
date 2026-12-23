@@ -1,7 +1,7 @@
 # D294-C1-R5-R1 — Standalone Protos Editor distribution and launch
 
 Owner selections: 2026-12-12. Durable evidence publication: 2026-12-13.
-Decision: [D294 #1462](https://github.com/guillermomolina/protos/issues/1462).
+Decision: [D294 #1462](https://github.com/protoslang/protos/issues/1462).
 
 **Owner-selected amendment; both governance integrations verified on 2026-12-13.
 This record supplies the durable ratification evidence for formal D294 closure.**
@@ -23,13 +23,13 @@ restriction. This is not a standing exception for other repositories or work.
 - Preserve [R3 selection](../language/D294_C1_R3_EDITOR_CONTRACT_SELECTED_2026_12_10.md),
   [exact R3 contract](../../evidence/D294/D294_C1_R3_EXACT_CANDIDATE_AND_OWNER_APPROVAL_2026_12_10.md)
   and [R4 concluding audit](../../evidence/D294/D294_C1_R4_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_10.md).
-- R5 owner statement: `apruebo D294-C1-R5`; [recorded exact selection](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7658874308).
-- [Exact R5-R1 proposal and falsification](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7658986458).
-  Owner statement: `apruebo D294-C1-R5-R1`; [recorded exact selection](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7660234885).
-- [Post-selection audit and handoff](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7660346011).
+- R5 owner statement: `apruebo D294-C1-R5`; [recorded exact selection](https://github.com/protoslang/protos/issues/1462#issuecomment-7658874308).
+- [Exact R5-R1 proposal and falsification](https://github.com/protoslang/protos/issues/1462#issuecomment-7658986458).
+  Owner statement: `apruebo D294-C1-R5-R1`; [recorded exact selection](https://github.com/protoslang/protos/issues/1462#issuecomment-7660234885).
+- [Post-selection audit and handoff](https://github.com/protoslang/protos/issues/1462#issuecomment-7660346011).
 
-I207 [#1463](https://github.com/guillermomolina/protos/issues/1463) and I208
-[#1464](https://github.com/guillermomolina/protos/issues/1464) are completed;
+I207 [#1463](https://github.com/protoslang/protos/issues/1463) and I208
+[#1464](https://github.com/protoslang/protos/issues/1464) are completed;
 I208 merged in [PR #1482](https://github.com/guillermomolina/protos/pull/1482)
 at the exact product baseline. Neither their contracts nor I209 are reopened.
 Only R3 clauses 4–5 concerning application distribution, launch, provisioning
@@ -255,11 +255,11 @@ a fresh whole-line reread of every unrelated Core/concurrency specification.
 
 ## Implementation routing and required acceptance
 
-- [D296 #1487](https://github.com/guillermomolina/protos/issues/1487):
+- [D296 #1487](https://github.com/protoslang/protos/issues/1487):
   [unresolved general publication assurance research scope](../../work/D296/D296_RESEARCH_SCOPE.md).
-- [D297 #1488](https://github.com/guillermomolina/protos/issues/1488):
+- [D297 #1488](https://github.com/protoslang/protos/issues/1488):
   [unresolved general cooperative interruption research scope](../../work/D297/D297_RESEARCH_SCOPE.md).
-- [TOOL019 #1465](https://github.com/guillermomolina/protos/issues/1465):
+- [TOOL019 #1465](https://github.com/protoslang/protos/issues/1465):
   [standalone editor implementation scope](../../work/TOOL019/TOOL019_STANDALONE_EDITOR_SCOPE.md).
   Existing identity retained; full acceptance needs actual delivery of both
   general capabilities, not their design approval alone. I209 is independent.

@@ -2,7 +2,7 @@
 
 **Role:** revision-coupled non-normative implementation-publication checkpoint. This document is not a new design approval or benchmark result.
 
-- **Owning Issue:** [PERF037 / protos#851](https://github.com/guillermomolina/protos/issues/851).
+- **Owning Issue:** [PERF037 / protos#851](https://github.com/protoslang/protos/issues/851).
 - **Published product revision:** [`d88ed6b83e977a1bf02f425825a015e9e577ec3e`](https://github.com/guillermomolina/protos/commit/d88ed6b83e977a1bf02f425825a015e9e577ec3e), commit message `PERF037-C: specialize captured lexical reads and reduce root graph overhead (#851)`; verified on public `main` on 2026-10-09.
 - **Immediately preceding PERF037-B revision:** [`1c02b5d11c6e771910b22e213bc5fa76bc5315f7`](https://github.com/guillermomolina/protos/commit/1c02b5d11c6e771910b22e213bc5fa76bc5315f7). [Bounded B record](PERF037_B_PUBLISHED_IMPLEMENTATION_AND_GRAPH_EVIDENCE_2026_10_09.md).
 - **Benchmarks repository HEAD at coordination:** [`175e5b2c4bf740164cdef1f02b40e2165b61afcd`](https://github.com/guillermomolina/protos-benchmarks/commit/175e5b2c4bf740164cdef1f02b40e2165b61afcd), subsequent to the retained original baseline corpus. The next capture must record its *actual* producer revision; the harness revision here is not a claim that a capture has occurred.

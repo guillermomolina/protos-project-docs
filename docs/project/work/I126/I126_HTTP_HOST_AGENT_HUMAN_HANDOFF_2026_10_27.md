@@ -1,7 +1,7 @@
 # I126 — Protos-first continuous HTTP host: agent and human executor
 
 **Date:** 2026-10-27. **Status:** implementation handoff, **not** implementation evidence.
-**Owning implementation:** [I126 #967](https://github.com/guillermomolina/protos/issues/967).
+**Owning implementation:** [I126 #967](https://github.com/protoslang/protos/issues/967).
 **Exact initial normative basis:** [`protos@636e545de6f8ae193940d6a2138b08889c91472e`](https://github.com/guillermomolina/protos/commit/636e545de6f8ae193940d6a2138b08889c91472e), spec **0.1.474**, `spec/io/HTTP.md` §15.
 **Owner-approved D216 record and proof:** [D216 ratification](../../decisions/language/D216_OPTIONAL_CONTINUOUS_HTTP_HOSTING_CONTRACT.md); [D216 publication](../../evidence/D216/D216_SPEC_0_1_474_PUBLICATION_2026_10_27.md) at `protos-project-docs@610e0485e951f8f066374d9db9b8c7db161e4dd7`.
 
@@ -29,7 +29,7 @@ This handoff is subordinate to the live Issue and the ratified specification. Th
 2. Before I126 is complete, run only the focused tests relevant to the slice; do **not** run `make test` on intermediate partial work.
 3. When the full I126 closure candidate is ready, inspect changes, run `git diff --check`, applicable targeted checks, **`make test`** and **`make check`**. Report PASS or the bounded failure output. This expensive full gate runs **once** on the complete closure candidate, not after each helper file.
 4. **Only after all required tests pass**, and immediately before committing/pushing, update product `pom.xml` and root `CHANGELOG.md` for the next available version. **Never run tests after those metadata changes.** Add only patch-owned paths, verify staged diff, use the real current `origin/main` and one-line English `I126: ...` commit message. Commit/push are human actions.
-5. After each human-published slice, report exact product SHA and validation. The coordinating agent updates [I126 #967](https://github.com/guillermomolina/protos/issues/967), publishes any required revision-pinned evidence in `protos-project-docs`, and chooses the next bounded slice. No issue closure until all I126 acceptance criteria and the full gate are satisfied.
+5. After each human-published slice, report exact product SHA and validation. The coordinating agent updates [I126 #967](https://github.com/protoslang/protos/issues/967), publishes any required revision-pinned evidence in `protos-project-docs`, and chooses the next bounded slice. No issue closure until all I126 acceptance criteria and the full gate are satisfied.
 6. Normative D216 #964 is already completed. D215 #961, LIB025 #962, D217 #965 and I125 #966 remain untouched and complete.
 
 **Implementation output contract:** precise patch scope, source/tests modified, decisions reused, PASS/FAIL and skipped gates, a compact next human command block with prose before and after, and explicit unresolved blockers only when real normative ambiguity is found. Do not claim unrun validation or unpublished code.

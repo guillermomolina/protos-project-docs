@@ -2,8 +2,8 @@
 
 Date: 2026-12-03. Owner-selected exact contract, durable non-normative decision record. Normative specification and implementation publication remain I192 work.
 
-- Design: [D273 #1256](https://github.com/guillermomolina/protos/issues/1256).
-- Implementation: [I192 #1258](https://github.com/guillermomolina/protos/issues/1258), independent top-level, one slice.
+- Design: [D273 #1256](https://github.com/protoslang/protos/issues/1256).
+- Implementation: [I192 #1258](https://github.com/protoslang/protos/issues/1258), independent top-level, one slice.
 - Consumer: [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12).
 - Inspected PROTOS_REVISION: [11e7b764597fa7387bc9297fe96efaa2db419342](https://github.com/guillermomolina/protos/commit/11e7b764597fa7387bc9297fe96efaa2db419342).
 - Predecessor: [D267-C1-R1](D267_C1_R1_STRUCTURED_HTML_EXACT_CONTRACT_SELECTED_2026_11_28.md), normatively published in [HTML.md](https://github.com/guillermomolina/protos/blob/11e7b764597fa7387bc9297fe96efaa2db419342/spec/semantics/HTML.md).
@@ -11,7 +11,7 @@ Date: 2026-12-03. Owner-selected exact contract, durable non-normative decision 
 
 ## Exact approved candidate
 
-The owner stated in the active interaction: "Apruebo D273-C2-R1 exactamente según la propuesta. Registra la decisión y crea el issue I correspondiente según AGENTS.md." The [coordination comment](https://github.com/guillermomolina/protos/issues/1256#issuecomment-7371757596) reports this provenance; it is not represented as a separately owner-authored GitHub statement. The subsequent owner instruction expressly authorizes this bounded documentation commit/push.
+The owner stated in the active interaction: "Apruebo D273-C2-R1 exactamente según la propuesta. Registra la decisión y crea el issue I correspondiente según AGENTS.md." The [coordination comment](https://github.com/protoslang/protos/issues/1256#issuecomment-7371757596) reports this provenance; it is not represented as a separately owner-authored GitHub statement. The subsequent owner instruction expressly authorizes this bounded documentation commit/push.
 
 Extend the existing closed vocabulary with contextual content admission. Preserve the public exports, ordinary frozen node/container shape, generic and tag-specific constructor equivalence, shared validation at construction and render, and single serializer/escape kernel. No new public operation, module, package, Core type, grammar, Java production infrastructure, privilege, I/O or configurable policy.
 

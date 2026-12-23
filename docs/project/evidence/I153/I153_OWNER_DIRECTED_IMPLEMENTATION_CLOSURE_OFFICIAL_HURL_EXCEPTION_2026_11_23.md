@@ -2,7 +2,7 @@
 
 ## Identity and closure scope
 
-- **Owning issue:** [I153 #1068](https://github.com/guillermomolina/protos/issues/1068), `guillermomolina/protos`.
+- **Owning issue:** [I153 #1068](https://github.com/protoslang/protos/issues/1068), `guillermomolina/protos`.
 - **Published application:** [`guillermomolina/protos-realworld-example-app@9ee38c0930c912cd6ceef598231dc77e28ae7df0`](https://github.com/guillermomolina/protos-realworld-example-app/commit/9ee38c0930c912cd6ceef598231dc77e28ae7df0); 21 changed paths in the SQLite implementation publication.
 - **Published Protos dependency:** [`guillermomolina/protos@9c56aba2c8b84a9c44440cb361db85b53fcf30b4`](https://github.com/guillermomolina/protos/commit/9c56aba2c8b84a9c44440cb361db85b53fcf30b4); I170 generic FFM Native integration, `0.4.192-SNAPSHOT`.
 - **Earlier exact acceptance record:** [I153 SQLite Native publication and validation (2026-11-22)](I153_SQLITE_NATIVE_FFM_PUBLICATION_AND_ACCEPTANCE_2026_11_22.md), originally published at [project-docs `9db1ee058094c85aa1231d4857ea07c3aba594ca`](https://github.com/guillermomolina/protos-project-docs/commit/9db1ee058094c85aa1231d4857ea07c3aba594ca).

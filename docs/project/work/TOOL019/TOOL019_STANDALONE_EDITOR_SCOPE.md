@@ -1,6 +1,6 @@
 # TOOL019 — Standalone Protos source Editor application
 
-Issue: [TOOL019 #1465](https://github.com/guillermomolina/protos/issues/1465).
+Issue: [TOOL019 #1465](https://github.com/protoslang/protos/issues/1465).
 Authority: [selected D294-C1-R5/R5-R1 amendment](../../decisions/tooling/D294_C1_R5_R1_STANDALONE_EDITOR_DISTRIBUTION_SELECTED_2026_12_12.md),
 retaining the unchanged [R3/R4 contract](../../decisions/language/D294_C1_R3_EDITOR_CONTRACT_SELECTED_2026_12_10.md).
 This record defines scope and acceptance routing, not implementation release.
@@ -41,10 +41,10 @@ integration is verified at
 [Protos PR #1489](https://github.com/guillermomolina/protos/pull/1489) and
 [Protos Tools PR #1](https://github.com/guillermomolina/protos-tools/pull/1);
 see the linked decision's final integration checkpoint. The general Filesystem publication assurance implementation
-[I210 #1492](https://github.com/guillermomolina/protos/issues/1492) is delivered
+[I210 #1492](https://github.com/protoslang/protos/issues/1492) is delivered
 by [PR #1498](https://github.com/guillermomolina/protos/pull/1498); see
 [revision-bound evidence](../../evidence/I210/I210_D296_C1_PUBLICATION_AND_VALIDATION_2026_12_13.md).
-The independent upstream delivery of [I211 #1493](https://github.com/guillermomolina/protos/issues/1493)
+The independent upstream delivery of [I211 #1493](https://github.com/protoslang/protos/issues/1493)
 (D297-C1-R1 [cooperative interruption](../../decisions/tooling/D297_C1_R1_STANDALONE_COOPERATIVE_INTERRUPTION_SELECTED_2026_12_13.md)) is delivered by [PR #1502](https://github.com/guillermomolina/protos/pull/1502); see
 [revision-bound evidence](../../evidence/I211/I211_D297_C1_R1_PUBLICATION_AND_VALIDATION_2026_12_13.md).
 Both independent general capabilities are now integrated and validated. TOOL019

@@ -6,7 +6,7 @@ Date: 2026-12-08. Owner-executed diagnostic evidence, not a product publication 
 
 - Product candidate: [e220c9b755d7705a939e88e87cf5dcb901c9e9be](https://github.com/guillermomolina/protos/commit/e220c9b755d7705a939e88e87cf5dcb901c9e9be), branch i190, verified local HEAD/origin/i190 and remote branch tip; working-tree status output empty. Artifact: target/protos-0.4.286-SNAPSHOT.jar. No JAR digest supplied in this run.
 - Published prerequisite: [PLAT084-C / dee986a1ab492a864aef7fa5c55f5e6bf5927b4e](https://github.com/guillermomolina/protos/commit/dee986a1ab492a864aef7fa5c55f5e6bf5927b4e), [PR #1376](https://github.com/guillermomolina/protos/pull/1376), [full CI](https://github.com/guillermomolina/protos/actions/runs/47830180166).
-- Operational issues: [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241), [I190 #1249](https://github.com/guillermomolina/protos/issues/1249). Owner explicitly approved C+ on 2026-12-08: “Apruebo PLAT083-C+”. See [ratification](../../decisions/platform/PLAT083_C_PLUS_SHARED_PREPARED_CODE_RATIFIED_2026_12_08.md).
+- Operational issues: [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241), [I190 #1249](https://github.com/protoslang/protos/issues/1249). Owner explicitly approved C+ on 2026-12-08: “Apruebo PLAT083-C+”. See [ratification](../../decisions/platform/PLAT083_C_PLUS_SHARED_PREPARED_CODE_RATIFIED_2026_12_08.md).
 - Probes under target/i190-c-plus/frontend-lifecycle; temporary diagnostic Java only. No production edits or repeated full-suite/benchmark execution for this acceptance.
 
 ## Lifecycle measurement

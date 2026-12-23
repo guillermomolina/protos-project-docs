@@ -1,6 +1,6 @@
 # I139 — Frozen Protos-first Core Range, module identity bridge and D064 closure
 
-**Date:** 2026-11-01. **Work item:** [I139 #1022](https://github.com/guillermomolina/protos/issues/1022), implementation successor to [approved D235-B1-F #1019](https://github.com/guillermomolina/protos/issues/1019). **Status:** one product implementation commit published; final integrated validation reported PASS by the maintainer. **Authority:** this is durable, non-normative publication and validation evidence, not an additional language decision. The product `spec/` is normative and GitHub Issues own live work status.
+**Date:** 2026-11-01. **Work item:** [I139 #1022](https://github.com/protoslang/protos/issues/1022), implementation successor to [approved D235-B1-F #1019](https://github.com/protoslang/protos/issues/1019). **Status:** one product implementation commit published; final integrated validation reported PASS by the maintainer. **Authority:** this is durable, non-normative publication and validation evidence, not an additional language decision. The product `spec/` is normative and GitHub Issues own live work status.
 
 ## Revision-coupled publication
 
@@ -8,7 +8,7 @@
 - **Implementation:** `0.3.433-SNAPSHOT`, verified in `pom.xml` and `CHANGELOG.md` at the exact product revision.
 - **Global normative specification:** `0.1.488`, verified in `spec/PROTOS_SPEC_CHANGELOG.md` at that revision; observable contract in `spec/semantics/VALUES_AND_COLLECTIONS.md`.
 - **Design authority:** [D235-B1-F ratification](../../decisions/language/D235_RANGE_CORE_PRELUDE_B1F_SELECTED.md) and [contemporaneous owner-approval/evidence record](../D235/D235_B1F_OWNER_APPROVAL_AND_COMPATIBILITY_2026_11_01.md). D232's ordinary directed Integer range contract is preserved except for the expressly approved prototype ownership, availability, identity and freeze changes.
-- **Separate scope:** [D231 #1013](https://github.com/guillermomolina/protos/issues/1013) remains an open, unselected design of iteration syntax. I139 adds **no** `for` grammar, new Iterator protocol or Java Range intrinsic.
+- **Separate scope:** [D231 #1013](https://github.com/protoslang/protos/issues/1013) remains an open, unselected design of iteration syntax. I139 adds **no** `for` grammar, new Iterator protocol or Java Range intrinsic.
 
 ## Implemented source and compatibility witnesses
 
@@ -45,7 +45,7 @@ In the preceding interactive review, the maintainer also reported **all focused 
 
 ## Closure reconciliation
 
-The design decision [D235 #1019](https://github.com/guillermomolina/protos/issues/1019) was already ratified and closed; the entire approved implementation and accompanying D064 documentation correction were published together in **one** product commit. The user's final local `make test`, `make check` and whitespace validation attest to the integrated closure candidate. Separate Native/distribution gates are not represented as passing without evidence. I139's executable `FULL` validation requirement is supported by the maintainer's reported `make test`; this record supports closing [I139 #1022](https://github.com/guillermomolina/protos/issues/1022) as `completed`, without selecting or closing D231.
+The design decision [D235 #1019](https://github.com/protoslang/protos/issues/1019) was already ratified and closed; the entire approved implementation and accompanying D064 documentation correction were published together in **one** product commit. The user's final local `make test`, `make check` and whitespace validation attest to the integrated closure candidate. Separate Native/distribution gates are not represented as passing without evidence. I139's executable `FULL` validation requirement is supported by the maintainer's reported `make test`; this record supports closing [I139 #1022](https://github.com/protoslang/protos/issues/1022) as `completed`, without selecting or closing D231.
 
 ```text
 WORK_ITEM=I139

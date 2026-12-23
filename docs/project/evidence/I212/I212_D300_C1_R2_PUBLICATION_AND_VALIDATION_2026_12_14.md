@@ -4,7 +4,7 @@ Date: 2026-12-14 (UTC). This is non-normative publication evidence.
 
 ## Authority and immutable identities
 
-- [I212 #1512](https://github.com/guillermomolina/protos/issues/1512), [D300 #1511](https://github.com/guillermomolina/protos/issues/1511), [selected D300-C1-R2](https://github.com/guillermomolina/protos-project-docs/blob/8339d0e9671078c24d92463d2a60ab1a39acb9c0/docs/project/decisions/language/D300_C1_R2_TERMINAL_DESKTOP_SELECTED_2026_12_14.md), [final invariant audit](https://github.com/guillermomolina/protos-project-docs/blob/8339d0e9671078c24d92463d2a60ab1a39acb9c0/docs/project/evidence/D300/D300_C1_R2_FINAL_INVARIANT_AUDIT_2026_12_14.md).
+- [I212 #1512](https://github.com/protoslang/protos/issues/1512), [D300 #1511](https://github.com/protoslang/protos/issues/1511), [selected D300-C1-R2](https://github.com/guillermomolina/protos-project-docs/blob/8339d0e9671078c24d92463d2a60ab1a39acb9c0/docs/project/decisions/language/D300_C1_R2_TERMINAL_DESKTOP_SELECTED_2026_12_14.md), [final invariant audit](https://github.com/guillermomolina/protos-project-docs/blob/8339d0e9671078c24d92463d2a60ab1a39acb9c0/docs/project/evidence/D300/D300_C1_R2_FINAL_INVARIANT_AUDIT_2026_12_14.md).
 - [PR #1516](https://github.com/guillermomolina/protos/pull/1516), merged 2026-12-14 05:01:11 UTC.
 - Base: `792fc6f437647936f772c2f1690d9485f71de00c`; substantive commit: `28ec22137d225a49c2739197611192ee9d4c49b5`; finalized PR head: `957c16d63fe8cf3bf84595cf666d0dc15a12397d`.
 - PROTOS_REVISION: [f40ebca19777d39e2c550cb4f530dd43437a98a3](https://github.com/guillermomolina/protos/commit/f40ebca19777d39e2c550cb4f530dd43437a98a3), implementation `0.4.290-SNAPSHOT`, global specification `0.1.528`.

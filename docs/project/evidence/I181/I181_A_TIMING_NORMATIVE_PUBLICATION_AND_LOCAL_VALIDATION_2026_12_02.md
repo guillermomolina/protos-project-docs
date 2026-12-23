@@ -6,7 +6,7 @@ Date: 2026-12-02. Non-normative implementation and validation evidence; the prod
 
 - PROTOS_REVISION: [94f4ef7dfef29445c1023bb4806e8af8410beef0](https://github.com/guillermomolina/protos/commit/94f4ef7dfef29445c1023bb4806e8af8410beef0), published on main; parent comparison against [5a014d12](https://github.com/guillermomolina/protos/commit/5a014d12bc53afcf3801fff81708ab7b5c477c22).
 - Implementation version: 0.4.262-SNAPSHOT; global specification revision: 0.1.522. Both verified against the published product metadata.
-- [D269 #1197](https://github.com/guillermomolina/protos/issues/1197) owns the design; [I181 #1200](https://github.com/guillermomolina/protos/issues/1200) owns the consolidated implementation.
+- [D269 #1197](https://github.com/protoslang/protos/issues/1197) owns the design; [I181 #1200](https://github.com/protoslang/protos/issues/1200) owns the consolidated implementation.
 - [F2 selection](../../decisions/language/D269_F2_EXPLICIT_MONOTONIC_TIMING_AND_DEADLINE_OBSERVATION_SELECTED_2026_11_26.md), [F2 approval evidence](../D269/D269_F2_GITHUB010_GITHUB021_OWNER_APPROVAL_2026_11_26.md), [F2.1-B approval evidence](../D269/D269_F2_1_B_ACTOR_TERMINATION_AND_OWNER_APPROVAL_2026_11_27.md).
 - The owner authorized combined normative and implementation publication on 2026-11-28, superseding the earlier separate-publication instruction. No new approval inferred.
 

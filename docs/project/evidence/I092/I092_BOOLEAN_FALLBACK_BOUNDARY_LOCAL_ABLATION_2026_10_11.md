@@ -1,7 +1,7 @@
 # I092 — Native Boolean fallback boundary: local compiled-graph A/B and ablation
 
 **Date:** 2026-10-11.  
-**Owner:** [I092 / guillermomolina/protos#870](https://github.com/guillermomolina/protos/issues/870).  
+**Owner:** [I092 / guillermomolina/protos#870](https://github.com/protoslang/protos/issues/870).  
 **Published product revision:** [`d8692398cc8fa9dc1e968bf073a86d78159bcdb3`](https://github.com/guillermomolina/protos/commit/d8692398cc8fa9dc1e968bf073a86d78159bcdb3), `0.3.333-SNAPSHOT`.  
 **Controlled preceding HEAD:** [`1c414e08fefc2378b828bba7be7d263ea32e10ce`](https://github.com/guillermomolina/protos/commit/1c414e08fefc2378b828bba7be7d263ea32e10ce).  
 **Status:** Published implementation; maintainer reports `git diff --check` clean and all local tests PASS. Local JVM compilation outputs and semantic-transition checks supplied by the maintainer. This record neither certifies unobserved raw test logs nor claims completion of the separate benchmark-harness acceptance gate.
@@ -90,7 +90,7 @@ Both variants reported the same invalidation sequence: `uncommon trap`, two `Pro
 4. **Distinct historical captures:** `primitive-if-true` on earlier **different sources/revisions** was 5193 (original PERF041) then 2173 (earlier I092) selected `After TruffleTier` nodes; those are **not** directly comparable with the dynamic receiver standalone diagnostic's first IR figures or a new `run: () => { 1 }` test.
 5. **Unresolved structural attribution:** callback Closure materialization, `PreparedInlineLiteralCall` / B-prime admission, frame/locals, `TryFinally` and exceptional/deopt `FrameState` may still account for significant cost. No exact partition of final nodes has been verified.
 
-**Disposition:** preserve the published implementation and this evidence. PERF041/#863 is already closed; do not reopen it or manufacture a new formal PERF item. I092 remains open until its existing final graph-acceptance/closure criteria are independently reconciled. A separate lightweight `run: () => { 1 }` source-root vs peer comparison is suitable under existing [PERF032/#831](https://github.com/guillermomolina/protos/issues/831), without changing product or using `protos-benchmarks`; it is **not executed or claimed complete** here.
+**Disposition:** preserve the published implementation and this evidence. PERF041/#863 is already closed; do not reopen it or manufacture a new formal PERF item. I092 remains open until its existing final graph-acceptance/closure criteria are independently reconciled. A separate lightweight `run: () => { 1 }` source-root vs peer comparison is suitable under existing [PERF032/#831](https://github.com/protoslang/protos/issues/831), without changing product or using `protos-benchmarks`; it is **not executed or claimed complete** here.
 
 ```text
 PRODUCT_REVISION=d8692398cc8fa9dc1e968bf073a86d78159bcdb3

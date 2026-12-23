@@ -1,8 +1,8 @@
 # D241-B — I147 + I149 + I150 implementation publication (0.3.447)
 
 **Record:** 2026-11-06; durable, non-normative implementation/publication evidence.
-**Issues:** [I147 #1062](https://github.com/guillermomolina/protos/issues/1062), [I149 #1064](https://github.com/guillermomolina/protos/issues/1064), [I150 #1065](https://github.com/guillermomolina/protos/issues/1065).
-**Design:** [ratified D241-B](../../decisions/language/D241_SELECTIVE_NAMED_ARGUMENT_MIGRATION_B_RATIFIED.md), [D241 #1058](https://github.com/guillermomolina/protos/issues/1058).
+**Issues:** [I147 #1062](https://github.com/protoslang/protos/issues/1062), [I149 #1064](https://github.com/protoslang/protos/issues/1064), [I150 #1065](https://github.com/protoslang/protos/issues/1065).
+**Design:** [ratified D241-B](../../decisions/language/D241_SELECTIVE_NAMED_ARGUMENT_MIGRATION_B_RATIFIED.md), [D241 #1058](https://github.com/protoslang/protos/issues/1058).
 **Verified product commit:** [`380548e10cec893581ee25ebf00da9c5c6bd7399` — Protos 0.3.447](https://github.com/guillermomolina/protos/commit/380548e10cec893581ee25ebf00da9c5c6bd7399), observed on `main`.
 **Baseline:** [Protos `384966eec789831bdc954f44d3d17e891fd1cb19`](https://github.com/guillermomolina/protos/commit/384966eec789831bdc954f44d3d17e891fd1cb19), 0.3.446. GitHub comparison: ahead 1, behind 0, **38 changed paths**.
 **Normative specification:** [`spec/PROTOS_SPEC_CHANGELOG.md`](https://github.com/guillermomolina/protos/blob/380548e10cec893581ee25ebf00da9c5c6bd7399/spec/PROTOS_SPEC_CHANGELOG.md) revision **0.1.494**, updating [`spec/io/HTTP.md`](https://github.com/guillermomolina/protos/blob/380548e10cec893581ee25ebf00da9c5c6bd7399/spec/io/HTTP.md) and [`spec/io/TLS.md`](https://github.com/guillermomolina/protos/blob/380548e10cec893581ee25ebf00da9c5c6bd7399/spec/io/TLS.md). Existing D237 named-call semantics remain unchanged.
@@ -36,6 +36,6 @@
 
 **Verification provenance:** I independently read the exact published product commit, GitHub single-commit comparison, current Maven/implementation changelog version, normative changelog and selected source/spec/tests. **The owner reports** `git diff --check` clean and local `make test` + `make check` PASS after changes; the agent did **not** execute these commands, retrieve independent run logs, assert Native Image parity or validate benchmark results.
 
-**Disposition:** I147, I149 and I150 are publication-complete at `PROTOS_REVISION=380548e10cec893581ee25ebf00da9c5c6bd7399`, pending their individual live Issue closure. [I148 #1063](https://github.com/guillermomolina/protos/issues/1063) **remains OPEN / READY** for the separate `Filesystem.open` and `Network.listenTcp` native boundary named-argument implementation. D241 research remains ratified and closed; the overall D241 implementation scope is not yet exhausted.
+**Disposition:** I147, I149 and I150 are publication-complete at `PROTOS_REVISION=380548e10cec893581ee25ebf00da9c5c6bd7399`, pending their individual live Issue closure. [I148 #1063](https://github.com/protoslang/protos/issues/1063) **remains OPEN / READY** for the separate `Filesystem.open` and `Network.listenTcp` native boundary named-argument implementation. D241 research remains ratified and closed; the overall D241 implementation scope is not yet exhausted.
 
 **Coordination:** I147/I149/I150 and I148 are independent top-level I-family work items with no inferred assignee, scheduling priority, milestone or native parent. GitHub Projects v2 routing is not independently verifiable through the current connector, so PROJECT_ROUTING=PASS is **not claimed**.

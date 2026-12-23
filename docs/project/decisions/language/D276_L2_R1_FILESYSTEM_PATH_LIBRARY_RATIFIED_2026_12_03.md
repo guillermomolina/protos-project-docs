@@ -3,10 +3,10 @@
 **Status: RATIFIED DESIGN — 2026-12-03.** Normative publication, product implementation and validation remain pending. This non-normative record does not change `spec/`.
 
 - Owner's exact active-conversation approval: “Apruebo **D276-L2-R1**”.
-- Selected proposal: [D276-L2-R1, issue comment](https://github.com/guillermomolina/protos/issues/1268#issuecomment-7388606842); [D276 #1268](https://github.com/guillermomolina/protos/issues/1268).
+- Selected proposal: [D276-L2-R1, issue comment](https://github.com/protoslang/protos/issues/1268#issuecomment-7388606842); [D276 #1268](https://github.com/protoslang/protos/issues/1268).
 - Product research baseline: [`6c4f3070b1f5ff17867de276f534bf032d51a221`](https://github.com/guillermomolina/protos/commit/6c4f3070b1f5ff17867de276f534bf032d51a221); this is a research revision, not an implementing revision.
 - [Complete selected proposal and research evidence](../../evidence/D276/D276_L2_R1_RESEARCH_AND_OWNER_APPROVAL_2026_12_03.md).
-- Living inventory: [INC008 #1267](https://github.com/guillermomolina/protos/issues/1267). Design selection is not implementation evidence.
+- Living inventory: [INC008 #1267](https://github.com/protoslang/protos/issues/1267). Design selection is not implementation evidence.
 
 ## Owner constraints and selected scope
 

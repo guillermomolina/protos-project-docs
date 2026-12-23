@@ -1,7 +1,7 @@
 # I130-C2 — Native Image TLS execution gate and explicit trust-source provenance: Agent / Human Executor
 
 **Kind:** IMPLEMENTATION (not research).
-**Edit repository:** `guillermomolina/protos` **only**. The agent receives the product repository already at local HEAD, which contains published I130-C1 [`fb7c984574a11612f0527127c454d6783cbd6a8f`](https://github.com/guillermomolina/protos/commit/fb7c984574a11612f0527127c454d6783cbd6a8f) / `0.3.418-SNAPSHOT`. Preserve any unrelated local changes. Parent [I130 #977](https://github.com/guillermomolina/protos/issues/977), approved [D220–S12 / #975](https://github.com/guillermomolina/protos/issues/975). **No new Issue**. C1 completion [evidence](../../evidence/I130/I130_C1_0_3_418_COMPLETION_2026_10_29.md).
+**Edit repository:** `guillermomolina/protos` **only**. The agent receives the product repository already at local HEAD, which contains published I130-C1 [`fb7c984574a11612f0527127c454d6783cbd6a8f`](https://github.com/guillermomolina/protos/commit/fb7c984574a11612f0527127c454d6783cbd6a8f) / `0.3.418-SNAPSHOT`. Preserve any unrelated local changes. Parent [I130 #977](https://github.com/protoslang/protos/issues/977), approved [D220–S12 / #975](https://github.com/protoslang/protos/issues/975). **No new Issue**. C1 completion [evidence](../../evidence/I130/I130_C1_0_3_418_COMPLETION_2026_10_29.md).
 
 ## Agent: paste this entire edit-only prompt to Claude
 

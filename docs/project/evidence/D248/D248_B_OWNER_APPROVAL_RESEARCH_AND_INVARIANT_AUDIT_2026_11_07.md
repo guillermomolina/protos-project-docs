@@ -2,15 +2,15 @@
 
 **2026-11-07 — RATIFICATION EVIDENCE**, not product implementation, independent platform certification, build/test result or approval of shell process-launch semantics.
 
-- Decision: [D248/#1074](https://github.com/guillermomolina/protos/issues/1074).
+- Decision: [D248/#1074](https://github.com/protoslang/protos/issues/1074).
 - [Ratified D248-B contract](../../decisions/tooling/D248_EXPLICIT_CONFINED_FILESYSTEM_CLI_RATIFIED.md).
-- Implementation: [I155/#1079](https://github.com/guillermomolina/protos/issues/1079); native child relation to #1074 was independently verified after allocation.
-- Separate future design investigation [D250/#1080](https://github.com/guillermomolina/protos/issues/1080), **unselected**; [INC002/#1004](https://github.com/guillermomolina/protos/issues/1004) and [D229/#1008](https://github.com/guillermomolina/protos/issues/1008) remain distinct.
+- Implementation: [I155/#1079](https://github.com/protoslang/protos/issues/1079); native child relation to #1074 was independently verified after allocation.
+- Separate future design investigation [D250/#1080](https://github.com/protoslang/protos/issues/1080), **unselected**; [INC002/#1004](https://github.com/protoslang/protos/issues/1004) and [D229/#1008](https://github.com/protoslang/protos/issues/1008) remain distinct.
 - **Exact inspected `guillermomolina/protos` baseline:** [`3791394c46aff8ad7508f64e56cde4594e502a56`](https://github.com/guillermomolina/protos/commit/3791394c46aff8ad7508f64e56cde4594e502a56), committed 2026-11-07 07:32:45Z. This is a source-inspection identity, not a D248 implementation commit. Current `protos-project-docs` baseline before writing D248 records was `e250bc9392ad75b9a11f143a5580519b5ea710e1`.
 
 ## 1. Exact owner approval and the revised recommendation
 
-The initial [D248/#1074](https://github.com/guillermomolina/protos/issues/1074) issue was explicitly **investigation-only**. After examining Protos spec, current host and CLI code, and other systems, the assistant recommended **Candidate B**: a single explicit `--allow-filesystem=<directory>` for an ordinary, recursively confined, read-write Core Filesystem capability, with no ambient authority, using the current normative `Filesystem` operations and failure semantics. This was expressly a proposal, not ratification.
+The initial [D248/#1074](https://github.com/protoslang/protos/issues/1074) issue was explicitly **investigation-only**. After examining Protos spec, current host and CLI code, and other systems, the assistant recommended **Candidate B**: a single explicit `--allow-filesystem=<directory>` for an ordinary, recursively confined, read-write Core Filesystem capability, with no ambient authority, using the current normative `Filesystem` operations and failure semantics. This was expressly a proposal, not ratification.
 
 The owner then tested the recommendation against a future Protos shell: **«imagina que un dia tienes un shell protos en lugar de bash, como lo harías? tendrías que dar permisos con cada cp que quieras ejecutar?»**. The answer distinguished **in-Process commands/functions**, which may use the shell's already-granted Filesystem without further host authorization, from **new Protos Processes**, whose host-authorized explicit and potentially attenuated capability provisioning is future work. It explicitly retained B for CLI, avoided per-command permission prompts, and separated a future provisioner from D248.
 
@@ -43,7 +43,7 @@ The following files were inspected under `guillermomolina/protos`, including cur
 | `src/test/java/.../ProtosNioConfinedFilesystemBackendTest.java`, `ProtosNioReadOnlyTreeFilesystemBackendTest.java`, `ProtosEmbeddedFilesystemTest.java`, `ProtosCliTest.java` | Relevant existing security/embedding/CLI regression anchors; their existence is **not** evidence that I155 tests passed |
 | `bin/protos` | Installs/launches Native when available; no JVM-only implementation can be presumed equivalent |
 
-Further directly relevant published authority: [D247-C ratification](../D247/D247_C_OWNER_APPROVAL_RESEARCH_AND_INVARIANT_AUDIT_2026_11_07.md), [D229/#1008](https://github.com/guillermomolina/protos/issues/1008), [INC002/#1004](https://github.com/guillermomolina/protos/issues/1004), and [D249/#1075](https://github.com/guillermomolina/protos/issues/1075).
+Further directly relevant published authority: [D247-C ratification](../D247/D247_C_OWNER_APPROVAL_RESEARCH_AND_INVARIANT_AUDIT_2026_11_07.md), [D229/#1008](https://github.com/protoslang/protos/issues/1008), [INC002/#1004](https://github.com/protoslang/protos/issues/1004), and [D249/#1075](https://github.com/protoslang/protos/issues/1075).
 
 ## 3. Cross-system prior art — mechanisms rather than borrowed syntax
 

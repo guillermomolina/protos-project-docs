@@ -1,8 +1,8 @@
 # I086 / PLAT054-3E3 — Default Filesystem Polyglot embedding implementation publication
 
 Date: 2026-10-08  
-Product owner: [I086 / #840](https://github.com/guillermomolina/protos/issues/840)  
-Platform contract: [PLAT054 / #838](https://github.com/guillermomolina/protos/issues/838)  
+Product owner: [I086 / #840](https://github.com/protoslang/protos/issues/840)  
+Platform contract: [PLAT054 / #838](https://github.com/protoslang/protos/issues/838)  
 Blocker closure: B011
 
 ## Verified product identity

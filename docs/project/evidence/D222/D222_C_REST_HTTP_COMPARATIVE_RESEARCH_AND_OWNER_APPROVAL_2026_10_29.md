@@ -1,8 +1,8 @@
 # D222-C — Comparative HTTP/REST design investigation and explicit owner approval
 
 **Recorded:** 2026-10-29. **Role:** non-normative, immutable research and approval evidence.
-**Issue:** [D222 #986](https://github.com/guillermomolina/protos/issues/986).
-**Separate Host-service design:** [D225 #992](https://github.com/guillermomolina/protos/issues/992).
+**Issue:** [D222 #986](https://github.com/protoslang/protos/issues/986).
+**Separate Host-service design:** [D225 #992](https://github.com/protoslang/protos/issues/992).
 **Exact product snapshot inspected:** [guillermomolina/protos@aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9](https://github.com/guillermomolina/protos/commit/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9) (I132-A, 0.3.421; NETWORK spec revision 0.1.480).
 **Decision state:** **OWNER SELECTED D222-C; normative ratification and implementation not yet published**. This file does not define normative Protos semantics.
 
@@ -26,7 +26,7 @@ The research packet explicitly compared whole REST frameworks, direct expansion 
 - [TLS.md §§2–4,8,12](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/spec/io/TLS.md): `Client.handshake(.owning)` accepts an already-connected duplex, explicit trust and DNS/IP reference identity; original hostname remains reference identity and HTTP Host. The `Trust.system()` descriptor has no actual OS adapter in this release; explicit `Trust.javaCacerts()` or anchors are available as selected sources.
 - [IO_CORE.md](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/spec/io/IO_CORE.md), [BYTE_IO.md](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/spec/io/BYTE_IO.md), [FUTURES_AND_TASKS.md](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/spec/concurrency/FUTURES_AND_TASKS.md), [ACTORS.md](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/spec/concurrency/ACTORS.md), [MODULES.md](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/spec/semantics/MODULES.md) and [ERRORS.md](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/spec/semantics/ERRORS.md): I/O commitment, cancellation, actor-local module instances and Error/ensure precedence remain unmodified.
 - Actual Protos source: [Client.protos](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/protos/lib/http/Client.protos), [Server.protos](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/protos/lib/http/Server.protos), [Host.protos](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/protos/lib/http/Host.protos), [HostWorker.protos](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/protos/lib/http/internal/HostWorker.protos), [Resolvers.protos](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/protos/lib/network/Resolvers.protos), [uri.protos](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/protos/lib/uri.protos) (`parse/format/resolve` generic RFC3986 URI references), [JSON.protos](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/protos/lib/json/JSON.protos) (JSON node trees, `parse/encode` and events), and [http-get.protos](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/protos/examples/io/http-get.protos) (read body within callback).
-- The approved low-level HTTP and TLS design histories remain [D215 #961](https://github.com/guillermomolina/protos/issues/961), [D216 #964](https://github.com/guillermomolina/protos/issues/964), [D218 #969](https://github.com/guillermomolina/protos/issues/969) and [D220 #975](https://github.com/guillermomolina/protos/issues/975).
+- The approved low-level HTTP and TLS design histories remain [D215 #961](https://github.com/protoslang/protos/issues/961), [D216 #964](https://github.com/protoslang/protos/issues/964), [D218 #969](https://github.com/protoslang/protos/issues/969) and [D220 #975](https://github.com/protoslang/protos/issues/975).
 
 ## 3. Primary-source systems survey
 
@@ -97,7 +97,7 @@ Candidates: **A** integral `std:rest/*` framework; **B** extend current `std:htt
 **KEEP:** original HTTP/TLS/Network/Resolver/URI/JSON contracts.
 **ADD (owner selected, not yet published):** opt-in Router and UrlClient.
 **DEFER:** framework REST, streaming, redirects/retries/pooling, HTTP2/3, cookies/auth, JSON coercion, middleware/DI and timeouts.
-**SEPARATE:** [D225 #992](https://github.com/guillermomolina/protos/issues/992), Host Worker application-service access, with its own GITHUB010 approval gate.
+**SEPARATE:** [D225 #992](https://github.com/protoslang/protos/issues/992), Host Worker application-service access, with its own GITHUB010 approval gate.
 
 **Normative owner after approval:** primarily `spec/io/HTTP.md`, with only genuinely necessary coherence changes in `NETWORK.md`, `TLS.md` and relevant module/URI owners; `spec/PROTOS_SPEC_CHANGELOG.md` must advance only alongside a real published Protos specification revision. Implementation issue(s) follow normative reconciliation, not this evidence publication.
 

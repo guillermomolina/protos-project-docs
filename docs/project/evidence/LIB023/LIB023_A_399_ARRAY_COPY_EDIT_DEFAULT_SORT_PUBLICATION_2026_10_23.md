@@ -1,7 +1,7 @@
 # LIB023-A — Array copy/edit operations and default sort: verified publication
 
-**Formal implementation owner:** [LIB023 #953](https://github.com/guillermomolina/protos/issues/953), slice A of three (B and C remain pending).
-**Decision authority:** [D213 #949](https://github.com/guillermomolina/protos/issues/949); [owner-ratified, non-normative decision record](../../decisions/language/D213_COLLECTIONS_LIBRARY_API.md).
+**Formal implementation owner:** [LIB023 #953](https://github.com/protoslang/protos/issues/953), slice A of three (B and C remain pending).
+**Decision authority:** [D213 #949](https://github.com/protoslang/protos/issues/949); [owner-ratified, non-normative decision record](../../decisions/language/D213_COLLECTIONS_LIBRARY_API.md).
 **Exact product publication:** [`64b198f3b10ad050e83918eea9e8636b2a6e17cc`](https://github.com/guillermomolina/protos/commit/64b198f3b10ad050e83918eea9e8636b2a6e17cc) in `guillermomolina/protos`, verified by GitHub commit read-back; subject `LIB023-A: add Array copy/edit operations and default sort comparator (0.3.399)`.
 **Publication checkpoint:** 2026-10-23 (date of the committed specification revision and maintainer report).
 **Implementation version:** `0.3.399-SNAPSHOT`, verified in the product commit's `pom.xml` and `CHANGELOG.md`.
@@ -50,7 +50,7 @@ GitHub source/commit/version checks were performed by the documenting assistant;
 
 ## Remaining scope and issue boundary
 
-The D213 [LIB023 #953](https://github.com/guillermomolina/protos/issues/953) implementation plan remains a **single three-slice issue**:
+The D213 [LIB023 #953](https://github.com/protoslang/protos/issues/953) implementation plan remains a **single three-slice issue**:
 
 - **A — PUBLISHED:** six copy/edit methods and optional default `sort`.
 - **B — PENDING:** `find`, `contains`, `any`, `all`, `take`, `drop`.

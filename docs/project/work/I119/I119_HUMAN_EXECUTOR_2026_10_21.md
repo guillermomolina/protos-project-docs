@@ -1,7 +1,7 @@
 # I119 — Human Executor: atomic D211 A+B+C product validation/publication
 
 **Date:** 2026-10-21  
-**Owning implementation:** [I119/#945](https://github.com/guillermomolina/protos/issues/945).  
+**Owning implementation:** [I119/#945](https://github.com/protoslang/protos/issues/945).  
 **Ratified decision:** [D211](../../decisions/language/D211_CONTEXTUAL_IF_BUNDLE.md).  
 **Editor handoff (fully autonomous):** [I119 Agent Editor](I119_AGENT_EDITOR_2026_10_21.md).  
 **Product repository (only execution target):** `guillermomolina/protos`. Work from the human's **actual** local HEAD. No fetch/checkout/branch reset is necessary, and the editing agent must not try one.
@@ -83,7 +83,7 @@ The exact final product SHA is returned for I119 coordination. **No autonomous p
 
 ## Step 5: revision-bound documentation and issue closure
 
-Only after successful human product publication, update [I119/#945](https://github.com/guillermomolina/protos/issues/945) with:
+Only after successful human product publication, update [I119/#945](https://github.com/protoslang/protos/issues/945) with:
 - exact product SHA, implementation/version and specification revision;
 - which specific focal/integrated commands the human ran and their PASS/FAIL outcomes;
 - exact set of changed paths and integration/syntax outcomes;

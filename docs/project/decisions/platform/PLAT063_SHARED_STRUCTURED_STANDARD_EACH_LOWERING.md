@@ -1,6 +1,6 @@
 # PLAT063 — Shared structural Bytecode lowering of canonical standard each
 
-**RATIFIED Candidate C — 2026-10-17.** Exact project-owner selection: **“Apruebo C”**, selecting the immediately preceding alternative C (“Bucle Bytecode común”) rather than A (keep) or B (factor only Java). [Issue #908](https://github.com/guillermomolina/protos/issues/908). Product source snapshot: [`c00b36c0edaf6678b7d8101de3a405124f179644`](https://github.com/guillermomolina/protos/commit/c00b36c0edaf6678b7d8101de3a405124f179644). [Bounded comparative research and GITHUB010/GITHUB021 evidence](../../evidence/PLAT063/PLAT063_C_FOUR_FAMILY_AUDIT_AND_APPROVAL_2026_10_17.md).
+**RATIFIED Candidate C — 2026-10-17.** Exact project-owner selection: **“Apruebo C”**, selecting the immediately preceding alternative C (“Bucle Bytecode común”) rather than A (keep) or B (factor only Java). [Issue #908](https://github.com/protoslang/protos/issues/908). Product source snapshot: [`c00b36c0edaf6678b7d8101de3a405124f179644`](https://github.com/guillermomolina/protos/commit/c00b36c0edaf6678b7d8101de3a405124f179644). [Bounded comparative research and GITHUB010/GITHUB021 evidence](../../evidence/PLAT063/PLAT063_C_FOUR_FAMILY_AUDIT_AND_APPROVAL_2026_10_17.md).
 
 ## Approved architecture
 

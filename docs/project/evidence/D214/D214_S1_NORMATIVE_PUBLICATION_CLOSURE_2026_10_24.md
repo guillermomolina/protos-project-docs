@@ -1,6 +1,6 @@
 # D214-S1 — normative publication and implementation release (2026-10-24)
 
-**Formal owner:** [D214/#955](https://github.com/guillermomolina/protos/issues/955). **Selected owner-approved contract:** [eight-point approval comment](https://github.com/guillermomolina/protos/issues/955#issuecomment-6380265698). **Durable non-normative decision:** [D214 C1/S1](../../decisions/language/D214_VECTOR_MATRIX.md). **Earlier approval-only checkpoint:** [D214-S1 publication gate](D214_S1_OWNER_APPROVAL_AND_PUBLICATION_GATE_2026_10_24.md).
+**Formal owner:** [D214/#955](https://github.com/protoslang/protos/issues/955). **Selected owner-approved contract:** [eight-point approval comment](https://github.com/protoslang/protos/issues/955#issuecomment-6380265698). **Durable non-normative decision:** [D214 C1/S1](../../decisions/language/D214_VECTOR_MATRIX.md). **Earlier approval-only checkpoint:** [D214-S1 publication gate](D214_S1_OWNER_APPROVAL_AND_PUBLICATION_GATE_2026_10_24.md).
 
 ## Verified product publication
 

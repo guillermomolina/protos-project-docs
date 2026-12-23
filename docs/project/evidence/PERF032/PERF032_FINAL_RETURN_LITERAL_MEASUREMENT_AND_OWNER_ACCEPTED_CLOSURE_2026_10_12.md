@@ -1,7 +1,7 @@
 # PERF032 — Final return-literal measurement and owner-accepted closure
 
 Date: 2026-10-12
-Issue: [PERF032/#831](https://github.com/guillermomolina/protos/issues/831)
+Issue: [PERF032/#831](https://github.com/protoslang/protos/issues/831)
 Classification: durable, non-normative benchmark and closure evidence.
 
 ## Exact identities
@@ -40,6 +40,6 @@ Historical valid October 8 timing was 74.954 ns/call (Protos), 39.606 (GraalJS),
 
 ## Explicit owner decision and routing
 
-On 2026-10-12, the project owner stated satisfaction with PERF032's achieved outcome, requested closure and explicitly declined further work on this isolated case. Accordingly, close [PERF032/#831](https://github.com/guillermomolina/protos/issues/831) as **owner-accepted completion**, with the above limitations preserved. Independently scoped [PERF040/#862](https://github.com/guillermomolina/protos/issues/862) and [PERF043/#877](https://github.com/guillermomolina/protos/issues/877) remain under their own work items, without transferring unmet PERF032 goals.
+On 2026-10-12, the project owner stated satisfaction with PERF032's achieved outcome, requested closure and explicitly declined further work on this isolated case. Accordingly, close [PERF032/#831](https://github.com/protoslang/protos/issues/831) as **owner-accepted completion**, with the above limitations preserved. Independently scoped [PERF040/#862](https://github.com/protoslang/protos/issues/862) and [PERF043/#877](https://github.com/protoslang/protos/issues/877) remain under their own work items, without transferring unmet PERF032 goals.
 
 This document was prepared with ChatGPT assistance from the retained benchmark corpus, existing published source/evidence, and the maintainer's reports. No tests, build or benchmark were rerun by the documenting agent.

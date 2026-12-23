@@ -1,8 +1,8 @@
 # D237 — Remaining named-argument semantics: adversarial decision packet (2026-11-02)
 
 **Status: PROPOSED / NOT OWNER-APPROVED FOR THIS REMAINING SCOPE.** This is research and a recommendation, not a normative specification, full D237 ratification, implementation authorization, or record of new maintainer test execution.
-**Formal owner:** [D237 #1038](https://github.com/guillermomolina/protos/issues/1038). **Blocked implementation:** [I143 #1039](https://github.com/guillermomolina/protos/issues/1039).
-**Binding/syntax approvals already granted:** [D237 approval checkpoint](D237_NAMED_ARGUMENTS_MIX_C_OWNER_APPROVAL_2026_11_02.md), [syntax owner comment](https://github.com/guillermomolina/protos/issues/1038#issuecomment-6578019068) and [MIX-C owner comment](https://github.com/guillermomolina/protos/issues/1038#issuecomment-6578425191). These approvals must not be silently changed.
+**Formal owner:** [D237 #1038](https://github.com/protoslang/protos/issues/1038). **Blocked implementation:** [I143 #1039](https://github.com/protoslang/protos/issues/1039).
+**Binding/syntax approvals already granted:** [D237 approval checkpoint](D237_NAMED_ARGUMENTS_MIX_C_OWNER_APPROVAL_2026_11_02.md), [syntax owner comment](https://github.com/protoslang/protos/issues/1038#issuecomment-6578019068) and [MIX-C owner comment](https://github.com/protoslang/protos/issues/1038#issuecomment-6578425191). These approvals must not be silently changed.
 **Inspected product revision:** [guillermomolina/protos@2e85e8dc0b85548add6962ef6556f24513bc8d05](https://github.com/guillermomolina/protos/commit/2e85e8dc0b85548add6962ef6556f24513bc8d05). Its actual normative specification **still defines positional-only invocation**; no D237 implementation or named-argument tests are claimed.
 
 ## Decision sought

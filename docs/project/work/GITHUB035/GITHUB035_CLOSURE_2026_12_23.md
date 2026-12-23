@@ -151,7 +151,7 @@ Checked anonymously after closure:
 
 - These old-namespace URLs redirect: the repository root, `/pull/<n>` and
   `/releases/download/...`.
-- Old issue URLs such as `https://github.com/guillermomolina/protos/issues/15`
+- Old issue URLs such as `https://github.com/protoslang/protos/issues/15`
   and `/issues/1577` return **404**. The same issues return 200 under
   `protoslang/protos`.
 

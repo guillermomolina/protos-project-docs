@@ -1,8 +1,8 @@
 # I101-B — Published minimal NORMAL arithmetic and scalar-local Bytecode lowering
 
 **Evidence date:** 2026-10-14  
-**Owning work:** [I101 / #892](https://github.com/guillermomolina/protos/issues/892) — **slice B PUBLISHED; parent remains OPEN/READY for slice C**.  
-**Governing decision:** [PLAT058-D / #891](https://github.com/guillermomolina/protos/issues/891); no new semantic or architectural ratification is claimed.  
+**Owning work:** [I101 / #892](https://github.com/protoslang/protos/issues/892) — **slice B PUBLISHED; parent remains OPEN/READY for slice C**.  
+**Governing decision:** [PLAT058-D / #891](https://github.com/protoslang/protos/issues/891); no new semantic or architectural ratification is claimed.  
 **PROTOS_REVISION:** `df4142919d0222635ab8f9f8c54e7a1966e6edaa`  
 **Published product commit:** https://github.com/guillermomolina/protos/commit/df4142919d0222635ab8f9f8c54e7a1966e6edaa  
 **Product version:** `0.3.357-SNAPSHOT`  
@@ -59,4 +59,4 @@ No normative Protos specification modification, universal optimizer architecture
 - [I101-B scalar-local Builder oracle](https://github.com/guillermomolina/protos/blob/df4142919d0222635ab8f9f8c54e7a1966e6edaa/src/test/java/com/guillermomolina/protos/execution/ProtosI101BLocalBindingBuilderOracleTest.java)
 - [NORMAL/DEBUG regression suite](https://github.com/guillermomolina/protos/blob/df4142919d0222635ab8f9f8c54e7a1966e6edaa/src/test/java/com/guillermomolina/protos/execution/ProtosPerf032ExecutionModeTest.java)
 - [I101-A historical evidence](I101_A_353_CONTEXT_PROFILE_MINIMAL_BOOLEAN_FOLD_PUBLISHED_2026_10_14.md)
-- [Owning GitHub issue #892](https://github.com/guillermomolina/protos/issues/892)
+- [Owning GitHub issue #892](https://github.com/protoslang/protos/issues/892)

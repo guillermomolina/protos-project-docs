@@ -4,7 +4,7 @@ Date: 2026-12-05
 
 ## Published prerequisite
 
-- Owner: [GITHUB028 #1293](https://github.com/guillermomolina/protos/issues/1293).
+- Owner: [GITHUB028 #1293](https://github.com/protoslang/protos/issues/1293).
 - Product revision: [`8e0962968d9e7cb317cbed0db5b343bfda4eafc5`](https://github.com/guillermomolina/protos/commit/8e0962968d9e7cb317cbed0db5b343bfda4eafc5), published to main by the human executor.
 - Parent: `cf7ea06fbbcf130b7f9b52f4c7dd5a27f4e71595`.
 - Maintainer terminal: 27 files, 1,173 insertions, 208 deletions.

@@ -2,9 +2,9 @@
 
 **Evidence captured 2026-11-07.** The owner approved **D246-C** in the active conversation by saying **"apruebo D246-C"** after receiving and reviewing the complete C proposal and its exact strict security profile. This record is a retrospective research/approval snapshot, **not a substitute for the normative Protos specification, implementation, executed tests or a recorded native parent relationship**.
 
-- Design [D246 #1072](https://github.com/guillermomolina/protos/issues/1072).
+- Design [D246 #1072](https://github.com/protoslang/protos/issues/1072).
 - Ratified decision [D246-C](../../decisions/language/D246_STRICT_HS256_JWT_C_RATIFIED_2026_11_07.md).
-- Implementation [I161 #1094](https://github.com/guillermomolina/protos/issues/1094). The project allocated [I160 #1093](https://github.com/guillermomolina/protos/issues/1093) concurrently for D245-C; I161 is the collision-free JWT identifier after post-creation reconciliation.
+- Implementation [I161 #1094](https://github.com/protoslang/protos/issues/1094). The project allocated [I160 #1093](https://github.com/protoslang/protos/issues/1093) concurrently for D245-C; I161 is the collision-free JWT identifier after post-creation reconciliation.
 - Exact inspected product HEAD: [`08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe), Java 25 / 0.3.453-SNAPSHOT; no JWT implementation present at audit.
 - External RealWorld reference: [`realworld-apps/realworld@25588846c314b15a5e427ffe816e6b4af7be68c7`](https://github.com/realworld-apps/realworld/commit/25588846c314b15a5e427ffe816e6b4af7be68c7); `specs/api/openapi.yml`, `specs/api/hurl/auth.hurl`.
 - Relevant already approved choices: D243-C explicit entropy ([design record](../../decisions/language/D243_SECURE_ENTROPY_EXPLICIT_CAPABILITY_C_RATIFIED.md)); D244-C fixed-key/message-bounded synchronous HMAC with private JCA backend ([record](../../decisions/language/D244_HMAC_SHA256_PRIVATE_BACKEND_C_RATIFIED_2026_11_07.md)); D219 private-facility minimality; D220 explicit trusted-security boundaries.

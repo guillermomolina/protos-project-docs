@@ -1,7 +1,7 @@
 # D234 — Ratified B2-S1: contextual `return` is non-local `^` sugar
 
 **Decision:** D234-B2-S1. **Owner approval:** 2026-11-01, exact statement: “apruebo D234-B2-S1”, following a detailed GITHUB021 invariant/delta review and explicit incompatibility and newline disclosure.
-**Issue:** https://github.com/guillermomolina/protos/issues/1018
+**Issue:** https://github.com/protoslang/protos/issues/1018
 **Exact inspected Protos revision:** `guillermomolina/protos@c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5` (product 0.3.431-SNAPSHOT; spec 0.1.486). This is a design-only baseline, not an implementation claim.
 **Status:** selected and approved, durably ratified in this project record; *normative specification and product implementation remain pending*.
 

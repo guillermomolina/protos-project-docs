@@ -1,9 +1,9 @@
 # D260-B1 — GITHUB010 comparative packet and GITHUB021 approval evidence
 
 **Date:** 2026-11-23
-**Live Issue:** [D260 #1154](https://github.com/guillermomolina/protos/issues/1154)
+**Live Issue:** [D260 #1154](https://github.com/protoslang/protos/issues/1154)
 **Decision record:** [D260-B1](../../decisions/language/D260_B1_INTERACTIVE_TERMINAL_SCREEN_CONTRACT_SELECTED_2026_11_23.md)
-**Downstream:** [LIB032 #1152](https://github.com/guillermomolina/protos/issues/1152) and [PLAT078 #1155](https://github.com/guillermomolina/protos/issues/1155)
+**Downstream:** [LIB032 #1152](https://github.com/protoslang/protos/issues/1152) and [PLAT078 #1155](https://github.com/protoslang/protos/issues/1155)
 **PROTOS_REVISION:** [9c56aba2c8b84a9c44440cb361db85b53fcf30b4](https://github.com/guillermomolina/protos/commit/9c56aba2c8b84a9c44440cb361db85b53fcf30b4)
 **PROJECT_RECORD_REVISION:** identified by the immutable documentation-publication commit, separately linked in the live D260 issue.
 
@@ -41,7 +41,7 @@ The next user turn answered verbatim **"Apruebo D260-B1"**, also granting a spec
 | Application model/event loop: Bubble Tea | [Bubble Tea](https://github.com/charmbracelet/bubbletea) | Good downstream framework, not a primitive Screen contract |
 | Layered terminal/screen/widgets: Lanterna | [Lanterna](https://github.com/mabe02/lanterna) | Screen distinct from a full widget system |
 | Command/event substrate: crossterm | [crossterm](https://docs.rs/crossterm/) | Low-level terminal control alone does not supply a logical cell image |
-| Existing Protos pure styled text/ANSI: D190/D191 | [D190 #826](https://github.com/guillermomolina/protos/issues/826), [D191 #827](https://github.com/guillermomolina/protos/issues/827) | Pure String renderer is deliberately not terminal/screen authority |
+| Existing Protos pure styled text/ANSI: D190/D191 | [D190 #826](https://github.com/protoslang/protos/issues/826), [D191 #827](https://github.com/protoslang/protos/issues/827) | Pure String renderer is deliberately not terminal/screen authority |
 
 At least seven systems and multiple design families were compared. The survey selects **public semantics**, not a Truffle/JVM implementation. No custom Java production change has an approved justification here.
 

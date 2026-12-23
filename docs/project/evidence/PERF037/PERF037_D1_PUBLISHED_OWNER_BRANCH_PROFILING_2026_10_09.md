@@ -4,7 +4,7 @@
 
 ## Identifiers and exact published source
 
-- **Owning live Issue:** [`guillermomolina/protos#851`](https://github.com/guillermomolina/protos/issues/851), PERF037; Issue remains **OPEN**.
+- **Owning live Issue:** [`guillermomolina/protos#851`](https://github.com/protoslang/protos/issues/851), PERF037; Issue remains **OPEN**.
 - **Product commit verified on `main`:** [`3e94ba7d01cf94852555d3daa18a3208d3908e35`](https://github.com/guillermomolina/protos/commit/3e94ba7d01cf94852555d3daa18a3208d3908e35), `PERF037-D: profile captured owner-frame selection branches (#851)`.
 - **Benchmark harness repository `main` verified during this checkpoint:** [`d61317d5f2990283800d17c7229c70eac6a9c2d0`](https://github.com/guillermomolina/protos-benchmarks/commit/d61317d5f2990283800d17c7229c70eac6a9c2d0), `PERF037-C: retain stable object-slot-read graph evidence (#851)`. The next capture must record its own actual producer identity.
 - **Previous implementation baseline:** [PERF037-C stable graph evidence](PERF037_C_STABLE_GRAPH_RESULT_2026_10_09.md) and product `d88ed6b83e977a1bf02f425825a015e9e577ec3e`.

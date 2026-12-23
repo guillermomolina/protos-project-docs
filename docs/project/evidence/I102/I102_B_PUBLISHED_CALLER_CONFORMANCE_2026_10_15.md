@@ -1,7 +1,7 @@
 # I102-B — Published B5 caller-state conformance and full-suite handoff
 
 **Evidence date:** 2026-10-15.
-**Live implementation owner:** [I102/#896](https://github.com/guillermomolina/protos/issues/896).
+**Live implementation owner:** [I102/#896](https://github.com/protoslang/protos/issues/896).
 **Ratified platform authority:** [PLAT060-B5](../../decisions/platform/PLAT060_B5_UNIVERSAL_ORDINARY_CLOSURE_CALL_ABI.md), including the [separately owner-approved published-caller clarification](../PLAT060/PLAT060_B5_PUBLISHED_CALLER_SLOT_APPROVAL_2026_10_15.md).
 **Product source publication:** [`guillermomolina/protos@2710b282b3a84be8bfcfee15fbed099cb664e8e4`](https://github.com/guillermomolina/protos/commit/2710b282b3a84be8bfcfee15fbed099cb664e8e4).
 **Parent/current candidate baseline:** [`0982d1149e45c68deee13623afea6890b49f166a`](https://github.com/guillermomolina/protos/commit/0982d1149e45c68deee13623afea6890b49f166a) (contains the independently published I103-A and PERF040 changes). The human confirmed local `HEAD` and `origin/main` both equaled this baseline before publication.
@@ -80,4 +80,4 @@ I102_B_GRAAL_FINAL_TIER_GAIN=NOT_MEASURED
 PLAT060_B5_OWNER_APPROVAL=RATIFIED
 ```
 
-**Closure interpretation:** I102-A's ABI migration and I102-B's approved state-specific invariant, regression coverage and integrated validation are published. This source/metadata publication is sufficient to reconcile the **implementation** closure; it is not a claim of an independently measured Graal speedup or an exhaustive new peer benchmark. [I102/#896](https://github.com/guillermomolina/protos/issues/896) remains the live owner of Issue closure, and [PLAT060/#895](https://github.com/guillermomolina/protos/issues/895) remains the closed architecture authority.
+**Closure interpretation:** I102-A's ABI migration and I102-B's approved state-specific invariant, regression coverage and integrated validation are published. This source/metadata publication is sufficient to reconcile the **implementation** closure; it is not a claim of an independently measured Graal speedup or an exhaustive new peer benchmark. [I102/#896](https://github.com/protoslang/protos/issues/896) remains the live owner of Issue closure, and [PLAT060/#895](https://github.com/protoslang/protos/issues/895) remains the closed architecture authority.

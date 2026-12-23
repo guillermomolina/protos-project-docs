@@ -4,7 +4,7 @@ Date: 2026-11-24. Non-normative, revision-bound implementation and graph evidenc
 
 ## Publication identities
 
-- Formal owner: [PERF045 #889](https://github.com/guillermomolina/protos/issues/889).
+- Formal owner: [PERF045 #889](https://github.com/protoslang/protos/issues/889).
 - Published product: [c29d690a0bfbae3e5b264f8a32ea9079f76537e6](https://github.com/guillermomolina/protos/commit/c29d690a0bfbae3e5b264f8a32ea9079f76537e6), version `0.4.213-SNAPSHOT`.
 - Publication range: [I173 baseline 8c3be223 through PERF045 final main](https://github.com/guillermomolina/protos/compare/8c3be22391db29bd4ff1abd102884d07d3b2a50e...c29d690a0bfbae3e5b264f8a32ea9079f76537e6); GitHub compare reports 19 commits ahead, zero behind. Versions 0.4.195 through 0.4.213; no spec/ paths changed in this interval.
 - Actual measured product: [17f03e874e8a1dcc5b27b3f6cbb65903ec95d7f0](https://github.com/guillermomolina/protos/commit/17f03e874e8a1dcc5b27b3f6cbb65903ec95d7f0), `0.4.193-SNAPSHOT`. Its history diverges from the published main because the commits were transferred onto I173. Do not relabel the measurement as a fresh capture of the final published SHA.

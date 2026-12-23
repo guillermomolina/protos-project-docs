@@ -1,6 +1,6 @@
 # I124 — packed R2-Float Matrix and strict binary64 matmul (0.3.402)
 
-**Record role:** revision-coupled implementation publication and closure evidence (non-normative). **Owning Issue:** [I124 #963](https://github.com/guillermomolina/protos/issues/963). **Approved architecture:** [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959) and its [R2-Float decision](../../decisions/platform/PLAT068_R2_FLOAT_ADAPTIVE_MATRIX.md). **Related diagnostic:** [I123 #960](https://github.com/guillermomolina/protos/issues/960), separately tracked.
+**Record role:** revision-coupled implementation publication and closure evidence (non-normative). **Owning Issue:** [I124 #963](https://github.com/protoslang/protos/issues/963). **Approved architecture:** [PLAT068 #959](https://github.com/protoslang/protos/issues/959) and its [R2-Float decision](../../decisions/platform/PLAT068_R2_FLOAT_ADAPTIVE_MATRIX.md). **Related diagnostic:** [I123 #960](https://github.com/protoslang/protos/issues/960), separately tracked.
 
 ## Verified product publication
 
@@ -41,7 +41,7 @@ The human's publication included the previously local **I123 diagnostic files al
 
 ## Coordination outcome
 
-**I124 implementation is published and eligible for formal closure**, with source revision, tests and evidence linked above. Keep [I123 #960](https://github.com/guillermomolina/protos/issues/960) **OPEN** for remaining measurement diagnostics and [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959) **OPEN** for undecided SIMD/CPU matrix ISA/native/GPU paths. A public forced conversion, Integer/Vector packed representation, and hardware backends require separate authority.
+**I124 implementation is published and eligible for formal closure**, with source revision, tests and evidence linked above. Keep [I123 #960](https://github.com/protoslang/protos/issues/960) **OPEN** for remaining measurement diagnostics and [PLAT068 #959](https://github.com/protoslang/protos/issues/959) **OPEN** for undecided SIMD/CPU matrix ISA/native/GPU paths. A public forced conversion, Integer/Vector packed representation, and hardware backends require separate authority.
 
 ```ini
 IDENTIFIER=I124

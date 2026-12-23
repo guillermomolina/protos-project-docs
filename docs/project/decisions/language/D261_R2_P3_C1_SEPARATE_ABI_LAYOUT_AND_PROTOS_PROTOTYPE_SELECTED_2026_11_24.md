@@ -1,9 +1,9 @@
 # D261-R2-P3-C1 — Separate native ABI layout and ordinary Protos prototype
 
 **Status:** OWNER-SELECTED DESIGN SUBDECISION (2026-11-24). Remaining P3 memory, pointer, scalar, callback and exact-API decisions: PENDING.
-**Authority:** [D261 #1158](https://github.com/guillermomolina/protos/issues/1158); normative text remains solely in `guillermomolina/protos/spec/`.
-**Proposal:** [D261-R2-P3-C1 exact candidate](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7127496003).
-**Approval provenance:** Project owner explicitly replied **“aprobada P3-C1”** to that proposal; [GitHub ratification comment](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7127596393).
+**Authority:** [D261 #1158](https://github.com/protoslang/protos/issues/1158); normative text remains solely in `guillermomolina/protos/spec/`.
+**Proposal:** [D261-R2-P3-C1 exact candidate](https://github.com/protoslang/protos/issues/1158#issuecomment-7127496003).
+**Approval provenance:** Project owner explicitly replied **“aprobada P3-C1”** to that proposal; [GitHub ratification comment](https://github.com/protoslang/protos/issues/1158#issuecomment-7127596393).
 **Previously selected:** [G2 native FFM / RootActor-only](D261_R2_G2_GENERAL_JAVA_FFM_ROOT_ACTOR_ARCHITECTURE_SELECTED_2026_11_23.md) and [P2 ordinary values + native regions](D261_R2_P2_PROTOS_VALUE_AND_NATIVE_REGION_INTERFACE_SELECTED_2026_11_24.md).
 **Product source inspected for the P3 review:** [`c98be4618fa5e8dc7a89f5092d3712616803e501`](https://github.com/guillermomolina/protos/commit/c98be4618fa5e8dc7a89f5092d3712616803e501). Publication of this record does not change product source.
 
@@ -15,7 +15,7 @@ The native layout and the ordinary Protos prototype are **separate ordinary/desc
 - The **ordinary Protos prototype** is a normal Protos object. The selected `FFI.prototype(layout, ordinaryPrototype)` association model privately binds the immutable layout identity to that supplied prototype **by exact object identity** and conceptually returns the **same prototype**, not a new wrapper. A conflicting subsequent association cannot silently redefine the native ABI; detailed conflict/error behavior remains to be specified.
 - Ordinary invocation `Point(1.5, 2.5)` remains standard `Object.call -> construct -> init`. Ordinary `point.x` and `point.x =` retain standard lookup and local-slot assignment.
 - The live native region is a different surface: `region["x"]`, `region["x"] = value` use normal `at/atPut` messages to access C memory with native bounds and lifetime checks. Explicit transfers create independent value snapshots; C by-value group return does not call `Point.init` implicitly.
-- Native layout declarations, bounded regions and downcalls are **not dependent** on the new dynamic slot reflection. The convenience snapshot adapter can use independently selected [D262-A](https://github.com/guillermomolina/protos/issues/1163) / [I173](https://github.com/guillermomolina/protos/issues/1164) when available.
+- Native layout declarations, bounded regions and downcalls are **not dependent** on the new dynamic slot reflection. The convenience snapshot adapter can use independently selected [D262-A](https://github.com/protoslang/protos/issues/1163) / [I173](https://github.com/protoslang/protos/issues/1164) when available.
 - Protos does not gain classes, a new Core value family, magic property getters/setters, a Java adapter per C struct, or another invocation model.
 
 ### Illustrative example, not yet runnable or a complete public API ratification

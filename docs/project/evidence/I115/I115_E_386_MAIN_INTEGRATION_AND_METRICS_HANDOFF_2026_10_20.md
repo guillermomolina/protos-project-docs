@@ -2,7 +2,7 @@
 
 **Date:** 2026-10-20. **Classification:** verified product source integration, human-reported release checks and a **future measurement protocol**, not newly measured Graal IR. Product revision: [`guillermomolina/protos@607973c493dcb0c5ba3a7eeba9897b045eb049d8`](https://github.com/guillermomolina/protos/commit/607973c493dcb0c5ba3a7eeba9897b045eb049d8), message `I115-E: defer lexical authority and specialize published Closure creation (0.3.386)`. `main` was read back at this exact SHA. Previous product main: `e2200088d42d0d8be90626a79b373ddad64978f5` (`0.3.385-SNAPSHOT`).
 
-Formal coordination: [I115/#931](https://github.com/guillermomolina/protos/issues/931), [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930), [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924), [PERF042/#871](https://github.com/guillermomolina/protos/issues/871).
+Formal coordination: [I115/#931](https://github.com/protoslang/protos/issues/931), [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930), [PLAT066/#924](https://github.com/protoslang/protos/issues/924), [PERF042/#871](https://github.com/protoslang/protos/issues/871).
 
 ## 1. Verified main publication
 

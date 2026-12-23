@@ -1,6 +1,6 @@
 # I115 (0.3.382) — Tier-1 graph result, incomplete physical convergence, PLAT066-C research handoff
 
-**Date:** 2026-10-18. **Implementation owner:** [I115 #931](https://github.com/guillermomolina/protos/issues/931). **Research origin:** [PLAT066-C #930](https://github.com/guillermomolina/protos/issues/930), within [PLAT066 #924](https://github.com/guillermomolina/protos/issues/924). **Published product revision:** [`guillermomolina/protos@27cb31d20e517d8377e58963ea595e5ec16bfd15`](https://github.com/guillermomolina/protos/commit/27cb31d20e517d8377e58963ea595e5ec16bfd15), changelog `0.3.382-SNAPSHOT`. **Upstream comparison:** `oracle/graalpython@graal-25.4.4`.
+**Date:** 2026-10-18. **Implementation owner:** [I115 #931](https://github.com/protoslang/protos/issues/931). **Research origin:** [PLAT066-C #930](https://github.com/protoslang/protos/issues/930), within [PLAT066 #924](https://github.com/protoslang/protos/issues/924). **Published product revision:** [`guillermomolina/protos@27cb31d20e517d8377e58963ea595e5ec16bfd15`](https://github.com/guillermomolina/protos/commit/27cb31d20e517d8377e58963ea595e5ec16bfd15), changelog `0.3.382-SNAPSHOT`. **Upstream comparison:** `oracle/graalpython@graal-25.4.4`.
 
 ## Outcome and state distinction
 

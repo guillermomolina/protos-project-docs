@@ -1,7 +1,7 @@
 # PLAT080 — Native linear algebra retention and owner approval
 
 **Date:** 2026-11-27.
-**Issue:** [PLAT080 #1212](https://github.com/guillermomolina/protos/issues/1212), native child of [AUD025 #1209](https://github.com/guillermomolina/protos/issues/1209).
+**Issue:** [PLAT080 #1212](https://github.com/protoslang/protos/issues/1212), native child of [AUD025 #1209](https://github.com/protoslang/protos/issues/1209).
 **Product inspection revision:** [5f2b40910f09f163e2c2987a4731c0d0d499b373](https://github.com/guillermomolina/protos/tree/5f2b40910f09f163e2c2987a4731c0d0d499b373).
 **Disposition:** OWNER APPROVED — retain current native fundamental Vector/Matrix operations; prefer Protos for naturally composable higher-level algorithms. No implementation I warranted.
 **Approval provenance:** In the active interaction the owner clarified "no quiero representar con Arrays las matrices y los vectores" and "no es remplaazr por remplazr", then expressly approved the final retention recommendation: "si apruebo." This is coordinator-reported owner approval, not an owner-authored GitHub comment.

@@ -1,7 +1,7 @@
 # DOC027 — Revision-bound documentation publication and validation evidence
 
 **Date:** 2026-11-23  
-**Issue:** [DOC027 #1157](https://github.com/guillermomolina/protos/issues/1157)  
+**Issue:** [DOC027 #1157](https://github.com/protoslang/protos/issues/1157)  
 **PROTOS_REVISION:** `89028494587d4d22309a5c048e37da3518170b18`  
 **Product commit:** https://github.com/guillermomolina/protos/commit/89028494587d4d22309a5c048e37da3518170b18  
 **Owning durable work record:** [DOC027 documentation completion](../../work/DOC027/DOC027_NATIVE_JIT_INTEGRATED_FFM_DOCUMENTATION_COMPLETION_2026_11_23.md)
@@ -29,7 +29,7 @@ providers/ffm/README.md
 
 The 13 Markdown files reconcile (1) guest Tier-2 JIT requirements in installed Native versus portable JVM; (2) external portable-JVM FFM JAR loading versus integrated Native FFM; (3) default-off `--allow-library` authorization, lazy import, trusted native execution and the finite Native signature set; and (4) platform-specific SQLite/FFM example and tutorial invocations. No performance equivalence, unrestricted C ABI, dynamic Java plugin loading in Native, or Protos guest-capability sandboxing is claimed.
 
-The single binary addition restores the root README's linked `docs/assets/branding/protos-logo.png`. GitHub lists its blob SHA as `48862ed6638ec851349211b28b25aec4bb45f0a6`, matching the original referenced in [the DOC027 issue comment](https://github.com/guillermomolina/protos/issues/1157#issuecomment-7097702045). The README's `<img src="docs/assets/branding/protos-logo.png">` link points to that exact tracked asset at the published revision. No direct browser rendering or pixel-level visual check is claimed.
+The single binary addition restores the root README's linked `docs/assets/branding/protos-logo.png`. GitHub lists its blob SHA as `48862ed6638ec851349211b28b25aec4bb45f0a6`, matching the original referenced in [the DOC027 issue comment](https://github.com/protoslang/protos/issues/1157#issuecomment-7097702045). The README's `<img src="docs/assets/branding/protos-logo.png">` link points to that exact tracked asset at the published revision. No direct browser rendering or pixel-level visual check is claimed.
 
 ## Source-backed contract and acceptance
 

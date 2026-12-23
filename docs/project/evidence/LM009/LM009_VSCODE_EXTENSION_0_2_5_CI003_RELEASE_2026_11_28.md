@@ -3,7 +3,7 @@
 **Evidence date:** 2026-11-28.
 **Classification:** non-normative immutable cross-repository validation and distribution snapshot.
 **Owners:** [CI003 #6](https://github.com/guillermomolina/protos-vscode-extension/issues/6) and [REL002 #7](https://github.com/guillermomolina/protos-vscode-extension/issues/7).
-**Core context:** [I176 #1173](https://github.com/guillermomolina/protos/issues/1173), [D263-C #1172](https://github.com/guillermomolina/protos/issues/1172) and [DOC029 #1179](https://github.com/guillermomolina/protos/issues/1179). No change to core Protos or normative semantics.
+**Core context:** [I176 #1173](https://github.com/protoslang/protos/issues/1173), [D263-C #1172](https://github.com/protoslang/protos/issues/1172) and [DOC029 #1179](https://github.com/protoslang/protos/issues/1179). No change to core Protos or normative semantics.
 
 ## Exact coordinates
 

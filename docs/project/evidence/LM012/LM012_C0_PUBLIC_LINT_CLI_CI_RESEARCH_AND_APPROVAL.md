@@ -1,8 +1,8 @@
 # LM012-C0 — Public lint CLI/CI contract research, comparison and owner approval
 
 **TYPE=INVESTIGATION; COMPLETED 2026-10-08.** **NO PRODUCT IMPLEMENTATION / NO TEST OR BUILD EXECUTION.**
-**Consumer:** [LM012/#671](https://github.com/guillermomolina/protos/issues/671).
-**Decision:** [D195/#843](https://github.com/guillermomolina/protos/issues/843), [owner-approved canonical contract](../../decisions/tooling/D195_SINGLE_SOURCE_LINT_PUBLIC_CLI_CI_CONTRACT.md), first decision record publication `549bff4a4bc925ebd3c8e8295b7c5018d71a09b3`.
+**Consumer:** [LM012/#671](https://github.com/protoslang/protos/issues/671).
+**Decision:** [D195/#843](https://github.com/protoslang/protos/issues/843), [owner-approved canonical contract](../../decisions/tooling/D195_SINGLE_SOURCE_LINT_PUBLIC_CLI_CI_CONTRACT.md), first decision record publication `549bff4a4bc925ebd3c8e8295b7c5018d71a09b3`.
 **Product baseline and verified LM012-B1:** [`a8027f6a78fac057f409103d8a79500faead72e2`](https://github.com/guillermomolina/protos/commit/a8027f6a78fac057f409103d8a79500faead72e2) / `0.3.295-SNAPSHOT`.
 **Moving product HEAD reviewed:** [`1d6d537d79d69fae3ad1e613cefd76b7a97abe38`](https://github.com/guillermomolina/protos/commit/1d6d537d79d69fae3ad1e613cefd76b7a97abe38). GitHub compare `a8027f6a..1d6d537d` shows precisely `spec/io/PROCESS_IO.md` and `spec/PROTOS_SPEC_CHANGELOG.md` (PLAT054-3E3-SPEC). This does not change analyzed CLI/lint sources; no conflict with the design baseline found in this delta.
 **Governing policy:** [D194 ratified modified B](../../decisions/tooling/D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md) and [LM012-B1 owner rule selection](../../work/LM012/LM012_B1_INITIAL_LINT_RULES_OWNER_APPROVAL.md). Formatter: D183, D184, LM011. Static core: PLAT024. Bundled-tool boundaries: `protos:docs/design/TOOLCHAIN_TOOL_ARCHITECTURE.md`, `AGENTS.work/TOOL.md`. Research method: `AGENTS.work/DESIGN.md` GITHUB010 and GITHUB021.

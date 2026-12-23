@@ -1,16 +1,16 @@
 # D238 — B1-SQL-R1 research, approval and GITHUB021 audit
 
 **Date:** 2026-11-03.
-**Issue:** [D238 #1047](https://github.com/guillermomolina/protos/issues/1047).
+**Issue:** [D238 #1047](https://github.com/protoslang/protos/issues/1047).
 **Decision record:** [D238 Protos-first FFI B1-SQL-R1](../../decisions/language/D238_PROTOS_FIRST_NATIVE_FFI_B1_SQL_R1_RATIFIED.md).
 **Exact source baseline:** [`guillermomolina/protos@250b89bf2faf3e580980a67c2d69aa94d10e4df3`](https://github.com/guillermomolina/protos/commit/250b89bf2faf3e580980a67c2d69aa94d10e4df3), version `0.3.442-SNAPSHOT`; Java source target 21 and GraalVM `25.4.4.1.1`.
 **Scope:** Non-normative design evidence; not a claim that FFI has been built, tested or published as a Standard Library API.
 
 ## 1. Exact approval provenance
 
-1. [First owner checkpoint](https://github.com/guillermomolina/protos/issues/1047#issuecomment-6606659205): B1-SQL direction, Protos-first header modules, SQLite real use case, optional host-authorized Java FFM, existing I085/D188/PLAT052/PLAT053 reuse.
-2. [Second owner checkpoint](https://github.com/guillermomolina/protos/issues/1047#issuecomment-6611817885): immutable descriptors, hidden output storage, session-owned opaque pointers, copying borrowed memory before invalidation, explicit cleanup, no speculative pointer/callback universe.
-3. [Full B1-SQL-R1 research checkpoint](https://github.com/guillermomolina/protos/issues/1047#issuecomment-6612262252): proposed new exact result Array, `FFI.owned`, `FFI.release`, SQLite child-first close with `sqlite3_close_v2`, host logical aliases and Linux/x86-64/JDK25 initial target. At the time of that issue comment these were expressly unapproved.
+1. [First owner checkpoint](https://github.com/protoslang/protos/issues/1047#issuecomment-6606659205): B1-SQL direction, Protos-first header modules, SQLite real use case, optional host-authorized Java FFM, existing I085/D188/PLAT052/PLAT053 reuse.
+2. [Second owner checkpoint](https://github.com/protoslang/protos/issues/1047#issuecomment-6611817885): immutable descriptors, hidden output storage, session-owned opaque pointers, copying borrowed memory before invalidation, explicit cleanup, no speculative pointer/callback universe.
+3. [Full B1-SQL-R1 research checkpoint](https://github.com/protoslang/protos/issues/1047#issuecomment-6612262252): proposed new exact result Array, `FFI.owned`, `FFI.release`, SQLite child-first close with `sqlite3_close_v2`, host logical aliases and Linux/x86-64/JDK25 initial target. At the time of that issue comment these were expressly unapproved.
 4. **Exact candidate approval in this conversation, 2026-11-03:** after the assistant wrote **“Mi recomendación es aprobar B1-SQL-R1 y pasar a la especificación normativa y la descomposición en issues de implementación”**, the project owner answered **“Aprobada, Actualiza issues en guillermomolina/protos y agrega evidencias en guillermomolina/protos-project-docs.”** This approves R1, not unspecified future features. Earlier GitHub checkpoint comments were agent-authored records, not owner-authored GitHub replies.
 
 ## 2. Current-revision Protos findings

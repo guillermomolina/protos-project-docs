@@ -4,9 +4,9 @@
 
 This is a **non-normative** durable decision record. The Protos specification under `guillermomolina/protos/spec/` remains the sole authority for observable Standard Library semantics. The owner's approval is not proof of implementation or native backend feasibility.
 
-- [D260 #1154](https://github.com/guillermomolina/protos/issues/1154) owns this decision.
-- [LIB032 #1152](https://github.com/guillermomolina/protos/issues/1152) owns eventual implementation.
-- [PLAT078 #1155](https://github.com/guillermomolina/protos/issues/1155) separately owns native backend/ABI feasibility: **ncursesw is the first candidate, termbox2 the mandatory comparator, neither selected definitively**.
+- [D260 #1154](https://github.com/protoslang/protos/issues/1154) owns this decision.
+- [LIB032 #1152](https://github.com/protoslang/protos/issues/1152) owns eventual implementation.
+- [PLAT078 #1155](https://github.com/protoslang/protos/issues/1155) separately owns native backend/ABI feasibility: **ncursesw is the first candidate, termbox2 the mandatory comparator, neither selected definitively**.
 - [D260 B1 approval and GITHUB010/GITHUB021 evidence](../../evidence/D260/D260_B1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_23.md).
 - **PROTOS_REVISION inspected:** [9c56aba2c8b84a9c44440cb361db85b53fcf30b4](https://github.com/guillermomolina/protos/commit/9c56aba2c8b84a9c44440cb361db85b53fcf30b4); no new D260 normative specification is published at this revision.
 - **Exact approval provenance:** after the question "¿Apruebas D260-B1 con el contrato público y las reglas exactas expuestas arriba, manteniendo en PLAT078 la obligación de demostrar su viabilidad antes de implementar LIB032?", the owner answered **"Apruebo D260-B1"**, then explicitly authorized issue coordination and direct commit/push of the documentation evidence on 2026-11-23.

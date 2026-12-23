@@ -1,8 +1,8 @@
 # D261-R2-P4-C — Exact public generic FFM contract selected
 
 **Status:** OWNER-SELECTED EXACT PUBLIC CONTRACT (2026-11-24); formal D261 issue remains OPEN for normative publication and implementation conformance.
-**Owner:** [D261 #1158](https://github.com/guillermomolina/protos/issues/1158) in `guillermomolina/protos`.
-**Explicit owner approval:** After the exact P4-C packet was presented, the owner responded verbatim **“apruebo P4-C”** and directed issue/evidence publication. [Owner-selection coordination record](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7129273923).
+**Owner:** [D261 #1158](https://github.com/protoslang/protos/issues/1158) in `guillermomolina/protos`.
+**Explicit owner approval:** After the exact P4-C packet was presented, the owner responded verbatim **“apruebo P4-C”** and directed issue/evidence publication. [Owner-selection coordination record](https://github.com/protoslang/protos/issues/1158#issuecomment-7129273923).
 **Revision-pinned exact candidate and GITHUB010/GITHUB021 evidence:** [D261-R2-P4-C — exact public contract, alternatives, full API signatures and invariant audit](https://github.com/guillermomolina/protos-project-docs/blob/e1b668d37f8e3973dab5081adec52f290fd28880/docs/project/evidence/D261/D261_R2_P4_EXACT_PUBLIC_CONTRACT_GITHUB010_GITHUB021_REVIEW_2026_11_24.md). Approval covers the **complete** exact public candidate (P4-C), **not** just the operation names enumerated below.
 **Product revision inspected by the approved packet:** [`guillermomolina/protos@8c3be22391db29bd4ff1abd102884d07d3b2a50e`](https://github.com/guillermomolina/protos/commit/8c3be22391db29bd4ff1abd102884d07d3b2a50e).
 **Authority:** This decision record is durable and **non-normative**. Public normative semantics belong in `guillermomolina/protos/spec/` after separately authorized specification edits. Repository publication here does not constitute implementation or testing.
@@ -128,7 +128,7 @@ C aggregate-by-value results are independent, owned typed native regions with a 
 - Normative reconciliation remains to be published by the authorized product workflow: `spec/semantics/FFI.md` (primary owner), `MODULES.md`, `SQLITE.md`, `ERRORS.md`, `concurrency/ACTORS.md` and only necessary `OBJECT_MODEL.md`, `CALLABLES.md`, `VALUES_AND_COLLECTIONS.md` cross-references.
 - Production implementation must be sliced by a human-executor work plan into descriptor/layout ABI, bounded owned/borrowed native memory, call group ABI/Native Image exact registration, Map/Object snapshot adapter and independent C fixture conformance. Cite **exact production methods/annotations** in GraalPy/TruffleRuby before any new Java production code; no invented Java infrastructure, global lock, Java class per C struct or alternative foreign callback scheduler.
 - Run **actual** compilation, native fixtures, R1 regressions, JVM and installed Native Image distribution tests with explicit evidence and negative cases (unsupported signature, owner reuse, reflected names, epoch invalidation, union nested fields, lack of native callbacks). Do not infer those passes from the current record.
-- Issue [D261](https://github.com/guillermomolina/protos/issues/1158) remains **OPEN / `status:ready`** for those concrete remaining gates. Neither [PLAT077](https://github.com/guillermomolina/protos/issues/1146) nor D262/I173 is reopened by this approval.
+- Issue [D261](https://github.com/protoslang/protos/issues/1158) remains **OPEN / `status:ready`** for those concrete remaining gates. Neither [PLAT077](https://github.com/protoslang/protos/issues/1146) nor D262/I173 is reopened by this approval.
 
 ```text
 D261_R2_P4_C=OWNER_APPROVED

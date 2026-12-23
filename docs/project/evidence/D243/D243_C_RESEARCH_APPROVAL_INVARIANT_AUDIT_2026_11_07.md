@@ -2,7 +2,7 @@
 
 **2026-11-07; decision evidence, not product implementation/test evidence.**
 
-- [Decision D243/#1069](https://github.com/guillermomolina/protos/issues/1069); [implementation I157/#1090](https://github.com/guillermomolina/protos/issues/1090); [ratified non-normative contract](../../decisions/language/D243_SECURE_ENTROPY_EXPLICIT_CAPABILITY_C_RATIFIED.md).
+- [Decision D243/#1069](https://github.com/protoslang/protos/issues/1069); [implementation I157/#1090](https://github.com/protoslang/protos/issues/1090); [ratified non-normative contract](../../decisions/language/D243_SECURE_ENTROPY_EXPLICIT_CAPABILITY_C_RATIFIED.md).
 - **PROTOS_REVISION=08c27760eb3f85105277e5b1b1b159abbca67ebe**, inspected source on `guillermomolina/protos` (Java 25, version 0.3.453-SNAPSHOT). No I157 sources, tests or native image were produced by D243 research.
 - **OWNER_APPROVAL=EXPLICIT_C**: 2026-11-07 active conversation following detailed D243 A–G research, assistant explicitly recommended **C**, explained C against D; owner replied **«ok apruebo tu elección de C»** and instructed issue and evidence publication. Do not attribute this to a GitHub-authored owner comment. Approval is only C, not D244–D246, broad new permissions, transferable capabilities or HSM/provider extensions.
 

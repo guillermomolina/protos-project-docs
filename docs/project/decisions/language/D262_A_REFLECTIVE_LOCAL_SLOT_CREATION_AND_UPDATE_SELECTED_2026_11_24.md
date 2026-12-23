@@ -2,7 +2,7 @@
 
 **State: OWNER-SELECTED / EXHAUSTIVE AUDIT AND NORMATIVE PUBLICATION PENDING.** This is a non-normative selection record, not a completed ratification or implementation report.
 
-- Live decision: [D262 #1163](https://github.com/guillermomolina/protos/issues/1163).
+- Live decision: [D262 #1163](https://github.com/protoslang/protos/issues/1163).
 - Owner approval: exact response "apruebo A", 2026-11-24, to the presented D262-A contract.
 - Inspected product revision: [c98be4618fa5e8dc7a89f5092d3712616803e501](https://github.com/guillermomolina/protos/tree/c98be4618fa5e8dc7a89f5092d3712616803e501).
 - [Comparative research, GITHUB021 review, provenance and remaining gates](https://github.com/guillermomolina/protos-project-docs/blob/b8ed47535bed22594fd11fb5ccd026ae1da070a6/docs/project/evidence/D262/D262_A_GITHUB010_GITHUB021_OWNER_SELECTION_AND_SOURCE_AUDIT_2026_11_24.md).

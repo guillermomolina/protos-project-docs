@@ -2,7 +2,7 @@
 
 Date: 2026-10-20
 Status: **diagnostic evidence and implementation direction only**; I115-E1 has **not** been reported implemented, tested, or benchmarked.
-Formal references: [PERF042/#871](https://github.com/guillermomolina/protos/issues/871), [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930), parent [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924), historical completed [I115/#931](https://github.com/guillermomolina/protos/issues/931).
+Formal references: [PERF042/#871](https://github.com/protoslang/protos/issues/871), [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930), parent [PLAT066/#924](https://github.com/protoslang/protos/issues/924), historical completed [I115/#931](https://github.com/protoslang/protos/issues/931).
 
 ## 1. Provenance and limitations
 

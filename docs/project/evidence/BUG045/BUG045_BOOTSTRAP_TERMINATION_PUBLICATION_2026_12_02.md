@@ -2,11 +2,11 @@
 
 **Non-normative, revision-bound implementation and closure evidence.**
 
-- Owning Issue: [BUG045 / #1243](https://github.com/guillermomolina/protos/issues/1243).
+- Owning Issue: [BUG045 / #1243](https://github.com/protoslang/protos/issues/1243).
 - PROTOS_REVISION: [c9c78f68882bc73c4b9920957ba9556f4133eaf2](https://github.com/guillermomolina/protos/commit/c9c78f68882bc73c4b9920957ba9556f4133eaf2).
 - Version: 0.4.265-SNAPSHOT.
 - Commit: `BUG045: Preserve Actor bootstrap custody and cleanup ordering during termination`.
-- Governing authority: [D251-A1 / #1088](https://github.com/guillermomolina/protos/issues/1088), [I158 / #1091](https://github.com/guillermomolina/protos/issues/1091), [ACTORS.md](https://github.com/guillermomolina/protos/blob/c9c78f68882bc73c4b9920957ba9556f4133eaf2/spec/concurrency/ACTORS.md), [FUTURES_AND_TASKS.md §29](https://github.com/guillermomolina/protos/blob/c9c78f68882bc73c4b9920957ba9556f4133eaf2/spec/concurrency/FUTURES_AND_TASKS.md), and [DISTRIBUTED_RUNTIME.md](https://github.com/guillermomolina/protos/blob/c9c78f68882bc73c4b9920957ba9556f4133eaf2/spec/concurrency/DISTRIBUTED_RUNTIME.md).
+- Governing authority: [D251-A1 / #1088](https://github.com/protoslang/protos/issues/1088), [I158 / #1091](https://github.com/protoslang/protos/issues/1091), [ACTORS.md](https://github.com/guillermomolina/protos/blob/c9c78f68882bc73c4b9920957ba9556f4133eaf2/spec/concurrency/ACTORS.md), [FUTURES_AND_TASKS.md §29](https://github.com/guillermomolina/protos/blob/c9c78f68882bc73c4b9920957ba9556f4133eaf2/spec/concurrency/FUTURES_AND_TASKS.md), and [DISTRIBUTED_RUNTIME.md](https://github.com/guillermomolina/protos/blob/c9c78f68882bc73c4b9920957ba9556f4133eaf2/spec/concurrency/DISTRIBUTED_RUNTIME.md).
 
 ## Diagnosis and disposition
 

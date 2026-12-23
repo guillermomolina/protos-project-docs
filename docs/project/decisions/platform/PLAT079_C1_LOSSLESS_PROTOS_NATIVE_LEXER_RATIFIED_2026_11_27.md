@@ -1,7 +1,7 @@
 # PLAT079-C1 — Lossless Protos-native lexer: selected exact architecture
 
 Date: 2026-11-27. Authority: non-normative platform architecture and first-party package contract, not a Core or public Standard Library specification.
-Live coordination: [PLAT079 #1206](https://github.com/guillermomolina/protos/issues/1206).
+Live coordination: [PLAT079 #1206](https://github.com/protoslang/protos/issues/1206).
 Preceding [C direction](PLAT079_C_PROTOS_NATIVE_LEXER_DIRECTION_SELECTED_2026_11_27.md) remains authoritative where unchanged.
 Research baseline: [Protos facde992e6f6d9f11ae1a3ed64e9140a70976e50](https://github.com/guillermomolina/protos/tree/facde992e6f6d9f11ae1a3ed64e9140a70976e50); website 67d8e311452b98fa997d738cf5852c312e539e01.
 
@@ -57,4 +57,4 @@ Retain existing first 64 candidate blocks and per-block maximum 32,768 UTF-16 un
 
 One slice: complete Unicode/data, cursor, strict/recovery lexer, highlighting, tests, docs/package and measured validation. Internal checkpoints allowed; no separate publications required. Before production changes complete applicable normative whole-document audit and reconcile exact spec behavior; no unapproved semantic change. Required checks: reproducible data equality/licensing; XID full repertoire and official NormalizationTest; Java differential kinds/spellings/values/trivia/scalar spans and independent grammar arbitration; negative tests, progress, gap/overlap/EOF/source fidelity, malformed recovery and limits; corpus of .protos and actual Markdown Protos fences, self-analysis; UTF-8 BOM/NUL/CRLF and adversarial combining marks; cold/warm JVM and installed Native amd64, growth, allocations, throughput and meaningful guest Tier-2 evidence; no code execution or new authority. WEB016 owns Shiki visual baseline and actual safe HTML/DOM integration gates, coordinated with D267. Human executes tests/builds; no evidence here of any executable pass. Reopen design only if evidence requires a material delta; do not invent performance thresholds or claim tests not executed.
 
-See [C1 research evidence](../../evidence/PLAT079/PLAT079_C1_EXACT_CONTRACT_RESEARCH_AND_APPROVAL_2026_11_27.md) and [research checkpoint](https://github.com/guillermomolina/protos/issues/1206#issuecomment-7208872287). This publication records the exact approved design and transfers implementation checks, not a claim of completed product implementation or GITHUB010 whole-document audit.
+See [C1 research evidence](../../evidence/PLAT079/PLAT079_C1_EXACT_CONTRACT_RESEARCH_AND_APPROVAL_2026_11_27.md) and [research checkpoint](https://github.com/protoslang/protos/issues/1206#issuecomment-7208872287). This publication records the exact approved design and transfers implementation checks, not a claim of completed product implementation or GITHUB010 whole-document audit.

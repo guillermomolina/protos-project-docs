@@ -4,8 +4,8 @@ Date: 2026-12-03.
 
 ## Exact publication identity
 
-- Implementation owner: [I192 #1258](https://github.com/guillermomolina/protos/issues/1258).
-- Design owner: [D273 #1256](https://github.com/guillermomolina/protos/issues/1256).
+- Implementation owner: [I192 #1258](https://github.com/protoslang/protos/issues/1258).
+- Design owner: [D273 #1256](https://github.com/protoslang/protos/issues/1256).
 - PROTOS_REVISION: [8a99648df98cc368301f408614838cfcfafb8ea1](https://github.com/guillermomolina/protos/commit/8a99648df98cc368301f408614838cfcfafb8ea1), verified on main; parent f385d69c33bd70fbb363c3a566b2cbaba10b598e.
 - Implementation version: [0.4.270-SNAPSHOT](https://github.com/guillermomolina/protos/blob/8a99648df98cc368301f408614838cfcfafb8ea1/pom.xml); [implementation changelog](https://github.com/guillermomolina/protos/blob/8a99648df98cc368301f408614838cfcfafb8ea1/CHANGELOG.md).
 - Normative revision: [0.1.524](https://github.com/guillermomolina/protos/blob/8a99648df98cc368301f408614838cfcfafb8ea1/spec/PROTOS_SPEC_CHANGELOG.md); [HTML normative owner, sections 6.2.1 and 7.1](https://github.com/guillermomolina/protos/blob/8a99648df98cc368301f408614838cfcfafb8ea1/spec/semantics/HTML.md).

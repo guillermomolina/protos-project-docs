@@ -1,8 +1,8 @@
 # I167 — Protos-first module import production cutover: source and validation evidence
 
 **Date:** 2026-11-15 (Europe/Madrid).
-**Issue:** [I167 — production implementation, #1125](https://github.com/guillermomolina/protos/issues/1125).
-**Architecture:** [PLAT075 #1124](https://github.com/guillermomolina/protos/issues/1124); [PLAT025 #368](https://github.com/guillermomolina/protos/issues/368) continues to own the Bytecode child/C-prime composition.
+**Issue:** [I167 — production implementation, #1125](https://github.com/protoslang/protos/issues/1125).
+**Architecture:** [PLAT075 #1124](https://github.com/protoslang/protos/issues/1124); [PLAT025 #368](https://github.com/protoslang/protos/issues/368) continues to own the Bytecode child/C-prime composition.
 **Exact published implementation revision:** [`guillermomolina/protos@86f705237c15f51717dbcadeb6a6fa49d318b3ed`](https://github.com/guillermomolina/protos/commit/86f705237c15f51717dbcadeb6a6fa49d318b3ed).
 **Published commit subject:** `I167: Promote Protos-first module import to production`.
 **Parent baseline:** [`5b5580ff49e2e3a379c8eb0a63d2906d98a43800`](https://github.com/guillermomolina/protos/commit/5b5580ff49e2e3a379c8eb0a63d2906d98a43800).

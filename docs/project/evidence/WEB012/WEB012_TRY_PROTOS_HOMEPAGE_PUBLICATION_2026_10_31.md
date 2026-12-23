@@ -4,7 +4,7 @@
 
 **Owning issue:** [WEB012 / guillermomolina/protos-website#8](https://github.com/guillermomolina/protos-website/issues/8).
 
-**Related historic work:** [WEB002 / guillermomolina/protos#387](https://github.com/guillermomolina/protos/issues/387) (closed newcomer-conversion work) and [WEB001 / protos#278](https://github.com/guillermomolina/protos/issues/278) (closed website foundation).
+**Related historic work:** [WEB002 / guillermomolina/protos#387](https://github.com/protoslang/protos/issues/387) (closed newcomer-conversion work) and [WEB001 / protos#278](https://github.com/protoslang/protos/issues/278) (closed website foundation).
 
 **Exact website commit:** [f8856ef9190bd2eb07bd59f4e9554a409c6cb4c1](https://github.com/guillermomolina/protos-website/commit/f8856ef9190bd2eb07bd59f4e9554a409c6cb4c1).
 
@@ -65,7 +65,7 @@ On 2026-10-31 the owner explicitly reported **published**. The exact private pro
 ## Coordination
 
 - [Website WEB012 #8](https://github.com/guillermomolina/protos-website/issues/8) remains the live authority for any pending direct production acceptance.
-- [Protos WEB002 #387](https://github.com/guillermomolina/protos/issues/387) is a completed, historic predecessor. This milestone does not reopen it or create a second owner of website-local implementation.
+- [Protos WEB002 #387](https://github.com/protoslang/protos/issues/387) is a completed, historic predecessor. This milestone does not reopen it or create a second owner of website-local implementation.
 - [Website WEB010 #6](https://github.com/guillermomolina/protos-website/issues/6) remains independently responsible for exact-source documentation refresh and is not implicitly superseded.
 - Protos specification and runtime semantics remain governed by guillermomolina/protos. GitHub Releases remain the asset authority; website publication is not a Protos release.
 

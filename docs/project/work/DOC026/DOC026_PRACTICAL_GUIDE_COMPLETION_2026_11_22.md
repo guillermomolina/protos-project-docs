@@ -1,7 +1,7 @@
 # DOC026 — Practical programming guide completion
 
 **Date:** 2026-11-22  
-**Formal owner:** [DOC026 #1144](https://github.com/guillermomolina/protos/issues/1144)  
+**Formal owner:** [DOC026 #1144](https://github.com/protoslang/protos/issues/1144)  
 **PROTOS_REVISION:** `b0bbcae2e69b888cbb3d64c471791a0251ef3b4b`  
 **Published product commit:** https://github.com/guillermomolina/protos/commit/b0bbcae2e69b888cbb3d64c471791a0251ef3b4b  
 **Revision-bound evidence:** [DOC026 publication and validation](../../evidence/DOC026/DOC026_PRACTICAL_PROGRAMMING_GUIDE_PUBLICATION_2026_11_22.md)

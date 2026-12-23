@@ -1,6 +1,6 @@
 # BUG033 — TOOL010 D237 named-argument preservation and closure evidence
 
-- **Work item:** [BUG033 #1041](https://github.com/guillermomolina/protos/issues/1041).
+- **Work item:** [BUG033 #1041](https://github.com/protoslang/protos/issues/1041).
 - **Date:** 2026-11-03.
 - **Product repository:** `guillermomolina/protos`.
 - **Published product revision:** [`489db6e1dc18554d7b2e5c9a86eca5f8d157f660`](https://github.com/guillermomolina/protos/commit/489db6e1dc18554d7b2e5c9a86eca5f8d157f660), on `main` (confirmed by the maintainer's successful push and independent GitHub readback).
@@ -73,4 +73,4 @@ DURABLE_RECORD_DECISION=REQUIRED_BY_BUG033_CONTRACT_AND_OWNER
 VALIDATION_PROVENANCE=MAINTAINER_REPORTED
 ```
 
-This file is an immutable, non-normative publication evidence snapshot. [BUG033 #1041](https://github.com/guillermomolina/protos/issues/1041) remains the live coordination and closure authority. Its final closure comment must link this record at the **exact project-docs publication revision**, alongside the exact product revision; a moving `main` is not sufficient for cross-repository closure evidence.
+This file is an immutable, non-normative publication evidence snapshot. [BUG033 #1041](https://github.com/protoslang/protos/issues/1041) remains the live coordination and closure authority. Its final closure comment must link this record at the **exact project-docs publication revision**, alongside the exact product revision; a moving `main` is not sufficient for cross-repository closure evidence.

@@ -2,8 +2,8 @@
 
 **Status: RATIFIED PLATFORM ARCHITECTURE — PRODUCT IMPLEMENTATION PENDING.**  
 **Owner approval:** 2026-10-08, exact reply **“apruebo A1”** to the full I087-1 candidate packet.  
-**Decision Issue:** [PLAT055/#844](https://github.com/guillermomolina/protos/issues/844)  
-**Implementation consumer:** [I087/#841](https://github.com/guillermomolina/protos/issues/841) (native child of completed I086/#840).  
+**Decision Issue:** [PLAT055/#844](https://github.com/protoslang/protos/issues/844)  
+**Implementation consumer:** [I087/#841](https://github.com/protoslang/protos/issues/841) (native child of completed I086/#840).  
 **Product revision at approval:** [`protos@6dab6ecc08c9a2102a388e00908c710a15cf2a4c`](https://github.com/guillermomolina/protos/commit/6dab6ecc08c9a2102a388e00908c710a15cf2a4c), implementation `0.3.298-SNAPSHOT`, global normative specification `0.1.451`.  
 **Evidence:** [I087-1 approval, comparisons and GITHUB021 review](../../evidence/I087/I087_1_A1_APPROVAL_AND_INVARIANT_RECONCILIATION.md).
 

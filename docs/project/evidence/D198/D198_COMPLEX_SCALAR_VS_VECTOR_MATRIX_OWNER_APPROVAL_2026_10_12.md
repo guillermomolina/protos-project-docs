@@ -2,7 +2,7 @@
 
 **Date:** 2026-10-12
 **Status:** Explicit bounded owner approval; non-normative architectural clarification, NOT complete D198 ratification.
-**Live decisions:** [D197 / #865](https://github.com/guillermomolina/protos/issues/865) (already RATIFIED/CLOSED), [D198 / #876](https://github.com/guillermomolina/protos/issues/876) (OPEN), [I090 / #868](https://github.com/guillermomolina/protos/issues/868) (remaining public Complex work BLOCKED on D198).
+**Live decisions:** [D197 / #865](https://github.com/protoslang/protos/issues/865) (already RATIFIED/CLOSED), [D198 / #876](https://github.com/protoslang/protos/issues/876) (OPEN), [I090 / #868](https://github.com/protoslang/protos/issues/868) (remaining public Complex work BLOCKED on D198).
 **Product reference:** `guillermomolina/protos` main HEAD `18f71b2a664c56ac808e2f508b6369984de02280` examined for coordination; **no source edits or product tests performed**.
 
 ## Explicit approval provenance and exact scope

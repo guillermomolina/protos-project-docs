@@ -1,6 +1,6 @@
 # DIST022 — Java 25 bytecode and JVM/Native distribution implementation publication
 
-**Date:** 2026-11-07. **Owning issue:** [DIST022 #1085](https://github.com/guillermomolina/protos/issues/1085); **native parent and consumer:** [I156 #1083](https://github.com/guillermomolina/protos/issues/1083). **Approved platform contract:** [PLAT073-C](../../decisions/platform/PLAT073_JAVA_25_FFM_AMENDMENT_TO_PLAT072_E.md), preserving PLAT072/D248-B confinement requirements.
+**Date:** 2026-11-07. **Owning issue:** [DIST022 #1085](https://github.com/protoslang/protos/issues/1085); **native parent and consumer:** [I156 #1083](https://github.com/protoslang/protos/issues/1083). **Approved platform contract:** [PLAT073-C](../../decisions/platform/PLAT073_JAVA_25_FFM_AMENDMENT_TO_PLAT072_E.md), preserving PLAT072/D248-B confinement requirements.
 
 ## Exact source publication
 

@@ -2,7 +2,7 @@
 
 FORMAL_IDENTIFIER=I072
 PHASE=Phase C — execution-context and argument materialization
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/719
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/719
 IMPLEMENTATION_REPOSITORY=guillermomolina/protos
 BASE_PROTOS_REVISION=795c1ea75236e028a42bbfb91f8c26f8d12c73e4
 PROTOS_REVISION=045bfdb8ec3ccaf09be8b35a2053c124a9edebb8

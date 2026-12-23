@@ -2,7 +2,7 @@
 
 Date: 2026-12-08. Status: OWNER SELECTED; normative publication and implementation pending.
 
-Owner: [D285 #1392](https://github.com/guillermomolina/protos/issues/1392). The project owner explicitly stated "Apruebo D285-B1" in the active conversation after presentation of the exact candidate. [Revision-pinned comparative evidence and approval provenance](https://github.com/guillermomolina/protos-project-docs/blob/241feb3a86f9aac9089db1ea043543dae8420d71/docs/project/evidence/D285/D285_B1_COMPARATIVE_RESEARCH_AND_APPROVAL_2026_12_08.md).
+Owner: [D285 #1392](https://github.com/protoslang/protos/issues/1392). The project owner explicitly stated "Apruebo D285-B1" in the active conversation after presentation of the exact candidate. [Revision-pinned comparative evidence and approval provenance](https://github.com/guillermomolina/protos-project-docs/blob/241feb3a86f9aac9089db1ea043543dae8420d71/docs/project/evidence/D285/D285_B1_COMPARATIVE_RESEARCH_AND_APPROVAL_2026_12_08.md).
 
 This is a non-normative selected decision record. The sole normative owner remains [TERMINAL.md](https://github.com/guillermomolina/protos/blob/4f340f8d22278587e12f03e24e03367f367e692d/spec/io/TERMINAL.md). D260-B1, PLAT078-A1 and the published LIB032 baseline remain in force except for this explicitly selected additive public delta. LIB034 is an independent related follow-up, not a blocking dependency.
 

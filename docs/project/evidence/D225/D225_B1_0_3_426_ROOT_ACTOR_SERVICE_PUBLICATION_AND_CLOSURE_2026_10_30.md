@@ -1,6 +1,6 @@
 # D225-B1 — RootActor message-service bootstrap: normative and implementation publication (0.3.426)
 
-**Date:** 2026-10-30. **Role:** durable, revision-bound completion evidence for [D225 #992](https://github.com/guillermomolina/protos/issues/992). This record is non-normative: only `guillermomolina/protos/spec/` defines Protos semantics. Live coordination remains with the Issue.
+**Date:** 2026-10-30. **Role:** durable, revision-bound completion evidence for [D225 #992](https://github.com/protoslang/protos/issues/992). This record is non-normative: only `guillermomolina/protos/spec/` defines Protos semantics. Live coordination remains with the Issue.
 
 **PROTOS_REVISION:** [`0ff5c9828e64b9a127d945f4e2cb98053dcb7c23`](https://github.com/guillermomolina/protos/commit/0ff5c9828e64b9a127d945f4e2cb98053dcb7c23)
 **IMPLEMENTATION_VERSION:** `0.3.426-SNAPSHOT`
@@ -62,7 +62,7 @@ The maintainer obeyed the agreed ordering: complete tests and checks before upda
 
 The selected D225-A factory seam had already been normatively published as I133. D225-B1 now supplies the remaining owner-selected initial RootActor service message composition, with its normative specification and implementation in the same product revision. This closes the approved D225 design outcome; unselected B2/C alternatives remain future separate design decisions, not hidden follow-up requirements.
 
-The [D225 Issue #992](https://github.com/guillermomolina/protos/issues/992) is the live closure and status authority. Its final closure comment must reference **PROTOS_REVISION=0ff5c9828e64b9a127d945f4e2cb98053dcb7c23** and the exact **PROJECT_RECORD_REVISION** of the project-docs commit that contains this evidence and the reconciled selected decision. A moving `main` link alone does not satisfy that requirement.
+The [D225 Issue #992](https://github.com/protoslang/protos/issues/992) is the live closure and status authority. Its final closure comment must reference **PROTOS_REVISION=0ff5c9828e64b9a127d945f4e2cb98053dcb7c23** and the exact **PROJECT_RECORD_REVISION** of the project-docs commit that contains this evidence and the reconciled selected decision. A moving `main` link alone does not satisfy that requirement.
 
 `DECISION_APPROVAL_PROVENANCE=PASS`
 `DECISION_INVARIANT_CONSISTENCY=PASS`

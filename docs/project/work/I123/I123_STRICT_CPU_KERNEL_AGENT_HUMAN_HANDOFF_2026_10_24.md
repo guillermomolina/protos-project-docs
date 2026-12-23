@@ -2,8 +2,8 @@
 
 **Status:** implementation instructions prepared, not implemented, not built, not tested. **Date:** 2026-10-24.
 
-- [Formal I123 #960](https://github.com/guillermomolina/protos/issues/960) is the one grouped implementation work item; product repository `guillermomolina/protos`.
-- [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959) remains open; no CPU/GPU acceleration architecture selected.
+- [Formal I123 #960](https://github.com/protoslang/protos/issues/960) is the one grouped implementation work item; product repository `guillermomolina/protos`.
+- [PLAT068 #959](https://github.com/protoslang/protos/issues/959) remains open; no CPU/GPU acceleration architecture selected.
 - [PLAT068 research evidence](../../evidence/PLAT068/PLAT068_PREDECISION_CPU_SIMD_GPU_RESEARCH_2026_10_24.md) has the comparative packet, strict numerical witnesses, per-backend eligibility and upstream primary references.
 - D214-S1 normative source: `spec/semantics/VALUES_AND_COLLECTIONS.md` at [product `798797a72ff3d292b52870da59f595c8607ca2d7`](https://github.com/guillermomolina/protos/commit/798797a72ff3d292b52870da59f595c8607ca2d7); no semantic edits permitted.
 - Observed public main at allocation: `2174e88694d7b1c11b3c7132f827f09dc004c398`. The executor's actual local HEAD is authoritative; do not reset or force-update to this observation. LIB024 was not yet present on the inspected public main, but the owner's in-progress checkout may contain it.

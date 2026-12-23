@@ -2,7 +2,7 @@
 
 Status: **Owner-selected and ratified tooling contract — Candidate C1**.
 
-Owning Issue: [D278 / #1350](https://github.com/guillermomolina/protos/issues/1350).
+Owning Issue: [D278 / #1350](https://github.com/protoslang/protos/issues/1350).
 
 Approval provenance: on 2026-12-06 the project owner explicitly stated "Apruebo **D278-C1**" in the active design interaction, following presentation of the candidate's exact contract, alternatives, capability boundary, compatibility consequences and deferrals. The owner also explicitly authorized bounded direct publication of this record in this repository. This selection is not evidence that implementation or validation has occurred.
 

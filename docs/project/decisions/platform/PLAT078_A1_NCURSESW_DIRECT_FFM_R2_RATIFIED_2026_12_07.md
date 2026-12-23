@@ -3,10 +3,10 @@
 **Owner selected: 2026-12-07. Scope: platform/backend architecture only.**
 This is a non-normative durable decision, not a product specification or a claim of full terminal conformance.
 
-- [PLAT078 #1155](https://github.com/guillermomolina/protos/issues/1155)
-- [D260 #1154](https://github.com/guillermomolina/protos/issues/1154)
-- [LIB032 #1152](https://github.com/guillermomolina/protos/issues/1152)
-- [D261 #1158](https://github.com/guillermomolina/protos/issues/1158) / [I174 #1166](https://github.com/guillermomolina/protos/issues/1166): FFM R2 published.
+- [PLAT078 #1155](https://github.com/protoslang/protos/issues/1155)
+- [D260 #1154](https://github.com/protoslang/protos/issues/1154)
+- [LIB032 #1152](https://github.com/protoslang/protos/issues/1152)
+- [D261 #1158](https://github.com/protoslang/protos/issues/1158) / [I174 #1166](https://github.com/protoslang/protos/issues/1166): FFM R2 published.
 - Product baseline: [52c37d8a8bff0ec602657579ee1e5b43498148e3](https://github.com/guillermomolina/protos/commit/52c37d8a8bff0ec602657579ee1e5b43498148e3).
 - [Native feasibility, GITHUB010 comparison and GITHUB021 invariant/delta record](../../evidence/PLAT078/PLAT078_A1_NATIVE_FEASIBILITY_AND_OWNER_APPROVAL_2026_12_07.md).
 - Owner approval in the active conversation: “apruebo PLAT078-A1”, following the explicit A1 proposal including the D260 exclusivity adjustment. The owner separately authorized direct publication of this bounded project-docs record. This quotation records the conversation, not an owner-authored GitHub comment.

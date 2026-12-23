@@ -2,7 +2,7 @@
 
 **Record role:** immutable implementation and human-validation publication evidence, not a normative specification, design approval or live scheduling surface.
 **Date:** 2026-10-19.
-**Issue:** [I116/#935](https://github.com/guillermomolina/protos/issues/935), implementation slice I116-B.
+**Issue:** [I116/#935](https://github.com/protoslang/protos/issues/935), implementation slice I116-B.
 **Product revision (exact):** [`41d45fbfc950f23b6ab56ae68fce08e854e5c0ea`](https://github.com/guillermomolina/protos/commit/41d45fbfc950f23b6ab56ae68fce08e854e5c0ea), published to `main` by the human maintainer, `0.3.384-SNAPSHOT`.
 **Commit subject:** `I116-B: accept optimized Bytecode DSL roots over real DAP (0.3.384)`.
 **Predecessor:** [I116-A product revision `12d9672df656bc72bb7a41a14843876bc01d20e5`](https://github.com/guillermomolina/protos/commit/12d9672df656bc72bb7a41a14843876bc01d20e5), `0.3.383-SNAPSHOT`; [historical I116-A evidence](I116_A_383_UNIFIED_BYTECODE_PUBLICATION_2026_10_19.md).

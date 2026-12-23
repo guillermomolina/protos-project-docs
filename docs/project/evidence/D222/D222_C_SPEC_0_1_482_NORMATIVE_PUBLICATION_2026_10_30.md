@@ -1,10 +1,10 @@
 # D222-C — Normative publication at specification 0.1.482
 
-**Decision:** [D222 #986](https://github.com/guillermomolina/protos/issues/986), explicit project-owner approval of candidate **D222-C** on 2026-10-29.  
+**Decision:** [D222 #986](https://github.com/protoslang/protos/issues/986), explicit project-owner approval of candidate **D222-C** on 2026-10-29.  
 **Original decision:** [optional Router and UrlClient design](../../decisions/language/D222_OPTIONAL_HTTP_ROUTER_AND_URL_CLIENT_2026_10_29.md).  
 **Comparison and owner-approval evidence:** [2026-10-29 research packet](D222_C_REST_HTTP_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_10_29.md).  
 **Exact normative product publication:** [guillermomolina/protos@`8b4ccbf43a1d3208137296fccb068534d4e14019`](https://github.com/guillermomolina/protos/commit/8b4ccbf43a1d3208137296fccb068534d4e14019), 2026-10-30; global spec `0.1.482`, implementation `0.3.423-SNAPSHOT`.  
-**Owning implementation:** [LIB026 #996](https://github.com/guillermomolina/protos/issues/996); [revision-bound implementation evidence](../LIB026/LIB026_0_3_423_HTTP_ROUTER_URLCLIENT_COMPLETION_2026_10_30.md).
+**Owning implementation:** [LIB026 #996](https://github.com/protoslang/protos/issues/996); [revision-bound implementation evidence](../LIB026/LIB026_0_3_423_HTTP_ROUTER_URLCLIENT_COMPLETION_2026_10_30.md).
 
 ## Ratification boundary
 
@@ -29,4 +29,4 @@ The selected public contracts are now `Router.compile(routes) -> handler` and `U
 
 The same 23-path product commit delivers both optional modules, normative specification, specification changelog, conformance/integration tests, examples, guide and version/changelog. The maintainer reports clean `git diff --check` and local `make test` and `make check` PASS after correcting the two whole-suite discoveries. The normative revision is published; this evidence records it after the fact, without manufacturing a second normative decision or retroactively modifying the 2026-10-29 approval.
 
-**Excluded:** an `std:rest/*` framework, automatic redirect/retry, implicit authority, JSON conventions, or resolution of [D225 #992](https://github.com/guillermomolina/protos/issues/992).
+**Excluded:** an `std:rest/*` framework, automatic redirect/retry, implicit authority, JSON conventions, or resolution of [D225 #992](https://github.com/protoslang/protos/issues/992).

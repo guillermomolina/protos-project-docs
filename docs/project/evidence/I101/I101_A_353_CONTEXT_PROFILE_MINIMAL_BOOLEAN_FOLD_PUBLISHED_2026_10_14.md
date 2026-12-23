@@ -1,8 +1,8 @@
 # I101-A — Published Context-owned compilation profiles and minimal Boolean-control folding
 
 **Evidence date:** 2026-10-14  
-**Owning formal work:** [I101 / #892](https://github.com/guillermomolina/protos/issues/892) — slice A only; I101 remains OPEN for B and C.  
-**Governing ratification:** [PLAT058-D / #891](https://github.com/guillermomolina/protos/issues/891), [ratified architecture](../../decisions/platform/PLAT058_PROFILE_SPECIALIZED_MINIMAL_LOWERING_AND_BUILDER_ORACLES.md).  
+**Owning formal work:** [I101 / #892](https://github.com/protoslang/protos/issues/892) — slice A only; I101 remains OPEN for B and C.  
+**Governing ratification:** [PLAT058-D / #891](https://github.com/protoslang/protos/issues/891), [ratified architecture](../../decisions/platform/PLAT058_PROFILE_SPECIALIZED_MINIMAL_LOWERING_AND_BUILDER_ORACLES.md).  
 **PROTOS_REVISION:** `97404f1cc1c1d678c66ef598b47cf62d32014f21`  
 **Product version:** `0.3.353-SNAPSHOT`  
 **Verified product publication:** https://github.com/guillermomolina/protos/commit/97404f1cc1c1d678c66ef598b47cf62d32014f21  
@@ -49,12 +49,12 @@ The coordinating agent independently verified the published commit SHA, version/
 - **B — broader proof-backed minimal physical emission:** extend justified cases across canonical Boolean selector families, eligible literal/binding Closure calls and simple pure arithmetic where semantically proven. Each *new physical-elimination claim* needs its own independent handwritten Builder-oracle structural comparison, correct guarded fallback, and negative semantic witnesses. Do not infer an unsafe fold from the I101-A literal example.
 - **C — cross-family acceptance:** reconcile NORMAL/DEBUG instruction and group shapes, source/debug scopes, reparse, Context/Task, captures, ReturnHome and continuation behavior; use compiled graph and performance observations only as secondary evidence rather than as replacement for bytecode/oracle acceptance.
 
-No separate child Issue is opened for these internal slices; live status, priority and scheduling remain owned by [I101 / #892](https://github.com/guillermomolina/protos/issues/892).
+No separate child Issue is opened for these internal slices; live status, priority and scheduling remain owned by [I101 / #892](https://github.com/protoslang/protos/issues/892).
 
 ## Revision-bound references
 
 - [Exact product commit `97404f1cc1c1`](https://github.com/guillermomolina/protos/commit/97404f1cc1c1d678c66ef598b47cf62d32014f21)
 - [Published I101 focal Java fixture](https://github.com/guillermomolina/protos/blob/97404f1cc1c1d678c66ef598b47cf62d32014f21/src/test/java/com/guillermomolina/protos/execution/ProtosI101ProfileSpecializedLoweringTest.java)
 - [Published I101 changelog](https://github.com/guillermomolina/protos/blob/97404f1cc1c1d678c66ef598b47cf62d32014f21/CHANGELOG.md)
-- [I101 owning issue](https://github.com/guillermomolina/protos/issues/892)
+- [I101 owning issue](https://github.com/protoslang/protos/issues/892)
 - [PLAT058-D decision](../../decisions/platform/PLAT058_PROFILE_SPECIALIZED_MINIMAL_LOWERING_AND_BUILDER_ORACLES.md)

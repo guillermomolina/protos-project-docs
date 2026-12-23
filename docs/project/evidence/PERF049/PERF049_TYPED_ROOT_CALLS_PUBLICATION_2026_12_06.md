@@ -1,6 +1,6 @@
 # PERF049 — Typed root-call adoption and publication evidence
 
-Date: 2026-12-06. Non-normative snapshot. Owner: [PERF049 #1230](https://github.com/guillermomolina/protos/issues/1230); parent [UPSTREAM007 #1229](https://github.com/guillermomolina/protos/issues/1229). Maintainer approved combined adoption after the measurements.
+Date: 2026-12-06. Non-normative snapshot. Owner: [PERF049 #1230](https://github.com/protoslang/protos/issues/1230); parent [UPSTREAM007 #1229](https://github.com/protoslang/protos/issues/1229). Maintainer approved combined adoption after the measurements.
 
 ## Publication
 
@@ -37,4 +37,4 @@ Positive values represent elapsed-time reduction. 120/120 correct outputs; AFTER
 
 ## BUG044 remains independent
 
-[BUG044 #1225](https://github.com/guillermomolina/protos/issues/1225) remains open/blocked on [oracle/graal #15311](https://github.com/oracle/graal/issues/15311). The temporary 64 MiB mitigation was integrated by [PR #1316](https://github.com/guillermomolina/protos/pull/1316) at the base revision above. The unchanged regression was run in ten independent processes for each dispatcher at 16 MiB using `PROTOS_REPOSITORY_TEST_SCOPE=core bin/protos test --jobs 1 --file protos/tests/conformance/regression/deep-recursive-closure-call-stack-capacity.protos`. Both 10/10 PASS; all return codes zero. The intermittent baseline failure did not reproduce, so no causal reduction in stack usage or definitive fix is established. Original 64 MiB budget restored and repackaged. Do not remove the temporary budget, weaken tests or close BUG044 on this evidence.
+[BUG044 #1225](https://github.com/protoslang/protos/issues/1225) remains open/blocked on [oracle/graal #15311](https://github.com/oracle/graal/issues/15311). The temporary 64 MiB mitigation was integrated by [PR #1316](https://github.com/guillermomolina/protos/pull/1316) at the base revision above. The unchanged regression was run in ten independent processes for each dispatcher at 16 MiB using `PROTOS_REPOSITORY_TEST_SCOPE=core bin/protos test --jobs 1 --file protos/tests/conformance/regression/deep-recursive-closure-call-stack-capacity.protos`. Both 10/10 PASS; all return codes zero. The intermittent baseline failure did not reproduce, so no causal reduction in stack usage or definitive fix is established. Original 64 MiB budget restored and repackaged. Do not remove the temporary budget, weaken tests or close BUG044 on this evidence.

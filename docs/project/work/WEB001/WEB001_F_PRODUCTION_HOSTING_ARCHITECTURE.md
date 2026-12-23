@@ -1,8 +1,8 @@
 # WEB001-F — Production hosting architecture
 
 GitHub coordination: Issue
-[#294](https://github.com/guillermomolina/protos/issues/294), child of
-WEB001 / [#278](https://github.com/guillermomolina/protos/issues/278).
+[#294](https://github.com/protoslang/protos/issues/294), child of
+WEB001 / [#278](https://github.com/protoslang/protos/issues/278).
 
 Status: **RATIFIED / CLOSED — CANDIDATE B SELECTED**
 

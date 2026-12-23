@@ -2,14 +2,14 @@
 
 **State:** RATIFIED after exact owner approval and reapproval of the host-name-service cache qualification, 2026-10-29.
 
-**Live decision:** [D223 #987](https://github.com/guillermomolina/protos/issues/987). **Implementation:** [I132 #990](https://github.com/guillermomolina/protos/issues/990).
+**Live decision:** [D223 #987](https://github.com/protoslang/protos/issues/987). **Implementation:** [I132 #990](https://github.com/protoslang/protos/issues/990).
 **Normative source:** [guillermomolina/protos@aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9](https://github.com/guillermomolina/protos/commit/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9), specification revision `0.1.480`, primarily [`spec/io/NETWORK.md` §14](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/spec/io/NETWORK.md) and [`PROCESS_IO.md`](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/spec/io/PROCESS_IO.md).
 **Implementation evidence:** [I132-A / `0.3.421`](../../evidence/I132/I132_A_0_3_421_RESOLVER_COMPLETION_2026_10_29.md), published at project-docs revision [`704a9f5b8c1b21510786948a4e89545170f1be56`](https://github.com/guillermomolina/protos-project-docs/commit/704a9f5b8c1b21510786948a4e89545170f1be56).
 **Exact GITHUB021 reconciliation and closure evidence:** [D223 normative ratification](../../evidence/D223/D223_A1_SPEC_0_1_480_RATIFICATION_2026_10_29.md).
 
 ## Approval provenance
 
-1. On 2026-10-29 Guillermo Adrián Molina selected the entire D223-A1 design with the statement recorded in [D223 #987](https://github.com/guillermomolina/protos/issues/987): “Apruebo el contrato completo D223-A1 propuesto, incluidos sus límites y aplazamientos.”
+1. On 2026-10-29 Guillermo Adrián Molina selected the entire D223-A1 design with the statement recorded in [D223 #987](https://github.com/protoslang/protos/issues/987): “Apruebo el contrato completo D223-A1 propuesto, incluidos sus límites y aplazamientos.”
 2. After implementation, the published `NETWORK.md` §14.9 explicitly qualified A1's original cache-isolation promise: no **Protos-managed** mutable caches or result state cross Resolver authorities/Contexts, while caching internal to an authorized host name service (JVM/OS) is excluded from that promise. This was surfaced as an observable narrowing, not presumed from the original A1 approval.
 3. The owner was asked, verbatim, “¿Apruebas la excepción de §14.9 que limita el aislamiento a las cachés gestionadas por Protos y excluye las cachés internas del servicio de nombres del sistema operativo o JVM?” The immediately following owner response on 2026-10-29 was **“Si apruebo”**. This is explicit approval of the exact published qualification, not a generic instruction to continue.
 4. The approval does **not** extend any deferred facility or authorize a new implicit Network/Resolver grant. No additional product edit or build is entailed by recording the already-published, now-approved §14.9 text.

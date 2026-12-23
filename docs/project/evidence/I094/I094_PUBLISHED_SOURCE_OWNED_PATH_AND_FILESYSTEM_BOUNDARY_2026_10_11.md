@@ -26,7 +26,7 @@
 
 **Exception outcome for I094: ACCEPTED_HISTORICAL_NONCONFORMANCE.** The published [`guillermomolina/protos@0980d59b9f654b1668f836f1c5286dedab90770b`](https://github.com/guillermomolina/protos/commit/0980d59b9f654b1668f836f1c5286dedab90770b) genuinely omits the version bump and same-commit changelog required for changes under `src/` and `protos/lib/`. The record retains that noncompliance rather than claiming retroactive conformance. The owner explicitly accepts this historical deviation; no new product source/metadata edits, retroactive release, fabricated test PASS, or Git history rewrite are requested. The implementation and human-reported validation remain as originally published.
 
-**Separate still-open structural condition:** the approved metadata exception **does not** waive GITHUB006/GITHUB015 native issue hierarchy. At this reconciliation, GitHub `GET /repos/guillermomolina/protos/issues/875/parent` returned **404 No parent issue found**, and `GET /repos/guillermomolina/protos/issues/874/sub_issues` returned an **empty list**. I094 [#875](https://github.com/guillermomolina/protos/issues/875) must be attached as a **native sub-issue** of AUD021 [#874](https://github.com/guillermomolina/protos/issues/874); textual references and this durable record cannot substitute for the native relationship. The project retains I094 and AUD021 in `status:review` until that distinct postcondition is verified.
+**Separate still-open structural condition:** the approved metadata exception **does not** waive GITHUB006/GITHUB015 native issue hierarchy. At this reconciliation, GitHub `GET /repos/guillermomolina/protos/issues/875/parent` returned **404 No parent issue found**, and `GET /repos/guillermomolina/protos/issues/874/sub_issues` returned an **empty list**. I094 [#875](https://github.com/protoslang/protos/issues/875) must be attached as a **native sub-issue** of AUD021 [#874](https://github.com/protoslang/protos/issues/874); textual references and this durable record cannot substitute for the native relationship. The project retains I094 and AUD021 in `status:review` until that distinct postcondition is verified.
 
 The **2026-10-11 historical metadata reconciliation section below remains a true record of that earlier date**; only the **metadata hold** is superseded by the current explicit owner exception.
 
@@ -41,8 +41,8 @@ The **2026-10-11 historical metadata reconciliation section below remains a true
 
 
 **Record date:** 2026-10-11
-**Formal implementation owner:** [I094 / #875](https://github.com/guillermomolina/protos/issues/875)
-**Originating audit:** [AUD021 / #874](https://github.com/guillermomolina/protos/issues/874)
+**Formal implementation owner:** [I094 / #875](https://github.com/protoslang/protos/issues/875)
+**Originating audit:** [AUD021 / #874](https://github.com/protoslang/protos/issues/874)
 **Approved architecture:** Candidate C; see [AUD021-B/C owner approval](../AUD021/AUD021_BC_CANDIDATE_C_OWNER_APPROVAL_AND_IMPLEMENTATION_BOUNDARY_2026_10_11.md)
 **PROTOS_REVISION:** `0980d59b9f654b1668f836f1c5286dedab90770b`
 **Prior product revision:** `b47be4b698ca27b537898abee89dd6f4c8c49fc3`

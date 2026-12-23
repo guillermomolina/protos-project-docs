@@ -1,8 +1,8 @@
 # I086 / PLAT054-3E1 — Published host-entry suspension and authority specification
 
 **Date:** 2026-10-08  
-**Issue:** [I086 / #840](https://github.com/guillermomolina/protos/issues/840)  
-**Design:** [PLAT054 / #838](https://github.com/guillermomolina/protos/issues/838)  
+**Issue:** [I086 / #840](https://github.com/protoslang/protos/issues/840)  
+**Design:** [PLAT054 / #838](https://github.com/protoslang/protos/issues/838)  
 **Product commit:** [`guillermomolina/protos@3bb1278d91ee5cea98031462be2a5c4dd3c89019`](https://github.com/guillermomolina/protos/commit/3bb1278d91ee5cea98031462be2a5c4dd3c89019)  
 **Prior product commit:** `e0bb880584908f65cb78e66896eba334f3d5e13b` (I086-3D)  
 **Normative spec:** **0.1.450** (prior: 0.1.449)  

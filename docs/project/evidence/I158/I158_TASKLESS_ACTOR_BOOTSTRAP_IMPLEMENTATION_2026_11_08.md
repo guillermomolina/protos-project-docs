@@ -1,6 +1,6 @@
 # I158 — Taskless Actor bootstrap suspension (2026-11-08)
 
-Issue: [I158 #1091](https://github.com/guillermomolina/protos/issues/1091). Owner-approved design: [D251-A1 #1088](https://github.com/guillermomolina/protos/issues/1088).
+Issue: [I158 #1091](https://github.com/protoslang/protos/issues/1091). Owner-approved design: [D251-A1 #1088](https://github.com/protoslang/protos/issues/1088).
 
 The implementation permits explicit `Future.value()` suspension in an INITIALIZING Actor's initial SOURCE/MODULE, nested imports and bootstrap binding without allocating an implicit Task or dispatching unrelated same-Actor guest work. Actor-local ownership persists across suspension; safe internal Future completions resume at the suspended point. It preserves single READY cutover, lifecycle/stop custody, SOURCE/MODULE import identity and Process/Context cleanup. Principal additions: `ProtosActorBootstrapSuspension.java`, `ProtosActorBootstrapCPrimeExecution.java`; integrations in `ProtosActorBootstrap.java`, Actor scheduler, execution domain, module runtime, RootActor service hosting, and normative Actor/Future/MODULE specs.
 

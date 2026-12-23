@@ -3,8 +3,8 @@
 **Status:** Evidence of owner-approved D204 Candidate A, not a product implementation or normative spec amendment.
 **Date:** 2026-10-16
 **Source baseline:** [guillermomolina/protos@d1697153256dc3952008cb40e507f09aea0f7101](https://github.com/guillermomolina/protos/commit/d1697153256dc3952008cb40e507f09aea0f7101), version 0.3.369-SNAPSHOT.
-**Authority:** [D204/#905](https://github.com/guillermomolina/protos/issues/905); [PLAT061-B/#903](https://github.com/guillermomolina/protos/issues/903); [I106/#904](https://github.com/guillermomolina/protos/issues/904).
-**Selection:** Owner explicitly approved A on 2026-10-16, with a separate demand for general fact-contract implementation by [I107/#906](https://github.com/guillermomolina/protos/issues/906).
+**Authority:** [D204/#905](https://github.com/protoslang/protos/issues/905); [PLAT061-B/#903](https://github.com/protoslang/protos/issues/903); [I106/#904](https://github.com/protoslang/protos/issues/904).
+**Selection:** Owner explicitly approved A on 2026-10-16, with a separate demand for general fact-contract implementation by [I107/#906](https://github.com/protoslang/protos/issues/906).
 **Decision:** [D204 decision record](../../decisions/language/D204_SUSPENSION_CAPABILITY_NO_NEW_SEMANTICS.md).
 
 ## 1. Normative suspension taxonomy

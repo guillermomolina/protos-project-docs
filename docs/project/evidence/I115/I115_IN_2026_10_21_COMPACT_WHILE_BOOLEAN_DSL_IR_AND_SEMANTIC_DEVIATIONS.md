@@ -2,7 +2,7 @@
 
 **Date:** 2026-10-21. **Scope:** the bounded experimental compact-control sequence **I115-I/J/K/L/M/N**, not the accumulated deviations of earlier I115-A through I115-H. **Classification:** technical evidence, NOT normative Protos conformance, NOT a ratified design decision, NOT a measured throughput or latency speedup.
 **Repository:** [guillermomolina/protos](https://github.com/guillermomolina/protos), branch `I115`, inspected remote head [`04c04e998d1c`](https://github.com/guillermomolina/protos/commit/04c04e998d1cefd0e7c55ab335ad704607f652b2). Product `main` incorporation, POM/version/changelog update, tag, and release **are not claimed**.
-**Live ownership:** [I115 #931](https://github.com/guillermomolina/protos/issues/931) (implementation), [PLAT066-C #930](https://github.com/guillermomolina/protos/issues/930) (architectural experiment), [PERF039 #858](https://github.com/guillermomolina/protos/issues/858) (peer workload definitions), [PERF041 #863](https://github.com/guillermomolina/protos/issues/863) (Boolean control measurements). This slice is accepted by the maintainer; parent work items remain open.
+**Live ownership:** [I115 #931](https://github.com/protoslang/protos/issues/931) (implementation), [PLAT066-C #930](https://github.com/protoslang/protos/issues/930) (architectural experiment), [PERF039 #858](https://github.com/protoslang/protos/issues/858) (peer workload definitions), [PERF041 #863](https://github.com/protoslang/protos/issues/863) (Boolean control measurements). This slice is accepted by the maintainer; parent work items remain open.
 
 ## 1. Comparable source programs (same algorithm, not identical language protocols)
 

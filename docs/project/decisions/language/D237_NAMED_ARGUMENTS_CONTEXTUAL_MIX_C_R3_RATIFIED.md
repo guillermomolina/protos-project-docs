@@ -1,9 +1,9 @@
 # D237 — Ratified contextual named arguments, stable MIX-C binding, and R3 invocation boundaries
 
-**Status:** RATIFIED LANGUAGE DESIGN — owner approved 2026-11-02; durable record is **non-normative**, and product `spec/` publication and implementation remain the independent responsibility of [I143 #1039](https://github.com/guillermomolina/protos/issues/1039).
-**Design authority:** [D237 #1038](https://github.com/guillermomolina/protos/issues/1038).
+**Status:** RATIFIED LANGUAGE DESIGN — owner approved 2026-11-02; durable record is **non-normative**, and product `spec/` publication and implementation remain the independent responsibility of [I143 #1039](https://github.com/protoslang/protos/issues/1039).
+**Design authority:** [D237 #1038](https://github.com/protoslang/protos/issues/1038).
 **Exact product revision inspected during the investigation:** [`guillermomolina/protos@2e85e8dc0b85548add6962ef6556f24513bc8d05`](https://github.com/guillermomolina/protos/commit/2e85e8dc0b85548add6962ef6556f24513bc8d05). This is a **preimplementation baseline**, not a tested D237 product revision.
-**Approval record sequence:** [syntax + MIX-C checkpoint](../../work/D237/D237_NAMED_ARGUMENTS_MIX_C_OWNER_APPROVAL_2026_11_02.md); [R3 exhaustive research and falsification](../../work/D237/D237_REMAINING_SEMANTICS_FALSIFICATION_PACKET_2026_11_02.md); [syntax approval](https://github.com/guillermomolina/protos/issues/1038#issuecomment-6578019068); [MIX-C approval](https://github.com/guillermomolina/protos/issues/1038#issuecomment-6578425191); [R3 proposed candidate](https://github.com/guillermomolina/protos/issues/1038#issuecomment-6578722646).
+**Approval record sequence:** [syntax + MIX-C checkpoint](../../work/D237/D237_NAMED_ARGUMENTS_MIX_C_OWNER_APPROVAL_2026_11_02.md); [R3 exhaustive research and falsification](../../work/D237/D237_REMAINING_SEMANTICS_FALSIFICATION_PACKET_2026_11_02.md); [syntax approval](https://github.com/protoslang/protos/issues/1038#issuecomment-6578019068); [MIX-C approval](https://github.com/protoslang/protos/issues/1038#issuecomment-6578425191); [R3 proposed candidate](https://github.com/protoslang/protos/issues/1038#issuecomment-6578722646).
 
 ## 1. Owner approval and exact scope
 

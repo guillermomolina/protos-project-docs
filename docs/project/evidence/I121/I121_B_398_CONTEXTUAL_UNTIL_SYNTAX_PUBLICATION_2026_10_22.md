@@ -1,7 +1,7 @@
 # I121-B — Contextual until suffix: verified product publication
 
-**Formal owner:** [I121 #948](https://github.com/guillermomolina/protos/issues/948), second of two implementation slices.
-**Governing decision:** [D212 #947](https://github.com/guillermomolina/protos/issues/947); [durable decision](../../decisions/language/D212_POST_TEST_UNTIL_AND_WHILE_FALSE.md).
+**Formal owner:** [I121 #948](https://github.com/protoslang/protos/issues/948), second of two implementation slices.
+**Governing decision:** [D212 #947](https://github.com/protoslang/protos/issues/947); [durable decision](../../decisions/language/D212_POST_TEST_UNTIL_AND_WHILE_FALSE.md).
 **Exact product commit:** [`7af62b8394b04790b678029501031a12d9d13c4d`](https://github.com/guillermomolina/protos/commit/7af62b8394b04790b678029501031a12d9d13c4d), subject `I121-B: add contextual suffix until syntax lowering to untilTrue (0.3.398)`.
 **Publication date:** 2026-10-22 (per product specification changelog).
 **Maven version:** `0.3.398-SNAPSHOT`, verified in the committed `pom.xml`.

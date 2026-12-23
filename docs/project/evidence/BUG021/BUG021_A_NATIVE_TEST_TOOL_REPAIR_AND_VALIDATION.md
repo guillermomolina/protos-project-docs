@@ -3,7 +3,7 @@
 Date: 2026-10-09
 
 This non-normative evidence record covers the published BUG021-A product
-implementation for [guillermomolina/protos#859](https://github.com/guillermomolina/protos/issues/859).
+implementation for [guillermomolina/protos#859](https://github.com/protoslang/protos/issues/859).
 The Issue remains the live work/closure authority. This record does not create
 new language semantics or assert unpublished runtime acceptance.
 

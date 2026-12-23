@@ -1,19 +1,19 @@
 # D215 — Approved HTTP contract and normative editing handoff
 
-**Date:** 2026-10-24. **Work item:** [D215 #961](https://github.com/guillermomolina/protos/issues/961).
+**Date:** 2026-10-24. **Work item:** [D215 #961](https://github.com/protoslang/protos/issues/961).
 **Class:** owner-approved design **through D215-F9 A–F**, **normative specification ratification pending**. This is non-normative coordination evidence, not a product implementation or a substitute for `spec/`.
 
 ## Provenance and exact state
 
 - Architectural Option A (a general Protos Standard Library HTTP layer over existing explicit TCP/Byte I/O/Futures), A3-minimal (distinct public messages versus private session machinery), and Q0 (one connection-owning Actor with cooperating Tasks, no implicit socket transfer) were approved in the parent design workflow.
-- The [exhaustive P6 comparison and F3–F8 candidate](https://github.com/guillermomolina/protos/issues/961#issuecomment-6385736153), including Erlang/Ranch/Cowboy, Elixir/Bandit, Akka, Pony, Go, Rust, ASGI, Node and Kestrel, was approved **as a whole** by the owner; [P7 records the explicit owner approval](https://github.com/guillermomolina/protos/issues/961#issuecomment-6385790888). Choices: **F3=M1, F4=H1, F5=B1, F6=L1, F7=W1, F8=S1**.
+- The [exhaustive P6 comparison and F3–F8 candidate](https://github.com/protoslang/protos/issues/961#issuecomment-6385736153), including Erlang/Ranch/Cowboy, Elixir/Bandit, Akka, Pony, Go, Rust, ASGI, Node and Kestrel, was approved **as a whole** by the owner; [P7 records the explicit owner approval](https://github.com/protoslang/protos/issues/961#issuecomment-6385790888). Choices: **F3=M1, F4=H1, F5=B1, F6=L1, F7=W1, F8=S1**.
 - When preparing this record, public `guillermomolina/protos` main was [`3f37ef3fdd507504720bf30008317b6304ccffa6`](https://github.com/guillermomolina/protos/commit/3f37ef3fdd507504720bf30008317b6304ccffa6); the proposed `spec/io/HTTP.md` was **not** published. This SHA is a *read-only observation*, **not** a ratification commit. The active local checkout can be ahead; its actual HEAD and dirty paths must be respected.
 - The maintainer reported `git diff --check` clean and all local tests passed. **No D215 file delta, tested SHA or test list was supplied.** Those statements are human-reported checkout status, not independent verification that D215 specification or runtime exists at the observed published revision.
 - No D215 runtime code or HTTP integration test is attributed to this record. The design Issue remains open while ratification is pending; do not create a `LIBxxx` implementation Issue or treat scheduling labels as proof of publication.
 
 ## Additional owner approval — D215-F9 A–F (P9, 2026-10-24)
 
-The owner explicitly said: **“Apruebo D215-F9 completo, puntos A–F. Continúa con la ratificación normativa sin implementar el runtime.”** This is recorded in [D215 P9](https://github.com/guillermomolina/protos/issues/961#issuecomment-6388054314) and supplements F3–F8. It is **not** evidence of a published `spec/io/HTTP.md` or permission to implement the runtime.
+The owner explicitly said: **“Apruebo D215-F9 completo, puntos A–F. Continúa con la ratificación normativa sin implementar el runtime.”** This is recorded in [D215 P9](https://github.com/protoslang/protos/issues/961#issuecomment-6388054314) and supplements F3–F8. It is **not** evidence of a published `spec/io/HTTP.md` or permission to implement the runtime.
 
 The six approved normative refinements, for the local editor to apply exactly, are:
 
@@ -40,7 +40,7 @@ P6 already fixes the remaining editor questions: issue `100 Continue` after admi
 6. **S1/limits and exposure.** `limits` = null or ordinary object containing optional positive-Integer own slots; reject unknown/invalid slots **with an already-failed Future holding fresh `InvalidIOArgument` after successful `serveOne` dispatch**, without HTTP I/O (F9-A explicitly supersedes the earlier P6 synchronous-validation wording); snapshot values before work. Defaults: request line 8192 octets, headers 32768 octets / 100 fields, chunk line 8192, trailers 8192 / 100, decoded request body 33554432, HTTP prefetch <=65536, HTTP I/O chunk <=16384. Overflow-safe quotas; incoming errors can occur during later stream reads after handler effects. No global concurrent admission or scheduling cap in serveOne: the application must bound Tasks and connections. **Do not advertise direct hostile Internet safety**: portable clock, deadline, Future race/select and timeout/admission guarantees are absent, so this initial scope is for loopback, trusted networks or genuinely protective ingress.
 7. **Errors.** `std:http/Server.HttpError` is one ordinary Standard Library error prototype with direct parent Error, not an implicit Core Prelude error. Fresh HTTP failure instances have stable `kind` values `malformedRequest`, `requestLimit`, `invalidResponse`, `unsupportedFeature`, plus optional `status`. Underlying IO errors, Cancelled and handler errors preserve existing identity/category and cleanup precedence. Unexpected handler failure before final commit permits one generic zero-body 500 attempt, but still fails Future with original error; never invent post-commit second response.
 
-**Do not resolve** new message fields, parser ownership states, generic timers, transports, TLS/DNS, HTTP client API, keepalive/multiplexing, trailer verification, routing, auth or package-tool policy by extrapolating beyond the [approved P6 packet](https://github.com/guillermomolina/protos/issues/961#issuecomment-6385736153). If specification authors discover an observable gap requiring substantive selection, record the alternatives in #961 and return for explicit owner approval.
+**Do not resolve** new message fields, parser ownership states, generic timers, transports, TLS/DNS, HTTP client API, keepalive/multiplexing, trailer verification, routing, auth or package-tool policy by extrapolating beyond the [approved P6 packet](https://github.com/protoslang/protos/issues/961#issuecomment-6385736153). If specification authors discover an observable gap requiring substantive selection, record the alternatives in #961 and return for explicit owner approval.
 
 ## Editing agent — next single grouped slice
 
@@ -82,13 +82,13 @@ Use these as *facts and rationale*, not as a request for the editing agent to in
 - Rust hyper/http-body streams and trailer frames demonstrate why message-bounded streaming cannot become ordinary TCP EOF: https://docs.rs/http-body/latest/http_body/ .
 - Python ASGI request/response event contract is a separate public event alphabet **not selected**: https://asgi.readthedocs.io/en/latest/specs/www.html .
 - Kestrel request/response limits and timers, and Node HTTP header/request timeout guidance demonstrate absent direct-Internet protection without portable deadlines: https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/options ; https://nodejs.org/api/http.html .
-- All detailed alternatives, counterexamples and twelve-criterion scoring remain in [D215 P6](https://github.com/guillermomolina/protos/issues/961#issuecomment-6385736153).
+- All detailed alternatives, counterexamples and twelve-criterion scoring remain in [D215 P6](https://github.com/protoslang/protos/issues/961#issuecomment-6385736153).
 
 ## Pending gates
 
 ```ini
 D215_OWNER_APPROVAL=YES_F3_TO_F8_AND_F9_A_TO_F
-D215_F9_APPROVAL_RECORD=https://github.com/guillermomolina/protos/issues/961#issuecomment-6388054314
+D215_F9_APPROVAL_RECORD=https://github.com/protoslang/protos/issues/961#issuecomment-6388054314
 D215_EXACT_PUBLIC_CONTRACT=M1_H1_B1_L1_W1_S1
 NORMATIVE_HTTP_SPEC_PUBLISHED=NO_AS_OF_2026_10_24_OBSERVATION
 HTTP_RUNTIME_IMPLEMENTED=NOT_CLAIMED

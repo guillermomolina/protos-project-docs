@@ -1,7 +1,7 @@
 # D210 — Single standard Closure loop selector and contextual while syntax
 
 **Status:** RATIFIED, owner-approved 2026-10-21.
-**Issue:** https://github.com/guillermomolina/protos/issues/941
+**Issue:** https://github.com/protoslang/protos/issues/941
 **Evidence:** [D210 research and invariant audit](../../evidence/D210/D210_WHILE_SYNTAX_FALSIFICATION_AND_RATIFICATION_2026_10_21.md).
 **Observed product source:** `a48ef2e4ca1619e13e1156405f6cdf77ea15604f`. This is a pre-implementation baseline, not an implementation commit.
 **Approval:** Owner explicitly accepted Q1 candidate C and Q2 real contextual sugar despite incompatible older lexical `while(...){...}` calls. See D210 comments 6311255405, 6311488302 and 6311582929. Implementation remains separate.

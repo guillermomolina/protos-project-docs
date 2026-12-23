@@ -4,7 +4,7 @@
 
 ## Immutable product and workload identities
 
-- Formal owner: [I115 #931](https://github.com/guillermomolina/protos/issues/931), with method-call follow-up in [PERF038 #852](https://github.com/guillermomolina/protos/issues/852).
+- Formal owner: [I115 #931](https://github.com/protoslang/protos/issues/931), with method-call follow-up in [PERF038 #852](https://github.com/protoslang/protos/issues/852).
 - R5 product publication: [`guillermomolina/protos@cb51532254d177dac909021cefb47283f8331a69`](https://github.com/guillermomolina/protos/commit/cb51532254d177dac909021cefb47283f8331a69), branch `I115`; the published commit changes three Java implementation paths and one H7 focal test. The benchmark harness reported `PRODUCT_VERSION=0.3.403-SNAPSHOT` and a clean product working tree at this commit. **This experimental branch's version did not advance from the R4 baseline**; do not infer a product-release version increment.
 - R4 comparator: `guillermomolina/protos@bcf01844f495485145b423eaf2a55589fdb580e1` (reported capture provenance).
 - Peer: GraalPy **25.4.4.1.1**, same host-side benchmark workflow.

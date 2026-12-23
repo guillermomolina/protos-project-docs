@@ -2,9 +2,9 @@
 
 Date: 2026-11-25
 
-- Owning issue: [DOC029 #1179](https://github.com/guillermomolina/protos/issues/1179).
+- Owning issue: [DOC029 #1179](https://github.com/protoslang/protos/issues/1179).
 - PROTOS_REVISION: [d2bd4bed4527ef4856841c95b49f20b068d62d55](https://github.com/guillermomolina/protos/commit/d2bd4bed4527ef4856841c95b49f20b068d62d55).
-- Implementation prerequisite: [I176 #1173](https://github.com/guillermomolina/protos/issues/1173), [product revision 381bcf7cea43f36d49cb7a112bc822d5b5968450](https://github.com/guillermomolina/protos/commit/381bcf7cea43f36d49cb7a112bc822d5b5968450).
+- Implementation prerequisite: [I176 #1173](https://github.com/protoslang/protos/issues/1173), [product revision 381bcf7cea43f36d49cb7a112bc822d5b5968450](https://github.com/guillermomolina/protos/commit/381bcf7cea43f36d49cb7a112bc822d5b5968450).
 - D263-C design authority: [ratified decision](https://github.com/guillermomolina/protos-project-docs/blob/dce1659fef6e0795f1fbc9fb2a5ef38feae688db/docs/project/decisions/language/D263_CONTEXTUAL_MATCH_IMPLICIT_LAZY_ARM_CLOSURES_C_RATIFIED.md).
 - Implementation version unchanged by DOC029: 0.4.223-SNAPSHOT.
 

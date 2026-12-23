@@ -1,6 +1,6 @@
 # PLAT087 — Always-inline lowering of standard-construct literal callbacks with declaration-frame capture (RATIFIED — candidate C, 2026-12-21)
 
-Issue: [PLAT087 #1569](https://github.com/guillermomolina/protos/issues/1569). Base: `origin/main` e028ec0b3. Status: RATIFIED — candidate C, explicitly approved by the owner on 2026-12-21 ([owner decision record](https://github.com/guillermomolina/protos/issues/1569#issuecomment-7904104574)). Implementation: [I218 #1570](https://github.com/guillermomolina/protos/issues/1570), single issue by owner direction.
+Issue: [PLAT087 #1569](https://github.com/protoslang/protos/issues/1569). Base: `origin/main` e028ec0b3. Status: RATIFIED — candidate C, explicitly approved by the owner on 2026-12-21 ([owner decision record](https://github.com/protoslang/protos/issues/1569#issuecomment-7904104574)). Implementation: [I218 #1570](https://github.com/protoslang/protos/issues/1570), single issue by owner direction.
 
 ## 1. Decision
 Replace the analysis-based admission of inline callbacks in

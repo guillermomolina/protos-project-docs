@@ -1,7 +1,7 @@
 # D289-C1-R1 — Ratified explicit portable Protos-first internationalization
 
 Date: 2026-12-09.
-Decision: [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
+Decision: [D289 #1397](https://github.com/protoslang/protos/issues/1397).
 Reviewed product revision: [e59cdf750d4715aa9e4deb3c14985329fc5653f2](https://github.com/guillermomolina/protos/commit/e59cdf750d4715aa9e4deb3c14985329fc5653f2).
 
 **Owner-approved exact design; design ratified and product implementation integrated.**
@@ -21,7 +21,7 @@ The review clarifies one non-contractual sentence in the proposal: duplicate/equ
 
 ## Implementation handoff
 
-Implementation owner: [I204 #1436](https://github.com/guillermomolina/protos/issues/1436), the independent I-family follow-up in the product repository. That Issue owns all normative reconciliation, ordinary Protos implementation, offline generation and notices, tests, guide/API documentation, tutorials, examples and both pending changelog fragments in the same product change. No separate normative Issue or new architecture decision. Product integration and closure evidence are recorded below. No product file or specification has been edited during ratification; no runtime validation is claimed. Implementation must preserve the exact selected R1 and request a new owner decision only if a substantive new choice actually emerges.
+Implementation owner: [I204 #1436](https://github.com/protoslang/protos/issues/1436), the independent I-family follow-up in the product repository. That Issue owns all normative reconciliation, ordinary Protos implementation, offline generation and notices, tests, guide/API documentation, tutorials, examples and both pending changelog fragments in the same product change. No separate normative Issue or new architecture decision. Product integration and closure evidence are recorded below. No product file or specification has been edited during ratification; no runtime validation is claimed. Implementation must preserve the exact selected R1 and request a new owner decision only if a substantive new choice actually emerges.
 
 ## Product integration (2026-12-09)
 

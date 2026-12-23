@@ -1,7 +1,7 @@
 # I103-B — Published Test Tool fixture layout and 30-file directory guard (2026-10-15)
 
 **Record type:** exact-revision intermediate implementation and maintainer-reported validation evidence; **not** closure of parent I103.
-**Live owner:** [I103 / guillermomolina/protos#897](https://github.com/guillermomolina/protos/issues/897).
+**Live owner:** [I103 / guillermomolina/protos#897](https://github.com/protoslang/protos/issues/897).
 **Published product revision:** [`f004063207f827d70734c92ef93a0f0dc633234e`](https://github.com/guillermomolina/protos/commit/f004063207f827d70734c92ef93a0f0dc633234e).
 **Implementation version:** `0.3.362-SNAPSHOT` (updated `pom.xml` and the root `CHANGELOG.md` after green tests).
 **Preceding I103-A publication:** [`cfe41f56eec4ae9cb2c1b582d8ad05ee6ad0f36d`](https://github.com/guillermomolina/protos/commit/cfe41f56eec4ae9cb2c1b582d8ad05ee6ad0f36d).
@@ -53,6 +53,6 @@ The documentation agent independently inspected the committed source paths, guar
 
 ## Remaining I103 scope
 
-Parent [I103/#897](https://github.com/guillermomolina/protos/issues/897) stays **OPEN**: zero violations across the *entire* first-party repository has not been established, and the strict guard remains manual-only. Proceed with the approved Core physical organization (I103-C), then runtime Java and test packages, execution Java and associated JUnit (D/E/F/G), and final enforcement in `make check` plus the actual CI route (H). Re-inventory the current HEAD before each slice.
+Parent [I103/#897](https://github.com/protoslang/protos/issues/897) stays **OPEN**: zero violations across the *entire* first-party repository has not been established, and the strict guard remains manual-only. Proceed with the approved Core physical organization (I103-C), then runtime Java and test packages, execution Java and associated JUnit (D/E/F/G), and final enforcement in `make check` plus the actual CI route (H). Re-inventory the current HEAD before each slice.
 
 See [accepted implementation plan](../../work/I103/I103_DIRECTORY_FILE_LIMIT_IMPLEMENTATION_PLAN.md) and [I103-A published evidence](I103_A_PUBLISHED_DIRECTORY_GUARD_AND_TOOLS_DIST_LAYOUT_2026_10_15.md).

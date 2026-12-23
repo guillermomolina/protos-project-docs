@@ -2,7 +2,7 @@
 
 ## Publication identity
 
-- [BUG056 #1477](https://github.com/guillermomolina/protos/issues/1477)
+- [BUG056 #1477](https://github.com/protoslang/protos/issues/1477)
 - [PR #1479](https://github.com/guillermomolina/protos/pull/1479), merged into main at 16:19:06 UTC on 2026-12-12.
 - PROTOS_REVISION: [`87a2154bd9637619fe28d4f4ac365c0c019c33a9`](https://github.com/guillermomolina/protos/commit/87a2154bd9637619fe28d4f4ac365c0c019c33a9).
 - [Implementation changelog fragment](https://github.com/guillermomolina/protos/blob/87a2154bd9637619fe28d4f4ac365c0c019c33a9/changelog/pending/BUG056.md).

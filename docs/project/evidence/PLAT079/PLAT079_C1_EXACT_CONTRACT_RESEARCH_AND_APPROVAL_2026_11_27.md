@@ -4,7 +4,7 @@ Date: 2026-11-27.
 Protos baseline: [facde992e6f6d9f11ae1a3ed64e9140a70976e50](https://github.com/guillermomolina/protos/tree/facde992e6f6d9f11ae1a3ed64e9140a70976e50).
 Owner statement in active interaction: **"ok apruebo PLAT079-C1, pero no quiero 10 slices, quiero el menor número de slices posibles."** The complete proposal was explicitly approved; six proposed increments are consolidated into a single I-family implementation/publication slice. This record is not a fabricated owner-authored GitHub comment or evidence of execution.
 [Exact selected architecture](../../decisions/platform/PLAT079_C1_LOSSLESS_PROTOS_NATIVE_LEXER_RATIFIED_2026_11_27.md).
-[Original research checkpoint](https://github.com/guillermomolina/protos/issues/1206#issuecomment-7208872287).
+[Original research checkpoint](https://github.com/protoslang/protos/issues/1206#issuecomment-7208872287).
 
 ## Preserved research checkpoint
 

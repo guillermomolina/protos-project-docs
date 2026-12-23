@@ -1,6 +1,6 @@
 # I154 — D247-C Network authority and RootActor CLI service: implementation and validation evidence
 
-**Evidence date:** 2026-11-07. **Implementation:** [I154/#1076](https://github.com/guillermomolina/protos/issues/1076), consuming the [owner-ratified D247-C/#1073](https://github.com/guillermomolina/protos/issues/1073) contract.
+**Evidence date:** 2026-11-07. **Implementation:** [I154/#1076](https://github.com/protoslang/protos/issues/1076), consuming the [owner-ratified D247-C/#1073](https://github.com/protoslang/protos/issues/1073) contract.
 
 - **Exact Protos implementation commit:** [`398e6cb7478b0d7735ffcb6787d43c723cc32937`](https://github.com/guillermomolina/protos/commit/398e6cb7478b0d7735ffcb6787d43c723cc32937), published to `main` by the maintainer; `0.3.451-SNAPSHOT`.
 - Product commit message: `I154: implement D247-C Network grant and RootActor CLI service`.
@@ -47,4 +47,4 @@ A prior `make check` run exposed the I103 direct-file limit in `src/test/java/co
 - [`CHANGELOG.md` at implementation revision](https://github.com/guillermomolina/protos/blob/398e6cb7478b0d7735ffcb6787d43c723cc32937/CHANGELOG.md)
 - [Ratified D247-C decision](../../decisions/tooling/D247_EXPLICIT_NETWORK_ROOTACTOR_SERVICE_CLI_RATIFIED.md)
 - [D247-C research and owner approval evidence](../D247/D247_C_OWNER_APPROVAL_RESEARCH_AND_INVARIANT_AUDIT_2026_11_07.md)
-- [I154/#1076](https://github.com/guillermomolina/protos/issues/1076)
+- [I154/#1076](https://github.com/protoslang/protos/issues/1076)

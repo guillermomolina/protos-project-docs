@@ -1,6 +1,6 @@
 # I123 — strict CPU kernel: human measurement and validation checkpoint (2026-10-24)
 
-**Record role:** provisional, revision-qualified diagnostic evidence. **Owning Issue:** [I123 #960](https://github.com/guillermomolina/protos/issues/960). **Related decision:** [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959). This record is **not** a production optimization, ratification, or I123 closure.
+**Record role:** provisional, revision-qualified diagnostic evidence. **Owning Issue:** [I123 #960](https://github.com/protoslang/protos/issues/960). **Related decision:** [PLAT068 #959](https://github.com/protoslang/protos/issues/959). This record is **not** a production optimization, ratification, or I123 closure.
 
 ## Provenance and authority
 

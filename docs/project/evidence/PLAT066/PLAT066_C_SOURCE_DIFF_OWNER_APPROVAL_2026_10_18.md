@@ -1,6 +1,6 @@
 # PLAT066-C — Source comparison, physical ownership and exact owner approval
 
-**Date:** 2026-10-18. **Issue:** [#930](https://github.com/guillermomolina/protos/issues/930). **Product source revision:** [`fcc5c405413d70df546c5a9e5fa2c57b78c8ec91`](https://github.com/guillermomolina/protos/commit/fcc5c405413d70df546c5a9e5fa2c57b78c8ec91) (`0.3.380-SNAPSHOT`). **GraalPy comparator:** [`graal-25.4.4`](https://github.com/oracle/graalpython/tree/graal-25.4.4). **Approval/decision:** [PLAT066-C durable decision](../../decisions/platform/PLAT066_C_GRAALPY_SHAPED_TERMINAL_CLOSURE_CALL_CONVERGENCE.md). **Implementation:** [I115/#931](https://github.com/guillermomolina/protos/issues/931).
+**Date:** 2026-10-18. **Issue:** [#930](https://github.com/protoslang/protos/issues/930). **Product source revision:** [`fcc5c405413d70df546c5a9e5fa2c57b78c8ec91`](https://github.com/guillermomolina/protos/commit/fcc5c405413d70df546c5a9e5fa2c57b78c8ec91) (`0.3.380-SNAPSHOT`). **GraalPy comparator:** [`graal-25.4.4`](https://github.com/oracle/graalpython/tree/graal-25.4.4). **Approval/decision:** [PLAT066-C durable decision](../../decisions/platform/PLAT066_C_GRAALPY_SHAPED_TERMINAL_CLOSURE_CALL_CONVERGENCE.md). **Implementation:** [I115/#931](https://github.com/protoslang/protos/issues/931).
 
 ## Comparator correctness
 

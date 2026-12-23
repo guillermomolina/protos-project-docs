@@ -1,6 +1,6 @@
 # PLAT060 — B5 comparative source audit, explicit owner approval and GITHUB021 reconciliation
 
-**Evidence date:** 2026-10-15. **Product baseline:** `PROTOS_REVISION=df4142919d0222635ab8f9f8c54e7a1966e6edaa` (read-only, inspected; no product file mutated). **Project-record source baseline before publication:** `PROJECT_RECORD_BASE_REVISION=932e7b2042e58b3fd2121acfc3af2d310e5e23b0`. Ratified decision: [PLAT060 B5](../../decisions/platform/PLAT060_B5_UNIVERSAL_ORDINARY_CLOSURE_CALL_ABI.md). Live authority: [PLAT060/#895](https://github.com/guillermomolina/protos/issues/895).
+**Evidence date:** 2026-10-15. **Product baseline:** `PROTOS_REVISION=df4142919d0222635ab8f9f8c54e7a1966e6edaa` (read-only, inspected; no product file mutated). **Project-record source baseline before publication:** `PROJECT_RECORD_BASE_REVISION=932e7b2042e58b3fd2121acfc3af2d310e5e23b0`. Ratified decision: [PLAT060 B5](../../decisions/platform/PLAT060_B5_UNIVERSAL_ORDINARY_CLOSURE_CALL_ABI.md). Live authority: [PLAT060/#895](https://github.com/protoslang/protos/issues/895).
 
 **Approval provenance:** User/project owner explicitly stated (1) “no quiero abi diferentes para NORMAL/DEBUG”; (2) required B5-vs-C reevaluation with this as a hard premise; (3) “ok apruebo B5” and requested Issue/doc publication. This **approves** a common NORMAL/DEBUG B5 *ordinary Closure-call frame argument ABI*; it **does not approve** independent B6, compressed C, exceptional headerless ABI or eager activation. Architecture ratification ≠ implementation or performance acceptance.
 

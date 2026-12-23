@@ -1,6 +1,6 @@
 # I104 — NORMAL-first Closure entry: compliance closure evidence (2026-10-15)
 
-**Formal owner:** [I104/#899](https://github.com/guillermomolina/protos/issues/899), implementation of owner-ratified [D202/#898](https://github.com/guillermomolina/protos/issues/898).
+**Formal owner:** [I104/#899](https://github.com/protoslang/protos/issues/899), implementation of owner-ratified [D202/#898](https://github.com/protoslang/protos/issues/898).
 **Product revision (published):** [`2263d4f66294817524052b9782ffee1562848a50`](https://github.com/guillermomolina/protos/commit/2263d4f66294817524052b9782ffee1562848a50).
 **Implementation version:** `0.3.365-SNAPSHOT`.
 **Approval/validation date:** 2026-10-15.

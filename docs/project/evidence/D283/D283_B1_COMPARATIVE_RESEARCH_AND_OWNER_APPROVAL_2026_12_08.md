@@ -1,6 +1,6 @@
 # D283-B1 — Comparative research and exact owner approval
 
-Date: 2026-12-08. Non-normative snapshot; [D283 #1390](https://github.com/guillermomolina/protos/issues/1390).
+Date: 2026-12-08. Non-normative snapshot; [D283 #1390](https://github.com/protoslang/protos/issues/1390).
 PROTOS_REVISION: [4f340f8d22278587e12f03e24e03367f367e692d](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d).
 
 ## Approval and invariant review

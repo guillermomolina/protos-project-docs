@@ -1,7 +1,7 @@
 # I071 — D179 C0 frame-native presence implementation evidence
 
 FORMAL_IDENTIFIER=I071
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/717
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/717
 IMPLEMENTATION_REPOSITORY=guillermomolina/protos
 BASE_PROTOS_REVISION=d4ac1c7be600c00c785dc9742dc7aeaeab17eaec
 PROTOS_REVISION=0c9307240796260882ddca27611c91b7ffa4ce3b

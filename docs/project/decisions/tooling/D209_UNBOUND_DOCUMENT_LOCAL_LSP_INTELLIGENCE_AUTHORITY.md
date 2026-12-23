@@ -1,12 +1,12 @@
 # D209 — Unbound document-local LSP intelligence authority
 
 **Status:** RATIFIED — Candidate C, explicitly approved by the project owner on 2026-10-20.
-**Live decision:** [D209 / #936](https://github.com/guillermomolina/protos/issues/936); [exact approval record](https://github.com/guillermomolina/protos/issues/936#issuecomment-6289579502).
-**Implementation consumer:** [LM013 / #861](https://github.com/guillermomolina/protos/issues/861), remains open for implementation and real-editor acceptance.
+**Live decision:** [D209 / #936](https://github.com/protoslang/protos/issues/936); [exact approval record](https://github.com/protoslang/protos/issues/936#issuecomment-6289579502).
+**Implementation consumer:** [LM013 / #861](https://github.com/protoslang/protos/issues/861), remains open for implementation and real-editor acceptance.
 **Decision type:** implementation-independent, observable editor/tooling authority. No Protos language semantics, canonical source identity, ProjectBinding ABI, or Standard Library API changes.
 **Research source revision:** [guillermomolina/protos@d32524bd1dec045966dc33f3a3f58abc4dcf0278](https://github.com/guillermomolina/protos/commit/d32524bd1dec045966dc33f3a3f58abc4dcf0278). The subsequently observed product `main` revision is [0bceacdfc0127453729f346382152bd9908f3de1](https://github.com/guillermomolina/protos/commit/0bceacdfc0127453729f346382152bd9908f3de1); it contains the completed independent BUG022 formatter publication, **not** LM013 implementation.
 **Historical accepted comparator:** [LM010-D bound-project VS Code acceptance](../../evidence/LM010/LM010_D_REAL_VSCODE_ACCEPTANCE_AND_CLOSURE.md) (Native Protos 0.3.312, extension 0.2.2).
-**Supporting investigation:** [D209 decision alternatives and scorecard](https://github.com/guillermomolina/protos/issues/936); [LM013 source-based authority evidence](../../evidence/LM013/LM013_D209_BOUNDARY_AND_RATIFICATION_EVIDENCE.md).
+**Supporting investigation:** [D209 decision alternatives and scorecard](https://github.com/protoslang/protos/issues/936); [LM013 source-based authority evidence](../../evidence/LM013/LM013_D209_BOUNDARY_AND_RATIFICATION_EVIDENCE.md).
 
 ## Selected contract — Candidate C
 
@@ -45,7 +45,7 @@ Keep `textDocument/definition`, `textDocument/references` and `workspace/symbol`
 
 ## Research and selection rationale
 
-[D209 / #936](https://github.com/guillermomolina/protos/issues/936) records the investigated alternatives, twelve-dimension GITHUB010 comparison, confidence, counterexamples and prior-art URLs. The owner was presented with and selected **C** rather than:
+[D209 / #936](https://github.com/protoslang/protos/issues/936) records the investigated alternatives, twelve-dimension GITHUB010 comparison, confidence, counterexamples and prior-art URLs. The owner was presented with and selected **C** rather than:
 
 - **A**: unchanged bound-project-only UI (truthful but leaves basic loose-file assistance absent);
 - **B**: parser syntax only, artificially excluding already available same-document Closure parameter proof;

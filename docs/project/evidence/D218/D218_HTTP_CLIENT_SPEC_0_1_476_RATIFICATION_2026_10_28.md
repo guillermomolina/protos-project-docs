@@ -1,8 +1,8 @@
 # D218-B — HTTP/1.1 explicit-duplex Client normative ratification (spec 0.1.476)
 
 **Recorded:** 2026-10-28. **Role:** exact-revision normative-publication and decision-closure evidence; the normative contract itself lives in `guillermomolina/protos/spec/`.
-**Decision issue:** [D218 #969](https://github.com/guillermomolina/protos/issues/969). **Implementation:** [I127 #970](https://github.com/guillermomolina/protos/issues/970).
-**Owner approval:** [exact Candidate B approval](https://github.com/guillermomolina/protos/issues/969#issuecomment-6460926536), grounded in [comparative research §5](D218_EXPLICIT_DUPLEX_HTTP_CLIENT_COMPARATIVE_RESEARCH_2026_10_28.md).
+**Decision issue:** [D218 #969](https://github.com/protoslang/protos/issues/969). **Implementation:** [I127 #970](https://github.com/protoslang/protos/issues/970).
+**Owner approval:** [exact Candidate B approval](https://github.com/protoslang/protos/issues/969#issuecomment-6460926536), grounded in [comparative research §5](D218_EXPLICIT_DUPLEX_HTTP_CLIENT_COMPARATIVE_RESEARCH_2026_10_28.md).
 **Exact normative/product revision:** [`guillermomolina/protos@6b80a8f70325e20999f55add0ccf8e9c6ec7c8ba`](https://github.com/guillermomolina/protos/commit/6b80a8f70325e20999f55add0ccf8e9c6ec7c8ba), global specification `0.1.476`, product `0.3.410-SNAPSHOT`.
 **Decision record:** [D218 explicit-duplex HTTP Client](../../decisions/language/D218_HTTP_1_1_EXPLICIT_DUPLEX_CLIENT.md).
 

@@ -4,7 +4,7 @@
 
 **Owner-approved and ratified, 2026-12-03. Selected candidate B: generated Surface AST seed and private, process-free compiler Context.** This is a non-normative platform integration decision; it does not assert that I190-B has been implemented or change normative guest semantics.
 
-Live owners: [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241) (architecture), [I190 #1249](https://github.com/guillermomolina/protos/issues/1249) (implementation, exactly A and B).
+Live owners: [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241) (architecture), [I190 #1249](https://github.com/protoslang/protos/issues/1249) (implementation, exactly A and B).
 
 ## Approval provenance and scope
 

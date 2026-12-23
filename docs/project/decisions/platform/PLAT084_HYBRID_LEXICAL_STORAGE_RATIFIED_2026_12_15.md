@@ -1,6 +1,6 @@
 # PLAT084 — Hybrid lexical storage and selective materialization
 
-**Ratified 2026-12-15 — architecture selection only.** [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366) remains open. Owner approval in the active interaction: “ok acepto la propuesta.” This directly follows the Batch 10C twelve-disposition proposal to preserve the I115 hybrid model, reject general frame-only capture, and converge selectively with GraalPy. The owner also explicitly authorized this bounded project-record commit/push. No specific Java change, normative change or implementation acceptance follows from that approval.
+**Ratified 2026-12-15 — architecture selection only.** [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366) remains open. Owner approval in the active interaction: “ok acepto la propuesta.” This directly follows the Batch 10C twelve-disposition proposal to preserve the I115 hybrid model, reject general frame-only capture, and converge selectively with GraalPy. The owner also explicitly authorized this bounded project-record commit/push. No specific Java change, normative change or implementation acceptance follows from that approval.
 
 ## Authority and invariant consistency (GITHUB021)
 

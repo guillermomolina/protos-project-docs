@@ -1,6 +1,6 @@
 # I091 — PLAT056 Candidate C implementation, validation and closure evidence
 
-**Recorded:** 2026-10-12. **Owner:** [I091/#869](https://github.com/guillermomolina/protos/issues/869). **Governing decision:** [PLAT056 Candidate C](../../decisions/platform/PLAT056_PRIMITIVE_FIRST_NUMERIC_GUEST_OBJECT_ARCHITECTURE.md). **Product publication:** [`1fc6899bbc6e18359bd84d2357bd63e78523b53c`](https://github.com/guillermomolina/protos/commit/1fc6899bbc6e18359bd84d2357bd63e78523b53c) (`0.3.341-SNAPSHOT`). **Normative specification:** `0.1.456` in the same product commit.
+**Recorded:** 2026-10-12. **Owner:** [I091/#869](https://github.com/protoslang/protos/issues/869). **Governing decision:** [PLAT056 Candidate C](../../decisions/platform/PLAT056_PRIMITIVE_FIRST_NUMERIC_GUEST_OBJECT_ARCHITECTURE.md). **Product publication:** [`1fc6899bbc6e18359bd84d2357bd63e78523b53c`](https://github.com/guillermomolina/protos/commit/1fc6899bbc6e18359bd84d2357bd63e78523b53c) (`0.3.341-SNAPSHOT`). **Normative specification:** `0.1.456` in the same product commit.
 
 ## Outcome and provenance
 
@@ -50,7 +50,7 @@ The project owner explicitly selected **Reject** for inherited standard structur
 
 **I091 scope is implementation/structural architecture and conformance, not the open benchmark measurements.** PERF040/#862 owns pinned Graal IR/assembly/allocations/steady-state timing and any measured optimization or Tier-2 claim. Existing PERF042/PERF032 follow their own graph acceptance. **I090/#868** retains its independently blocked public Complex interface/mathematics pending **D198/#876** ratification; I091 does not close, unblock or change that gate. I093/#873 owns Protos-first network↔NIO encapsulation; this closure does not claim to refactor that independent host layer.
 
-**Acceptance judgement:** implementation gates F1–F5 are supported at the structural/source level and by human-reported affected and integrated/native tests; no remaining **confirmed** I091-owned production defect is identified in this closure review. The retained exceptions and comparative performance matters are assigned to their existing owners, not hidden as `PASS`. The formal GitHub [I091 issue](https://github.com/guillermomolina/protos/issues/869) remains the live closure authority; this immutable report is revision-coupled evidence, not independent authority to declare it closed.
+**Acceptance judgement:** implementation gates F1–F5 are supported at the structural/source level and by human-reported affected and integrated/native tests; no remaining **confirmed** I091-owned production defect is identified in this closure review. The retained exceptions and comparative performance matters are assigned to their existing owners, not hidden as `PASS`. The formal GitHub [I091 issue](https://github.com/protoslang/protos/issues/869) remains the live closure authority; this immutable report is revision-coupled evidence, not independent authority to declare it closed.
 
 ```text
 FORMAL_IDENTIFIER=I091

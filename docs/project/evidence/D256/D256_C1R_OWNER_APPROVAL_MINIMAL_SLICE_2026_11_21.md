@@ -1,8 +1,8 @@
 # D256-C1R — Owner approval, trusted-native SQLite and minimal implementation slicing
 
 **Date:** 2026-11-21  
-**Live design:** [D256 #1118](https://github.com/guillermomolina/protos/issues/1118)  
-**Delivery owner:** [LIB031 #1120](https://github.com/guillermomolina/protos/issues/1120)  
+**Live design:** [D256 #1118](https://github.com/protoslang/protos/issues/1118)  
+**Delivery owner:** [LIB031 #1120](https://github.com/protoslang/protos/issues/1120)  
 **Prior design:** [D256-C1 architecture](../../decisions/language/D256_C1_PROTOS_FIRST_SQLITE_ARCHITECTURE_APPROVED_2026_11_11.md)  
 **Reconciliation:** [PLAT074 withdrawal after D259](../PLAT074/PLAT074_D259_TRUSTED_SQLITE_CONFINEMENT_WITHDRAWAL_2026_11_21.md)
 
@@ -35,7 +35,7 @@ Thus **D256-C1R is explicitly owner-approved as the selected design direction**,
 | LIB029/LIB030 existing observable behavior | PRESERVED; regressions mandatory |
 | D238 FFI host authorization and no implicit library grant | PRESERVED |
 | D259-B2+A host-trusted in-process native execution | PRESERVED |
-| Earlier D256-C1 effective native filesystem confinement gate | SUPERSEDED explicitly by owner-selected trusted-native boundary; [PLAT074 #1122](https://github.com/guillermomolina/protos/issues/1122) `not_planned` |
+| Earlier D256-C1 effective native filesystem confinement gate | SUPERSEDED explicitly by owner-selected trusted-native boundary; [PLAT074 #1122](https://github.com/protoslang/protos/issues/1122) `not_planned` |
 | Actor-local resources and synchronous FFM semantics (ACTORS §24J/§24K.1) | PRESERVED |
 | SQLite owns WAL, locking, transactions and recovery | PRESERVED |
 | Explicit transaction truth; failed COMMIT is not automatic rollback | PRESERVED |

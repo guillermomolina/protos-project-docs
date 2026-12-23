@@ -3,7 +3,7 @@
 **Fecha:** 2026-10-20. **Naturaleza:** evidencia histórica de origen humano + interpretación reproducible de Bytecode DSL y BGV; no ratificación de diseño, aceptación de rendimiento ni implementación.
 **Producto Protos de referencia:** `guillermomolina/protos@607973c493dcb0c5ba3a7eeba9897b045eb049d8`, `0.3.386-SNAPSHOT` (revisión identificada por el handoff existente; los logs de la captura de `run` no vuelven a declarar SHA del checkout). **JVM:** GraalVM CE 25.4.4.1.1.
 **Harness GraalPy:** `guillermomolina/protos-benchmarks@1b28b390b61d5a59e9b1573ea30e26306a6dde86` como referencia documentada; driver temporal `GraalPyRunCold.java` aportado en el archivo, imagen Podman `protos-benchmarks-graalpy:25.4.4`. El driver está **sin publicar en el harness**.
-**Coordina:** [PERF042/#871](https://github.com/guillermomolina/protos/issues/871), [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930), [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924). No cerrar ninguna por este baseline.
+**Coordina:** [PERF042/#871](https://github.com/protoslang/protos/issues/871), [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930), [PLAT066/#924](https://github.com/protoslang/protos/issues/924). No cerrar ninguna por este baseline.
 
 ## Programa y alcance de las medidas
 

@@ -6,8 +6,8 @@ This is a **narrow prospective amendment** to [PLAT072-E](PLAT072_LINUX_CONFINED
 
 **Owner approval:** after the GITHUB010/GITHUB021 investigation recommended the exact **Java 25 bytecode + private FFM-only Linux bridge** choice, the owner responded **"aprobado"** on 2026-11-07. This approved the recommendation **including** actual JVM/Native proof and PLAT072 T01–T16 adversarial gates. The owner also reported `git diff --check` clean, `make test` and `make check` passing locally on existing work, **not** post-migration or FFM acceptance.
 
-- Authority: [PLAT073/#1084](https://github.com/guillermomolina/protos/issues/1084); [source-backed research/evidence](../../evidence/PLAT073/PLAT073_C_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_07.md).
-- Independent consumers: [DIST022/#1085](https://github.com/guillermomolina/protos/issues/1085) — Java 25 toolchain, compatibility, JVM/Native distribution; [I156/#1083](https://github.com/guillermomolina/protos/issues/1083) — confined Linux FFM bridge and security tests. [I155/#1079](https://github.com/guillermomolina/protos/issues/1079) still awaits full D248-B product acceptance.
+- Authority: [PLAT073/#1084](https://github.com/protoslang/protos/issues/1084); [source-backed research/evidence](../../evidence/PLAT073/PLAT073_C_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_07.md).
+- Independent consumers: [DIST022/#1085](https://github.com/protoslang/protos/issues/1085) — Java 25 toolchain, compatibility, JVM/Native distribution; [I156/#1083](https://github.com/protoslang/protos/issues/1083) — confined Linux FFM bridge and security tests. [I155/#1079](https://github.com/protoslang/protos/issues/1079) still awaits full D248-B product acceptance.
 - Investigated product revision: [`bfb276f9b76c663d3ef1fb68823e13a22ede136c`](https://github.com/guillermomolina/protos/commit/bfb276f9b76c663d3ef1fb68823e13a22ede136c); **no new product implementation is claimed**.
 
 ## Exact amended terms

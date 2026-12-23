@@ -1,9 +1,9 @@
 # D199 — Fluent Boolean conditional syntax: no change approved
 
 **Decision status:** **CLOSED / OWNER-REJECTED** on 2026-10-13: no D199 syntactic-sugar candidate approved, no normative language change.
-**Owning live issue:** [D199/#879](https://github.com/guillermomolina/protos/issues/879).
+**Owning live issue:** [D199/#879](https://github.com/protoslang/protos/issues/879).
 **Evidence:** [D199 source-grounded falsification, 2026-10-13](../../evidence/D199/D199_FLUENT_BOOLEAN_SYNTAX_FALSIFICATION_2026_10_13.md).
-**Distinct open decision:** [D200/#880 — consider Io-style Boolean returns](https://github.com/guillermomolina/protos/issues/880).
+**Distinct open decision:** [D200/#880 — consider Io-style Boolean returns](https://github.com/protoslang/protos/issues/880).
 **Observed product revision:** [55be9274bf90677a2ac243c77450476150b1c8c6](https://github.com/guillermomolina/protos/commit/55be9274bf90677a2ac243c77450476150b1c8c6).
 **Normative authority unchanged:** `spec/PROTOS_GRAMMAR.md`, `spec/semantics/VALUES_AND_COLLECTIONS.md`, `spec/semantics/CALLABLES.md`, `spec/semantics/EXECUTION_AND_CONTROL.md`.
 
@@ -25,7 +25,7 @@ The owner also requested a **new issue** to determine whether Protos should adop
 
 ## What stays available
 
-The currently ratified [D050](https://github.com/guillermomolina/protos/issues/208) Boolean behavior and [D051](D051_CONDITIONAL_SURFACE_BOUNDARY.md) source boundary remain:
+The currently ratified [D050](https://github.com/protoslang/protos/issues/208) Boolean behavior and [D051](D051_CONDITIONAL_SURFACE_BOUNDARY.md) source boundary remain:
 
 ```protos
 condition.ifTrue() {

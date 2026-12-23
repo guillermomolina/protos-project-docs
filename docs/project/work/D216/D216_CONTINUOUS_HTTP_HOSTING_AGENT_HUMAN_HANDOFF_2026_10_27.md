@@ -1,9 +1,9 @@
 # D216 — continuous HTTP hosting: one decision handoff (agent / human executor)
 
 **Date:** 2026-10-27. **Status:** research handoff only; unresolved public design, no implementation permission.
-**Owning design:** [D216 #964](https://github.com/guillermomolina/protos/issues/964).
-**Published dependency:** [D217 #965](https://github.com/guillermomolina/protos/issues/965) spec `0.1.473`; [I125 #966](https://github.com/guillermomolina/protos/issues/966) implementation A/B/C through [0.3.407 / `ecbcd4c1`](https://github.com/guillermomolina/protos/commit/ecbcd4c19acf9f2561ed03ff7a15351b175f7407), with explicit final integrated-gate reporting being reconciled.
-**Existing HTTP primitive:** closed [D215 #961](https://github.com/guillermomolina/protos/issues/961) and [LIB025 #962](https://github.com/guillermomolina/protos/issues/962), public `std:http/Server.serveOne` and `serveOne.owning`.
+**Owning design:** [D216 #964](https://github.com/protoslang/protos/issues/964).
+**Published dependency:** [D217 #965](https://github.com/protoslang/protos/issues/965) spec `0.1.473`; [I125 #966](https://github.com/protoslang/protos/issues/966) implementation A/B/C through [0.3.407 / `ecbcd4c1`](https://github.com/guillermomolina/protos/commit/ecbcd4c19acf9f2561ed03ff7a15351b175f7407), with explicit final integrated-gate reporting being reconciled.
+**Existing HTTP primitive:** closed [D215 #961](https://github.com/protoslang/protos/issues/961) and [LIB025 #962](https://github.com/protoslang/protos/issues/962), public `std:http/Server.serveOne` and `serveOne.owning`.
 **Existing design research:** [D216/D217 M3-local evidence](../../evidence/D216/D216_TCP_ACTOR_ACCEPTOR_M3_LOCAL_RESEARCH_2026_10_25.md).
 
 ## Editing agent — next work: D216 exact-contract decision packet

@@ -1,7 +1,7 @@
 # D294-C1-R4 — Owner-selected Protos-first Editor Tool contract
 
 Date: 2026-12-10
-Decision: [D294 #1462](https://github.com/guillermomolina/protos/issues/1462)
+Decision: [D294 #1462](https://github.com/protoslang/protos/issues/1462)
 Product research revision: [`4617718b1758aa02b80eb490252598a1702bf9d5`](https://github.com/guillermomolina/protos/commit/4617718b1758aa02b80eb490252598a1702bf9d5)
 
 **Status: R3 and the R4 residual delta owner-selected; concluding design
@@ -11,15 +11,15 @@ The owner expressly authorized bounded publication to this repository.
 
 ## Exact selection and scope
 
-The owner selected [D294-C1-R3](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586379230), clauses 1–5, without additional
+The owner selected [D294-C1-R3](https://github.com/protoslang/protos/issues/1462#issuecomment-7586379230), clauses 1–5, without additional
 semantic deltas. The complete candidate and approval chain are retained in
 [revision-coupled evidence](../../evidence/D294/D294_C1_R3_EXACT_CANDIDATE_AND_OWNER_APPROVAL_2026_12_10.md).
 
-- **D294-C1**: owner stated `apruebo D294-C1`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7585321379).
-- **D294-P2**: owner stated `apruebo D294-C1-P2`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7585538670).
-- **D294-P2-R1**: owner stated `apruebo, D294-C1-P2-R1`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586023015).
-- **D294-P2-R2**: owner stated `ok acepto D294-C1-P2-R2`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586242457).
-- **D294-C1-R3**: owner stated `apruebo D294-C1-R3`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586609084).
+- **D294-C1**: owner stated `apruebo D294-C1`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7585321379).
+- **D294-P2**: owner stated `apruebo D294-C1-P2`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7585538670).
+- **D294-P2-R1**: owner stated `apruebo, D294-C1-P2-R1`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7586023015).
+- **D294-P2-R2**: owner stated `ok acepto D294-C1-P2-R2`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7586242457).
+- **D294-C1-R3**: owner stated `apruebo D294-C1-R3`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7586609084).
 
 The explicit KISS constraint retains one ordinary editing model, a single
 grapheme-boundary operation, one borrowed regional presentation, two bounded
@@ -79,8 +79,8 @@ below. No implementation release or formal closure is asserted.
 
 ## Owner-selected R4 and concluding design audit
 
-The owner explicitly approved [R4](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7587645548) after the
-[exact proposed delta](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7587460917). It supersedes only the R3 clause 2
+The owner explicitly approved [R4](https://github.com/protoslang/protos/issues/1462#issuecomment-7587645548) after the
+[exact proposed delta](https://github.com/protoslang/protos/issues/1462#issuecomment-7587460917). It supersedes only the R3 clause 2
 external Error discrimination: `screen.textWidth(text, allowUnsupported: false)`
 retains strict default behavior; true returns null only for actual
 representability refusal, while operational failures propagate. All other

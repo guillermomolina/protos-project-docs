@@ -1,8 +1,8 @@
 # D270-D — Revision-bound TCP backend and normative boundary review
 
 Date: 2026-11-26. Non-normative follow-up evidence; not final ratification or a new owner selection.
-- [D270 #1201](https://github.com/guillermomolina/protos/issues/1201)
-- [I184 #1204](https://github.com/guillermomolina/protos/issues/1204)
+- [D270 #1201](https://github.com/protoslang/protos/issues/1201)
+- [I184 #1204](https://github.com/protoslang/protos/issues/1204)
 - [Owner-selected D270-D contract](../../decisions/language/D270_D_EXPLICIT_TCP_TRANSPORT_ABORT_SELECTED_2026_11_26.md)
 - [Original comparative and approval evidence](D270_D_GITHUB010_GITHUB021_OWNER_APPROVAL_2026_11_26.md)
 - PROTOS_REVISION=1afc4ceeb4b6df9878fb2d2f168235277f8e7e70. The live main branch was resolved to this exact revision, and the backend and normative follow-up reads used this ref. This replaces the earlier moving-main uncertainty for the reads actually performed in this review.

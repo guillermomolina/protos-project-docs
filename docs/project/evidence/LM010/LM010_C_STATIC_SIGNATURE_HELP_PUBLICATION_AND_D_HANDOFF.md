@@ -1,6 +1,6 @@
 # LM010-C — published static Signature Help; LM010-D integration/closure handoff
 
-**Date:** 2026-10-08. **Owner:** [LM010 / guillermomolina/protos#493](https://github.com/guillermomolina/protos/issues/493). **Role:** immutable, revision-specific, non-normative implementation and validation evidence plus the next-slice boundary.
+**Date:** 2026-10-08. **Owner:** [LM010 / guillermomolina/protos#493](https://github.com/protoslang/protos/issues/493). **Role:** immutable, revision-specific, non-normative implementation and validation evidence plus the next-slice boundary.
 
 ```text
 PRODUCT_REPOSITORY=guillermomolina/protos

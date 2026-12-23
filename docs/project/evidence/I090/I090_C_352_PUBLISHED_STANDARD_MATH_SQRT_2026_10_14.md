@@ -1,7 +1,7 @@
 # I090-C — Published Standard Library Math.sqrt
 
 **Record date:** 2026-10-14
-**Formal implementation owner:** [I090 / #868](https://github.com/guillermomolina/protos/issues/868)
+**Formal implementation owner:** [I090 / #868](https://github.com/protoslang/protos/issues/868)
 **Governing decisions:** [D197](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md), [D198](../../decisions/language/D198_PUBLIC_COMPLEX_CONSTRUCTION_ARITHMETIC_AND_SQRT.md)
 **Normative specification:** `0.1.457`
 **PROTOS_REVISION:** `8b452c83b42dad3ab59914e3b17b4fb2de886b3e`
@@ -37,11 +37,11 @@ The coordinating agent independently read the published commit, `protos/lib/math
 
 **I090 stays OPEN.** A final consolidated semantic/conformance review must account for the D197/D198 numeric family boundary and interactions: canonicalization, real/Complex dispatch and overrides, equality and hash coherence, IdentityMap versus Map, isolated Actor/P transfer/rematerialization, distinct Prelude/Context authority, interop and error behavior, and G2-B/N4 conformance at the public imported-module surface. Reuse existing tests and add only coverage needed for demonstrated gaps; fix real defects in an approved implementation slice. A human-run final full integrated suite and revision-coupled publication record precede formal closure.
 
-[PLAT056 / #866](https://github.com/guillermomolina/protos/issues/866) and [I091 / #869](https://github.com/guillermomolina/protos/issues/869) are separate closed architecture/representation work. [PERF040 / #862](https://github.com/guillermomolina/protos/issues/862) remains the separate performance/compiled-graph owner; this implementation does not establish improved primitive arithmetic or Complex compiled performance. [PERF046 / #890](https://github.com/guillermomolina/protos/issues/890) separately investigates cross-family numeric comparison optimization.
+[PLAT056 / #866](https://github.com/protoslang/protos/issues/866) and [I091 / #869](https://github.com/protoslang/protos/issues/869) are separate closed architecture/representation work. [PERF040 / #862](https://github.com/protoslang/protos/issues/862) remains the separate performance/compiled-graph owner; this implementation does not establish improved primitive arithmetic or Complex compiled performance. [PERF046 / #890](https://github.com/protoslang/protos/issues/890) separately investigates cross-family numeric comparison optimization.
 
 ## Exact publication links
 
 - [Product commit `8b452c83b42d`](https://github.com/guillermomolina/protos/commit/8b452c83b42dad3ab59914e3b17b4fb2de886b3e)
-- [Owning I090](https://github.com/guillermomolina/protos/issues/868)
+- [Owning I090](https://github.com/protoslang/protos/issues/868)
 - [D198 ratification](../../decisions/language/D198_PUBLIC_COMPLEX_CONSTRUCTION_ARITHMETIC_AND_SQRT.md)
 - [Previous I090 A+B evidence](I090_COMPLEX_AB_PUBLIC_CONSTRUCTION_ARITHMETIC_PUBLISHED_2026_10_14.md)

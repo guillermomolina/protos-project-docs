@@ -2,8 +2,8 @@
 
 **Outcome: PUBLISHED; maintainer-reported local tests PASS, `git diff --check` CLEAN.**
 
-**Work item:** [LM012/#671](https://github.com/guillermomolina/protos/issues/671), slice **LM012-C1**.
-**Decision:** [D195/#843](https://github.com/guillermomolina/protos/issues/843), [ratified single-source `protos lint` contract](../../decisions/tooling/D195_SINGLE_SOURCE_LINT_PUBLIC_CLI_CI_CONTRACT.md). D195 and [D194/#842](https://github.com/guillermomolina/protos/issues/842) are already **closed as decisions** at this checkpoint; their existing native parent/closure evidence is not superseded by this record.
+**Work item:** [LM012/#671](https://github.com/protoslang/protos/issues/671), slice **LM012-C1**.
+**Decision:** [D195/#843](https://github.com/protoslang/protos/issues/843), [ratified single-source `protos lint` contract](../../decisions/tooling/D195_SINGLE_SOURCE_LINT_PUBLIC_CLI_CI_CONTRACT.md). D195 and [D194/#842](https://github.com/protoslang/protos/issues/842) are already **closed as decisions** at this checkpoint; their existing native parent/closure evidence is not superseded by this record.
 **Exact product SHA:** [`a326eb537ce2dc4dc20287300f2b6fd677e53e75`](https://github.com/guillermomolina/protos/commit/a326eb537ce2dc4dc20287300f2b6fd677e53e75).
 **Product version:** `0.3.305-SNAPSHOT` as shown in this commit's `pom.xml` and `CHANGELOG.md`.
 **Commit subject:** `LM012-C1: static protos lint CLI/CI command (D195)`.

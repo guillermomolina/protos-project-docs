@@ -3,7 +3,7 @@
 Date: 2026-12-04
 PROTOS_REVISION=`898b4a8e2b7de0381083d27dca1eea2544ec6588`
 Implementation: 0.4.273-SNAPSHOT; normative specification: 0.1.525.
-Owning issue: [LIB027 #1009](https://github.com/guillermomolina/protos/issues/1009).
+Owning issue: [LIB027 #1009](https://github.com/protoslang/protos/issues/1009).
 Product publication: [LIB027 commit](https://github.com/guillermomolina/protos/commit/898b4a8e2b7de0381083d27dca1eea2544ec6588).
 
 ## Decision and delivered scope

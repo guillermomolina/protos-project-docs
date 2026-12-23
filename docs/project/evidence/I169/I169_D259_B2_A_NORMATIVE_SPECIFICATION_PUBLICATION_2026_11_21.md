@@ -5,8 +5,8 @@
 **Product repository:** [`guillermomolina/protos`](https://github.com/guillermomolina/protos).
 **Published Protos revision:** [`ee8be92c482cc2451e888d444d74b382b319f4f1`](https://github.com/guillermomolina/protos/commit/ee8be92c482cc2451e888d444d74b382b319f4f1) on `main`, commit message `D259-B2+A: Publish trusted native FFM library allowlist normative specification` (2026-11-21 05:01:49 UTC).
 **Global normative revision:** `0.1.506` following `0.1.505` (D229-B1 / I166).
-**Live implementation owner:** [I169 #1140](https://github.com/guillermomolina/protos/issues/1140), **open, implementation not yet completed**.
-**Design authority:** closed [D259 #1139](https://github.com/guillermomolina/protos/issues/1139) and the [ratified decision](../../decisions/language/D259_TRUSTED_NATIVE_FFM_ALLOWLIST_B2_A_RATIFIED_2026_11_21.md); see also the [earlier owner-approval/source audit](../D259/D259_B2_A_OWNER_APPROVAL_SOURCE_AND_HANDOFF_2026_11_21.md). Those earlier records are historical snapshots of the pre-publication state, not current normative assertions.
+**Live implementation owner:** [I169 #1140](https://github.com/protoslang/protos/issues/1140), **open, implementation not yet completed**.
+**Design authority:** closed [D259 #1139](https://github.com/protoslang/protos/issues/1139) and the [ratified decision](../../decisions/language/D259_TRUSTED_NATIVE_FFM_ALLOWLIST_B2_A_RATIFIED_2026_11_21.md); see also the [earlier owner-approval/source audit](../D259/D259_B2_A_OWNER_APPROVAL_SOURCE_AND_HANDOFF_2026_11_21.md). Those earlier records are historical snapshots of the pre-publication state, not current normative assertions.
 
 ## 1. Verified product publication
 

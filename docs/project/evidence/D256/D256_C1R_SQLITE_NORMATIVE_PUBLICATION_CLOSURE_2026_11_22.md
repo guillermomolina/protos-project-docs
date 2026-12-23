@@ -1,8 +1,8 @@
 # D256-C1R — Ratified SQLite specification, durable learning material and closure evidence
 
 **Date:** 2026-11-22  
-**Formal design issue:** [D256 #1118](https://github.com/guillermomolina/protos/issues/1118)  
-**Implemented dependency:** [LIB031 #1120](https://github.com/guillermomolina/protos/issues/1120), already closed completed  
+**Formal design issue:** [D256 #1118](https://github.com/protoslang/protos/issues/1118)  
+**Implemented dependency:** [LIB031 #1120](https://github.com/protoslang/protos/issues/1120), already closed completed  
 **Published product revision:** [`c2bfd9b3fd4d3873a7530d1b0549cc6e4e9936e5`](https://github.com/guillermomolina/protos/commit/c2bfd9b3fd4d3873a7530d1b0549cc6e4e9936e5)  
 **Product baseline:** [`b0bbcae2e69b888cbb3d64c471791a0251ef3b4b`](https://github.com/guillermomolina/protos/commit/b0bbcae2e69b888cbb3d64c471791a0251ef3b4b)  
 **Existing durable owner ratification:** [exact D256-C1R approval evidence](D256_C1R_EXACT_PUBLIC_CONTRACT_OWNER_RATIFICATION_2026_11_22.md)  
@@ -55,7 +55,7 @@ The previous **84/84** integration run remains historical evidence for the older
 
 ## Closure and independent work boundaries
 
-**D256-C1R is ready to close `completed`** because exact owner approval, GITHUB021 consistency, product-side normative publication `0.1.507`, tested executable learning material and host-authority boundaries are all accounted for. `LIB031 #1120` was separately completed at its own published implementation revision. This decision does not declare [D255 #1107](https://github.com/guillermomolina/protos/issues/1107) or [I153 #1068](https://github.com/guillermomolina/protos/issues/1068) complete, nor claim a Native Image FFM provider, native sandbox or physical power-loss durability.
+**D256-C1R is ready to close `completed`** because exact owner approval, GITHUB021 consistency, product-side normative publication `0.1.507`, tested executable learning material and host-authority boundaries are all accounted for. `LIB031 #1120` was separately completed at its own published implementation revision. This decision does not declare [D255 #1107](https://github.com/protoslang/protos/issues/1107) or [I153 #1068](https://github.com/protoslang/protos/issues/1068) complete, nor claim a Native Image FFM provider, native sandbox or physical power-loss durability.
 
 **Revision-bound reconciliation:**
 
@@ -68,4 +68,4 @@ The previous **84/84** integration run remains historical evidence for the older
 `FULL_LOCAL_TESTS=MAINTAINER_ATTESTED_PASS`  
 `REQUIRED_DURABLE_PUBLICATION=PASS (once exact published revision is re-read)`  
 
-The exact project-record commit SHA must be taken from GitHub after publication, re-read at that revision, and pinned in [D256 #1118](https://github.com/guillermomolina/protos/issues/1118). This source document is not its own commit authority.
+The exact project-record commit SHA must be taken from GitHub after publication, re-read at that revision, and pinned in [D256 #1118](https://github.com/protoslang/protos/issues/1118). This source document is not its own commit authority.

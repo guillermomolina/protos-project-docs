@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-24
 **Status:** RESEARCH / RECOMMENDATION ONLY — no owner selection of P3-M and no normative publication.
-**Work owner:** [D261 #1158](https://github.com/guillermomolina/protos/issues/1158).
+**Work owner:** [D261 #1158](https://github.com/protoslang/protos/issues/1158).
 **Product revision audited:** [`8c3be22391db29bd4ff1abd102884d07d3b2a50e`](https://github.com/guillermomolina/protos/commit/8c3be22391db29bd4ff1abd102884d07d3b2a50e).
 **Already approved (not reopened):** [G2](../../decisions/language/D261_R2_G2_GENERAL_JAVA_FFM_ROOT_ACTOR_ARCHITECTURE_SELECTED_2026_11_23.md), [P2](../../decisions/language/D261_R2_P2_PROTOS_VALUE_AND_NATIVE_REGION_INTERFACE_SELECTED_2026_11_24.md), [P3-C1](../../decisions/language/D261_R2_P3_C1_SEPARATE_ABI_LAYOUT_AND_PROTOS_PROTOTYPE_SELECTED_2026_11_24.md).
 **Test status:** COMPILATION=NOT_RUN; TESTS=NOT_RUN; NATIVE_IMAGE=NOT_RUN; PERF=NOT_MEASURED. No production or `spec/` change by this research.

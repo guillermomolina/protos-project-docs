@@ -4,7 +4,7 @@ Date: 2026-12-08. Historical, non-normative implementation evidence.
 
 ## Publication and authority
 
-- [D286 #1393](https://github.com/guillermomolina/protos/issues/1393), [I199 #1402](https://github.com/guillermomolina/protos/issues/1402).
+- [D286 #1393](https://github.com/protoslang/protos/issues/1393), [I199 #1402](https://github.com/protoslang/protos/issues/1402).
 - [PR #1414](https://github.com/guillermomolina/protos/pull/1414) merged into main on 2026-12-08 at 06:38:11 UTC (two commits, twelve changed files).
 - PROTOS_REVISION: [aaa4457d389d965d313bb68bc58a4963f7741da6](https://github.com/guillermomolina/protos/commit/aaa4457d389d965d313bb68bc58a4963f7741da6). Verified reachable from main.
 - Exact accepted PR head: `03ff766071d511cb701c5b20b9f2750873a00214`.
@@ -27,4 +27,4 @@ The maintainer reported focused terminal private-source and Unicode conformance 
 
 ## Scope and downstream coordination
 
-This is logical width for admitted text on an existing Screen, not universal physical terminal rendering, arbitrary grapheme-boundary additivity, detached width policy, fitting, truncation or wrapping. No benchmark or universal emulator claim is made. D286-A1 normative and implementation publication gates are satisfied; this record supports closure of D286 and I199. [I201 #1413](https://github.com/guillermomolina/protos/issues/1413) names I199 publication as its only implementation dependency; that publication is now satisfied. Live Issue transitions and native dependency/Project projection are separate operations; native dependency mutation and Project inspection are not available through the current connector. No unrelated decision or implementation is changed.
+This is logical width for admitted text on an existing Screen, not universal physical terminal rendering, arbitrary grapheme-boundary additivity, detached width policy, fitting, truncation or wrapping. No benchmark or universal emulator claim is made. D286-A1 normative and implementation publication gates are satisfied; this record supports closure of D286 and I199. [I201 #1413](https://github.com/protoslang/protos/issues/1413) names I199 publication as its only implementation dependency; that publication is now satisfied. Live Issue transitions and native dependency/Project projection are separate operations; native dependency mutation and Project inspection are not available through the current connector. No unrelated decision or implementation is changed.

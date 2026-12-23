@@ -2,9 +2,9 @@
 
 Date: 2026-11-26. Owner-selected recommendation; final ratification and normative publication remain pending. This non-normative record does not amend the product specification.
 
-- Design: [D269 #1197](https://github.com/guillermomolina/protos/issues/1197).
-- Independent implementation: [I181 #1200](https://github.com/guillermomolina/protos/issues/1200).
-- Independent transport-abort investigation: [D270 #1201](https://github.com/guillermomolina/protos/issues/1201).
+- Design: [D269 #1197](https://github.com/protoslang/protos/issues/1197).
+- Independent implementation: [I181 #1200](https://github.com/protoslang/protos/issues/1200).
+- Independent transport-abort investigation: [D270 #1201](https://github.com/protoslang/protos/issues/1201).
 - Motivation: [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12).
 - PROTOS_REVISION: [1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70).
 - [Comparative research, invariant and approval evidence](../../evidence/D269/D269_F2_GITHUB010_GITHUB021_OWNER_APPROVAL_2026_11_26.md).

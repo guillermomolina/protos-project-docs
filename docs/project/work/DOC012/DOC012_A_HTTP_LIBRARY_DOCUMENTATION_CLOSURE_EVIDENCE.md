@@ -1,6 +1,6 @@
 # DOC012-A — HTTP/1.1 learning materials publication and closure evidence
 
-**Owning formal work:** [DOC012 — HTTP/1.1 Server, Host and Client documentation](https://github.com/guillermomolina/protos/issues/976) (top-level `DOC012`; one implementation slice `DOC012-A`).
+**Owning formal work:** [DOC012 — HTTP/1.1 Server, Host and Client documentation](https://github.com/protoslang/protos/issues/976) (top-level `DOC012`; one implementation slice `DOC012-A`).
 
 **Record date:** 2026-10-28.
 
@@ -72,7 +72,7 @@ No independent agent-executed build, program, test run, or local diff-check is c
 
 DOC012-A delivered the one combined documentation slice in the owning Issue. There is no independent DOC012-B phase, API redesign, specification change, release, or website publication implicitly included in this closure.
 
-Under the DOCxxx first-publication record rule and GITHUB020, this owner-specific record is required and is published **after** the exact product revision. The final Issue comment must cite both `PROTOS_REVISION` and this project's exact record-publication revision (`PROJECT_RECORD_REVISION`). Only after those cross-references are verified may the coordinating agent close [DOC012 #976](https://github.com/guillermomolina/protos/issues/976) as completed.
+Under the DOCxxx first-publication record rule and GITHUB020, this owner-specific record is required and is published **after** the exact product revision. The final Issue comment must cite both `PROTOS_REVISION` and this project's exact record-publication revision (`PROJECT_RECORD_REVISION`). Only after those cross-references are verified may the coordinating agent close [DOC012 #976](https://github.com/protoslang/protos/issues/976) as completed.
 
 ## AI-assistance disclosure
 

@@ -1,7 +1,7 @@
 # D289-C1-R1 — Final normative review and design ratification
 
 Date: 2026-12-09.
-Decision: [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
+Decision: [D289 #1397](https://github.com/protoslang/protos/issues/1397).
 PROTOS_REVISION: `e59cdf750d4715aa9e4deb3c14985329fc5653f2`.
 Reviewed exact proposal: [immutable R1 packet](https://github.com/guillermomolina/protos-project-docs/blob/d05430cb1b06b4edcf8005d07db0b9c9c37e21fe/docs/project/evidence/D289/D289_C1_R1_RESIDUAL_DECISION_PACKET_2026_12_09.md), blob `b531cf9a200cdc31de8d3a1650d3267678cdaedd`.
 Selected record: [D289-C1-R1](../../decisions/language/D289_C1_R1_PORTABLE_INTERNATIONALIZATION_RATIFIED_2026_12_09.md).

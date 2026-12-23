@@ -2,11 +2,11 @@
 
 **State: RATIFIED — OWNER-APPROVED D235-B1-F (2026-11-01).** This is a durable, non-normative record of the selected design. The normative Protos specification in `guillermomolina/protos/spec/` remains the authority for language behavior; this record authorizes a future single implementation slice, not a claim that product code, specification, tests, or Native have already changed.
 
-- Design authority: [D235 #1019](https://github.com/guillermomolina/protos/issues/1019).
-- Initial exhaustive investigation: [D235 research](https://github.com/guillermomolina/protos/issues/1019#issuecomment-6554452648).
-- Focused exhaustive B1-F packet: [D235-B1-F research](https://github.com/guillermomolina/protos/issues/1019#issuecomment-6554664153).
+- Design authority: [D235 #1019](https://github.com/protoslang/protos/issues/1019).
+- Initial exhaustive investigation: [D235 research](https://github.com/protoslang/protos/issues/1019#issuecomment-6554452648).
+- Focused exhaustive B1-F packet: [D235-B1-F research](https://github.com/protoslang/protos/issues/1019#issuecomment-6554664153).
 - Approval provenance: owner, current conversation, 2026-11-01: **“apruebo B1-F”**, followed by explicit instructions to update issues and publish project-docs evidence. The owner previously corrected the requirement with **“necesito Range, de la misma manera que necesit Map”**, citing a future `for(...) { ... }` sugar and the `Map` / `%{}` precedent. These statements approve B1-F **as described in the focused packet**, not D231 grammar.
-- Earlier selected semantics: [D232 #1014](https://github.com/guillermomolina/protos/issues/1014) and [durable D232 ratification](D232_DIRECTIONAL_RANGE_DUAL_INVERSION_SELECTED.md); implementation [I136 #1015](https://github.com/guillermomolina/protos/issues/1015).
+- Earlier selected semantics: [D232 #1014](https://github.com/protoslang/protos/issues/1014) and [durable D232 ratification](D232_DIRECTIONAL_RANGE_DUAL_INVERSION_SELECTED.md); implementation [I136 #1015](https://github.com/protoslang/protos/issues/1015).
 - Source revision inspected for selection: [`guillermomolina/protos@c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5`](https://github.com/guillermomolina/protos/commit/c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5). Implementation must re-read its own HEAD.
 - Research/approval evidence: [D235-B1-F approval and invariant reconciliation](../../evidence/D235/D235_B1F_OWNER_APPROVAL_AND_COMPATIBILITY_2026_11_01.md).
 
@@ -53,7 +53,7 @@ The change is **placement and ownership**, not a redesign of directed range sema
 | D231: dual contextual `for(item in expr)` and `for(index,start,stop[,step])` are under investigation | **Unchanged/unselected:** availability may aid eventual lowering, but neither syntax nor choice between canonical-name dispatch and shadowing is approved |
 | D136: `%{}` Map literal checks canonical factory and defines initial Map associations | **Unchanged:** Map is a precedent for availability, not an automatic copy of its literal/constructor checks |
 
-**Decision approval:** exact owner phrase “apruebo B1-F” expressly selects all of B1-F as disclosed in [focused packet](https://github.com/guillermomolina/protos/issues/1019#issuecomment-6554664153), including re-opened freeze/module-identity/transfer consequences. **GITHUB021 consistency:** PASS for this bounded selection. New semantic choices discovered during implementation still require a design checkpoint rather than silent inference.
+**Decision approval:** exact owner phrase “apruebo B1-F” expressly selects all of B1-F as disclosed in [focused packet](https://github.com/protoslang/protos/issues/1019#issuecomment-6554664153), including re-opened freeze/module-identity/transfer consequences. **GITHUB021 consistency:** PASS for this bounded selection. New semantic choices discovered during implementation still require a design checkpoint rather than silent inference.
 
 ## Implementation and acceptance boundary
 

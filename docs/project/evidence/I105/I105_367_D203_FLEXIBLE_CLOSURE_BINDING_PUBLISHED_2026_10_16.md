@@ -1,8 +1,8 @@
 # I105 — Published D203 flexible Closure semantics (2026-10-16)
 
 **Role:** exact-revision implementation and human-reported validation evidence; not a second normative language decision.
-**Issue:** [I105/#902](https://github.com/guillermomolina/protos/issues/902).
-**Owner-approved decision:** [D203/#901](https://github.com/guillermomolina/protos/issues/901) and [durable ratification](../../decisions/language/D203_FLEXIBLE_CLOSURE_ARGUMENT_BINDING.md).
+**Issue:** [I105/#902](https://github.com/protoslang/protos/issues/902).
+**Owner-approved decision:** [D203/#901](https://github.com/protoslang/protos/issues/901) and [durable ratification](../../decisions/language/D203_FLEXIBLE_CLOSURE_ARGUMENT_BINDING.md).
 **Published product revision:** [`ddf93eebd4923aa143b56a1d941cfa4ce758fc0a`](https://github.com/guillermomolina/protos/commit/ddf93eebd4923aa143b56a1d941cfa4ce758fc0a), `I105: implement D203 flexible Closure argument semantics`.
 **Parent product revision:** `0c617058487be96ea05b26c04df417eda6985cbe`.
 **Product implementation version:** `0.3.367-SNAPSHOT`.

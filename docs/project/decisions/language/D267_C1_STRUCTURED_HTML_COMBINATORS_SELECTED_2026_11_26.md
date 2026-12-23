@@ -1,8 +1,8 @@
 # D267-C1 — Structured HTML combinators: owner-selected architecture
 
 Date: 2026-11-26  
-Design owner: [D267 #1195](https://github.com/guillermomolina/protos/issues/1195)  
-Implementation owner: [I179 #1198](https://github.com/guillermomolina/protos/issues/1198)  
+Design owner: [D267 #1195](https://github.com/protoslang/protos/issues/1195)  
+Implementation owner: [I179 #1198](https://github.com/protoslang/protos/issues/1198)  
 Motivating consumer: [WEB016](https://github.com/guillermomolina/protos-website/issues/12)  
 Inspected product baseline: [1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70)
 

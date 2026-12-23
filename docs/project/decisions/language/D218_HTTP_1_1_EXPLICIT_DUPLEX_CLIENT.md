@@ -1,11 +1,11 @@
 # D218 — Single-exchange HTTP/1.1 Client over an explicit duplex
 
 **Decision:** RATIFIED — OWNER-APPROVED EXACT CANDIDATE B; normative publication completed at Protos spec `0.1.476` (2026-10-28).
-**Issue:** [D218/#969](https://github.com/guillermomolina/protos/issues/969).
-**Approval provenance:** [owner decision recorded on the D218 Issue](https://github.com/guillermomolina/protos/issues/969#issuecomment-6460926536), quoting the owner's explicit active-chat selection.
+**Issue:** [D218/#969](https://github.com/protoslang/protos/issues/969).
+**Approval provenance:** [owner decision recorded on the D218 Issue](https://github.com/protoslang/protos/issues/969#issuecomment-6460926536), quoting the owner's explicit active-chat selection.
 **Approved full candidate:** [D218 research §5](../../evidence/D218/D218_EXPLICIT_DUPLEX_HTTP_CLIENT_COMPARATIVE_RESEARCH_2026_10_28.md) at [project record revision `30cbacd985726c799261d6714268a41458a0f157`](https://github.com/guillermomolina/protos-project-docs/blob/30cbacd985726c799261d6714268a41458a0f157/docs/project/evidence/D218/D218_EXPLICIT_DUPLEX_HTTP_CLIENT_COMPARATIVE_RESEARCH_2026_10_28.md).
 **Protos comparison baseline:** `b0ae444f30951f8d85a6776bab7c057bed8d0a3d`, specification `0.1.474`; **not** a new Client normative revision.
-**Implementation:** one consolidated [I127 #970](https://github.com/guillermomolina/protos/issues/970) slice published as [`0.3.410-SNAPSHOT`](https://github.com/guillermomolina/protos/commit/6b80a8f70325e20999f55add0ccf8e9c6ec7c8ba); human integrated validation reported PASS.
+**Implementation:** one consolidated [I127 #970](https://github.com/protoslang/protos/issues/970) slice published as [`0.3.410-SNAPSHOT`](https://github.com/guillermomolina/protos/commit/6b80a8f70325e20999f55add0ccf8e9c6ec7c8ba); human integrated validation reported PASS.
 
 This record is a non-normative owner-approval and rationale record. The Client contract is now published in `spec/io/HTTP.md` §16 with the global `spec/PROTOS_SPEC_CHANGELOG.md` revision `0.1.476` at [`6b80a8f70325e20999f55add0ccf8e9c6ec7c8ba`](https://github.com/guillermomolina/protos/commit/6b80a8f70325e20999f55add0ccf8e9c6ec7c8ba). This decision record is **not a substitute for that normative specification**. The revision-bound [D218 publication evidence](../../evidence/D218/D218_HTTP_CLIENT_SPEC_0_1_476_RATIFICATION_2026_10_28.md) supplies the remaining durable ratification/closure checkpoint.
 

@@ -1,7 +1,7 @@
 # D290-C1-R1 — Exact owner approval and invariant/delta evidence
 
 Date: 2026-12-08. Non-normative evidence for
-[D290 #1399](https://github.com/guillermomolina/protos/issues/1399).
+[D290 #1399](https://github.com/protoslang/protos/issues/1399).
 
 ## Approval provenance
 

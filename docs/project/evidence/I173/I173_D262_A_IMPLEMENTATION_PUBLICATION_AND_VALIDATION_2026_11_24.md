@@ -6,7 +6,7 @@ Date: 2026-11-24
 
 - PROTOS_REVISION=8c3be22391db29bd4ff1abd102884d07d3b2a50e: [published implementation](https://github.com/guillermomolina/protos/commit/8c3be22391db29bd4ff1abd102884d07d3b2a50e), parent c98be4618fa5e8dc7a89f5092d3712616803e501.
 - Implementation version: 0.4.194-SNAPSHOT; specification revision: 0.1.508.
-- [I173 #1164](https://github.com/guillermomolina/protos/issues/1164); native parent [D262 #1163](https://github.com/guillermomolina/protos/issues/1163), verified through both GitHub parent and sub-issues endpoints on 2026-11-24.
+- [I173 #1164](https://github.com/protoslang/protos/issues/1164); native parent [D262 #1163](https://github.com/protoslang/protos/issues/1163), verified through both GitHub parent and sub-issues endpoints on 2026-11-24.
 - Exact owner selection "apruebo A" is preserved in the [selected decision record](https://github.com/guillermomolina/protos-project-docs/blob/e5aa2ed6f792449d5bb6532818eb7859fbf5b9bb/docs/project/decisions/language/D262_A_REFLECTIVE_LOCAL_SLOT_CREATION_AND_UPDATE_SELECTED_2026_11_24.md) and [comparative evidence](https://github.com/guillermomolina/protos-project-docs/blob/b8ed47535bed22594fd11fb5ccd026ae1da070a6/docs/project/evidence/D262/D262_A_GITHUB010_GITHUB021_OWNER_SELECTION_AND_SOURCE_AUDIT_2026_11_24.md).
 - Maintainer publication report: "I173: Add reflective Object.createSlot and updateSlot for dynamic local slot names pushed. el git diff check esta limpio. todos los tests pasan en local."
 

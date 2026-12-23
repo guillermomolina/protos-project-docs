@@ -1,7 +1,7 @@
 # WEB011-D5B2 — Dynamic website publication and immutable production image acceptance
 
 **Formal work item:** [WEB011 / protos-website#7](https://github.com/guillermomolina/protos-website/issues/7).
-**Related canonical Protos coordination:** [WEB001-H / protos#299](https://github.com/guillermomolina/protos/issues/299) (image delivery) and [WEB004 / protos#499](https://github.com/guillermomolina/protos/issues/499) (historical static-news implementation).
+**Related canonical Protos coordination:** [WEB001-H / protos#299](https://github.com/protoslang/protos/issues/299) (image delivery) and [WEB004 / protos#499](https://github.com/protoslang/protos/issues/499) (historical static-news implementation).
 **Evidence date:** 2026-10-24.
 **Website repository:** `guillermomolina/protos-website`.
 **Exact published website commit:** [`5c86635df801bf4f4fa61c19b7e314de33031c20`](https://github.com/guillermomolina/protos-website/commit/5c86635df801bf4f4fa61c19b7e314de33031c20).
@@ -20,7 +20,7 @@ The commit publishes 79 changed paths (14,777 insertions, 499 deletions). Its bo
 - Source normalization, bounded caching, input validation, safe rendering and endpoint contract tests.
 - Retirement of the build-time website news materialization pipeline in favor of GitHub Discussions Announcements as the current live news authority.
 
-Earlier [WEB004 / protos#499](https://github.com/guillermomolina/protos/issues/499) remains valid historical evidence of its original static-news implementation. WEB011 is the subsequent, approved delivery evolution; this record does not rewrite that history.
+Earlier [WEB004 / protos#499](https://github.com/protoslang/protos/issues/499) remains valid historical evidence of its original static-news implementation. WEB011 is the subsequent, approved delivery evolution; this record does not rewrite that history.
 
 ## Immutable website production artifact
 

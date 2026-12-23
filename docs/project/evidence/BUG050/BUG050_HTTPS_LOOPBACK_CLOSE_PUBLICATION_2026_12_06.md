@@ -4,7 +4,7 @@ Date: 2026-12-06
 
 ## Publication identity
 
-- [BUG050 #1329](https://github.com/guillermomolina/protos/issues/1329).
+- [BUG050 #1329](https://github.com/protoslang/protos/issues/1329).
 - [PR #1330](https://github.com/guillermomolina/protos/pull/1330), merged into main at 04:27:38 UTC.
 - PR head [`b89344fd6d24c8ac5d37d84bfdead9f5c905f91d`](https://github.com/guillermomolina/protos/commit/b89344fd6d24c8ac5d37d84bfdead9f5c905f91d); base `a0139307c27823c55ed1294ff1e3daa0efcb2b6e`.
 - Integrated revision [`afee083c1af30f56cf73c9b06024732b8dff1f5f`](https://github.com/guillermomolina/protos/commit/afee083c1af30f56cf73c9b06024732b8dff1f5f), Maven `0.4.286-SNAPSHOT`. One Java test file changed, eight additions and three deletions. No production, specification, version or implementation changelog change.

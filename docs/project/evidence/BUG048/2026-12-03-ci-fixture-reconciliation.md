@@ -2,8 +2,8 @@
 
 Date: 2026-12-03. Non-normative, revision-bound follow-up evidence.
 
-- Owning issue: [BUG048 #1255](https://github.com/guillermomolina/protos/issues/1255).
-- Related implementation: [I190 #1249](https://github.com/guillermomolina/protos/issues/1249), slice A only.
+- Owning issue: [BUG048 #1255](https://github.com/protoslang/protos/issues/1255).
+- Related implementation: [I190 #1249](https://github.com/protoslang/protos/issues/1249), slice A only.
 - Original repair: [11e7b764597fa7387bc9297fe96efaa2db419342](https://github.com/guillermomolina/protos/commit/11e7b764597fa7387bc9297fe96efaa2db419342), 0.4.268-SNAPSHOT; [original evidence](https://github.com/guillermomolina/protos-project-docs/blob/1334839bc7f5b0f0d37f85155841ab2c73b76daa/docs/project/evidence/BUG048/2026-12-03-factory-method-return-homes.md).
 - PROTOS_REVISION: [f385d69c33bd70fbb363c3a566b2cbaba10b598e](https://github.com/guillermomolina/protos/commit/f385d69c33bd70fbb363c3a566b2cbaba10b598e), 0.4.269-SNAPSHOT (POM and changelog verified).
 

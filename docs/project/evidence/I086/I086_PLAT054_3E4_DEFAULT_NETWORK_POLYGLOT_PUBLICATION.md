@@ -1,8 +1,8 @@
 # I086 / PLAT054-3E4 — Default Network in standard Polyglot embedding
 
 **Date:** 2026-10-08  
-**Issue:** [I086 / #840](https://github.com/guillermomolina/protos/issues/840)  
-**Architectural contract:** [PLAT054 / #838](https://github.com/guillermomolina/protos/issues/838)  
+**Issue:** [I086 / #840](https://github.com/protoslang/protos/issues/840)  
+**Architectural contract:** [PLAT054 / #838](https://github.com/protoslang/protos/issues/838)  
 **Published product revision:** [`guillermomolina/protos@f8f4ebe2e2d5ad903562518a39c08d3a66c8e0c2`](https://github.com/guillermomolina/protos/commit/f8f4ebe2e2d5ad903562518a39c08d3a66c8e0c2)  
 **Product version:** `0.3.294-SNAPSHOT`  
 **Normative spec:** `0.1.450` unchanged  

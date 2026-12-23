@@ -1,8 +1,8 @@
 # I101-C1 — Published canonical comparison folding with minimal NORMAL Bytecode
 
 **Evidence date:** 2026-10-15  
-**Owning work:** [I101 / #892](https://github.com/guillermomolina/protos/issues/892), slice **C1 PUBLISHED**; parent **OPEN/READY** for remaining cross-family C acceptance.  
-**Governing decisions:** [PLAT058-D / #891](https://github.com/guillermomolina/protos/issues/891) (immutable NORMAL/DEBUG compilation profiles) and [PLAT059 / #894](https://github.com/guillermomolina/protos/issues/894) (no new optimizer architecture; proven canonical Core dispatch is not guarded for hypothetical override).  
+**Owning work:** [I101 / #892](https://github.com/protoslang/protos/issues/892), slice **C1 PUBLISHED**; parent **OPEN/READY** for remaining cross-family C acceptance.  
+**Governing decisions:** [PLAT058-D / #891](https://github.com/protoslang/protos/issues/891) (immutable NORMAL/DEBUG compilation profiles) and [PLAT059 / #894](https://github.com/protoslang/protos/issues/894) (no new optimizer architecture; proven canonical Core dispatch is not guarded for hypothetical override).  
 **PROTOS_REVISION:** `c7004f71cb05621dd5a7f89e46459542bd7d9c87`  
 **Published product commit:** https://github.com/guillermomolina/protos/commit/c7004f71cb05621dd5a7f89e46459542bd7d9c87  
 **Product version:** `0.3.358-SNAPSHOT`  
@@ -53,4 +53,4 @@ Earlier failing attempts revealed outdated test expectations and an unacceptable
 - [I101-C1 independent Builder oracle and negative controls](https://github.com/guillermomolina/protos/blob/c7004f71cb05621dd5a7f89e46459542bd7d9c87/src/test/java/com/guillermomolina/protos/execution/ProtosI101CComparisonBuilderOracleTest.java)
 - [PERF025 NORMAL/DEBUG regression tests](https://github.com/guillermomolina/protos/blob/c7004f71cb05621dd5a7f89e46459542bd7d9c87/src/test/java/com/guillermomolina/protos/execution/ProtosPerf025CompactCalleeExecutionTest.java)
 - [I101-B historical published evidence](I101_B_357_MINIMAL_NORMAL_ARITHMETIC_BYTECODE_PUBLISHED_2026_10_14.md)
-- [Live I101 work item #892](https://github.com/guillermomolina/protos/issues/892)
+- [Live I101 work item #892](https://github.com/protoslang/protos/issues/892)

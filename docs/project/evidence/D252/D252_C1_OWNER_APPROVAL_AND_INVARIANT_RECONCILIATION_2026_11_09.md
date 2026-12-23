@@ -1,18 +1,18 @@
 # D252-C1 — Owner approval, comparative investigation and GITHUB021 invariant reconciliation (2026-11-09)
 
-**Formal decision:** [D252 #1098](https://github.com/guillermomolina/protos/issues/1098).
+**Formal decision:** [D252 #1098](https://github.com/protoslang/protos/issues/1098).
 **Approved candidate:** **C1 — normal `each(block)` on String, Vector and Matrix**, with one element argument, scalar Strings, Vector ascending index and Matrix row-major ordering, shallow numerical snapshots, original receiver return, early callback validation and ordinary suspension/control transfer.
-**Exact owner statement:** **“perfecto me gusta C1, apruebo”** (2026-11-09, after the complete D252 comparative research and a shorter explicit comparison of B1 versus C1). [GitHub issue approval record](https://github.com/guillermomolina/protos/issues/1098#issuecomment-6731616772).
+**Exact owner statement:** **“perfecto me gusta C1, apruebo”** (2026-11-09, after the complete D252 comparative research and a shorter explicit comparison of B1 versus C1). [GitHub issue approval record](https://github.com/protoslang/protos/issues/1098#issuecomment-6731616772).
 **Non-normative durable decision:** [D252 C1 decision](../../decisions/language/D252_COLLECTION_TRAVERSAL_STRING_VECTOR_MATRIX_C1_RATIFIED.md), first published in [project-docs commit `b8e0e19eb96d307a6983713cf195566ce2c544dd`](https://github.com/guillermomolina/protos-project-docs/commit/b8e0e19eb96d307a6983713cf195566ce2c544dd).
 **Exact product baseline:** [`guillermomolina/protos@52b6da5da98e7eedb525ab4eb5111258c136193e`](https://github.com/guillermomolina/protos/commit/52b6da5da98e7eedb525ab4eb5111258c136193e).
 **Operation scope:** Decision record/evidence and live coordination only. No product `spec/`, implementation, tests, version bump or benchmark executed by this ratification.
 
 ## A. Approval provenance and ownership boundaries
 
-1. [AUD023 #1087](https://github.com/guillermomolina/protos/issues/1087) completed on 2026-11-07 after **B** was approved. That approval is historical fact; it remains in the original closure and immutable evidence.
-2. On 2026-11-09 the owner changed the **preferred next direction** to **AUD023-C**, recorded at [comment 6731237139](https://github.com/guillermomolina/protos/issues/1087#issuecomment-6731237139): narrowly scoped new iteration on String/Vector and optionally Matrix; **not** acceptance of precise callback rules.
-3. D252 was independently allocated for that semantic choice, as [D252 #1098](https://github.com/guillermomolina/protos/issues/1098), remaining OPEN/READY until owner selection.
-4. The owner then approved **C1**, verbatim **“perfecto me gusta C1, apruebo”**, after seeing the explicit candidate matrix, proposed String/Vector/Matrix contract, error/shape/Actor/P constraints and implementation boundaries. Approval was posted as [comment 6731616772](https://github.com/guillermomolina/protos/issues/1098#issuecomment-6731616772).
+1. [AUD023 #1087](https://github.com/protoslang/protos/issues/1087) completed on 2026-11-07 after **B** was approved. That approval is historical fact; it remains in the original closure and immutable evidence.
+2. On 2026-11-09 the owner changed the **preferred next direction** to **AUD023-C**, recorded at [comment 6731237139](https://github.com/protoslang/protos/issues/1087#issuecomment-6731237139): narrowly scoped new iteration on String/Vector and optionally Matrix; **not** acceptance of precise callback rules.
+3. D252 was independently allocated for that semantic choice, as [D252 #1098](https://github.com/protoslang/protos/issues/1098), remaining OPEN/READY until owner selection.
+4. The owner then approved **C1**, verbatim **“perfecto me gusta C1, apruebo”**, after seeing the explicit candidate matrix, proposed String/Vector/Matrix contract, error/shape/Actor/P constraints and implementation boundaries. Approval was posted as [comment 6731616772](https://github.com/protoslang/protos/issues/1098#issuecomment-6731616772).
 5. This is a **new, bounded public protocol addition**, not a retroactive rewriting of the AUD023 audit or a unilateral implementation decision.
 
 ## B. GITHUB010 alternatives and trade-off evidence
@@ -49,7 +49,7 @@ The D252 research used the current product repository source/spec at the exact r
 | `src/main/java/com/guillermomolina/protos/execution/bytecode/activation/structured/ProtosStructuredEachCalls.java`; `.../ProtosGuardedSendSelection.java`; `.../ProtosSendPreparation.java` | Existing structured Array/Bytes `each` callback/suspension machinery is an implementation integration constraint, not a newly approved public runtime category |
 | `docs/guide/04-control-flow-through-protocols.md`; `docs/guide/library/linear-algebra.md`; `protos/lib/math/linear_algebra/module.protos` | Public documentation and Standard Library module topology to update **only after code/spec publication** |
 
-Relevant earlier decision/audit evidence: [D213 #949](https://github.com/guillermomolina/protos/issues/949), [D214 #955](https://github.com/guillermomolina/protos/issues/955), [AUD023 #1087](https://github.com/guillermomolina/protos/issues/1087), [AUD009-B9 #620](https://github.com/guillermomolina/protos/issues/620), [AUD009-E1 #646](https://github.com/guillermomolina/protos/issues/646), D157 and D231. The [AUD023 2026-11-07 matrix](../../work/AUD023/AUD023_COLLECTION_PROTOCOL_COHERENCE_AUDIT.md) remains an exact historical audit rather than a current implemented-protocol assertion.
+Relevant earlier decision/audit evidence: [D213 #949](https://github.com/protoslang/protos/issues/949), [D214 #955](https://github.com/protoslang/protos/issues/955), [AUD023 #1087](https://github.com/protoslang/protos/issues/1087), [AUD009-B9 #620](https://github.com/protoslang/protos/issues/620), [AUD009-E1 #646](https://github.com/protoslang/protos/issues/646), D157 and D231. The [AUD023 2026-11-07 matrix](../../work/AUD023/AUD023_COLLECTION_PROTOCOL_COHERENCE_AUDIT.md) remains an exact historical audit rather than a current implemented-protocol assertion.
 
 ## D. Explicit GITHUB021 owner-invariant/delta review
 
@@ -84,7 +84,7 @@ FORMAL_IDENTIFIER=D252
 FAMILY=D
 OWNER_APPROVED_CANDIDATE=C1
 APPROVAL_DATE=2026-11-09
-APPROVAL_PROVENANCE=https://github.com/guillermomolina/protos/issues/1098#issuecomment-6731616772
+APPROVAL_PROVENANCE=https://github.com/protoslang/protos/issues/1098#issuecomment-6731616772
 GITHUB021_INVARIANT_RECONCILIATION=PASS
 PRODUCT_REVISION=52b6da5da98e7eedb525ab4eb5111258c136193e
 PRODUCT_SOURCE_AND_SPEC_CHANGES=NONE

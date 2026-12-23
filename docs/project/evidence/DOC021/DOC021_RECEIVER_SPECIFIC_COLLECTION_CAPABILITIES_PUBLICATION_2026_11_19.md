@@ -1,7 +1,7 @@
 # DOC021 — Receiver-specific collection capabilities: publication and acceptance (2026-11-19)
 
 **Role:** Immutable, revision-bound documentation publication and owner-validation evidence, not normative language or implementation authority.  
-**Owning issue:** [DOC021 / guillermomolina/protos#1089](https://github.com/guillermomolina/protos/issues/1089).  
+**Owning issue:** [DOC021 / guillermomolina/protos#1089](https://github.com/protoslang/protos/issues/1089).  
 **Maintained work record:** [DOC021 collection-protocol documentation scope](../../work/DOC021/DOC021_COLLECTION_PROTOCOL_DOCUMENTATION_SCOPE_2026_11_07.md).  
 **Published product revision:** [`guillermomolina/protos@2f03ce820b85f0fff9ec12c67cc58b4023e106eb`](https://github.com/guillermomolina/protos/commit/2f03ce820b85f0fff9ec12c67cc58b4023e106eb).  
 **Commit subject:** `DOC021: Document receiver-specific collection capabilities`.  
@@ -46,13 +46,13 @@ On 2026-11-19, after publishing the exact DOC021 commit, the maintainer explicit
 
 The published product commit and its five-path scope were independently verified by read-only GitHub inspection. Local execution success and diff validation are the **maintainer's attestations**; a command-by-command test transcript, precise suite count, separate CI run identity, and independent Native-image execution were not supplied. Do not fabricate them or make a redundant testing requirement of this already-accepted documentation-only slice.
 
-DOC021's standalone deliverables are satisfied. [AUD023](https://github.com/guillermomolina/protos/issues/1087) remains historical motivation, and [I162](https://github.com/guillermomolina/protos/issues/1099) remains its separate completed implementation. This record is evidence for closing [DOC021 #1089](https://github.com/guillermomolina/protos/issues/1089) as **completed**, after publication of this project-record change.
+DOC021's standalone deliverables are satisfied. [AUD023](https://github.com/protoslang/protos/issues/1087) remains historical motivation, and [I162](https://github.com/protoslang/protos/issues/1099) remains its separate completed implementation. This record is evidence for closing [DOC021 #1089](https://github.com/protoslang/protos/issues/1089) as **completed**, after publication of this project-record change.
 
 ## Evidence markers
 
 ```text
 WORK_ITEM=DOC021
-ISSUE=https://github.com/guillermomolina/protos/issues/1089
+ISSUE=https://github.com/protoslang/protos/issues/1089
 PRODUCT_REPOSITORY=guillermomolina/protos
 PRODUCT_COMMIT=2f03ce820b85f0fff9ec12c67cc58b4023e106eb
 PRODUCT_COMMIT_INSPECTED=YES

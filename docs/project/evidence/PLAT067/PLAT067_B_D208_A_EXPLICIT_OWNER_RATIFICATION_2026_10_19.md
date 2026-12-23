@@ -17,10 +17,10 @@ This is a direct, affirmative choice of **both** specified alternatives, not mer
 
 ## Canonical ratified records, source evidence and implementation
 
-- [PLAT067 B — platform architecture](../../decisions/platform/PLAT067_UNIFIED_PROOF_OPTIMIZED_BYTECODE_DSL_WITH_LAZY_TOOLING.md), owning [PLAT067/#933](https://github.com/guillermomolina/protos/issues/933).
-- [D208 A — public metadata semantics](../../decisions/language/D208_RUNTIME_METADATA_WITHOUT_EXECUTION_MODE.md), owning [D208/#934](https://github.com/guillermomolina/protos/issues/934).
+- [PLAT067 B — platform architecture](../../decisions/platform/PLAT067_UNIFIED_PROOF_OPTIMIZED_BYTECODE_DSL_WITH_LAZY_TOOLING.md), owning [PLAT067/#933](https://github.com/protoslang/protos/issues/933).
+- [D208 A — public metadata semantics](../../decisions/language/D208_RUNTIME_METADATA_WITHOUT_EXECUTION_MODE.md), owning [D208/#934](https://github.com/protoslang/protos/issues/934).
 - [PLAT067 original source-backed research](PLAT067_ONE_STREAM_RESEARCH_2026_10_19.md), pinned [product baseline `27cb31d20e517d8377e58963ea595e5ec16bfd15`](https://github.com/guillermomolina/protos/commit/27cb31d20e517d8377e58963ea595e5ec16bfd15).
-- [I116 consolidated implementation and human executor handoff](../../work/PLAT067/PLAT067_I116_AGENT_HUMAN_EXECUTOR_HANDOFF.md), [I116/#935](https://github.com/guillermomolina/protos/issues/935). Implementation is **now unblocked**, but the agent may not build/test/commit/push the product.
+- [I116 consolidated implementation and human executor handoff](../../work/PLAT067/PLAT067_I116_AGENT_HUMAN_EXECUTOR_HANDOFF.md), [I116/#935](https://github.com/protoslang/protos/issues/935). Implementation is **now unblocked**, but the agent may not build/test/commit/push the product.
 - [D205 historic B2+ ratification](../../decisions/language/D205_LIB022_RUNTIME_INTROSPECTION_B2_PLUS_PUBLIC_CONTRACT.md) remains an honest historical record. D208 **prospectively** supersedes only the `executionMode` field/slot-count and language `protos.Debug` guest-mode selector, not `std:inspect` or independent metadata.
 
 ## Guardrails that survive ratification
@@ -34,4 +34,4 @@ This is a direct, affirmative choice of **both** specified alternatives, not mer
 - Update public normative `spec/semantics/MODULES.md` and spec changelog **only in approved product I116 implementation**, not in this documentation-only ratification.
 - Never treat this record as test evidence: `PRODUCT_CODE_CHANGED=NO`, `TESTS_NOT_RUN=YES`, `PERFORMANCE_UNMEASURED=YES`. Implementation must validate all acceptance on actual local HEAD.
 
-**Workflow distinction:** PLAT067 and D208 can have decision closure with their own ratified durable records; [I116/#935](https://github.com/guillermomolina/protos/issues/935) is **ready for implementation**, not implemented or closed. The project-docs repository has explicit owner permission for direct commits, but no product-repository Git authorization.
+**Workflow distinction:** PLAT067 and D208 can have decision closure with their own ratified durable records; [I116/#935](https://github.com/protoslang/protos/issues/935) is **ready for implementation**, not implemented or closed. The project-docs repository has explicit owner permission for direct commits, but no product-repository Git authorization.

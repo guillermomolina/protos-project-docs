@@ -2,7 +2,7 @@
 
 Date: 2026-12-03.
 
-- Owning issue: [PERF052 #1262](https://github.com/guillermomolina/protos/issues/1262).
+- Owning issue: [PERF052 #1262](https://github.com/protoslang/protos/issues/1262).
 - Product publication: [6c4f3070b1f5ff17867de276f534bf032d51a221](https://github.com/guillermomolina/protos/commit/6c4f3070b1f5ff17867de276f534bf032d51a221), main, 0.4.272-SNAPSHOT. Both pom.xml and CHANGELOG.md carry the implementation version.
 - Triggering consumer: [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12). Website acceptance and deployment remain separate.
 - Scope: implementation/performance only; no normative specification changes.

@@ -1,8 +1,8 @@
 # DOC022 — Protos-first FFM provider learning-material completion
 
 **Date:** 2026-11-10  
-**Formal work:** [DOC022 #1112](https://github.com/guillermomolina/protos/issues/1112)  
-**Published implementation prerequisite:** [I144 #1050](https://github.com/guillermomolina/protos/issues/1050), product [`a7d9666aeb29a18905232907b83450fc82d034ec`](https://github.com/guillermomolina/protos/commit/a7d9666aeb29a18905232907b83450fc82d034ec)  
+**Formal work:** [DOC022 #1112](https://github.com/protoslang/protos/issues/1112)  
+**Published implementation prerequisite:** [I144 #1050](https://github.com/protoslang/protos/issues/1050), product [`a7d9666aeb29a18905232907b83450fc82d034ec`](https://github.com/guillermomolina/protos/commit/a7d9666aeb29a18905232907b83450fc82d034ec)  
 **PROTOS_REVISION:** `053e55ffb0cdee56d71ec38876410e6740d80783`  
 **Product commit:** https://github.com/guillermomolina/protos/commit/053e55ffb0cdee56d71ec38876410e6740d80783  
 **Product development version:** `0.3.460-SNAPSHOT` (not a tagged release)  
@@ -74,8 +74,8 @@ Java source. No version bump belongs to this documentation-only work.
 
 The provider remains Linux x86-64/JDK 25 **portable JVM only**,
 `TRUSTED_IN_PROCESS` (not a sandbox). An incorrect C ABI declaration can
-crash or corrupt the host process. Future [LIB028 #1051](https://github.com/guillermomolina/protos/issues/1051)
-owns a public `std:ffi` Protos API; [LIB029 #1052](https://github.com/guillermomolina/protos/issues/1052)
+crash or corrupt the host process. Future [LIB028 #1051](https://github.com/protoslang/protos/issues/1051)
+owns a public `std:ffi` Protos API; [LIB029 #1052](https://github.com/protoslang/protos/issues/1052)
 owns an idiomatic SQLite library. Neither is delivered by DOC022.
 
 ```text

@@ -1,6 +1,6 @@
 # PLAT082 — Encoding and Text I/O implementation ownership
 
-- Decision: [PLAT082 / #1214](https://github.com/guillermomolina/protos/issues/1214), phase D of [AUD025 / #1209](https://github.com/guillermomolina/protos/issues/1209).
+- Decision: [PLAT082 / #1214](https://github.com/protoslang/protos/issues/1214), phase D of [AUD025 / #1209](https://github.com/protoslang/protos/issues/1209).
 - Selection: **C0 — retain the existing fundamental codec and standard Text I/O runtime boundary; keep higher-level policies Protos-first.**
 - Approval: 2026-11-27. Following the explicit C0 proposal and the owner's clarification ("o sea recomiendas que estamos bien como estamos no?"), the recommendation was confirmed as retaining the existing architecture, closing PLAT082 without a migration implementation issue, and separately investigating possible correctness defects. The owner then explicitly stated "ok apruebo la recomendacion". This reports active-interaction approval, not a purported owner-authored GitHub comment.
 - Product inspection revision: [509221a9d28b79e9da9accf721fad2358d81ec49](https://github.com/guillermomolina/protos/tree/509221a9d28b79e9da9accf721fad2358d81ec49). Ten relevant product file blobs were compared against main during investigation and matched exactly; this is a source checkpoint, not a claim that main cannot advance.

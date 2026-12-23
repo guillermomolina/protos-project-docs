@@ -1,8 +1,8 @@
 # I185 — Protos-native lossless source lexer and highlighting: publication and conformance
 
 Date: 2026-12-01.
-Live work: [I185 #1208](https://github.com/guillermomolina/protos/issues/1208).
-Approved contract: [PLAT079-C1](../../decisions/platform/PLAT079_C1_LOSSLESS_PROTOS_NATIVE_LEXER_RATIFIED_2026_11_27.md), [PLAT079 #1206](https://github.com/guillermomolina/protos/issues/1206).
+Live work: [I185 #1208](https://github.com/protoslang/protos/issues/1208).
+Approved contract: [PLAT079-C1](../../decisions/platform/PLAT079_C1_LOSSLESS_PROTOS_NATIVE_LEXER_RATIFIED_2026_11_27.md), [PLAT079 #1206](https://github.com/protoslang/protos/issues/1206).
 PROTOS_REVISION=257ba17193a27f256466de1a661eac88c1f7adc5
 IMPLEMENTATION_VERSION=0.4.259-SNAPSHOT
 PACKAGE_VERSION=1.0.0

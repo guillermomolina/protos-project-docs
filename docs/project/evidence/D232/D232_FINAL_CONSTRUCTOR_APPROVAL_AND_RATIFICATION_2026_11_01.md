@@ -1,6 +1,6 @@
 # D232 — Final constructor approval, GITHUB021 reconciliation and ratification evidence
 
-**Date:** 2026-11-01. **Formal owner:** [D232 #1014](https://github.com/guillermomolina/protos/issues/1014) in `guillermomolina/protos`. **Implementation successor:** [I136 #1015](https://github.com/guillermomolina/protos/issues/1015), one atomic slice; `guillermomolina/protos` only.
+**Date:** 2026-11-01. **Formal owner:** [D232 #1014](https://github.com/protoslang/protos/issues/1014) in `guillermomolina/protos`. **Implementation successor:** [I136 #1015](https://github.com/protoslang/protos/issues/1015), one atomic slice; `guillermomolina/protos` only.
 
 ## Exact conversation approval sequence
 

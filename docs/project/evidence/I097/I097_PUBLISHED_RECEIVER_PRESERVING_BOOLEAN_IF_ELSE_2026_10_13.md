@@ -1,8 +1,8 @@
 # I097 — Published receiver-preserving Boolean `if` / `else` (0.3.345)
 
 **Evidence date:** 2026-10-13  
-**Owning implementation issue:** [I097 / #885](https://github.com/guillermomolina/protos/issues/885).  
-**Ratified language decision:** [D200 / #880](https://github.com/guillermomolina/protos/issues/880); [durable D200 record](../../decisions/language/D200_BOOLEAN_ADDITIVE_CHAINED_MESSAGES.md).  
+**Owning implementation issue:** [I097 / #885](https://github.com/protoslang/protos/issues/885).  
+**Ratified language decision:** [D200 / #880](https://github.com/protoslang/protos/issues/880); [durable D200 record](../../decisions/language/D200_BOOLEAN_ADDITIVE_CHAINED_MESSAGES.md).  
 **PROTOS_REVISION:** [`6dbbbe46612e5821c3c5191cd9d5723a3987d78f`](https://github.com/guillermomolina/protos/commit/6dbbbe46612e5821c3c5191cd9d5723a3987d78f).  
 **Protos previous main revision:** [`8f7e5ea5b7ad75f8052adf7ce51945539348b4a1`](https://github.com/guillermomolina/protos/commit/8f7e5ea5b7ad75f8052adf7ce51945539348b4a1) — PERF043, `0.3.344-SNAPSHOT`.  
 **Published product version:** `0.3.345-SNAPSHOT` (verified published `pom.xml` / `CHANGELOG.md`).  
@@ -84,7 +84,7 @@ The explicit human report plus the actual published revision satisfy the impleme
 
 - **D200 / #880:** owner-ratified additive receiver-preserving `if`/`else` design. Implementation now published under I097; D200 remains a completed **decision**, not reopened for implementation.
 - **I097 / #885:** bounded implementation published with spec, guide, conformance and product metadata; can close as completed after re-reading this exact project evidence revision and GitHub issue state.
-- **D201 / #882:** independent loop-result decision **ratified and closed** under its own authority, with separate implementation [I098/#886](https://github.com/guillermomolina/protos/issues/886) still required. I097 neither implements nor alters the D201 contract.
+- **D201 / #882:** independent loop-result decision **ratified and closed** under its own authority, with separate implementation [I098/#886](https://github.com/protoslang/protos/issues/886) still required. I097 neither implements nor alters the D201 contract.
 - **PERF044 / #883:** separate, unresolved aggressive matching/`caseOf` physical inlining research; no outcome inferred.
 - **I095 / #878 and PLAT057 / #881:** existing Boolean `ifTrue` fastpath and general Closure inlining not altered/ratified here.
 

@@ -1,8 +1,8 @@
 # I125-A — Actor-local TcpAcceptor implementation checkpoint (0.3.405)
 
 **Date:** 2026-10-26. **Role:** immutable implementation/publication evidence, not normative authority.
-**Owning implementation:** [I125 #966](https://github.com/guillermomolina/protos/issues/966) (OPEN; I125-B remains).
-**Ratified decision:** [D217 #965](https://github.com/guillermomolina/protos/issues/965), [specification 0.1.473](https://github.com/guillermomolina/protos/commit/5f95dc086fc9bc853afb712915db47ab28547417).
+**Owning implementation:** [I125 #966](https://github.com/protoslang/protos/issues/966) (OPEN; I125-B remains).
+**Ratified decision:** [D217 #965](https://github.com/protoslang/protos/issues/965), [specification 0.1.473](https://github.com/guillermomolina/protos/commit/5f95dc086fc9bc853afb712915db47ab28547417).
 **Exact Protos publication:** [`bc3730539d73c94bb0f95cb9b699e4f2de0dde2d`](https://github.com/guillermomolina/protos/commit/bc3730539d73c94bb0f95cb9b699e4f2de0dde2d), **implementation 0.3.405-SNAPSHOT**.
 **Parent commit:** `5f95dc086fc9bc853afb712915db47ab28547417`.
 **Source verification:** GitHub commit metadata and its 17-file delta independently read; no tests were executed by the coordinating agent.

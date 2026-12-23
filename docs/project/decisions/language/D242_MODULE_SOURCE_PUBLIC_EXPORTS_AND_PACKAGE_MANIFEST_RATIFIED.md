@@ -1,12 +1,12 @@
 # D242 — Public MODULE/SOURCE separation, explicit ordinary exports and `package.toml`
 
 **Status:** OWNER-APPROVED / DURABLY RATIFIED on 2026-11-06. **Implementation not yet published.**
-**Governing Issue:** [D242 #1060](https://github.com/guillermomolina/protos/issues/1060).
+**Governing Issue:** [D242 #1060](https://github.com/protoslang/protos/issues/1060).
 **Upstream architecture:** [D240 C incremental from B](D240_PUBLIC_LIBRARY_MODULE_TOPOLOGY_C_INCREMENTAL_B_RATIFIED.md), ratified 2026-11-05; its **staged B-first/no-breaking-migration route is superseded by this separately approved later decision**. D240's historical record is not rewritten.
 **Product source baseline inspected:** [guillermomolina/protos@380548e10cec893581ee25ebf00da9c5c6bd7399](https://github.com/guillermomolina/protos/commit/380548e10cec893581ee25ebf00da9c5c6bd7399) (still implements earlier source-module behavior; no D242 implementation asserted).
 **Comparative research and GITHUB021 audit:** [D242 2026-11-06 evidence](../../evidence/D242/D242_MODULE_SOURCE_EXPORTS_BREAKING_REPLACEMENT_REVIEW_2026_11_06.md).
-**Implementation ownership:** [I151 #1066 — MODULE/SOURCE runtime, resolvers and std library](https://github.com/guillermomolina/protos/issues/1066); [I152 #1067 — package manifest rename, tooling and identity](https://github.com/guillermomolina/protos/issues/1067).
-**Superseded plan:** [I146 #1061](https://github.com/guillermomolina/protos/issues/1061) was an additive old-style `datetime.protos` aggregate and is **not** the selected route.
+**Implementation ownership:** [I151 #1066 — MODULE/SOURCE runtime, resolvers and std library](https://github.com/protoslang/protos/issues/1066); [I152 #1067 — package manifest rename, tooling and identity](https://github.com/protoslang/protos/issues/1067).
+**Superseded plan:** [I146 #1061](https://github.com/protoslang/protos/issues/1061) was an additive old-style `datetime.protos` aggregate and is **not** the selected route.
 
 ## 1. Owner selection and supersession scope
 

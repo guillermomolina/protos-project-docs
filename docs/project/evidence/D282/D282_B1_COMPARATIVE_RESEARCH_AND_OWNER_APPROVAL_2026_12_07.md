@@ -1,6 +1,6 @@
 # D282-B1 — Comparative research and exact owner approval
 
-Date: 2026-12-07. [D282 #1382](https://github.com/guillermomolina/protos/issues/1382); [selected decision](../../decisions/tooling/D282_B1_EXPLICIT_EXTERNAL_PROJECT_TEST_NETWORK_RESOLVER.md). Exact owner selection: "ok apruebo  D282-B1,," following the complete presented contract and explicit anti-overengineering clarification.
+Date: 2026-12-07. [D282 #1382](https://github.com/protoslang/protos/issues/1382); [selected decision](../../decisions/tooling/D282_B1_EXPLICIT_EXTERNAL_PROJECT_TEST_NETWORK_RESOLVER.md). Exact owner selection: "ok apruebo  D282-B1,," following the complete presented contract and explicit anti-overengineering clarification.
 
 ## Evidence baselines and coverage
 

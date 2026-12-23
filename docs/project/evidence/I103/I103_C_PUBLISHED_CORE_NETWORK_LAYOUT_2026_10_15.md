@@ -1,7 +1,7 @@
 # I103-C — Published Core network source layout (2026-10-15)
 
 **Record type:** exact-revision intermediate implementation and maintainer-reported validation; **not** I103 parent closure.
-**Live owner:** [I103 / guillermomolina/protos#897](https://github.com/guillermomolina/protos/issues/897).
+**Live owner:** [I103 / guillermomolina/protos#897](https://github.com/protoslang/protos/issues/897).
 **Published product revision:** [`5948ee7ce70d5a70636c921e31566483c4809323`](https://github.com/guillermomolina/protos/commit/5948ee7ce70d5a70636c921e31566483c4809323).
 **Project version:** `0.3.363-SNAPSHOT`, finalized in `pom.xml` and root `CHANGELOG.md` after green human-executed tests.
 **Prior slice:** [I103-B evidence](I103_B_PUBLISHED_TOOLING_FIXTURES_AND_30_FILE_LIMIT_2026_10_15.md).

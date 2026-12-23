@@ -2,13 +2,13 @@
 
 **Status: RATIFIED DESIGN — exact owner-approved D245-C, 2026-11-07.** This is a durable **non-normative** decision record; it does not alter the specification, prove implementation, or claim JVM/Native cryptographic conformance.
 
-- Design issue: [D245 #1071](https://github.com/guillermomolina/protos/issues/1071).
-- Implementation: [I160 #1093](https://github.com/guillermomolina/protos/issues/1093), **allocated, not implemented** at this decision publication.
-- Motivating app: [I153 RealWorld #1068](https://github.com/guillermomolina/protos/issues/1068); no account, email, HTTP or JWT semantics enter the library.
+- Design issue: [D245 #1071](https://github.com/protoslang/protos/issues/1071).
+- Implementation: [I160 #1093](https://github.com/protoslang/protos/issues/1093), **allocated, not implemented** at this decision publication.
+- Motivating app: [I153 RealWorld #1068](https://github.com/protoslang/protos/issues/1068); no account, email, HTTP or JWT semantics enter the library.
 - **Approval:** in the active D245 conversation on 2026-11-07, after the comparative D245 A–E proposal and the complete C contract (API, Argon2id parameters, NFC, PHC versioning, explicit entropy, Future/Actor behavior, negative tests, and limitations), the project owner explicitly stated **“apruebo D245-C”**, then authorized Issue updates and direct commit/push publication of bounded records in this repository. No other alternatives or unpresented policies are approved.
 - Inspected baseline: [guillermomolina/protos@`08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe) (Java 25, `0.3.453-SNAPSHOT`); this is the published HEAD inspected, not a claim about a maintainer's uncommitted checkout.
 - Comparative research, constraints, risk scenarios, scores, external citations and invariant check: [D245 evidence](../../evidence/D245/D245_C_RESEARCH_APPROVAL_INVARIANT_AUDIT_2026_11_07.md).
-- Reused decision: [D243-C explicit secure entropy](./D243_SECURE_ENTROPY_EXPLICIT_CAPABILITY_C_RATIFIED.md), with implementing [I157 #1090](https://github.com/guillermomolina/protos/issues/1090). HMAC D244-C/I159 and JWT D246 are independently scoped.
+- Reused decision: [D243-C explicit secure entropy](./D243_SECURE_ENTROPY_EXPLICIT_CAPABILITY_C_RATIFIED.md), with implementing [I157 #1090](https://github.com/protoslang/protos/issues/1090). HMAC D244-C/I159 and JWT D246 are independently scoped.
 
 ## 1. Selected contract and authority boundary
 
@@ -81,6 +81,6 @@ No JCA/FIPS validation, Native Image availability, security audit or performance
 
 ## 6. Publication and acceptance
 
-The design is **ratified independently** of its implementation. [I160 #1093](https://github.com/guillermomolina/protos/issues/1093) owns specification changes, production code, tests, Native acceptance, user-facing docs, publication metadata and completion evidence. The normative owner(s) must be selected and updated under `spec/` with `spec/PROTOS_SPEC_CHANGELOG.md`.
+The design is **ratified independently** of its implementation. [I160 #1093](https://github.com/protoslang/protos/issues/1093) owns specification changes, production code, tests, Native acceptance, user-facing docs, publication metadata and completion evidence. The normative owner(s) must be selected and updated under `spec/` with `spec/PROTOS_SPEC_CHANGELOG.md`.
 
 No RealWorld credentials, magic demo hash, hardcoded salt or fake test results were produced by this decision. Formal closure of D245 does not imply I160 or I157 is implemented or closed.

@@ -1,6 +1,6 @@
 # I133 — Protos-first explicit HTTP Host Worker factory (0.3.422)
 
-**Date:** 2026-10-30. **Role:** revision-bound, non-normative publication and validation evidence for [I133 #995](https://github.com/guillermomolina/protos/issues/995), implementing the owner-approved partial decision [D225-A #992](https://github.com/guillermomolina/protos/issues/992). Normative semantics remain exclusively in `guillermomolina/protos/spec/`; GitHub Issues remain live work authority.
+**Date:** 2026-10-30. **Role:** revision-bound, non-normative publication and validation evidence for [I133 #995](https://github.com/protoslang/protos/issues/995), implementing the owner-approved partial decision [D225-A #992](https://github.com/protoslang/protos/issues/992). Normative semantics remain exclusively in `guillermomolina/protos/spec/`; GitHub Issues remain live work authority.
 
 **PROTOS_REVISION:** [`e88f4f0e510320ede0ec61bd67dfd671f30fc2cb`](https://github.com/guillermomolina/protos/commit/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb) — `I133: Implement explicit HTTP Host Worker factory`.
 **Implementation version:** `0.3.422-SNAPSHOT`; **global specification revision:** `0.1.481`.

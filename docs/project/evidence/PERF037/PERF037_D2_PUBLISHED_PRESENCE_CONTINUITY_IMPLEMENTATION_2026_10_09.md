@@ -1,6 +1,6 @@
 # PERF037-D2 — Published absence specialization and owner presence-continuity cache (2026-10-09)
 
-**Issue:** [`guillermomolina/protos#851`](https://github.com/guillermomolina/protos/issues/851) — OPEN.
+**Issue:** [`guillermomolina/protos#851`](https://github.com/protoslang/protos/issues/851) — OPEN.
 
 **Production commit (published):** [`guillermomolina/protos@46e3fca41868983b69971978baf04154ddb05e1f`](https://github.com/guillermomolina/protos/commit/46e3fca41868983b69971978baf04154ddb05e1f), commit subject `PERF037-D: owner absence specialization and presence continuity in owner-frame cache`, version **`0.3.321-SNAPSHOT`**. The implementation was committed 2026-10-09; evidence was recorded afterward.
 

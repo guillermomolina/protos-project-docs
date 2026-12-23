@@ -4,7 +4,7 @@
 
 This is a supplementary, **human-reported execution result** for the already published I160/D245-C implementation, not a new product build or a claim of independent execution by the documenting agent.
 
-- Work item: [I160 #1093](https://github.com/guillermomolina/protos/issues/1093); parent [D245 #1071](https://github.com/guillermomolina/protos/issues/1071).
+- Work item: [I160 #1093](https://github.com/protoslang/protos/issues/1093); parent [D245 #1071](https://github.com/protoslang/protos/issues/1071).
 - Implementation evidence: [I160 implementation and JVM acceptance (2026-11-09)](I160_D245_C_ARGON2ID_PASSWORD_IMPLEMENTATION_PUBLICATION_2026_11_09.md).
 - Product implementation published at [`9c92dbc0cfdfbfe5cb2751339ea27297c8c22bcd`](https://github.com/guillermomolina/protos/commit/9c92dbc0cfdfbfe5cb2751339ea27297c8c22bcd), version `0.3.458-SNAPSHOT`. This is the **implementation publication revision**, not a measured exact HEAD of the new validation environment.
 - The user executed the requested commands in a Protos working environment on 2026-11-10 and supplied the terminal output in the I160 closure conversation. The exact Git HEAD or binary digest during that run was **not supplied**.

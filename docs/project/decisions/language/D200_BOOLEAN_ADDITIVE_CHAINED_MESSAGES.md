@@ -1,10 +1,10 @@
 # D200 — Additive Boolean `if` / `else` control messages
 
 **Status:** RATIFIED — owner's explicit approval of Candidate A (2026-10-13).  
-**Authority:** [D200/#880](https://github.com/guillermomolina/protos/issues/880).  
+**Authority:** [D200/#880](https://github.com/protoslang/protos/issues/880).  
 **Evidence:** [D200 comparative research and falsification](../../evidence/D200/D200_BOOLEAN_RETURN_AND_ELSEIF_EVIDENCE_2026_10_13.md).  
 **Observed product baseline:** [`57a43b6d94697f9a6256e36c7a775dfa4a1218d7`](https://github.com/guillermomolina/protos/commit/57a43b6d94697f9a6256e36c7a775dfa4a1218d7) (read 2026-10-13, before implementation).  
-**Implementation:** **PUBLISHED** by [I097/#885](https://github.com/guillermomolina/protos/issues/885), [Protos `6dbbbe46612e5821c3c5191cd9d5723a3987d78f`](https://github.com/guillermomolina/protos/commit/6dbbbe46612e5821c3c5191cd9d5723a3987d78f), `0.3.345-SNAPSHOT`, specification `0.1.458`; [closure evidence](../../evidence/I097/I097_PUBLISHED_RECEIVER_PRESERVING_BOOLEAN_IF_ELSE_2026_10_13.md).  
+**Implementation:** **PUBLISHED** by [I097/#885](https://github.com/protoslang/protos/issues/885), [Protos `6dbbbe46612e5821c3c5191cd9d5723a3987d78f`](https://github.com/guillermomolina/protos/commit/6dbbbe46612e5821c3c5191cd9d5723a3987d78f), `0.3.345-SNAPSHOT`, specification `0.1.458`; [closure evidence](../../evidence/I097/I097_PUBLISHED_RECEIVER_PRESERVING_BOOLEAN_IF_ELSE_2026_10_13.md).  
 **Normative ownership:** `guillermomolina/protos/spec/semantics/VALUES_AND_COLLECTIONS.md` §16, with ordinary call/lookup/grammar responsibilities in `CALLABLES.md`, `EXECUTION_AND_CONTROL.md`, `OBJECT_MODEL.md` and `PROTOS_GRAMMAR.md`.
 
 This is a durable **non-normative ratification record**, not a product change or substitute for the normative `spec/` contract. All new behavior remains prospective until implementation/specification publication and human-reported tests.
@@ -103,7 +103,7 @@ Add `elseIf` later only if demonstrated real-source readability needs justify an
 
 ## Implementation closure — I097 / 2026-10-13
 
-The approved product implementation was published by [I097/#885](https://github.com/guillermomolina/protos/issues/885), now **COMPLETED**, as [`6dbbbe46612e5821c3c5191cd9d5723a3987d78f`](https://github.com/guillermomolina/protos/commit/6dbbbe46612e5821c3c5191cd9d5723a3987d78f). The product publishes `0.3.345-SNAPSHOT` and global spec revision `0.1.458`. The human executor explicitly reported clean `git diff --check`, all local tests PASS, and commit/push; the publishing agent independently inspected the commit and version/spec metadata, without running tests.
+The approved product implementation was published by [I097/#885](https://github.com/protoslang/protos/issues/885), now **COMPLETED**, as [`6dbbbe46612e5821c3c5191cd9d5723a3987d78f`](https://github.com/guillermomolina/protos/commit/6dbbbe46612e5821c3c5191cd9d5723a3987d78f). The product publishes `0.3.345-SNAPSHOT` and global spec revision `0.1.458`. The human executor explicitly reported clean `git diff --check`, all local tests PASS, and commit/push; the publishing agent independently inspected the commit and version/spec metadata, without running tests.
 
 [**Durable I097 publication evidence**](../../evidence/I097/I097_PUBLISHED_RECEIVER_PRESERVING_BOOLEAN_IF_ELSE_2026_10_13.md) is independently verified at [`14853069623521486ef2a957e0fe84974f52cd47`](https://github.com/guillermomolina/protos-project-docs/commit/14853069623521486ef2a957e0fe84974f52cd47).
 
@@ -126,7 +126,7 @@ The passage below described the pending implementation at the time D200 was appr
 
 
 
-The approved product implementation is tracked separately in [I097/#885](https://github.com/guillermomolina/protos/issues/885), created **after** this decision and its evidence were durably published. Its initial state is READY, not implemented or validated. It must consume the exact contract in this record and publish code, normative spec and conformance through the human-executor gate. No new `elseIf`, loop or matching capability is delegated.
+The approved product implementation is tracked separately in [I097/#885](https://github.com/protoslang/protos/issues/885), created **after** this decision and its evidence were durably published. Its initial state is READY, not implemented or validated. It must consume the exact contract in this record and publish code, normative spec and conformance through the human-executor gate. No new `elseIf`, loop or matching capability is delegated.
 
 ## Original next step (now completed)
 

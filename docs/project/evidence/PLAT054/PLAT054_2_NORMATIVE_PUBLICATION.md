@@ -10,8 +10,8 @@
 - **Product revision:** [`ab1f2196e6736d4df01e83f685a3fc8aa3f606ac`](https://github.com/guillermomolina/protos/commit/ab1f2196e6736d4df01e83f685a3fc8aa3f606ac)
 - **Commit subject:** `PLAT054-2: publish standard Polyglot embedding normative contract`
 - **Global normative specification revision:** `0.1.449` dated 2026-10-08.
-- **Decision issue:** [PLAT054 / #838](https://github.com/guillermomolina/protos/issues/838)
-- **Performance parent:** [PERF032 / #831](https://github.com/guillermomolina/protos/issues/831)
+- **Decision issue:** [PLAT054 / #838](https://github.com/protoslang/protos/issues/838)
+- **Performance parent:** [PERF032 / #831](https://github.com/protoslang/protos/issues/831)
 - **Platform decision:** [PLAT054](../../decisions/platform/PLAT054_STANDARD_POLYGLOT_EMBEDDING_CONTRACT.md)
 - **Owner approval / GITHUB010 evidence:** [PLAT054-1](PLAT054_1_OWNER_APPROVAL_NORMATIVE_RECONCILIATION.md).
 
@@ -53,7 +53,7 @@ No actual test log, precise test count or CI-run ID was supplied; no stronger va
 
 The 0.1.449 change has been compared with the seven PLAT054-1 approved clarifications and the eight owner-approved design constraints; the four changed paths introduce the approved host entry semantics without an alternative global namespace, extra ModuleKey, Process-per-eval, or unconditional Task/scheduler allocation. Retained existing module lifecycle, Actor isolation, Process I/O capability semantics, Closure extraction and terminal error classification remain the controlling contracts.
 
-The **normative publication gate** recorded by PLAT054/#838 has been discharged. The next action is grouped product implementation, **PLAT054-3**, tracked by [I086 / #840](https://github.com/guillermomolina/protos/issues/840) in **`guillermomolina/protos`**: standard `Context.eval`/language bindings, lazy Process bootstrap, Core discovery/override, restricted Env authorities, canonical/standalone module lifecycle, Closure interop, Process termination and regression tests. Preserve human-executor execution boundaries.
+The **normative publication gate** recorded by PLAT054/#838 has been discharged. The next action is grouped product implementation, **PLAT054-3**, tracked by [I086 / #840](https://github.com/protoslang/protos/issues/840) in **`guillermomolina/protos`**: standard `Context.eval`/language bindings, lazy Process bootstrap, Core discovery/override, restricted Env authorities, canonical/standalone module lifecycle, Closure interop, Process termination and regression tests. Preserve human-executor execution boundaries.
 
 Do not conflate completion of this specification publication with completion of Java embedding or PERF032 Graal graph parity. The PLAT054 work item may continue tracking the runtime integration until implementation conformance is documented; its platform decision is already ratified.
 

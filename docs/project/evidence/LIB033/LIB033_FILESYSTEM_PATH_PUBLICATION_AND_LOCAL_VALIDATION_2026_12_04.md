@@ -4,7 +4,7 @@ Date: 2026-12-04. Non-normative implementation evidence, not a new design decisi
 
 ## Exact product identities
 
-- [LIB033 #1269](https://github.com/guillermomolina/protos/issues/1269); [D276 #1268](https://github.com/guillermomolina/protos/issues/1268) remains ratified and closed; [INC008 #1267](https://github.com/guillermomolina/protos/issues/1267) remains a living inventory.
+- [LIB033 #1269](https://github.com/protoslang/protos/issues/1269); [D276 #1268](https://github.com/protoslang/protos/issues/1268) remains ratified and closed; [INC008 #1267](https://github.com/protoslang/protos/issues/1267) remains a living inventory.
 - Ratification revision: [ec4f53bd78d831d7ba69157f2cb4ee44629b3c47](https://github.com/guillermomolina/protos-project-docs/blob/ec4f53bd78d831d7ba69157f2cb4ee44629b3c47/docs/project/decisions/language/D276_L2_R1_FILESYSTEM_PATH_LIBRARY_RATIFIED_2026_12_03.md).
 - A: [2626973850fabc2e0238f4bde478dddb17281015](https://github.com/guillermomolina/protos/commit/2626973850fabc2e0238f4bde478dddb17281015), 0.4.277-SNAPSHOT, 17 changed paths.
 - B: [36dac23d3cedd014bb61e15d8a40264e6287cad4](https://github.com/guillermomolina/protos/commit/36dac23d3cedd014bb61e15d8a40264e6287cad4), 0.4.278-SNAPSHOT, 42 changed paths.

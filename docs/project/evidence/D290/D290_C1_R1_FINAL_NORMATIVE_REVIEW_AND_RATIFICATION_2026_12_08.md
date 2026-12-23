@@ -1,7 +1,7 @@
 # D290-C1-R1 — Final normative review and design ratification
 
 Date: 2026-12-08. Durable non-normative design evidence.
-[D290 #1399](https://github.com/guillermomolina/protos/issues/1399).
+[D290 #1399](https://github.com/protoslang/protos/issues/1399).
 PROTOS_REVISION: [2465200bf0b31db07d5e94d893cb56f2de44ce17](https://github.com/guillermomolina/protos/commit/2465200bf0b31db07d5e94d893cb56f2de44ce17).
 Previous selected record: [24871a76](https://github.com/guillermomolina/protos-project-docs/blob/24871a76f8b67d7af748ec41925560a4c9636db2/docs/project/decisions/language/D290_C1_R1_WIDGET_CONTRACT_SELECTED_2026_12_08.md).
 Exact approved [proposal, sections 1–5](https://github.com/guillermomolina/protos-project-docs/blob/e5bc15ebf005ccf4d8ccd3ad34e4a3d2002de05e/docs/project/work/D290/D290_C1_R1_CONTRACT_COMPLETION_PROPOSAL_2026_12_08.md), blob

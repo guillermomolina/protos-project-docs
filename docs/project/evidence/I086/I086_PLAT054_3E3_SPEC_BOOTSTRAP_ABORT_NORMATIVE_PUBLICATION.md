@@ -1,8 +1,8 @@
 # I086 / PLAT054-3E3-SPEC — B011 Filesystem bootstrap-abort normative publication
 
 Date: 2026-10-08  
-Issue: [I086 / #840](https://github.com/guillermomolina/protos/issues/840)  
-Architecture: [PLAT054 / #838](https://github.com/guillermomolina/protos/issues/838)  
+Issue: [I086 / #840](https://github.com/protoslang/protos/issues/840)  
+Architecture: [PLAT054 / #838](https://github.com/protoslang/protos/issues/838)  
 Blocker: B011  
 Slice: PLAT054-3E3-SPEC (normative publication only)
 

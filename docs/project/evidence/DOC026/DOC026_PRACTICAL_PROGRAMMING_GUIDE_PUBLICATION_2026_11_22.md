@@ -1,7 +1,7 @@
 # DOC026 — Revision-bound publication and validation evidence
 
 **Date:** 2026-11-22  
-**Issue:** [DOC026 #1144](https://github.com/guillermomolina/protos/issues/1144)  
+**Issue:** [DOC026 #1144](https://github.com/protoslang/protos/issues/1144)  
 **PROTOS_REVISION:** `b0bbcae2e69b888cbb3d64c471791a0251ef3b4b`  
 **Product commit:** https://github.com/guillermomolina/protos/commit/b0bbcae2e69b888cbb3d64c471791a0251ef3b4b  
 **Durable work record:** [DOC026 practical guide completion](../../work/DOC026/DOC026_PRACTICAL_GUIDE_COMPLETION_2026_11_22.md)

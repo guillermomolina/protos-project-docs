@@ -1,9 +1,9 @@
 # LIB029-S1 — Protos-first SQLite source library completion
 
 **Date:** 2026-11-11  
-**Formal owner:** [LIB029 #1052](https://github.com/guillermomolina/protos/issues/1052)  
+**Formal owner:** [LIB029 #1052](https://github.com/protoslang/protos/issues/1052)  
 **Ratified authority:** [D238-B1-SQL-R1](../../decisions/language/D238_PROTOS_FIRST_NATIVE_FFI_B1_SQL_R1_RATIFIED.md)  
-**Prerequisite issues:** [I144 #1050](https://github.com/guillermomolina/protos/issues/1050) and [LIB028 #1051](https://github.com/guillermomolina/protos/issues/1051)  
+**Prerequisite issues:** [I144 #1050](https://github.com/protoslang/protos/issues/1050) and [LIB028 #1051](https://github.com/protoslang/protos/issues/1051)  
 **PROTOS_REVISION:** `90fd4ece800f6d0e007aa9a2c735ee2f7659919a`  
 **Product commit:** https://github.com/guillermomolina/protos/commit/90fd4ece800f6d0e007aa9a2c735ee2f7659919a  
 **Implementation version:** `0.3.462-SNAPSHOT` (development source; no new release implied)  
@@ -38,7 +38,7 @@ GitHub confirms the exact product commit and **26 changed paths**, including `po
 
 Tests were **human-executed**, not re-run through this GitHub coordination action. No independent CI result, exact `sqlite3_libversion_number` or shared-library file hash was supplied; these are not fabricated.
 
-Separate public learning material follow-up: [DOC024 #1116](https://github.com/guillermomolina/protos/issues/1116). DOC024 is independent and does not retroactively block LIB029 implementation closure.
+Separate public learning material follow-up: [DOC024 #1116](https://github.com/protoslang/protos/issues/1116). DOC024 is independent and does not retroactively block LIB029 implementation closure.
 
 ```text
 FORMAL_IDENTIFIER=LIB029

@@ -2,8 +2,8 @@
 
 **Status:** RATIFIED — Candidate C; implementation and feasibility/conformance gates outstanding.
 **Owner approval:** 2026-10-10, explicit active owner reply: “ok aprobada la recomendacion”, following the D197-aware re-evaluation of Candidate C and the owner’s confirmation that all local tests passed.
-**Live architecture issue:** [PLAT056/#866](https://github.com/guillermomolina/protos/issues/866).
-**Ratified semantic inputs:** [D197/#865](https://github.com/guillermomolina/protos/issues/865), [D197 durable decision](../language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md); [D196/#864](https://github.com/guillermomolina/protos/issues/864).
+**Live architecture issue:** [PLAT056/#866](https://github.com/protoslang/protos/issues/866).
+**Ratified semantic inputs:** [D197/#865](https://github.com/protoslang/protos/issues/865), [D197 durable decision](../language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md); [D196/#864](https://github.com/protoslang/protos/issues/864).
 **Prior platform constraints:** PLAT035 single Bytecode DSL execution backend, PLAT040 guarded ordinary dispatch/conditional materialization, PLAT036/I075 primitive-carrier precedent.
 **Inspected product HEAD at decision:** `guillermomolina/protos@0db24f00ff2d92d642351d7f7535517fe01a55ce`.
 **Existing project evidence:** [PLAT056 baseline](../../evidence/PLAT056/PLAT056_NUMERIC_GUEST_VALUE_BASELINE_AND_APPROVAL_GATE.md); [candidate comparison and approval evidence](../../evidence/PLAT056/PLAT056_CANDIDATE_C_RATIFICATION_AND_FALSIFICATION.md).

@@ -2,7 +2,7 @@
 
 Recorded: 2026-12-15
 
-Owning coordination item: [Protos issue #15](https://github.com/guillermomolina/protos/issues/15), an ordinary community/adoption issue without a formal work identifier.
+Owning coordination item: [Protos issue #15](https://github.com/protoslang/protos/issues/15), an ordinary community/adoption issue without a formal work identifier.
 
 ## Verified upstream evidence
 

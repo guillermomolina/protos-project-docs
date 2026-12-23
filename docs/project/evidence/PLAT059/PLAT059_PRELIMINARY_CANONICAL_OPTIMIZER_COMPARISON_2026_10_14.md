@@ -1,7 +1,7 @@
 # PLAT059 — Preliminary GraalJS/GraalPy canonical-optimization architecture evidence (2026-10-14)
 
 **Status:** PRELIMINARY / INVESTIGATION INTAKE — **NOT A SELECTED OR RATIFIED PLATFORM DECISION**.  
-**Owning Issue:** [PLAT059/#894](https://github.com/guillermomolina/protos/issues/894) in `guillermomolina/protos`.  
+**Owning Issue:** [PLAT059/#894](https://github.com/protoslang/protos/issues/894) in `guillermomolina/protos`.  
 **Protos source revision inspected:** [`8c1a54c9bfff2b09deb693eab8ad8fa11b18f0ff`](https://github.com/guillermomolina/protos/commit/8c1a54c9bfff2b09deb693eab8ad8fa11b18f0ff), read-only.  
 **GraalJS source revision inspected:** [`3df14182071768bd4162734ca69e8b2a81eed5d4`](https://github.com/oracle/graaljs/commit/3df14182071768bd4162734ca69e8b2a81eed5d4).  
 **GraalPy source revision inspected:** [`a099d006438942d54c1856c2cce7b6c2839b0c85`](https://github.com/oracle/graalpython/commit/a099d006438942d54c1856c2cce7b6c2839b0c85).  
@@ -18,9 +18,9 @@ These are not counts of independent optimization passes, not exhaustive whole-ru
 
 ## 1. Why this question is distinct from existing work
 
-- [PLAT058/#891](https://github.com/guillermomolina/protos/issues/891) has already ratified **one shared proof-driven Canonical → Bytecode DSL lowerer** with immutable Context-owned NORMAL/DEBUG physical profiles, deterministic reparse, and a **handwritten independent Builder-oracle requirement** for every claimed lowering optimization. See [ratified PLAT058 decision](../../decisions/platform/PLAT058_PROFILE_SPECIALIZED_MINIMAL_LOWERING_AND_BUILDER_ORACLES.md). This architecture is authority, not a candidate to reconsider.
-- [I101/#892](https://github.com/guillermomolina/protos/issues/892) implements PLAT058. Its A slice was recorded as published at Protos `97404f1cc1c1d678c66ef598b47cf62d32014f21`; B/C remain the existing owner for generalized profile-specialized physical emission and acceptance. This intake does **not** transfer that scope.
-- [PERF043/#877](https://github.com/guillermomolina/protos/issues/877) already published scoped Integer-expression folding and graph evidence; [PERF043 evidence](../PERF043/PERF043_344_PUBLISHED_INTEGER_FOLDING_AND_GRAPH_CLOSURE_2026_10_13.md). Generalizing constant/fact analysis must reuse that mechanism and its D013 guards rather than pretend the optimization does not exist.
+- [PLAT058/#891](https://github.com/protoslang/protos/issues/891) has already ratified **one shared proof-driven Canonical → Bytecode DSL lowerer** with immutable Context-owned NORMAL/DEBUG physical profiles, deterministic reparse, and a **handwritten independent Builder-oracle requirement** for every claimed lowering optimization. See [ratified PLAT058 decision](../../decisions/platform/PLAT058_PROFILE_SPECIALIZED_MINIMAL_LOWERING_AND_BUILDER_ORACLES.md). This architecture is authority, not a candidate to reconsider.
+- [I101/#892](https://github.com/protoslang/protos/issues/892) implements PLAT058. Its A slice was recorded as published at Protos `97404f1cc1c1d678c66ef598b47cf62d32014f21`; B/C remain the existing owner for generalized profile-specialized physical emission and acceptance. This intake does **not** transfer that scope.
+- [PERF043/#877](https://github.com/protoslang/protos/issues/877) already published scoped Integer-expression folding and graph evidence; [PERF043 evidence](../PERF043/PERF043_344_PUBLISHED_INTEGER_FOLDING_AND_GRAPH_CLOSURE_2026_10_13.md). Generalizing constant/fact analysis must reuse that mechanism and its D013 guards rather than pretend the optimization does not exist.
 - PLAT059 asks a narrower new **architectural question**: is a separately represented pre-bytecode abstract-value/effect analysis or emission-plan stage actually necessary beyond PLAT058's already-approved small immutable proof decisions? If not, conclude no additional architecture and route existing implementation to I101 or independently warranted work.
 
 ## 2. GraalPy findings: explicit static AST optimization

@@ -2,10 +2,10 @@
 
 **Status: RATIFIED — owner-approved Candidate C, 2026-11-07.** This is an implementation-independent CLI/hosting policy, not a claim of implementation, Native Image TCP success or new language syntax.
 
-- Decision owner: [D247/#1073](https://github.com/guillermomolina/protos/issues/1073).
-- Implementation: [I154/#1076](https://github.com/guillermomolina/protos/issues/1076), published in [`guillermomolina/protos@398e6cb7478b0d7735ffcb6787d43c723cc32937`](https://github.com/guillermomolina/protos/commit/398e6cb7478b0d7735ffcb6787d43c723cc32937) (`0.3.451-SNAPSHOT`). [Revision-coupled JVM/Native evidence](../../evidence/I154/I154_D247_C_NETWORK_ROOTACTOR_CLI_JVM_NATIVE_IMPLEMENTATION_EVIDENCE_2026_11_07.md).
-- Related adoption: [I153/#1068](https://github.com/guillermomolina/protos/issues/1068).
-- Independent, **unratified** CLI decisions: [D248/#1074](https://github.com/guillermomolina/protos/issues/1074) (confined Filesystem) and [D249/#1075](https://github.com/guillermomolina/protos/issues/1075) (Resolver). Neither is selected or implemented here.
+- Decision owner: [D247/#1073](https://github.com/protoslang/protos/issues/1073).
+- Implementation: [I154/#1076](https://github.com/protoslang/protos/issues/1076), published in [`guillermomolina/protos@398e6cb7478b0d7735ffcb6787d43c723cc32937`](https://github.com/guillermomolina/protos/commit/398e6cb7478b0d7735ffcb6787d43c723cc32937) (`0.3.451-SNAPSHOT`). [Revision-coupled JVM/Native evidence](../../evidence/I154/I154_D247_C_NETWORK_ROOTACTOR_CLI_JVM_NATIVE_IMPLEMENTATION_EVIDENCE_2026_11_07.md).
+- Related adoption: [I153/#1068](https://github.com/protoslang/protos/issues/1068).
+- Independent, **unratified** CLI decisions: [D248/#1074](https://github.com/protoslang/protos/issues/1074) (confined Filesystem) and [D249/#1075](https://github.com/protoslang/protos/issues/1075) (Resolver). Neither is selected or implemented here.
 - Owner approval provenance: in the active 2026-11-07 conversation, after the D247 investigation explicitly recommended **Candidate C** with independent `--allow-network` and `--service=<binding>`, the owner replied **«si, aprobado»**. A follow-up asked about other capabilities and then authorized issue/evidence publication; it did **not** approve the other grants.
 - Research, alternatives, source and approval/invariant audit: [D247 evidence](../../evidence/D247/D247_C_OWNER_APPROVAL_RESEARCH_AND_INVARIANT_AUDIT_2026_11_07.md).
 - Inspected product baseline: [`guillermomolina/protos@8a6366e486d0b58b58cce17ce627734d9cadcc2d`](https://github.com/guillermomolina/protos/commit/8a6366e486d0b58b58cce17ce627734d9cadcc2d), 0.3.450-SNAPSHOT. This is a **pre-I154** source snapshot, not an implementation revision.

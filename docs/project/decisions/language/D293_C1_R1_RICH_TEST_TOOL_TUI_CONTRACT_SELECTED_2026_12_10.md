@@ -2,7 +2,7 @@
 
 **Owner-selected and design-ratified on 2026-12-10; product normative publication and implementation pending.**
 
-Owning issue: [D293 #1440](https://github.com/guillermomolina/protos/issues/1440).
+Owning issue: [D293 #1440](https://github.com/protoslang/protos/issues/1440).
 This is a non-normative language decision record because the decision includes
 observable Standard Library widget and terminal presentation APIs.
 
@@ -19,10 +19,10 @@ owner-authored GitHub statement.
 The selected contract is exactly clauses 1–8 of the
 [immutable residual candidate](https://github.com/guillermomolina/protos-project-docs/blob/7699a77a9c6cf95f47569803cdb34b6993b2f76a/docs/project/evidence/D293/D293_C1_R1_EXACT_RESIDUAL_CANDIDATE_2026_12_10.md)
 (blob `ca4ce86798ddead02e98867a4696a4dd34ad0537`), copied verbatim with a final
-newline from [the approved Issue comment](https://github.com/guillermomolina/protos/issues/1440#issuecomment-7583259648)
+newline from [the approved Issue comment](https://github.com/protoslang/protos/issues/1440#issuecomment-7583259648)
 and reread byte-for-byte after publication. The historical proposal's pending
 approval wording is superseded by this selection record, not by modifying
-the proposal. [C1 direction checkpoint](https://github.com/guillermomolina/protos/issues/1440#issuecomment-7582801790).
+the proposal. [C1 direction checkpoint](https://github.com/protoslang/protos/issues/1440#issuecomment-7582801790).
 
 PROTOS_REVISION: [d41399fc898b8c35c39624a5f9ebcbbd580784b6](https://github.com/guillermomolina/protos/commit/d41399fc898b8c35c39624a5f9ebcbbd580784b6),
 reverified as main on 2026-12-10. No candidate clause changed during selection.
@@ -97,7 +97,7 @@ navigation and the regional wide-glyph limitation.
 
 ## Implementation boundary
 
-[I206 #1460](https://github.com/guillermomolina/protos/issues/1460) is the
+[I206 #1460](https://github.com/protoslang/protos/issues/1460) is the
 independent, ready I-family follow-up, following the D290/D292 handoff model.
 Identifier uniqueness was verified before and after allocation; no native
 hierarchy or blocking edge is inferred. It owns all product changes in the

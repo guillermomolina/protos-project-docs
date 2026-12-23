@@ -2,11 +2,11 @@
 
 **Status: RATIFIED / OWNER-APPROVED (2026-11-01).** This is a durable non-normative design decision; the Protos language specification remains normative only under guillermomolina/protos/spec. Approval of the design is **not** an assertion that the proposed for syntax has been implemented or tested.
 
-- Formal owner: [D231 #1013](https://github.com/guillermomolina/protos/issues/1013).
-- Owner approval: **"Si apruebo D231-F2-PURE, Actualiza issues en guillermomolina/protos y agrega evidencias en guillermomolina/protos-project-docs."** This explicitly accepts the exact named F2-PURE contract following the [full GITHUB010/GITHUB021 packet](https://github.com/guillermomolina/protos/issues/1013#issuecomment-6556299117). Approval includes the separately disclosed contextual numeric-call collision and the ordinary-call escape routes.
+- Formal owner: [D231 #1013](https://github.com/protoslang/protos/issues/1013).
+- Owner approval: **"Si apruebo D231-F2-PURE, Actualiza issues en guillermomolina/protos y agrega evidencias en guillermomolina/protos-project-docs."** This explicitly accepts the exact named F2-PURE contract following the [full GITHUB010/GITHUB021 packet](https://github.com/protoslang/protos/issues/1013#issuecomment-6556299117). Approval includes the separately disclosed contextual numeric-call collision and the ordinary-call escape routes.
 - Evidence: [D231-F2-PURE approval chronology and GITHUB021 reconciliation](../../evidence/D231/D231_F2_PURE_APPROVAL_INVARIANTS_2026_11_01.md).
 - Product revision inspected: [guillermomolina/protos@2108e5ab2eacd1ebd0f64041b49d7245a414481e](https://github.com/guillermomolina/protos/commit/2108e5ab2eacd1ebd0f64041b49d7245a414481e), implementation version 0.3.434, including D236-B1 cross-direction Core Range.
-- Governing foundations: [D232](https://github.com/guillermomolina/protos/issues/1014) half-open directed ranges and signed steps, [D235](https://github.com/guillermomolina/protos/issues/1019) shared frozen Core/Prelude Range publication, [D236](https://github.com/guillermomolina/protos/issues/1028) direction-normalizing canonical construction, and [completed I140](https://github.com/guillermomolina/protos/issues/1029).
+- Governing foundations: [D232](https://github.com/protoslang/protos/issues/1014) half-open directed ranges and signed steps, [D235](https://github.com/protoslang/protos/issues/1019) shared frozen Core/Prelude Range publication, [D236](https://github.com/protoslang/protos/issues/1028) direction-normalizing canonical construction, and [completed I140](https://github.com/protoslang/protos/issues/1029).
 
 ## Exact public syntactic forms and semantic equivalence
 
@@ -52,7 +52,7 @@ The right-hand sides specify observable equivalence to ordinary Protos message s
 
 ## Rejected alternatives and deliberately deferred scope
 
-The full decision matrix and comparative scores are in the research [packet](https://github.com/guillermomolina/protos/issues/1013#issuecomment-6556299117): A no change; B generic only; C numeric only; D both pure ordinary message sugar (**selected**); E both with extra canonical Range guard/header staging (**rejected as unnecessary semantic exception**). A new native loop, generic Iterator, generalized parameterized trailing Closure, hidden canonical Range binding, loop-control exits, comprehensions, arbitrary step normalization, two-binder Map syntax and range operators are not part of D231.
+The full decision matrix and comparative scores are in the research [packet](https://github.com/protoslang/protos/issues/1013#issuecomment-6556299117): A no change; B generic only; C numeric only; D both pure ordinary message sugar (**selected**); E both with extra canonical Range guard/header staging (**rejected as unnecessary semantic exception**). A new native loop, generic Iterator, generalized parameterized trailing Closure, hidden canonical Range binding, loop-control exits, comprehensions, arbitrary step normalization, two-binder Map syntax and range operators are not part of D231.
 
 The selected minimum covers the explicitly requested ergonomic surface without copying JavaScript property enumeration or adding an independent iteration substrate. Source-level numeric for conflicts with exact preexisting calls to ordinary for; that impact was fully disclosed and specifically accepted in the owner's F2-PURE approval.
 

@@ -1,6 +1,6 @@
 # BUG026 — Parallel worker Prelude scope and Array-result regression: 0.3.400 publication
 
-Date: 2026-10-24. This is non-normative, revision-bound closure evidence for [BUG026 #958](https://github.com/guillermomolina/protos/issues/958), detected while preparing [I122 #956](https://github.com/guillermomolina/protos/issues/956).
+Date: 2026-10-24. This is non-normative, revision-bound closure evidence for [BUG026 #958](https://github.com/protoslang/protos/issues/958), detected while preparing [I122 #956](https://github.com/protoslang/protos/issues/956).
 
 ## Exact product identity
 
@@ -68,6 +68,6 @@ These published tests exercise the real `Closure.parallel` / Future-observation 
 
 ## Downstream work remains separate
 
-BUG026 repairs the runtime premise needed by the deferred Rosetta Code `Parallel calculations` task, but **does not implement that example**. [I122 #956](https://github.com/guillermomolina/protos/issues/956) was already accepted and closed for eleven examples at [`662dc3d9`](https://github.com/guillermomolina/protos/commit/662dc3d9c4037fb69574b6231e8f0304275816c9). Its historical closure record remains unchanged. The twelfth catalog entry remains `Planned` until its own source and correctness checks are explicitly implemented and validated in a future authorized work item.
+BUG026 repairs the runtime premise needed by the deferred Rosetta Code `Parallel calculations` task, but **does not implement that example**. [I122 #956](https://github.com/protoslang/protos/issues/956) was already accepted and closed for eleven examples at [`662dc3d9`](https://github.com/guillermomolina/protos/commit/662dc3d9c4037fb69574b6231e8f0304275816c9). Its historical closure record remains unchanged. The twelfth catalog entry remains `Planned` until its own source and correctness checks are explicitly implemented and validated in a future authorized work item.
 
 The defect's resolution introduces no new language rule or independent architectural decision.

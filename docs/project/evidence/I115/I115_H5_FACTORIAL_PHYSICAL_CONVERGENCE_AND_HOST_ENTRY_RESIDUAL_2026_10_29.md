@@ -4,7 +4,7 @@
 
 **Product revision:** [`guillermomolina/protos@5216be7ca17dfcaa320c56102bb61b488d89c139`](https://github.com/guillermomolina/protos/commit/5216be7ca17dfcaa320c56102bb61b488d89c139), published on the **I115** branch, message `I115-H5: eliminate global lookup, call dispatch and return carrier overhead in recursive factorial`. No merge to `main` is asserted.
 
-**Formal owners:** [I115 #931](https://github.com/guillermomolina/protos/issues/931), [PLAT066-C #930](https://github.com/guillermomolina/protos/issues/930), [PLAT066 #924](https://github.com/guillermomolina/protos/issues/924), [PERF042 #871](https://github.com/guillermomolina/protos/issues/871).
+**Formal owners:** [I115 #931](https://github.com/protoslang/protos/issues/931), [PLAT066-C #930](https://github.com/protoslang/protos/issues/930), [PLAT066 #924](https://github.com/protoslang/protos/issues/924), [PERF042 #871](https://github.com/protoslang/protos/issues/871).
 
 ## Publication and validation provenance
 

@@ -1,7 +1,7 @@
 # D268-R1 — Secure namespace-aware XML Standard Library
 
 Date: 2026-11-26.
-Design owner: [D268 #1196](https://github.com/guillermomolina/protos/issues/1196).
+Design owner: [D268 #1196](https://github.com/protoslang/protos/issues/1196).
 Motivating consumer: [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12).
 Product research baseline: [1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70), verified as main; specification revision 0.1.516.
 Historical comparative research and architecture selection: [D268 research and approval](https://github.com/guillermomolina/protos-project-docs/blob/20b8f7736882a0c9ef6d6896b85614ac24ecec63/docs/project/work/D268/D268_XML_RESEARCH_AND_APPROVAL.md).

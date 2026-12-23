@@ -2,7 +2,7 @@
 
 Date: 2026-12-15. **Research evidence only; not a selected or ratified architecture, implementation authorization, or acceptance result.**
 
-Owner requested continued investigation and publication of this evidence, not approval of an exact replacement candidate. The existing [PLAT084-C ratification](../../decisions/platform/PLAT084_C_SHARED_EXECUTABLE_OWNERSHIP_RATIFIED_2026_12_07.md) remains authoritative. Operational owner: [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366). Related independent work: [PERF080 #1468](https://github.com/guillermomolina/protos/issues/1468), [PERF079 #1443](https://github.com/guillermomolina/protos/issues/1443). No new hierarchy or dependency is asserted.
+Owner requested continued investigation and publication of this evidence, not approval of an exact replacement candidate. The existing [PLAT084-C ratification](../../decisions/platform/PLAT084_C_SHARED_EXECUTABLE_OWNERSHIP_RATIFIED_2026_12_07.md) remains authoritative. Operational owner: [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366). Related independent work: [PERF080 #1468](https://github.com/protoslang/protos/issues/1468), [PERF079 #1443](https://github.com/protoslang/protos/issues/1443). No new hierarchy or dependency is asserted.
 
 ## Revision and measurement provenance
 

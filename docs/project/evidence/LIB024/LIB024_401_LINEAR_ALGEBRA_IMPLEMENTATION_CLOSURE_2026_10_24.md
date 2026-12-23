@@ -1,6 +1,6 @@
 # LIB024 — D214 C1/S1 Vector and Matrix Standard Library: 0.3.401 publication
 
-Date: 2026-10-24. This is revision-bound, non-normative implementation closure evidence for [LIB024 #957](https://github.com/guillermomolina/protos/issues/957). The ratified semantic authority remains [D214 #955](https://github.com/guillermomolina/protos/issues/955), its [eight-point owner approval](https://github.com/guillermomolina/protos/issues/955#issuecomment-6380265698), and the [published D214-S1 values specification](https://github.com/guillermomolina/protos/blob/798797a72ff3d292b52870da59f595c8607ca2d7/spec/semantics/VALUES_AND_COLLECTIONS.md).
+Date: 2026-10-24. This is revision-bound, non-normative implementation closure evidence for [LIB024 #957](https://github.com/protoslang/protos/issues/957). The ratified semantic authority remains [D214 #955](https://github.com/protoslang/protos/issues/955), its [eight-point owner approval](https://github.com/protoslang/protos/issues/955#issuecomment-6380265698), and the [published D214-S1 values specification](https://github.com/guillermomolina/protos/blob/798797a72ff3d292b52870da59f595c8607ca2d7/spec/semantics/VALUES_AND_COLLECTIONS.md).
 
 ## Exact publication identity
 
@@ -48,7 +48,7 @@ m: Matrix(2, 2, 1, 2, 3, 4)
 
 `ProtosActorValueTransfer` and `ProtosParallelRuntime` allocate and memoize definitive Vector/Matrix shells before populating their elements, slots and state. Their semantic Fraction/Complex representations rematerialize to genuine Numbers before guest observation. The tests exercise aliasing, self-/mutual cycles, prototype sharing, state (`closed`/`frozen`), transfer failures, and lack of unintended mutable sharing.
 
-Huge *nonzero* materializations that are physically unrepresentable still signal an Error rather than truncate or invent storage; zero-volume shapes retain exact dimensions. SIMD/CPU-specialized kernels and GPU offload are **not** part of LIB024; that work belongs to the separate [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959).
+Huge *nonzero* materializations that are physically unrepresentable still signal an Error rather than truncate or invent storage; zero-volume shapes retain exact dimensions. SIMD/CPU-specialized kernels and GPU offload are **not** part of LIB024; that work belongs to the separate [PLAT068 #959](https://github.com/protoslang/protos/issues/959).
 
 ## Published acceptance coverage
 
@@ -58,7 +58,7 @@ The product commit registers one explicit filesystem corpus `protos/corpus/libra
 2. `protos/tests/library/math/linear-algebra/algebra-and-reductions.protos`
 3. `protos/tests/library/math/linear-algebra/identity-and-state.protos`
 
-The registered suite leaf is `protos/library/math/linear-algebra`, with requirement `protos/test/ordinary`; the repository-suite expectation increases from 24 to 25 leaves. The publication contains new `ProtosStandardLinearAlgebraProtocolTest`, extended Actor and P integration tests, and updated Test Tool corpus/file-selection/suite-graph tests. The P end-to-end differential coverage uses 19 scalar-valued probes and `ProtosIdentity.identical` against ordinary execution; each worker returns a Number. Full-value Vector/Matrix transfer integrity is also checked through the dedicated transfer helpers. This avoids confusing the independent [BUG026 #958](https://github.com/guillermomolina/protos/issues/958) worker result regression with LIB024 arithmetic.
+The registered suite leaf is `protos/library/math/linear-algebra`, with requirement `protos/test/ordinary`; the repository-suite expectation increases from 24 to 25 leaves. The publication contains new `ProtosStandardLinearAlgebraProtocolTest`, extended Actor and P integration tests, and updated Test Tool corpus/file-selection/suite-graph tests. The P end-to-end differential coverage uses 19 scalar-valued probes and `ProtosIdentity.identical` against ordinary execution; each worker returns a Number. Full-value Vector/Matrix transfer integrity is also checked through the dedicated transfer helpers. This avoids confusing the independent [BUG026 #958](https://github.com/protoslang/protos/issues/958) worker result regression with LIB024 arithmetic.
 
 ## Validation provenance and handoff
 
@@ -70,8 +70,8 @@ LIB024's grouped A/B/C scope ships atomically in the referenced product revision
 
 ## References
 
-- [Formal LIB024 issue #957](https://github.com/guillermomolina/protos/issues/957)
+- [Formal LIB024 issue #957](https://github.com/protoslang/protos/issues/957)
 - [Exact 0.3.401 implementation commit](https://github.com/guillermomolina/protos/commit/d86f587beeefa413e323d345f139ccbb164462ca)
 - [Ratified D214 specification commit](https://github.com/guillermomolina/protos/commit/798797a72ff3d292b52870da59f595c8607ca2d7)
 - [D214 normative closure evidence](../D214/D214_S1_NORMATIVE_PUBLICATION_CLOSURE_2026_10_24.md)
-- [PLAT068 acceleration work #959](https://github.com/guillermomolina/protos/issues/959)
+- [PLAT068 acceleration work #959](https://github.com/protoslang/protos/issues/959)

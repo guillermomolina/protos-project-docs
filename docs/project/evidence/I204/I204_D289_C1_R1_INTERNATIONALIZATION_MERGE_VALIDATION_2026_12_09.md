@@ -1,8 +1,8 @@
 # I204 / D289-C1-R1 — Internationalization integration and validation
 
 Date: 2026-12-09.
-Implementation: [I204 #1436](https://github.com/guillermomolina/protos/issues/1436).
-Decision: [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
+Implementation: [I204 #1436](https://github.com/protoslang/protos/issues/1436).
+Decision: [D289 #1397](https://github.com/protoslang/protos/issues/1397).
 PR: [#1453](https://github.com/guillermomolina/protos/pull/1453), merged 2026-12-09 17:09:32 UTC.
 PROTOS_REVISION: [1205b0bb727667c63f6d278424576e8afbaf458b](https://github.com/guillermomolina/protos/commit/1205b0bb727667c63f6d278424576e8afbaf458b).
 Validated PR head: `6ede90edbf1838783c64976c2a4c1de42c70284c`.

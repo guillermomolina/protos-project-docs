@@ -2,8 +2,8 @@
 
 Status: **published implementation, maintainer-reported validation, and post-publication clean-container acceptance evidence**; not a new binary release or a blanket multi-platform certification.
 
-- Owning implementation: [I131 / #982](https://github.com/guillermomolina/protos/issues/982).
-- Parent distribution work: [DIST018 / #981](https://github.com/guillermomolina/protos/issues/981).
+- Owning implementation: [I131 / #982](https://github.com/protoslang/protos/issues/982).
+- Parent distribution work: [DIST018 / #981](https://github.com/protoslang/protos/issues/981).
 - Approved design direction: [DIST018 investigation](../DIST018/DIST018_NATIVE_INSTALLER_APPROVED_INVESTIGATION_2026_10_28.md).
 - Exact product commit: [ce6cdec09a615a31edf668e22bd022be6cac2626](https://github.com/guillermomolina/protos/commit/ce6cdec09a615a31edf668e22bd022be6cac2626).
 
@@ -178,8 +178,8 @@ closed with its independently verified acceptance record.
 - The currently observed binary release remains `v0.3.398`; publishing
   implementation `0.3.417-SNAPSHOT` does not publish another Native ZIP.
 
-The [owning I131 Issue](https://github.com/guillermomolina/protos/issues/982)
-and [DIST018 parent](https://github.com/guillermomolina/protos/issues/981)
+The [owning I131 Issue](https://github.com/protoslang/protos/issues/982)
+and [DIST018 parent](https://github.com/protoslang/protos/issues/981)
 retain live acceptance and closure authority. This revision-pinned record
 captures the implemented product and validation; it does not itself
 declare unobserved acceptance tests completed.

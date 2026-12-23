@@ -2,8 +2,8 @@
 
 Date: 2026-12-02. Non-normative, revision-bound closure evidence.
 
-- Owning issue: [BUG047 #1246](https://github.com/guillermomolina/protos/issues/1246).
-- Dependent implementation: [I189 #1236](https://github.com/guillermomolina/protos/issues/1236); separate contract ratification: [D271 #1238](https://github.com/guillermomolina/protos/issues/1238).
+- Owning issue: [BUG047 #1246](https://github.com/protoslang/protos/issues/1246).
+- Dependent implementation: [I189 #1236](https://github.com/protoslang/protos/issues/1236); separate contract ratification: [D271 #1238](https://github.com/protoslang/protos/issues/1238).
 - Diagnosed baseline: [94f4ef7dfef29445c1023bb4806e8af8410beef0](https://github.com/guillermomolina/protos/commit/94f4ef7dfef29445c1023bb4806e8af8410beef0).
 - Published product revision: [1ca66d47c685efb4db8f2c107f078adcf0e902d4](https://github.com/guillermomolina/protos/commit/1ca66d47c685efb4db8f2c107f078adcf0e902d4), `BUG047: Align contextual return lookahead with member parsing`, implementation version 0.4.263-SNAPSHOT (verified POM and changelog).
 

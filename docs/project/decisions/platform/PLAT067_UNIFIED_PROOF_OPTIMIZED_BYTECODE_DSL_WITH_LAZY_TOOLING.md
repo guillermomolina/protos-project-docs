@@ -1,9 +1,9 @@
 # PLAT067 — Unified proof-optimized Bytecode DSL with on-demand Truffle tooling (Candidate B)
 
 **Status:** RATIFIED — exact project-owner approval **“ratifico ambas decisiones”**, 2026-10-19, in direct response to the explicitly enumerated **PLAT067-B** and **D208-A** selections.
-**Decision Issue:** [PLAT067/#933](https://github.com/guillermomolina/protos/issues/933).
-**Semantic companion:** [D208/#934](https://github.com/guillermomolina/protos/issues/934); [language-domain ratification](../language/D208_RUNTIME_METADATA_WITHOUT_EXECUTION_MODE.md).
-**Implementation owner:** [I116/#935](https://github.com/guillermomolina/protos/issues/935), implementation not yet executed.
+**Decision Issue:** [PLAT067/#933](https://github.com/protoslang/protos/issues/933).
+**Semantic companion:** [D208/#934](https://github.com/protoslang/protos/issues/934); [language-domain ratification](../language/D208_RUNTIME_METADATA_WITHOUT_EXECUTION_MODE.md).
+**Implementation owner:** [I116/#935](https://github.com/protoslang/protos/issues/935), implementation not yet executed.
 **Source basis:** [guillermomolina/protos@27cb31d20e517d8377e58963ea595e5ec16bfd15](https://github.com/guillermomolina/protos/commit/27cb31d20e517d8377e58963ea595e5ec16bfd15), read-only inspected baseline for architecture research, **not an implementation checkout requirement**.
 **Research:** [PLAT067 complete code/peer/trade-off evidence](../../evidence/PLAT067/PLAT067_ONE_STREAM_RESEARCH_2026_10_19.md); [I116 agent and Human Executor implementation handoff](../../work/PLAT067/PLAT067_I116_AGENT_HUMAN_EXECUTOR_HANDOFF.md).
 **Role:** concrete non-normative host/Truffle architecture. Observable runtime-metadata schema is exclusively governed by D208 and eventual ratified `spec/` changes.

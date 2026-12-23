@@ -1,11 +1,11 @@
 # LIB023-B/C — Complete D213 Standard Library Array API: published implementation and validation
 
-**Formal owner:** [LIB023 #953](https://github.com/guillermomolina/protos/issues/953); ratified semantic decision [D213 #949](https://github.com/guillermomolina/protos/issues/949) and [durable decision record](../../decisions/language/D213_COLLECTIONS_LIBRARY_API.md).
+**Formal owner:** [LIB023 #953](https://github.com/protoslang/protos/issues/953); ratified semantic decision [D213 #949](https://github.com/protoslang/protos/issues/949) and [durable decision record](../../decisions/language/D213_COLLECTIONS_LIBRARY_API.md).
 **Exact product publication:** [`91c40a94f4fc12844c0757f131abe436d56314a5`](https://github.com/guillermomolina/protos/commit/91c40a94f4fc12844c0757f131abe436d56314a5) in `guillermomolina/protos` (`main`); GitHub commit read-back confirms **10 changed paths**.
 **Implementation version:** `0.3.438-SNAPSHOT` (`pom.xml` and `CHANGELOG.md` at the exact product revision).
 **Normative revision:** `0.1.491`, recorded in `spec/PROTOS_SPEC_CHANGELOG.md` and applied to `spec/semantics/VALUES_AND_COLLECTIONS.md`.
 **Evidence date:** 2026-11-02.
-**Status:** LIB023-A was previously published at [`64b198f3b10ad050e83918eea9e8636b2a6e17cc`](https://github.com/guillermomolina/protos/commit/64b198f3b10ad050e83918eea9e8636b2a6e17cc); this B+C product publication completes **all three LIB023 slices**. Learning follow-up [DOC017 #1036](https://github.com/guillermomolina/protos/issues/1036) remains separately tracked, and is not a missing LIB023 implementation slice.
+**Status:** LIB023-A was previously published at [`64b198f3b10ad050e83918eea9e8636b2a6e17cc`](https://github.com/guillermomolina/protos/commit/64b198f3b10ad050e83918eea9e8636b2a6e17cc); this B+C product publication completes **all three LIB023 slices**. Learning follow-up [DOC017 #1036](https://github.com/protoslang/protos/issues/1036) remains separately tracked, and is not a missing LIB023 implementation slice.
 
 ## Exact B+C shipped delta
 
@@ -56,8 +56,8 @@ The first full-suite attempt also exposed missing D064-extractable source commen
 ## Closure relationship and non-goals
 
 - LIB023 implements precisely D213's approved Array Standard Library surface; no additional slice D is required.
-- Any future revisions to missing tutorial lesson/cookbook workflows belong to [DOC017 #1036](https://github.com/guillermomolina/protos/issues/1036), not a hidden fourth implementation slice.
+- Any future revisions to missing tutorial lesson/cookbook workflows belong to [DOC017 #1036](https://github.com/protoslang/protos/issues/1036), not a hidden fourth implementation slice.
 - Specification authority remains in `guillermomolina/protos/spec/`. This file is revision-coupled, historical project evidence rather than a normative replacement.
 
 **PROTOS_REVISION=`91c40a94f4fc12844c0757f131abe436d56314a5`**
-**CROSS_REFERENCES:** [LIB023 issue](https://github.com/guillermomolina/protos/issues/953) → [this exact product revision](https://github.com/guillermomolina/protos/commit/91c40a94f4fc12844c0757f131abe436d56314a5) → [D213 decision](../../decisions/language/D213_COLLECTIONS_LIBRARY_API.md) → this project-evidence file.
+**CROSS_REFERENCES:** [LIB023 issue](https://github.com/protoslang/protos/issues/953) → [this exact product revision](https://github.com/guillermomolina/protos/commit/91c40a94f4fc12844c0757f131abe436d56314a5) → [D213 decision](../../decisions/language/D213_COLLECTIONS_LIBRARY_API.md) → this project-evidence file.

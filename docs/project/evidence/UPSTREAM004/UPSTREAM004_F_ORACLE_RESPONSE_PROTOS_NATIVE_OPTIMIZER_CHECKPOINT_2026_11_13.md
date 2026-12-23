@@ -2,7 +2,7 @@
 
 **Status:** investigative checkpoint only; Protos optimized Native Image and guest Tier-2 **not validated**. Further work is owner-deferred.
 
-**Live work owner:** [UPSTREAM004 / protos#753](https://github.com/guillermomolina/protos/issues/753). This is non-normative evidence, not approval, implementation completion, or a change to the ratified PLAT045 Native capability matrix.
+**Live work owner:** [UPSTREAM004 / protos#753](https://github.com/protoslang/protos/issues/753). This is non-normative evidence, not approval, implementation completion, or a change to the ratified PLAT045 Native capability matrix.
 
 ## Sources and revision boundary
 

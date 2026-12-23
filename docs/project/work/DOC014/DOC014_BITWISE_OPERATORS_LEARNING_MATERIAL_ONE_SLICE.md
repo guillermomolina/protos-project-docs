@@ -1,9 +1,9 @@
 # DOC014 — Executable bitwise learning material and guide navigation
 
 **Work family:** DOC (one cohesive documentation implementation slice).
-**Live issue:** [DOC014 #1020](https://github.com/guillermomolina/protos/issues/1020).
+**Live issue:** [DOC014 #1020](https://github.com/protoslang/protos/issues/1020).
 **Product edit/validation/commit owner:** `guillermomolina/protos`, local current HEAD.
-**Design provenance:** [D233-B1 #1016](https://github.com/guillermomolina/protos/issues/1016), ratified; [I137 #1017](https://github.com/guillermomolina/protos/issues/1017), implemented and closed.
+**Design provenance:** [D233-B1 #1016](https://github.com/protoslang/protos/issues/1016), ratified; [I137 #1017](https://github.com/protoslang/protos/issues/1017), implemented and closed.
 **Verified already-published product baseline:** [`guillermomolina/protos@c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5`](https://github.com/guillermomolina/protos/commit/c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5), `0.3.431-SNAPSHOT`, spec `0.1.486`.
 **Status at handoff:** planning/agent and human-executor prompts **published in this docs repository**; DOC014 product content **not yet edited, tested, or published**. This record is neither an approval for new semantics nor product publication evidence.
 

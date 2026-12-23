@@ -1,8 +1,8 @@
 # I151 — D242 MODULE/SOURCE implementation publication (0.3.449)
 
 **Date:** 2026-11-06. **Role:** revision-bound implementation/publication and human-validation evidence (non-normative).
-**Implementation owner:** [I151 #1066](https://github.com/guillermomolina/protos/issues/1066).
-**Approved design:** [D242 #1060](https://github.com/guillermomolina/protos/issues/1060), [ratified language decision](../../decisions/language/D242_MODULE_SOURCE_PUBLIC_EXPORTS_AND_PACKAGE_MANIFEST_RATIFIED.md), and [GITHUB010/GITHUB021 review](../D242/D242_MODULE_SOURCE_EXPORTS_BREAKING_REPLACEMENT_REVIEW_2026_11_06.md).
+**Implementation owner:** [I151 #1066](https://github.com/protoslang/protos/issues/1066).
+**Approved design:** [D242 #1060](https://github.com/protoslang/protos/issues/1060), [ratified language decision](../../decisions/language/D242_MODULE_SOURCE_PUBLIC_EXPORTS_AND_PACKAGE_MANIFEST_RATIFIED.md), and [GITHUB010/GITHUB021 review](../D242/D242_MODULE_SOURCE_EXPORTS_BREAKING_REPLACEMENT_REVIEW_2026_11_06.md).
 
 ## Exact product publication
 
@@ -35,6 +35,6 @@
 
 ## Scope and disposition
 
-I151 is the **MODULE/SOURCE runtime, Standard Library and import-call-site implementation**, published at the exact Protos revision above. [I152 #1067](https://github.com/guillermomolina/protos/issues/1067) separately owns replacing `protos.toml` with `package.toml` and related package identity/tooling; its completion is **not claimed** by this record. [D242 #1060](https://github.com/guillermomolina/protos/issues/1060) is already owner-approved and durably ratified; this implementation evidence does not revise that decision.
+I151 is the **MODULE/SOURCE runtime, Standard Library and import-call-site implementation**, published at the exact Protos revision above. [I152 #1067](https://github.com/protoslang/protos/issues/1067) separately owns replacing `protos.toml` with `package.toml` and related package identity/tooling; its completion is **not claimed** by this record. [D242 #1060](https://github.com/protoslang/protos/issues/1060) is already owner-approved and durably ratified; this implementation evidence does not revise that decision.
 
 No scheduling priority, release milestone, issue-parent relation, independent CI result or product release is inferred from this publication.

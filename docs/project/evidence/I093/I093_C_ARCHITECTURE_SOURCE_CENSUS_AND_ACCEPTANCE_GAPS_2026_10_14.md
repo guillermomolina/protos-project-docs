@@ -1,6 +1,6 @@
 # I093-C — Source-architecture census and outstanding acceptance gates (2026-10-14)
 
-**Classification:** read-only, non-normative architectural review / partial acceptance evidence. It is **not** a performance benchmark, a Native TCP-with-Network integration test, an amendment to D172/D173, or full closure of [I093/#873](https://github.com/guillermomolina/protos/issues/873) or [AUD020/#872](https://github.com/guillermomolina/protos/issues/872).
+**Classification:** read-only, non-normative architectural review / partial acceptance evidence. It is **not** a performance benchmark, a Native TCP-with-Network integration test, an amendment to D172/D173, or full closure of [I093/#873](https://github.com/protoslang/protos/issues/873) or [AUD020/#872](https://github.com/protoslang/protos/issues/872).
 
 - **Current published product inspected:** `guillermomolina/protos@8c1a54c9bfff2b09deb693eab8ad8fa11b18f0ff` ([commit](https://github.com/guillermomolina/protos/commit/8c1a54c9bfff2b09deb693eab8ad8fa11b18f0ff)), version `0.3.356-SNAPSHOT`.
 - **Pre-B1 comparison source:** `97404f1cc1c1d678c66ef598b47cf62d32014f21`.

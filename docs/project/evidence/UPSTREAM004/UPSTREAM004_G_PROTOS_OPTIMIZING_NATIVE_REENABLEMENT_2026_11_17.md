@@ -46,7 +46,7 @@ UPSTREAM_COMPILER_PATCH_VERIFIED=NO
 RELEASE_OR_ASSET_PUBLICATION=NO
 ```
 
-This checkpoint resolves the **previously unverified Protos native optimization capability on the tested workloads**, not every possible upstream bailout and not an independent GraalVM fix. Do not reopen historical closed issues automatically or infer release approval. UPSTREAM004's live tracking disposition remains with [#753](https://github.com/guillermomolina/protos/issues/753); no new owner decision to stop tracking is recorded here.
+This checkpoint resolves the **previously unverified Protos native optimization capability on the tested workloads**, not every possible upstream bailout and not an independent GraalVM fix. Do not reopen historical closed issues automatically or infer release approval. UPSTREAM004's live tracking disposition remains with [#753](https://github.com/protoslang/protos/issues/753); no new owner decision to stop tracking is recorded here.
 
 **Detailed acceptance:** [I115 Native Tier-2 JIT and TLS JUnit record](../I115/I115_NATIVE_GUEST_TIER2_AND_NATIVE_TLS_JUNIT_ACCEPTANCE_2026_11_17.md). **Earlier checkpoint:** [UPSTREAM004-F](UPSTREAM004_F_ORACLE_RESPONSE_PROTOS_NATIVE_OPTIMIZER_CHECKPOINT_2026_11_13.md).
 

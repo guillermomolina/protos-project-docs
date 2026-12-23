@@ -1,6 +1,6 @@
 # PLAT068 — FastR versus Protos R2-Float source comparison and approval checkpoint (2026-10-25)
 
-**Evidence class:** immutable source and explicit owner decision checkpoint, not a benchmark or proof of compiled machine-code acceleration. **Outcome:** R2-Float Matrix storage and strict admitted `matmul` selected; SIMD/native/GPU still unselected. [Canonical non-normative platform decision](../../decisions/platform/PLAT068_R2_FLOAT_ADAPTIVE_MATRIX.md). [PLAT068/#959](https://github.com/guillermomolina/protos/issues/959); [implementation I124/#963](https://github.com/guillermomolina/protos/issues/963); [diagnostics I123/#960](https://github.com/guillermomolina/protos/issues/960).
+**Evidence class:** immutable source and explicit owner decision checkpoint, not a benchmark or proof of compiled machine-code acceleration. **Outcome:** R2-Float Matrix storage and strict admitted `matmul` selected; SIMD/native/GPU still unselected. [Canonical non-normative platform decision](../../decisions/platform/PLAT068_R2_FLOAT_ADAPTIVE_MATRIX.md). [PLAT068/#959](https://github.com/protoslang/protos/issues/959); [implementation I124/#963](https://github.com/protoslang/protos/issues/963); [diagnostics I123/#960](https://github.com/protoslang/protos/issues/960).
 
 ## Revisions and approval
 

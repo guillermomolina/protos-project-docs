@@ -2,7 +2,7 @@
 
 **Role:** revision-coupled, non-normative investigation evidence; no implementation approval, test result, or benchmark result is asserted here.
 
-- **Owning issue:** [PERF037 / protos#851](https://github.com/guillermomolina/protos/issues/851).
+- **Owning issue:** [PERF037 / protos#851](https://github.com/protoslang/protos/issues/851).
 - **Product HEAD inspected (read-only):** [`guillermomolina/protos@b750036119ca3af14732c658819b62b49039b350`](https://github.com/guillermomolina/protos/commit/b750036119ca3af14732c658819b62b49039b350).
 - **Benchmark repository:** [`guillermomolina/protos-benchmarks`](https://github.com/guillermomolina/protos-benchmarks); **benchmark HEAD, exact workload source, raw BGVs, and comparable run identities have not been established in this checkpoint**.
 - **Named rung in the existing benchmark policy:** `truffle/measure/graphs.json` -> `primitive-object-slot-read`, described as “monomorphic read of an existing object slot/property/attribute.”
@@ -49,4 +49,4 @@ This is not an instruction to change `LinkedHashMap`, remove all `@TruffleBounda
 - **PRODUCT_MODIFICATIONS / TESTS / BUILDS:** NONE.
 - **ISSUE CLOSURE:** NOT CLAIMED.
 
-The canonical live work status and next slice remain in [PERF037/#851](https://github.com/guillermomolina/protos/issues/851). This project record preserves **source-derived evidence only**, not raw measurements or a completed performance comparison.
+The canonical live work status and next slice remain in [PERF037/#851](https://github.com/protoslang/protos/issues/851). This project record preserves **source-derived evidence only**, not raw measurements or a completed performance comparison.

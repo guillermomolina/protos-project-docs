@@ -1,9 +1,9 @@
 # I095-C — Published shared Boolean control inline lowering (0.3.348)
 
 **Evidence date:** 2026-10-13
-**Formal implementation owner:** [I095 / #878](https://github.com/guillermomolina/protos/issues/878)
-**Performance evidence owner:** [PERF041 / #863](https://github.com/guillermomolina/protos/issues/863)
-**Architectural authority:** [PLAT057 / #881](https://github.com/guillermomolina/protos/issues/881), approved B (bounded proof-driven Canonical → Bytecode DSL inline lowering)
+**Formal implementation owner:** [I095 / #878](https://github.com/protoslang/protos/issues/878)
+**Performance evidence owner:** [PERF041 / #863](https://github.com/protoslang/protos/issues/863)
+**Architectural authority:** [PLAT057 / #881](https://github.com/protoslang/protos/issues/881), approved B (bounded proof-driven Canonical → Bytecode DSL inline lowering)
 **Product repo:** `guillermomolina/protos`
 **PROTOS_REVISION:** `ac7c5f65800fc558843e6060cc3bc5e7c356cfbb` — [published product commit](https://github.com/guillermomolina/protos/commit/ac7c5f65800fc558843e6060cc3bc5e7c356cfbb)
 **PRODUCT_VERSION:** `0.3.348-SNAPSHOT`
@@ -70,11 +70,11 @@ No agent ran builds, tests, native binaries, benchmarks or product Git state cha
 
 ## Issue ownership and remaining acceptance
 
-[I095/#878](https://github.com/guillermomolina/protos/issues/878) must stay **OPEN / READY** until its own revision-matched causal performance/graph acceptance, or explicitly accepted independent PERF041 ownership and closure criteria, are reconciled. The **I095-C four-selector implementation/publication slice is complete and reported validated**. This is not blanket functional implementation acceptance for all future Boolean optimizations.
+[I095/#878](https://github.com/protoslang/protos/issues/878) must stay **OPEN / READY** until its own revision-matched causal performance/graph acceptance, or explicitly accepted independent PERF041 ownership and closure criteria, are reconciled. The **I095-C four-selector implementation/publication slice is complete and reported validated**. This is not blanket functional implementation acceptance for all future Boolean optimizations.
 
-[PERF041/#863](https://github.com/guillermomolina/protos/issues/863) remains OPEN / READY as the `primitive-if-true` / `primitive-if-false` / `primitive-return-literal` comparison and current graph/CodeSize/steady causal measurement owner. Historic 5193/892/39 nodes come from an older revision (`0db24f00`) and are not metrics for `ac7c5f65800fc558843e6060cc3bc5e7c356cfbb`. Use revision-matched fixtures/harness and record exact producer revisions; do not infer benefit from source-level structure or rerun unmodified peer languages solely due to a new Protos revision.
+[PERF041/#863](https://github.com/protoslang/protos/issues/863) remains OPEN / READY as the `primitive-if-true` / `primitive-if-false` / `primitive-return-literal` comparison and current graph/CodeSize/steady causal measurement owner. Historic 5193/892/39 nodes come from an older revision (`0db24f00`) and are not metrics for `ac7c5f65800fc558843e6060cc3bc5e7c356cfbb`. Use revision-matched fixtures/harness and record exact producer revisions; do not infer benefit from source-level structure or rerun unmodified peer languages solely due to a new Protos revision.
 
-[I096/#884](https://github.com/guillermomolina/protos/issues/884) remains separate and OPEN for its own generic ordinary-Closure final-tier graph acceptance. [I099/#887](https://github.com/guillermomolina/protos/issues/887) is a closed duplicate with **zero implementation**, and this work correctly publishes under I095.
+[I096/#884](https://github.com/protoslang/protos/issues/884) remains separate and OPEN for its own generic ordinary-Closure final-tier graph acceptance. [I099/#887](https://github.com/protoslang/protos/issues/887) is a closed duplicate with **zero implementation**, and this work correctly publishes under I095.
 
 ```text
 FORMAL_IDENTIFIER=I095

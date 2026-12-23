@@ -1,7 +1,7 @@
 # PLAT064-B — Root lifecycle versus Protos invocation and unwind: KEEP
 
 **Date:** 2026-10-17
-**Formal owner:** [PLAT064-B / #914](https://github.com/guillermomolina/protos/issues/914); native child of [PLAT064 / #911](https://github.com/guillermomolina/protos/issues/911)
+**Formal owner:** [PLAT064-B / #914](https://github.com/protoslang/protos/issues/914); native child of [PLAT064 / #911](https://github.com/protoslang/protos/issues/911)
 **Work type:** investigation; source-only
 **Product revision:** [`guillermomolina/protos@e07340c2ea6ac26278a04495e145a08e3bb2cd4d`](https://github.com/guillermomolina/protos/tree/e07340c2ea6ac26278a04495e145a08e3bb2cd4d), `0.3.371-SNAPSHOT`
 **Declared Truffle:** `25.4.4.1.1`; upstream 25.4 source snapshot [`oracle/graal@95ce1499c8c96ab7d5a6697c5b4bf42160f3b68b`](https://github.com/oracle/graal/tree/95ce1499c8c96ab7d5a6697c5b4bf42160f3b68b)

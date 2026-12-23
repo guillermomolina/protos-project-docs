@@ -1,7 +1,7 @@
 # DOC010-D — v0.3.312 Getting Started, distribution and authority documentation
 
 Recorded: 2026-10-08
-Issue: https://github.com/guillermomolina/protos/issues/848
+Issue: https://github.com/protoslang/protos/issues/848
 Product commit: https://github.com/guillermomolina/protos/commit/751acb16a16318b7b8d1cec6d00338b9da3338ea
 
 ## Verified GitHub publication

@@ -18,11 +18,11 @@ The **2026-10-21 historical "NOT_RECONCILED" / pending closure snapshot below re
 
 
 **Date:** 2026-10-21  
-**Formal work:** [I120 / #946](https://github.com/guillermomolina/protos/issues/946), **one substantive implementation slice**  
+**Formal work:** [I120 / #946](https://github.com/protoslang/protos/issues/946), **one substantive implementation slice**  
 **Product repository:** `guillermomolina/protos`  
 **Exact published source revision:** [`e552feced508db25950747f446c507b8e65e3dff`](https://github.com/guillermomolina/protos/commit/e552feced508db25950747f446c507b8e65e3dff)  
 **Published commit message:** `I120: adopt contextual if/else in first-party Protos sources`  
-**Predecessor:** [I119 / #945](https://github.com/guillermomolina/protos/issues/945), product [`2a3d373d06792384f0c62cb06845b1f1d62bea6f`](https://github.com/guillermomolina/protos/commit/2a3d373d06792384f0c62cb06845b1f1d62bea6f), implements ratified D211 contextual syntax  
+**Predecessor:** [I119 / #945](https://github.com/protoslang/protos/issues/945), product [`2a3d373d06792384f0c62cb06845b1f1d62bea6f`](https://github.com/guillermomolina/protos/commit/2a3d373d06792384f0c62cb06845b1f1d62bea6f), implements ratified D211 contextual syntax  
 **Implementation handoff:** [single-slice editor instructions](../../work/I120/I120_SINGLE_SLICE_EDITOR_HANDOFF_2026_10_21.md)  
 **Normative specification revision:** `0.1.466` **unchanged** — this is an idiomatic source migration, not new language semantics.
 

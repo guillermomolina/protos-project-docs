@@ -1,6 +1,6 @@
 # I103-E/F/G/H — Final directory-limit acceptance (2026-10-15)
 
-**Formal work:** [I103 / guillermomolina/protos#897](https://github.com/guillermomolina/protos/issues/897).
+**Formal work:** [I103 / guillermomolina/protos#897](https://github.com/protoslang/protos/issues/897).
 **Record type:** exact-product-revision publication evidence and owner-reported local acceptance; not a new normative design decision.
 **Published Protos commit:** [`0c617058487be96ea05b26c04df417eda6985cbe`](https://github.com/guillermomolina/protos/commit/0c617058487be96ea05b26c04df417eda6985cbe).
 **Published implementation version:** `0.3.366-SNAPSHOT` (verified in published `pom.xml` and `CHANGELOG.md`).
@@ -77,7 +77,7 @@ The first full `make test` failure and guard topology-baseline mismatches were *
 
 - I103 acceptance is the **maintained first-party repository layout and strict 30-file regression gate**, not a new guest-language architecture or benchmark performance claim.
 - The initially published I103-A 25-file numbers and the original 446/231 user inventory are preserved as historical records; the owner ratified **30** as the ultimate limit. The 28-file IO and TOML first-party suites were intentionally not split.
-- This document is durable **non-normative evidence**. Live closure, labels, scheduling and priority belong to [GitHub Issue #897](https://github.com/guillermomolina/protos/issues/897).
+- This document is durable **non-normative evidence**. Live closure, labels, scheduling and priority belong to [GitHub Issue #897](https://github.com/protoslang/protos/issues/897).
 - The published GitHub commit and retained artifact history form the revision-pinned source of truth. Local test outcomes are explicitly maintainer-reported, not independently reproducible from this documentation transaction.
 
 **Acceptance disposition:** all I103-A through I103-H implementation slices and the final strict-gate acceptance were published; Issue #897 is eligible for completed closure after this record's publication and live-Issue reconciliation.

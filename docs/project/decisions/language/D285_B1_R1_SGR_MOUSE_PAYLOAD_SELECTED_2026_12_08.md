@@ -1,7 +1,7 @@
 # D285-B1-R1 — Deadline-preserving SGR terminal mouse input
 
 Date: 2026-12-08. Status: OWNER SELECTED; IMPLEMENTED AND NORMATIVELY PUBLISHED.
-Owner: [D285 #1392](https://github.com/guillermomolina/protos/issues/1392). Implementation: [I198 #1401](https://github.com/guillermomolina/protos/issues/1401).
+Owner: [D285 #1392](https://github.com/protoslang/protos/issues/1392). Implementation: [I198 #1401](https://github.com/protoslang/protos/issues/1401).
 
 The owner explicitly approved the exact revision with "apruebo D285-B1-R1". [Revision-pinned native feasibility evidence and invariant/delta review](https://github.com/guillermomolina/protos-project-docs/blob/155fa9b19161bd90d9e29f66c31384fd076fad47/docs/project/evidence/D285/D285_B1_R1_NATIVE_MOUSE_DEADLINE_AND_OWNER_APPROVAL_2026_12_08.md).
 

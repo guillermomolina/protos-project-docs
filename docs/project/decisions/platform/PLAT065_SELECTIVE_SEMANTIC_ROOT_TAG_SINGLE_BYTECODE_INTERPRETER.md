@@ -1,7 +1,7 @@
 # PLAT065 — Unified Bytecode DSL interpreter with selective semantic RootTag
 
 **Status:** RATIFIED — Candidate A (project-owner approval, 2026-10-17).
-**Owner:** [PLAT065/#918](https://github.com/guillermomolina/protos/issues/918).
+**Owner:** [PLAT065/#918](https://github.com/protoslang/protos/issues/918).
 **Implementation owner:** I111 (formal implementation issue, allocated separately).
 **Product checkpoint inspected:** [`62ca4eb602432f3457c080954b716f8466b76983`](https://github.com/guillermomolina/protos/commit/62ca4eb602432f3457c080954b716f8466b76983), Protos 0.3.373-SNAPSHOT.
 **Evidence:** [PLAT065 research baseline](../../evidence/PLAT065/PLAT065_INTERPRETER_UNIFICATION_BASELINE_2026_10_17.md) and [owner approval/invariant reconciliation](../../evidence/PLAT065/PLAT065_A_OWNER_APPROVAL_AND_IMPLEMENTATION_GATE_2026_10_17.md).

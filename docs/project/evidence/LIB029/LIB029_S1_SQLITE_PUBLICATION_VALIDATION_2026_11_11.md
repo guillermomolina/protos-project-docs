@@ -1,7 +1,7 @@
 # LIB029-S1 — Revision-bound SQLite publication and validation
 
 **Date:** 2026-11-11  
-**Owning Issue:** [LIB029 #1052](https://github.com/guillermomolina/protos/issues/1052)  
+**Owning Issue:** [LIB029 #1052](https://github.com/protoslang/protos/issues/1052)  
 **PROTOS_REVISION:** `90fd4ece800f6d0e007aa9a2c735ee2f7659919a`  
 **Product commit:** https://github.com/guillermomolina/protos/commit/90fd4ece800f6d0e007aa9a2c735ee2f7659919a  
 **Maintained work record:** [LIB029 completion](../../work/LIB029/LIB029_S1_PROTOS_FIRST_SQLITE_COMPLETION_2026_11_11.md)

@@ -1,7 +1,7 @@
 # DOC025 — CLI-local `print` and explicit output injection
 
 **Date:** 2026-11-19  
-**Formal owner:** [DOC025 #1123](https://github.com/guillermomolina/protos/issues/1123)  
+**Formal owner:** [DOC025 #1123](https://github.com/protoslang/protos/issues/1123)  
 **PROTOS_REVISION:** `e834a05a25844e006c77c3be06fa53474a5142a2`  
 **Published product commit:** https://github.com/guillermomolina/protos/commit/e834a05a25844e006c77c3be06fa53474a5142a2  
 **Product version:** `0.4.177-SNAPSHOT` (no new release)  
@@ -28,7 +28,7 @@ GitHub publication and exact ten-path changed-file scope were independently chec
 
 The issue separately requests a maintainer-executed two-file CLI demonstration with the three observed output lines **and** verification of the original failing initializer. Neither command transcript nor an explicit statement of those two manual results was supplied in the completion report. The source and expected output are published, but executable-example acceptance remains **not independently established**. Do not turn a general tests-PASS report into an invented manual transcript. No CI, Native rebuild, installed-binary execution, or full per-command test inventory is claimed.
 
-**Disposition:** documentation published; live [DOC025 #1123](https://github.com/guillermomolina/protos/issues/1123) remains in review pending its explicit example/reproducer acceptance checkpoint. No changes to runtime Java, import semantics or new implicit output authority.
+**Disposition:** documentation published; live [DOC025 #1123](https://github.com/protoslang/protos/issues/1123) remains in review pending its explicit example/reproducer acceptance checkpoint. No changes to runtime Java, import semantics or new implicit output authority.
 
 ```text
 FORMAL_IDENTIFIER=DOC025

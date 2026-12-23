@@ -1,6 +1,6 @@
 # LM010-D — real VS Code acceptance and formal LM010 closure evidence
 
-**Date:** 2026-10-09. **Work item:** [guillermomolina/protos#493](https://github.com/guillermomolina/protos/issues/493). **Role:** revision-specific, non-normative evidence of integrated LSP publication and manually observed real-editor behavior. This record is not new language semantics, an editor extension release, or a statement that an automated VS Code acceptance suite was executed.
+**Date:** 2026-10-09. **Work item:** [guillermomolina/protos#493](https://github.com/protoslang/protos/issues/493). **Role:** revision-specific, non-normative evidence of integrated LSP publication and manually observed real-editor behavior. This record is not new language semantics, an editor extension release, or a statement that an automated VS Code acceptance suite was executed.
 
 ```text
 PRODUCT_REPOSITORY=guillermomolina/protos

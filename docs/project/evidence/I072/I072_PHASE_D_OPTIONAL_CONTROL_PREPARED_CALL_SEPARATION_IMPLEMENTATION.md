@@ -2,7 +2,7 @@
 
 FORMAL_IDENTIFIER=I072
 PHASE=Phase D — optional control/state and prepared-call separation
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/719
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/719
 IMPLEMENTATION_REPOSITORY=guillermomolina/protos
 BASE_PROTOS_REVISION=045bfdb8ec3ccaf09be8b35a2053c124a9edebb8
 PHASE_D_SLICE_1_REVISION=40b90afa1fc6185bd4484f580ae921184187b652

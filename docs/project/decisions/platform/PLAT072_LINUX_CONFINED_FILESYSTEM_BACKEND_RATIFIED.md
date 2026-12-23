@@ -4,9 +4,9 @@
 This is a **non-normative host/platform architecture** decision. It does **not** certify
 an implemented, race-free Filesystem, completed I155/I156, passing tests or Native Image support.
 
-- Decision: [PLAT072/#1082](https://github.com/guillermomolina/protos/issues/1082).
-- Trigger/parent work: [I155/#1079](https://github.com/guillermomolina/protos/issues/1079);
-  implementation/proof owner: [I156/#1083](https://github.com/guillermomolina/protos/issues/1083).
+- Decision: [PLAT072/#1082](https://github.com/protoslang/protos/issues/1082).
+- Trigger/parent work: [I155/#1079](https://github.com/protoslang/protos/issues/1079);
+  implementation/proof owner: [I156/#1083](https://github.com/protoslang/protos/issues/1083).
 - Exact project-owner response following the Candidate E recommendation on 2026-11-07:
   **"ok apruebo la recomendación."** The approved recommendation included its conditional
   security gates, no silent fallback, and no Java 21 change.

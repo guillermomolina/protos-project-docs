@@ -2,7 +2,7 @@
 
 **Date:** 2026-10-25. **Role:** historical evidence, not normative specification.
 **Protos review baseline:** [`205420a03d4ebb1c5c125ca891c04147bd0c752c`](https://github.com/guillermomolina/protos/commit/205420a03d4ebb1c5c125ca891c04147bd0c752c), specification `0.1.472`; verified current main via repository recent commits on this date.
-**Live decisions:** [D216/#964](https://github.com/guillermomolina/protos/issues/964) and [D217/#965](https://github.com/guillermomolina/protos/issues/965).
+**Live decisions:** [D216/#964](https://github.com/protoslang/protos/issues/964) and [D217/#965](https://github.com/protoslang/protos/issues/965).
 **Durable decision record:** [D217 M3-local](../../decisions/language/D217_ACTOR_LOCAL_TCP_ACCEPT_ONLY_DELEGATION.md).
 **Status:** owner approved the bounded architectural directions; **normative publication and implementation pending**. No build, test, guest program, benchmark or shell validation was run in this coordination/evidence step.
 
@@ -27,7 +27,7 @@ The owner expressly insisted that **pay-as-you-grow also covers engineering effo
 
 ## Internal shared-queue control experiment
 
-The repository's own [`tools/test/LogicalCaseRunner.protos`](https://github.com/guillermomolina/protos/blob/205420a03d4ebb1c5c125ca891c04147bd0c752c/tools/test/LogicalCaseRunner.protos) uses independent lanes which **pull** a next logical case from shared work state (`nextIndex`), spawn work via Futures and use `Future.all` as a *final* completion barrier, avoiding a guest-Actor round trip before every item. The older [PERF019/#736](https://github.com/guillermomolina/protos/issues/736) evidence identified an approximately **868 ms refill gap** for an Actor-serialized test-control design; that historical number is **not** a TCP benchmark. Its relevance is the architectural need to avoid unnecessary serialization when independent workers can compete for a shared admission resource.
+The repository's own [`tools/test/LogicalCaseRunner.protos`](https://github.com/guillermomolina/protos/blob/205420a03d4ebb1c5c125ca891c04147bd0c752c/tools/test/LogicalCaseRunner.protos) uses independent lanes which **pull** a next logical case from shared work state (`nextIndex`), spawn work via Futures and use `Future.all` as a *final* completion barrier, avoiding a guest-Actor round trip before every item. The older [PERF019/#736](https://github.com/protoslang/protos/issues/736) evidence identified an approximately **868 ms refill gap** for an Actor-serialized test-control design; that historical number is **not** a TCP benchmark. Its relevance is the architectural need to avoid unnecessary serialization when independent workers can compete for a shared admission resource.
 
 ## Primary-source comparative architecture
 

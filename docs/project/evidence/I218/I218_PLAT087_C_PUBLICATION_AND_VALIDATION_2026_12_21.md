@@ -4,7 +4,7 @@ Date: 2026-12-21. Historical, non-normative implementation evidence.
 
 ## Publication identity
 
-- [I218 #1570](https://github.com/guillermomolina/protos/issues/1570); decision [PLAT087 #1569](https://github.com/guillermomolina/protos/issues/1569), [PLAT087-C ratification](https://github.com/guillermomolina/protos-project-docs/blob/edff195e7a3cacc6a3b882b218ebff450db10b0d/docs/project/decisions/platform/PLAT087_C_ALWAYS_INLINE_DECLARATION_FRAME_RATIFIED_2026_12_21.md) with owner-approved amendments A1 and A2.
+- [I218 #1570](https://github.com/protoslang/protos/issues/1570); decision [PLAT087 #1569](https://github.com/protoslang/protos/issues/1569), [PLAT087-C ratification](https://github.com/guillermomolina/protos-project-docs/blob/edff195e7a3cacc6a3b882b218ebff450db10b0d/docs/project/decisions/platform/PLAT087_C_ALWAYS_INLINE_DECLARATION_FRAME_RATIFIED_2026_12_21.md) with owner-approved amendments A1 and A2.
 - [PR #1572](https://github.com/guillermomolina/protos/pull/1572), merged into main on 2026-12-21 at 18:10:55 UTC.
 - PROTOS_REVISION: [053e51e88b8dae66403a7ff3f25799f989dfda9d](https://github.com/guillermomolina/protos/commit/053e51e88b8dae66403a7ff3f25799f989dfda9d), POM `0.4.307-SNAPSHOT`, implementation changelog 0.4.307.
 - Base: [e028ec0b30431d8887256fbeab308681ceb8a579](https://github.com/guillermomolina/protos/commit/e028ec0b30431d8887256fbeab308681ceb8a579).
@@ -72,7 +72,7 @@ No remaining cost was attributable to callbacks that are not inlined. The deskto
 - The largest roots reported no inlined calls.
 - About 58 % of samples ran outside Truffle-compiled guest code.
 
-That work is [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366) Phase 3, recorded in the [Phase 3 send-path inventory and plan](../PLAT084/2026-12-21-phase3/phase3-send-path-inventory-and-plan.md). The per-call FFI `construct` cost of the screen backend (about 8 % of samples) is a separate observation.
+That work is [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366) Phase 3, recorded in the [Phase 3 send-path inventory and plan](../PLAT084/2026-12-21-phase3/phase3-send-path-inventory-and-plan.md). The per-call FFI `construct` cost of the screen backend (about 8 % of samples) is a separate observation.
 
 ## Not claimed
 

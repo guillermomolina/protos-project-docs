@@ -1,8 +1,8 @@
 # I112 — Compact terminal Closure invocation: published acceptance (0.3.374-SNAPSHOT)
 
 **Date:** 2026-10-17  
-**Implementation owner:** [I112/#920](https://github.com/guillermomolina/protos/issues/920)  
-**Approved design:** [PLAT062-T/#907](https://github.com/guillermomolina/protos/issues/907), [canonical platform decision](../../decisions/platform/PLAT062_SPECIALIZED_CLOSURE_INVOCATION_OPERATION_BOUNDARY.md)  
+**Implementation owner:** [I112/#920](https://github.com/protoslang/protos/issues/920)  
+**Approved design:** [PLAT062-T/#907](https://github.com/protoslang/protos/issues/907), [canonical platform decision](../../decisions/platform/PLAT062_SPECIALIZED_CLOSURE_INVOCATION_OPERATION_BOUNDARY.md)  
 **Exact product revision:** [`d63430375c06ac159bae23b918c633c7cd6cd6c6`](https://github.com/guillermomolina/protos/commit/d63430375c06ac159bae23b918c633c7cd6cd6c6)  
 **Product commit subject:** `I112: implement compact terminal Closure invocation (0.3.374)`  
 **Product version:** `0.3.374-SNAPSHOT`; this is a source implementation checkpoint, **not** a tagged binary release.
@@ -32,7 +32,7 @@ identity(1)
 
 The complete instruction list is reproducible from the published acceptance test; it was not pasted into this record as an independently captured run log. The earlier 15-instruction architectural ledger was **provisional**; the real emitted module includes the declaration-result `pop`. Historical Protos 420/434/~460 figures were taken in other worktree/revision circumstances and are **not** asserted to be an exact controlled before/after benchmark. The published GraalPy reference had 12 module + 5 identity instructions; language/runtime semantics differ.
 
-The output is a physical pre-Graal/Bytecode DSL result only: **no measured speedup, final-tier graph improvement, latency parity, allocation benchmark or Native Image benefit is claimed**. [PERF042/#871](https://github.com/guillermomolina/protos/issues/871) retains independent performance ownership.
+The output is a physical pre-Graal/Bytecode DSL result only: **no measured speedup, final-tier graph improvement, latency parity, allocation benchmark or Native Image benefit is claimed**. [PERF042/#871](https://github.com/protoslang/protos/issues/871) retains independent performance ownership.
 
 ## Implementation and semantic preservation
 

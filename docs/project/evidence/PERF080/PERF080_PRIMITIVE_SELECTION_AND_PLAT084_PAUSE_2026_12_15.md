@@ -4,7 +4,7 @@ Date: 2026-12-15. Historical evidence of a published implementation slice and ow
 
 ## Exact publication and validation identities
 
-- Owning issue: [PERF080 #1468](https://github.com/guillermomolina/protos/issues/1468).
+- Owning issue: [PERF080 #1468](https://github.com/protoslang/protos/issues/1468).
 - Product publication: [PR #1534](https://github.com/guillermomolina/protos/pull/1534), merged at 2026-12-15 07:13:30 UTC.
 - PROTOS_REVISION: [aea615670e90a4367202c060276f34240d24eeee](https://github.com/guillermomolina/protos/commit/aea615670e90a4367202c060276f34240d24eeee), version 0.4.296-SNAPSHOT.
 - Base: `1713ca1038cce5ae70138b6ab81d333f66cfc816`.
@@ -34,7 +34,7 @@ Earlier revision-bound observations remain in [the inline captured control publi
 
 ## Owner-directed pause and resumption
 
-The project owner requested integration of the latest PERF080 changes followed by a pause until [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366) is integrated. The latest published slice is complete, with no pending review. PERF080 remains open and is to be marked Paused, rather than Blocked: this is an explicit scheduling decision, not a proven technical blocker or a new native issue dependency.
+The project owner requested integration of the latest PERF080 changes followed by a pause until [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366) is integrated. The latest published slice is complete, with no pending review. PERF080 remains open and is to be marked Paused, rather than Blocked: this is an explicit scheduling decision, not a proven technical blocker or a new native issue dependency.
 
 Preserve PLAT084's independent ownership and [runtime architecture convergence research](https://github.com/guillermomolina/protos-project-docs/blob/b9d72cf2a89a303142c5b5a9c12c6e91dad711e1/docs/project/evidence/PLAT084/2026-12-15-runtime-architecture-convergence-research.md). Do not duplicate its work on invocation, effective Prelude retrieval, declaration frames or related transport. No further PERF080 production patch or benchmark campaign is scheduled during the pause.
 

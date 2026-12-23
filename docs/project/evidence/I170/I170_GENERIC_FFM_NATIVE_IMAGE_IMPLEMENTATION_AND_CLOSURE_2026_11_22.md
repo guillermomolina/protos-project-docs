@@ -1,8 +1,8 @@
 # I170 — Generic FFM provider integrated into standalone Native Image: implementation and closure evidence (2026-11-22)
 
 **Kind:** Durable, revision-bound implementation and validation evidence; non-normative.
-**Implementation issue:** [I170 #1148](https://github.com/guillermomolina/protos/issues/1148).
-**Ratified platform authority:** [PLAT077 Candidate A, issue #1146](https://github.com/guillermomolina/protos/issues/1146), [canonical design](../../decisions/platform/PLAT077_GENERIC_NATIVE_IMAGE_FFM_PROVIDER_A_RATIFIED_2026_11_22.md) and [prior approval/GITHUB021 evidence](../PLAT077/PLAT077_A_GITHUB010_GITHUB021_APPROVAL_AND_IMPLEMENTATION_GATES_2026_11_22.md).
+**Implementation issue:** [I170 #1148](https://github.com/protoslang/protos/issues/1148).
+**Ratified platform authority:** [PLAT077 Candidate A, issue #1146](https://github.com/protoslang/protos/issues/1146), [canonical design](../../decisions/platform/PLAT077_GENERIC_NATIVE_IMAGE_FFM_PROVIDER_A_RATIFIED_2026_11_22.md) and [prior approval/GITHUB021 evidence](../PLAT077/PLAT077_A_GITHUB010_GITHUB021_APPROVAL_AND_IMPLEMENTATION_GATES_2026_11_22.md).
 **Exact executable publication:** [`guillermomolina/protos@9c56aba2c8b84a9c44440cb361db85b53fcf30b4`](https://github.com/guillermomolina/protos/commit/9c56aba2c8b84a9c44440cb361db85b53fcf30b4), published to `main` on 2026-11-22.
 **Implementation version:** `0.4.192-SNAPSHOT`, with matching `pom.xml` and root `CHANGELOG.md`.
 
@@ -50,7 +50,7 @@ Exact analogous Truffle-language methods were inspected in the implementation ha
 
 - **Published:** one generic Native-integrated FFM provider and the existing JVM external-provider path, host authorization default-off, lazy OS library loading, finite physical ABI envelope, ordinary Protos source contracts, runtime compiler retained, Native FFM smoke/Tier-2 validation.
 - **Not claimed:** unbounded dynamic Native signatures; other platform/ABI support; native callbacks, variadics, structs-by-value or C++ ABI; sandboxing arbitrary trusted native code; all consumer OS installations; a tagged public release or independently measured startup/size delta.
-- **Separate downstream ownership:** [I153 #1068](https://github.com/guillermomolina/protos/issues/1068) remains responsible for its own RealWorld application and its acceptance; completing I170 does not automatically complete I153 or change the already-ratified PLAT077 decision.
+- **Separate downstream ownership:** [I153 #1068](https://github.com/protoslang/protos/issues/1068) remains responsible for its own RealWorld application and its acceptance; completing I170 does not automatically complete I153 or change the already-ratified PLAT077 decision.
 
 ## 6. Revision-bound closure transaction
 

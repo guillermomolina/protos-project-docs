@@ -2,8 +2,8 @@
 
 **Date:** 2026-10-08
 **Type:** INVESTIGATION + EXACT OWNER DECISION (GITHUB010/GITHUB021)
-**Decision:** PLAT054 / [guillermomolina/protos#838](https://github.com/guillermomolina/protos/issues/838)
-**Implementation owner:** I086 / [guillermomolina/protos#840](https://github.com/guillermomolina/protos/issues/840)
+**Decision:** PLAT054 / [guillermomolina/protos#838](https://github.com/protoslang/protos/issues/838)
+**Implementation owner:** I086 / [guillermomolina/protos#840](https://github.com/protoslang/protos/issues/840)
 **Blocker:** B011
 **Scope:** only the fail-closed outcome when effective Polyglot File I/O authorization exists but a safely representable/confined Context working-directory base cannot be established.
 

@@ -1,8 +1,8 @@
 # D293 / I206 — Rich Test Tool TUI publication and validation
 
 Publication date: 2026-12-10. This is a revision-bound, non-normative closure
-record for [D293 #1440](https://github.com/guillermomolina/protos/issues/1440) and
-[I206 #1460](https://github.com/guillermomolina/protos/issues/1460).
+record for [D293 #1440](https://github.com/protoslang/protos/issues/1440) and
+[I206 #1460](https://github.com/protoslang/protos/issues/1460).
 
 ## Decision and product publication
 
@@ -104,7 +104,7 @@ Manual terminal use confirmed the functionality but the owner was dissatisfied
 with the visual appearance (ASCII frames, weak progress bar and button
 markers, repeated identity text and empty space). The owner explicitly chose
 to integrate this functional slice and track reusable presentation improvements
-separately. [D295 #1466](https://github.com/guillermomolina/protos/issues/1466) records that
+separately. [D295 #1466](https://github.com/protoslang/protos/issues/1466) records that
 independent design investigation; it is not a remaining I206 requirement,
 a blocking dependency, or approval of new styling semantics. No editor or
 WUI/GUI claim is made. D294's editor work remains independently owned.

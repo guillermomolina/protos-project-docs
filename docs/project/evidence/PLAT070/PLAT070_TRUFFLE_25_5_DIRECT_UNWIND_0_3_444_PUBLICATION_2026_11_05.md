@@ -1,11 +1,11 @@
 # PLAT070 — Truffle 25.5 direct unwind: published implementation evidence (0.3.444)
 
 - **Evidence date:** 2026-11-05
-- **Live work owner:** [PLAT070 / guillermomolina/protos#1049](https://github.com/guillermomolina/protos/issues/1049)
+- **Live work owner:** [PLAT070 / guillermomolina/protos#1049](https://github.com/protoslang/protos/issues/1049)
 - **Exact product revision:** [`6787089691803824d7596e02c98ab69c4d3c92e3`](https://github.com/guillermomolina/protos/commit/6787089691803824d7596e02c98ab69c4d3c92e3)
 - **Parent product revision:** [`a7aa54bc0eceabcc2258ebf0c5b52c1b6d6ea71b`](https://github.com/guillermomolina/protos/commit/a7aa54bc0eceabcc2258ebf0c5b52c1b6d6ea71b)
 - **Product implementation series:** `0.3.444-SNAPSHOT` (`pom.xml` / `CHANGELOG.md`); this is a source commit, **not** a tagged GitHub Release.
-- **Runtime prerequisite:** [DIST017 / #968](https://github.com/guillermomolina/protos/issues/968) completed adoption of the released GraalVM / Truffle `25.5.5.0.3` line.
+- **Runtime prerequisite:** [DIST017 / #968](https://github.com/protoslang/protos/issues/968) completed adoption of the released GraalVM / Truffle `25.5.5.0.3` line.
 - **Evidence class:** independently verified GitHub commit/source contents plus **maintainer-reported** local validation; not an independent benchmark, full real-DAP closure or a formal design-ratification record.
 
 ## Exact published change
@@ -36,8 +36,8 @@ The maintainer's success report is accepted as **reported local execution**, not
 ## Limits and independently owned follow-ups
 
 - **Performance:** source-level removal of the valid-return `TruffleStackTrace` walk is verified. A measured pre/post latency, allocation, compiler graph and I115 hot-path comparison was **not reported**. No performance gain is asserted.
-- **[BUG025 / #940](https://github.com/guillermomolina/protos/issues/940):** the real-DAP test `realDapObservedNoUncaughtStopForAValidNonLocalReturn` asserts no `uncaught` stops for the tested valid `Array.findIndex` return. Another test prints, but does not assert, the actual stop classification for an `InvalidReturn` produced in one Task and handled by a consumer. This is not full closure of BUG025's original full-program / Native/JVM / filter-matrix acceptance.
-- **[PLAT069 / #1048](https://github.com/guillermomolina/protos/issues/1048):** the broader 25.5 capability inventory remains **owner-paused** until I115 is completed; adopting `unwindExceptions` does not resume or complete PLAT069.
+- **[BUG025 / #940](https://github.com/protoslang/protos/issues/940):** the real-DAP test `realDapObservedNoUncaughtStopForAValidNonLocalReturn` asserts no `uncaught` stops for the tested valid `Array.findIndex` return. Another test prints, but does not assert, the actual stop classification for an `InvalidReturn` produced in one Task and handled by a consumer. This is not full closure of BUG025's original full-program / Native/JVM / filter-matrix acceptance.
+- **[PLAT069 / #1048](https://github.com/protoslang/protos/issues/1048):** the broader 25.5 capability inventory remains **owner-paused** until I115 is completed; adopting `unwindExceptions` does not resume or complete PLAT069.
 - **Design governance:** this document records the **published implementation** and its validation. It does not invent the distinct GITHUB015/GITHUB021 exact-candidate owner-approval provenance or declare a PLAT070 decision formally ratified. The live Issue remains responsible for that gate and any closure.
 - **Release:** `0.3.444-SNAPSHOT` source was pushed; no tag, asset publication, Native Image release or downstream distribution is claimed.
 

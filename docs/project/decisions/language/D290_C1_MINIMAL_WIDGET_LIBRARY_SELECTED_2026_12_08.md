@@ -3,8 +3,8 @@
 **Status: owner-selected on 2026-12-08; exact contract completion, normative publication and implementation pending.**
 
 This is a non-normative record of the selected proposal, not product specification,
-implementation authorization or executable evidence. [D290 #1399](https://github.com/guillermomolina/protos/issues/1399)
-owns the bounded decision; [INC001 #994](https://github.com/guillermomolina/protos/issues/994)
+implementation authorization or executable evidence. [D290 #1399](https://github.com/protoslang/protos/issues/1399)
+owns the bounded decision; [INC001 #994](https://github.com/protoslang/protos/issues/994)
 retains its broader exploratory identity. Product baseline:
 [4f340f8d22278587e12f03e24e03367f367e692d](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d).
 [Comparative evidence and approval provenance](../../evidence/D290/D290_C1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md).
@@ -118,8 +118,8 @@ independently. Escape is UI cancellation, not Task cancellation.
 
 ## Dependencies and deferrals
 
-[D286-A1 #1393](https://github.com/guillermomolina/protos/issues/1393) /
-[I199 #1402](https://github.com/guillermomolina/protos/issues/1402) is the
+[D286-A1 #1393](https://github.com/protoslang/protos/issues/1393) /
+[I199 #1402](https://github.com/protoslang/protos/issues/1402) is the
 concrete prerequisite for the proposed TUI layout. It adds public
 screen.textWidth(text), not a grapheme-boundary API. At the inspected revision
 it is selected but not implemented/published. Existing LIB032 Screen remains

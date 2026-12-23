@@ -1,6 +1,6 @@
 # BUG034 — D237 MIX-C Signature Help association correction (0.3.442)
 
-**Date:** 2026-11-03. **Formal owner:** [BUG034 #1042](https://github.com/guillermomolina/protos/issues/1042). **Normative authority:** the published Protos `spec/PROTOS_GRAMMAR.md` §17 and `spec/semantics/CALLABLES.md` D237-MIX-C/R3, following [D237 #1038](https://github.com/guillermomolina/protos/issues/1038) and [I143 #1039](https://github.com/guillermomolina/protos/issues/1039). This is a non-normative, revision-bound evidence record, not a new design decision.
+**Date:** 2026-11-03. **Formal owner:** [BUG034 #1042](https://github.com/protoslang/protos/issues/1042). **Normative authority:** the published Protos `spec/PROTOS_GRAMMAR.md` §17 and `spec/semantics/CALLABLES.md` D237-MIX-C/R3, following [D237 #1038](https://github.com/protoslang/protos/issues/1038) and [I143 #1039](https://github.com/protoslang/protos/issues/1039). This is a non-normative, revision-bound evidence record, not a new design decision.
 
 ## Verified product publication
 
@@ -51,7 +51,7 @@ The evidence recorder did **not** independently run local Maven tests, `make tes
 
 ## Closure and durable ownership
 
-BUG034 is a standalone editor correctness repair to the completed I143/D237 implementation. It does not reopen [LM010 #493](https://github.com/guillermomolina/protos/issues/493), [I143 #1039](https://github.com/guillermomolina/protos/issues/1039) or the independent [BUG033 formatter repair #1041](https://github.com/guillermomolina/protos/issues/1041). Installed-extension acceptance remains separately owned by the extension's CI002 work. This record belongs to BUG034's durable publication evidence; issue state and Project synchronization remain owned by GitHub coordination.
+BUG034 is a standalone editor correctness repair to the completed I143/D237 implementation. It does not reopen [LM010 #493](https://github.com/protoslang/protos/issues/493), [I143 #1039](https://github.com/protoslang/protos/issues/1039) or the independent [BUG033 formatter repair #1041](https://github.com/protoslang/protos/issues/1041). Installed-extension acceptance remains separately owned by the extension's CI002 work. This record belongs to BUG034's durable publication evidence; issue state and Project synchronization remain owned by GitHub coordination.
 
 ```text
 WORK_ITEM=BUG034

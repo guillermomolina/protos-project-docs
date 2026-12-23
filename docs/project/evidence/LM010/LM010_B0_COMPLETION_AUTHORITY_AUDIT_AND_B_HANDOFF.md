@@ -1,6 +1,6 @@
 # LM010-B0 — static completion authority audit and bounded LM010-B implementation handoff
 
-**Date:** 2026-10-08. **Work owner:** [LM010 / guillermomolina/protos#493](https://github.com/guillermomolina/protos/issues/493). **Role:** non-normative research evidence and implementation handoff, not executable validation or new language semantics.
+**Date:** 2026-10-08. **Work owner:** [LM010 / guillermomolina/protos#493](https://github.com/protoslang/protos/issues/493). **Role:** non-normative research evidence and implementation handoff, not executable validation or new language semantics.
 
 ```text
 PRODUCT_REPOSITORY=guillermomolina/protos

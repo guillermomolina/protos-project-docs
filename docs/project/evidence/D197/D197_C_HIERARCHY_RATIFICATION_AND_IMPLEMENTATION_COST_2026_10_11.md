@@ -1,7 +1,7 @@
 # D197 — Candidate C: approval evidence, numeric-domain contract and implementation-cost audit
 
 **Date:** 2026-10-11 (Europe/Madrid). **Status:** Candidate C owner-approved in the active conversation, **design only**. **Owner's exact instruction:** “ok apruebo C, Actualiza issues ...”.
-**Formal owner:** [D197/#865](https://github.com/guillermomolina/protos/issues/865). **Implementation owners:** [I090/#868](https://github.com/guillermomolina/protos/issues/868) (public language semantics) and [I091/#869](https://github.com/guillermomolina/protos/issues/869) (physical primitive-first carriers and Java numeric dependency containment).
+**Formal owner:** [D197/#865](https://github.com/protoslang/protos/issues/865). **Implementation owners:** [I090/#868](https://github.com/protoslang/protos/issues/868) (public language semantics) and [I091/#869](https://github.com/protoslang/protos/issues/869) (physical primitive-first carriers and Java numeric dependency containment).
 **Inspected product HEAD:** `guillermomolina/protos@1c414e08fefc2378b828bba7be7d263ea32e10ce`; **previous I091 token census:** `ced3746f9664ec5ceb562461c077bdf0627e5663`, with the current HEAD differing by one PERF042-related commit and no changes to the previously audited numeric carrier paths. Recheck the actual local HEAD and concurrent modifications when implementing.
 **Selected record:** [D197 exact numeric tower](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md), 2026-10-11 amendment. **Other ratified constraints:** D196, PLAT056 Candidate C. This evidence is non-normative; product `spec/`, Core, runtime, tests, release and benchmark graph are NOT thereby changed or verified.
 

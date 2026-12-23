@@ -2,8 +2,8 @@
 
 **Date:** 2026-10-08.  
 **Authority:** exact owner response **“apruebo A1”** to the I087-1 full candidate A1 packet in the active conversation. No broader delegation.  
-**Design issue:** [PLAT055/#844](https://github.com/guillermomolina/protos/issues/844).  
-**Implementation:** [I087/#841](https://github.com/guillermomolina/protos/issues/841).  
+**Design issue:** [PLAT055/#844](https://github.com/protoslang/protos/issues/844).  
+**Implementation:** [I087/#841](https://github.com/protoslang/protos/issues/841).  
 **Product baseline:** [`6dab6ecc08c9a2102a388e00908c710a15cf2a4c`](https://github.com/guillermomolina/protos/commit/6dab6ecc08c9a2102a388e00908c710a15cf2a4c); `0.3.298-SNAPSHOT`, normative spec `0.1.451`.  
 **Decision:** [PLAT055 canonical record](../../decisions/platform/PLAT055_JAVA_APPLICATION_MODULE_CATALOG.md).
 
@@ -11,7 +11,7 @@
 
 I087-1 was **INVESTIGATION**. No commands, tests, builds or repository mutations by that phase. Public GitHub read-only inspection checked that product HEAD matched the stated baseline (compare `status=identical`, ahead=0, behind=0). The then-current standard embedding bootstrap selected only `ProtosStandardLibraryModuleResolver`, so host-supplied app modules were unavailable by default.
 
-Authoritative sources read: `AGENTS.md`, `AGENTS.work/DESIGN.md`, `AGENTS.work/REFERENCE.md`, `AGENTS.work/IMPLEMENTATION.md`, `AGENTS.work/COORDINATION.md`, `spec/semantics/MODULES.md`, `spec/concurrency/ACTORS.md`, `spec/io/PROCESS_IO.md`, `spec/PROTOS_SPEC_CHANGELOG.md`; [I087/#841](https://github.com/guillermomolina/protos/issues/841) and [I086/#840](https://github.com/guillermomolina/protos/issues/840).
+Authoritative sources read: `AGENTS.md`, `AGENTS.work/DESIGN.md`, `AGENTS.work/REFERENCE.md`, `AGENTS.work/IMPLEMENTATION.md`, `AGENTS.work/COORDINATION.md`, `spec/semantics/MODULES.md`, `spec/concurrency/ACTORS.md`, `spec/io/PROCESS_IO.md`, `spec/PROTOS_SPEC_CHANGELOG.md`; [I087/#841](https://github.com/protoslang/protos/issues/841) and [I086/#840](https://github.com/protoslang/protos/issues/840).
 
 Runtime proof by source-level call chain:
 `ProtosEmbeddedProcess.bootstrap` → `ProtosCoreBootstrap.bootstrap` → one `ProtosModuleRuntime(resolver)`.

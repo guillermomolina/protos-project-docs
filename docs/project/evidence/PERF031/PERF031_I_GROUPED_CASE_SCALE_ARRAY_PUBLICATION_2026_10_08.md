@@ -4,7 +4,7 @@ Date: 2026-10-08
 
 ## Exact identities
 
-- **Formal Issue:** [PERF031 / #787](https://github.com/guillermomolina/protos/issues/787)
+- **Formal Issue:** [PERF031 / #787](https://github.com/protoslang/protos/issues/787)
 - **Product:** [`guillermomolina/protos@d0f8ea1c6f917dd1e0c16d7529d8b94e5310b039`](https://github.com/guillermomolina/protos/commit/d0f8ea1c6f917dd1e0c16d7529d8b94e5310b039)
 - **Published version:** `0.3.297-SNAPSHOT`
 - **Spec change:** none

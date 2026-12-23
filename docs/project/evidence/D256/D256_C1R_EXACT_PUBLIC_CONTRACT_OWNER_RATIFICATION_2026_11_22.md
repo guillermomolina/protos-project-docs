@@ -1,8 +1,8 @@
 # D256-C1R — Explicit owner ratification of the SQLite public contract
 
 **Date:** 2026-11-22  
-**Decision issue:** [D256 #1118](https://github.com/guillermomolina/protos/issues/1118)  
-**Implementation issue:** [LIB031 #1120](https://github.com/guillermomolina/protos/issues/1120)  
+**Decision issue:** [D256 #1118](https://github.com/protoslang/protos/issues/1118)  
+**Implementation issue:** [LIB031 #1120](https://github.com/protoslang/protos/issues/1120)  
 **Earlier architectural owner approval:** [D256-C1R owner selection and minimum-slice instruction](D256_C1R_OWNER_APPROVAL_MINIMAL_SLICE_2026_11_21.md)
 
 ## Ratification event and exact scope

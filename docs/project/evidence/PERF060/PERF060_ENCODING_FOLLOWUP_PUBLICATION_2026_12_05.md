@@ -4,7 +4,7 @@ Date: 2026-12-05
 
 ## Publication identity
 
-- Owning issue: [PERF060 #1291](https://github.com/guillermomolina/protos/issues/1291).
+- Owning issue: [PERF060 #1291](https://github.com/protoslang/protos/issues/1291).
 - Integrated [PR #1309](https://github.com/guillermomolina/protos/pull/1309), product revision [379c6fa63685c39a5954cfbd577bfda3b4df8e75](https://github.com/guillermomolina/protos/commit/379c6fa63685c39a5954cfbd577bfda3b4df8e75).
 - Head 8311847efd074ca102e38d2e9ee3d73b39d2a274; base 3c90223c1e7bd138cc1f4c6bd688d841dd4246e5; original PR merge checkout 2fc33ae8d8ad961d624080d44f2c6af4a632b21b. Git commit metadata verifies identical tree 8cd4f4afe29ae4c3866381f38c1858108e9799f6 for head, PR merge checkout and integrated product.
 - 14 files, +862/-39; [pending changelog fragment](https://github.com/guillermomolina/protos/blob/379c6fa63685c39a5954cfbd577bfda3b4df8e75/changelog/pending/PERF060-encoding-followup.md). No version increment, consolidated changelog or normative specification change. No public release claimed.
@@ -31,4 +31,4 @@ The owner explicitly accepts the follow-up after reporting that another agent me
 
 ## Disposition
 
-PERF060 follow-up integrated and accepted by the owner; close completed without leaving it in review. The intermittent HTTP failure matches the previously recorded [BUG038 #1132](https://github.com/guillermomolina/protos/issues/1132); cancellation classification also requires independent investigation. Neither is claimed repaired here. No retry policy, timeout relaxation, skipped test or production workaround introduced. No claim that all String scaling questions have been quantitatively resolved. PERF059 remains separate and WEB016 production acceptance is outside this scope.
+PERF060 follow-up integrated and accepted by the owner; close completed without leaving it in review. The intermittent HTTP failure matches the previously recorded [BUG038 #1132](https://github.com/protoslang/protos/issues/1132); cancellation classification also requires independent investigation. Neither is claimed repaired here. No retry policy, timeout relaxation, skipped test or production workaround introduced. No claim that all String scaling questions have been quantitatively resolved. PERF059 remains separate and WEB016 production acceptance is outside this scope.

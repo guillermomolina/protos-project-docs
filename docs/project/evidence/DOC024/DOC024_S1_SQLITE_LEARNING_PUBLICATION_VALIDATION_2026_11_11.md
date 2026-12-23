@@ -1,7 +1,7 @@
 # DOC024-S1 — Revision-bound SQLite learning-path publication and validation
 
 **Date:** 2026-11-11  
-**Owning Issue:** [DOC024 #1116](https://github.com/guillermomolina/protos/issues/1116)  
+**Owning Issue:** [DOC024 #1116](https://github.com/protoslang/protos/issues/1116)  
 **PROTOS_REVISION:** `7ae162258f67553a9bbfc02bb859d3ae328c0c0d`  
 **Published product commit:** https://github.com/guillermomolina/protos/commit/7ae162258f67553a9bbfc02bb859d3ae328c0c0d  
 **Work record:** [DOC024 completion](../../work/DOC024/DOC024_S1_SQLITE_LEARNING_PATH_COMPLETION_2026_11_11.md)  

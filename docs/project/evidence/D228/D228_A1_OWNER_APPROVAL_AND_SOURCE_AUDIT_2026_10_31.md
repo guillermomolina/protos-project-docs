@@ -2,7 +2,7 @@
 
 **Role:** durable owner-selection provenance, comparative source audit and GITHUB021 reconciliation. **Not** an I134 implementation, test or runtime acceptance record.
 
-- Formal owner: [D228 #1001](https://github.com/guillermomolina/protos/issues/1001); consuming implementation: [I134 #1002](https://github.com/guillermomolina/protos/issues/1002).
+- Formal owner: [D228 #1001](https://github.com/protoslang/protos/issues/1001); consuming implementation: [I134 #1002](https://github.com/protoslang/protos/issues/1002).
 - [Ratified decision](../../decisions/tooling/D228_REPL_RECEIVER_SELECTOR_TAB_COMPLETION_AUTHORITY_AND_DELEGATION.md) and [previous D227-A1 revised](../../decisions/tooling/D227_REPL_TAB_COMPLETION_CANDIDATE_AUTHORITY_AND_LIVE_SESSION_VISIBILITY.md).
 - Exact product inspection baseline: [`d555458978c2979a496b36bfa2df19dc964da4c3`](https://github.com/guillermomolina/protos/commit/d555458978c2979a496b36bfa2df19dc964da4c3); accepted CLI011 release baseline: [`b50e256e0f48a20a19a0731116b131871fe2a585`](https://github.com/guillermomolina/protos/commit/b50e256e0f48a20a19a0731116b131871fe2a585).
 - **Explicit owner approval on 2026-10-31**, following the exhaustive D228 decision packet. Verbatim original approval:

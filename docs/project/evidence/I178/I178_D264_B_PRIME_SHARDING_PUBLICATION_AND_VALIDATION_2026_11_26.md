@@ -2,7 +2,7 @@
 
 Date: 2026-11-26
 
-Live implementation coordination: [I178 #1185](https://github.com/guillermomolina/protos/issues/1185). Decision: [D264 #1180](https://github.com/guillermomolina/protos/issues/1180), [ratified D264-B′ record](https://github.com/guillermomolina/protos-project-docs/blob/8cc080e7d76aaa9a1c0bb74c0c2ce199b876a94d/docs/project/decisions/tooling/D264_TEST_TOOL_DISTRIBUTED_CASE_SHARDING.md).
+Live implementation coordination: [I178 #1185](https://github.com/protoslang/protos/issues/1185). Decision: [D264 #1180](https://github.com/protoslang/protos/issues/1180), [ratified D264-B′ record](https://github.com/guillermomolina/protos-project-docs/blob/8cc080e7d76aaa9a1c0bb74c0c2ce199b876a94d/docs/project/decisions/tooling/D264_TEST_TOOL_DISTRIBUTED_CASE_SHARDING.md).
 
 ## Exact product publication
 
@@ -52,6 +52,6 @@ The automatic [push CI run 45801541443](https://github.com/guillermomolina/proto
 
 ## Downstream coordination
 
-The initial CI recovery was already accepted under [GITHUB026 #1176](https://github.com/guillermomolina/protos/issues/1176). Its owner-approved phase 2 owns integration of the new Protos suite matrix, revision-bound authoritative full/shard listings, complete union/disjointness and terminal count acceptance, preservation of other mandatory lanes, and remote integrated validation. I178 supplies the implementation prerequisite; no second guest partition policy or new public result schema is approved. Listing plus completion counts must not be presented as independently observed per-Case execution identity.
+The initial CI recovery was already accepted under [GITHUB026 #1176](https://github.com/protoslang/protos/issues/1176). Its owner-approved phase 2 owns integration of the new Protos suite matrix, revision-bound authoritative full/shard listings, complete union/disjointness and terminal count acceptance, preservation of other mandatory lanes, and remote integrated validation. I178 supplies the implementation prerequisite; no second guest partition policy or new public result schema is approved. Listing plus completion counts must not be presented as independently observed per-Case execution identity.
 
 This snapshot is non-normative implementation and closure evidence under GITHUB020, not live lifecycle or scheduling authority.

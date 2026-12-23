@@ -1,6 +1,6 @@
 # DOC016 — Protos-first contextual for: publication and validation evidence
 
-**Date:** 2026-11-01. **Owning Issue:** [DOC016 #1032](https://github.com/guillermomolina/protos/issues/1032). **Evidence kind:** immutable product identity, exact source inspection, and attributed human validation.
+**Date:** 2026-11-01. **Owning Issue:** [DOC016 #1032](https://github.com/protoslang/protos/issues/1032). **Evidence kind:** immutable product identity, exact source inspection, and attributed human validation.
 
 ## Verified product revision
 
@@ -39,6 +39,6 @@ Owner statement on 2026-11-01: "DOC016: add Protos-first contextual for tutorial
 
 ## Scope and cross-references
 
-DOC016 completes educational documentation for already-shipped [I141 #1030](https://github.com/guillermomolina/protos/issues/1030) and the ratified [D231 #1013](https://github.com/guillermomolina/protos/issues/1013). It does not imply closure or mutation of [I142 #1033](https://github.com/guillermomolina/protos/issues/1033), which separately owns eligible Protos-source migration.
+DOC016 completes educational documentation for already-shipped [I141 #1030](https://github.com/protoslang/protos/issues/1030) and the ratified [D231 #1013](https://github.com/protoslang/protos/issues/1013). It does not imply closure or mutation of [I142 #1033](https://github.com/protoslang/protos/issues/1033), which separately owns eligible Protos-source migration.
 
-The maintained [DOC016 work record](../../work/DOC016/DOC016_CONTEXTUAL_FOR_LEARNING_MATERIAL_COMPLETION_2026_11_01.md) and [DOC016 Issue](https://github.com/guillermomolina/protos/issues/1032) complete cross-reference navigation. The Issue closure comment records the exact project-docs publication SHA after GitHub commit readback.
+The maintained [DOC016 work record](../../work/DOC016/DOC016_CONTEXTUAL_FOR_LEARNING_MATERIAL_COMPLETION_2026_11_01.md) and [DOC016 Issue](https://github.com/protoslang/protos/issues/1032) complete cross-reference navigation. The Issue closure comment records the exact project-docs publication SHA after GitHub commit readback.

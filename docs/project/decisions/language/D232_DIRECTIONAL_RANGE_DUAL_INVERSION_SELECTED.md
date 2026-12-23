@@ -2,7 +2,7 @@
 
 **D232 state:** **RATIFIED — OWNER-APPROVED D232 FINAL CONTRACT (2026-11-01)**. This is the durable design authority for subsequent normative Standard Library specification and implementation, **not** a claim that the product's spec, source, tests or version have already changed.
 
-- Formal owner: [D232 #1014](https://github.com/guillermomolina/protos/issues/1014), [guillermomolina/protos](https://github.com/guillermomolina/protos).
+- Formal owner: [D232 #1014](https://github.com/protoslang/protos/issues/1014), [guillermomolina/protos](https://github.com/guillermomolina/protos).
 - Approval provenance: active 2026-11-01 owner conversation: (1) exact **“ok apruebo esto último”** selecting the two-operation `invert()/reverse()` proposal with concrete outputs; (2) subsequent explicit **“Si lo apruebo”** selecting the exact three-part constructor contract presented for D232. Earlier owner invariants require direct `InvertedRange(3,0)` visiting `3,2,1`, direction-sign step validation, and removing the redundant old helpers.
 - Evidence: [comparative research, GITHUB010 scores, LIB017 conflict and falsification](https://github.com/guillermomolina/protos-project-docs/blob/949dd487c6931565baec7e9d6fc648f0bc7a47d8/docs/project/evidence/D232/D232_DIRECTIONAL_RANGES_COMPARATIVE_AND_INVARIANTS_2026_11_01.md).
 - Product inspected: [guillermomolina/protos@fba47c40c4b79b6e580df1c1f78a3fcecbd067e2](https://github.com/guillermomolina/protos/commit/fba47c40c4b79b6e580df1c1f78a3fcecbd067e2), 2026-11-01, after I135. No repository mutation to Protos as part of this decision.
@@ -67,7 +67,7 @@ std:collections/Range.reverseEach(start,stop,block)
 
 The replacement is first-class instance `each(block)` and `eachStep(step,block)` on the oriented ranges. This expressly reopens the LIB017 G-prime public-selector **compatibility** promise; it is a conscious source-breaking migration, not an additive compatibility-preserving change. Existing in-repository examples and conformance tests must migrate, while external code may break. The old LIB017 record stays as historical provenance, without rewriting its earlier approval.
 
-This approval does not add arbitrary float ranges, generic Comparable ranges, inclusive-ranges, slicing, indexing, cardinality, membership, collections materialization, generic Iterator/Iterable, unbounded/endless ranges, new `for` syntax, or Java/Graal/Truffle instructions. [D231 #1013](https://github.com/guillermomolina/protos/issues/1013) owns future syntax; [PERF045 #889](https://github.com/guillermomolina/protos/issues/889) owns measured performance.
+This approval does not add arbitrary float ranges, generic Comparable ranges, inclusive-ranges, slicing, indexing, cardinality, membership, collections materialization, generic Iterator/Iterable, unbounded/endless ranges, new `for` syntax, or Java/Graal/Truffle instructions. [D231 #1013](https://github.com/protoslang/protos/issues/1013) owns future syntax; [PERF045 #889](https://github.com/protoslang/protos/issues/889) owns measured performance.
 
 ## GITHUB021 consistency check
 
@@ -132,5 +132,5 @@ Ordinary Protos identity and delegation still apply. No structural/value equalit
 ## Delivery status
 
 - The final owner-approved semantic model, public constructor/export/identity contract and GITHUB021 reconciliation have been durably ratified in `guillermomolina/protos-project-docs`.
-- Next work: one [I136 implementation issue](https://github.com/guillermomolina/protos/issues/1015) in `guillermomolina/protos`, with a self-contained agent prompt and separate human-executor workflow. This design decision alone is **not** production implementation or normative spec publication.
+- Next work: one [I136 implementation issue](https://github.com/protoslang/protos/issues/1015) in `guillermomolina/protos`, with a self-contained agent prompt and separate human-executor workflow. This design decision alone is **not** production implementation or normative spec publication.
 - No product code, tests, benchmark, native build, spec change, version bump or product commit is claimed by this docs-only ratification. D232 Issue closure and I136 readiness must be verified through live GitHub coordination after document publication.

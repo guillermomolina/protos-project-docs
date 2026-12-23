@@ -2,7 +2,7 @@
 
 **TYPE=INVESTIGATION — COMPLETE. No new rule is selected or implemented.**
 
-**Date:** 2026-10-08. Owner: [LM012/#671](https://github.com/guillermomolina/protos/issues/671). Governing policy: [ratified D194 modified B](../../decisions/tooling/D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md), originally published at exact docs revision `2b12b4a59cbc6bce49356911ff1bb9e46f176bd9`.
+**Date:** 2026-10-08. Owner: [LM012/#671](https://github.com/protoslang/protos/issues/671). Governing policy: [ratified D194 modified B](../../decisions/tooling/D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md), originally published at exact docs revision `2b12b4a59cbc6bce49356911ff1bb9e46f176bd9`.
 
 **Reference:** inspected published Protos sources at `guillermomolina/protos@3bb1278d91ee5cea98031462be2a5c4dd3c89019`. Before implementation, re-evaluate affected paths at the implementing checkout's actual HEAD, preserving concurrent changes. The previous [LM012-B0 candidate research](LM012_B0_FIRST_RULE_ADMISSION_RESEARCH.md) proposed a discarded non-final literal. This follow-up was explicitly requested by the owner to find a **more useful rule**, not to approve another rule or to execute an implementation.
 

@@ -1,7 +1,7 @@
 # D204-A — Suspension capability and proof-boundary investigation / falsification
 
 **Record type:** durable, non-normative decision evidence; not an executable or benchmarking result.  
-**Issue:** [D204/#905](https://github.com/guillermomolina/protos/issues/905).  
+**Issue:** [D204/#905](https://github.com/protoslang/protos/issues/905).  
 **Owner's exact selection, 2026-10-16:** “entonces apruebo A, para este ISSUE, pero quiero implementar esta falencia, y que el lowerer lo utilice, (no solo el PLAT), que sea un caso general.”  
 **Selected conclusion:** `NO_NEW_SEMANTIC_DECISION_REQUIRED`.  
 **Canonical decision record:** [D204-A](../../decisions/language/D204_SUSPENSION_CAPABILITY_AND_PROOF_BOUNDARIES.md).  
@@ -61,7 +61,7 @@ At the inspected product checkpoint:
 - `emitContinuationComposition` physically emits `IsContinuationForCall`, `Yield` and `ResumeContinuation`. A fact calculated *after* emission cannot retroactively remove them.
 - The generic dynamically selected paths remain semantically necessary on guard misses.
 
-**Conclusion:** this is a bounded compiler-proof/emission-lifecycle gap under already ratified PLAT061-B, not an unspecified guest semantics. [I107](https://github.com/guillermomolina/protos/issues/906) owns the implementation. No implementation or performance result is claimed here.
+**Conclusion:** this is a bounded compiler-proof/emission-lifecycle gap under already ratified PLAT061-B, not an unspecified guest semantics. [I107](https://github.com/protoslang/protos/issues/906) owns the implementation. No implementation or performance result is claimed here.
 
 ## Comparative language/runtime precedent (primary references)
 

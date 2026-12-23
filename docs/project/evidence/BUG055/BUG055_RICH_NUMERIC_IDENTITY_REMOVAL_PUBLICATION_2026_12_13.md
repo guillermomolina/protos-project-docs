@@ -4,7 +4,7 @@ Date: 2026-12-13
 
 ## Identity and authority
 
-- Owning issue: [BUG055 #1449](https://github.com/guillermomolina/protos/issues/1449).
+- Owning issue: [BUG055 #1449](https://github.com/protoslang/protos/issues/1449).
 - Original clean reproduction: [7274b193df2deb0bbcc450b36ad0518e6b6c99e8](https://github.com/guillermomolina/protos/commit/7274b193df2deb0bbcc450b36ad0518e6b6c99e8).
 - Product publication: [PR #1495](https://github.com/guillermomolina/protos/pull/1495), merged 2026-12-13 05:48:51 UTC.
 - Tested PR head: [c165accd48fa36239872c655f59b3998e36df75b](https://github.com/guillermomolina/protos/commit/c165accd48fa36239872c655f59b3998e36df75b).
@@ -36,6 +36,6 @@ Remote exact-candidate [protos-pr-exhaustive](https://github.com/guillermomolina
 
 ## Scope reconciliation and remaining acceptance
 
-The maintainer directed that BUG055 finish its original defect and not duplicate PLAT084's ongoing systematic compilation/deoptimization work. PR #1495 explicitly records this boundary. The original interface call is removed; this does not establish that the current global strict compilation gate passes. No new post-PLAT084 full strict-gate baseline/candidate comparison was reported. The original gate-wide acceptance criterion remains unsatisfied and is carried into the open [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366) systematic compilation audit, including both unmodified strict modes, zero failure/warning requirements and successful semantic corpus. PR #1490 itself explicitly documents remaining compilation failures and deoptimization cycles. Historical exploratory failures must not be presumed to persist on the integrated revision without reproduction.
+The maintainer directed that BUG055 finish its original defect and not duplicate PLAT084's ongoing systematic compilation/deoptimization work. PR #1495 explicitly records this boundary. The original interface call is removed; this does not establish that the current global strict compilation gate passes. No new post-PLAT084 full strict-gate baseline/candidate comparison was reported. The original gate-wide acceptance criterion remains unsatisfied and is carried into the open [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366) systematic compilation audit, including both unmodified strict modes, zero failure/warning requirements and successful semantic corpus. PR #1490 itself explicitly documents remaining compilation failures and deoptimization cycles. Historical exploratory failures must not be presumed to persist on the integrated revision without reproduction.
 
-[PERF079 #1443](https://github.com/guillermomolina/protos/issues/1443) is independent lexical-offset work; this publication removes the original BUG055 cause but is not evidence that a clean strict compilation baseline is available. No PERF079 optimization is included. This record makes no performance-speedup claim and approves no new language semantics.
+[PERF079 #1443](https://github.com/protoslang/protos/issues/1443) is independent lexical-offset work; this publication removes the original BUG055 cause but is not evidence that a clean strict compilation baseline is available. No PERF079 optimization is included. This record makes no performance-speedup claim and approves no new language semantics.

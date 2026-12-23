@@ -4,8 +4,8 @@ Date: 2026-12-04. Non-normative publication and validation evidence.
 
 ## Authority and scope
 
-Owning issue: [PERF051 #1260](https://github.com/guillermomolina/protos/issues/1260).
-[Publication and authorization record](https://github.com/guillermomolina/protos/issues/1260#issuecomment-7421550712).
+Owning issue: [PERF051 #1260](https://github.com/protoslang/protos/issues/1260).
+[Publication and authorization record](https://github.com/protoslang/protos/issues/1260#issuecomment-7421550712).
 
 The maintainer selected detailed permanent summaries rather than permanent compiler graph dumps, with graphs generated when needed. This superseded the initial archive-retention proposal. The maintainer explicitly authorized a one-time history rewrite and force-push solely in the benchmark repository after validating the isolated rewrite. No authorization to rewrite Protos or project-docs history is implied. The normal no-history-rewrite policy remains in effect.
 

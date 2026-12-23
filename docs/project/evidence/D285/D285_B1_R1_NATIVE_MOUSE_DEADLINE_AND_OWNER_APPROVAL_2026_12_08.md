@@ -1,6 +1,6 @@
 # D285-B1-R1 — Native mouse deadline evidence and exact owner approval
 
-Date: 2026-12-08. [D285 #1392](https://github.com/guillermomolina/protos/issues/1392), [I198 #1401](https://github.com/guillermomolina/protos/issues/1401).
+Date: 2026-12-08. [D285 #1392](https://github.com/protoslang/protos/issues/1392), [I198 #1401](https://github.com/protoslang/protos/issues/1401).
 The project owner explicitly stated "apruebo D285-B1-R1" in the active interaction after the exact revision was presented. This is the approval provenance, not a purported owner-authored GitHub comment.
 The [original B1 selection](https://github.com/guillermomolina/protos-project-docs/blob/51f1d198ab379a626471f14725c9e93b7f3a4cde/docs/project/decisions/language/D285_B1_TERMINAL_MOUSE_EVENTS_SELECTED_2026_12_08.md) and [comparative evidence](https://github.com/guillermomolina/protos-project-docs/blob/241feb3a86f9aac9089db1ea043543dae8420d71/docs/project/evidence/D285/D285_B1_COMPARATIVE_RESEARCH_AND_APPROVAL_2026_12_08.md) remain historical records.
 

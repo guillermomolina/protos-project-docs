@@ -1,7 +1,7 @@
 # PERF043 — Source comparison and guarded constant-folding candidate
 
 **Date:** 2026-10-12  
-**Owning issue:** [PERF043/#877](https://github.com/guillermomolina/protos/issues/877)  
+**Owning issue:** [PERF043/#877](https://github.com/protoslang/protos/issues/877)  
 **Product revision inspected:** [`18f71b2a664c56ac808e2f508b6369984de02280`](https://github.com/guillermomolina/protos/commit/18f71b2a664c56ac808e2f508b6369984de02280), `0.3.342-SNAPSHOT`  
 **Benchmark-harness revision cited by issue:** `1725cd030d6a82167c49124d434944b7b364cd9b`  
 **Status:** source-level research checkpoint; no PERF043 product implementation published, no PERF043 benchmark gain established.
@@ -18,7 +18,7 @@ run: () => {
 }
 ```
 
-The [owning issue](https://github.com/guillermomolina/protos/issues/877) records a human-supplied `After TruffleTier` Protos graph at product `18f71b2a`: `2,771` total nodes, `IntegerAddExactNode=1`, `IntegerAddExactOverflowNode=1`, `FrameState=582`, `FixedGuardNode=145`, `IfNode=164`. The graph's selected root was `ProtosSemanticBytecodeRootNodeGen` with `src=n/a`. The matching source SHA is `ae8ba162beb092793920a40655bc10d1ff57b4dc62edbae370ad86c0d1e97aff`. Historical October 8 peers have GraalJS `14` and GraalPy `49` nodes without surviving arithmetic nodes. Historical peers and the current product are **not a same-revision controlled A/B comparison**. Node presence does not establish executed hot-path cost.
+The [owning issue](https://github.com/protoslang/protos/issues/877) records a human-supplied `After TruffleTier` Protos graph at product `18f71b2a`: `2,771` total nodes, `IntegerAddExactNode=1`, `IntegerAddExactOverflowNode=1`, `FrameState=582`, `FixedGuardNode=145`, `IfNode=164`. The graph's selected root was `ProtosSemanticBytecodeRootNodeGen` with `src=n/a`. The matching source SHA is `ae8ba162beb092793920a40655bc10d1ff57b4dc62edbae370ad86c0d1e97aff`. Historical October 8 peers have GraalJS `14` and GraalPy `49` nodes without surviving arithmetic nodes. Historical peers and the current product are **not a same-revision controlled A/B comparison**. Node presence does not establish executed hot-path cost.
 
 The issue records an accepted reference timing `p50=463.094 ns/call` (`CORRECTNESS=PASS`, `STEADY_STATE_ADMISSION=PASS`, `MEASUREMENT_VALID=YES`). This is a reference, not evidence of a PERF043 improvement.
 

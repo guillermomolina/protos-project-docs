@@ -2,8 +2,8 @@
 
 Date: 2026-12-08. Status: owner-selected; normative integration pending.
 
-- Decision: [D291 #1410](https://github.com/guillermomolina/protos/issues/1410).
-- Consuming work: [PERF075 #1407](https://github.com/guillermomolina/protos/issues/1407).
+- Decision: [D291 #1410](https://github.com/protoslang/protos/issues/1410).
+- Consuming work: [PERF075 #1407](https://github.com/protoslang/protos/issues/1407).
 - Approval provenance: in the active PERF075 conversation, the owner replied “apruebo esa precisión semántica” to the exact proposal that SHA-256 always operates on actual Bytes octets independently of caller-redefined slots. The subsequent “a si, lo apruebo” authorizes direct publication of this bounded project-documentation record.
 - Inspected product baseline: [2465200bf0b31db07d5e94d893cb56f2de44ce17](https://github.com/guillermomolina/protos/commit/2465200bf0b31db07d5e94d893cb56f2de44ce17); the local PERF075 candidate remains unpublished.
 

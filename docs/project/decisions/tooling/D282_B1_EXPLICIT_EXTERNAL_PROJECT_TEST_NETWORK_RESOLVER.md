@@ -2,7 +2,7 @@
 
 State: owner-selected D282-B1, 2026-12-07. This non-normative tooling decision is not evidence of product implementation or validation.
 
-- Live decision: [D282 #1382](https://github.com/guillermomolina/protos/issues/1382).
+- Live decision: [D282 #1382](https://github.com/protoslang/protos/issues/1382).
 - Product research baseline: [dee986a1ab492a864aef7fa5c55f5e6bf5927b4e](https://github.com/guillermomolina/protos/commit/dee986a1ab492a864aef7fa5c55f5e6bf5927b4e).
 - Prior decision record baseline: [6c1beace1c0c2b824ac34a320faf4debf0ba0da2](https://github.com/guillermomolina/protos-project-docs/commit/6c1beace1c0c2b824ac34a320faf4debf0ba0da2).
 - [Comparative research, invariant audit and exact approval](../../evidence/D282/D282_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md).
@@ -45,4 +45,4 @@ Loopback-only/destination policies, per-Case network namespaces, declarative cap
 
 ## Implementation handoff — 2026-12-08
 
-The selected contract has been integrated by [I196 #1384](https://github.com/guillermomolina/protos/issues/1384) in [PR #1394](https://github.com/guillermomolina/protos/pull/1394), at exact product revision [`4f340f8d`](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d). See [implementation and closure evidence](../../evidence/I196/I196_D282_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) for final exhaustive CI and the separate downstream acceptance boundary. The original owner selection and deferrals above remain unchanged.
+The selected contract has been integrated by [I196 #1384](https://github.com/protoslang/protos/issues/1384) in [PR #1394](https://github.com/guillermomolina/protos/pull/1394), at exact product revision [`4f340f8d`](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d). See [implementation and closure evidence](../../evidence/I196/I196_D282_B1_IMPLEMENTATION_AND_CLOSURE_2026_12_08.md) for final exhaustive CI and the separate downstream acceptance boundary. The original owner selection and deferrals above remain unchanged.

@@ -1,7 +1,7 @@
 # DOC010-F — Final news integration and documentation closure
 
 Date: 2026-10-09
-Owner: https://github.com/guillermomolina/protos/issues/848
+Owner: https://github.com/protoslang/protos/issues/848
 
 ## Published source evidence
 

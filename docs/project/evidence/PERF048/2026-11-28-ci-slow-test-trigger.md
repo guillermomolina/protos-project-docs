@@ -1,6 +1,6 @@
 # PERF048 — Initial slow Java test evidence
 
-Date: 2026-11-28. Owner: [PERF048 #1227](https://github.com/guillermomolina/protos/issues/1227). Trigger: DIST028 #1226. Independent top-level performance investigation; implementation not started.
+Date: 2026-11-28. Owner: [PERF048 #1227](https://github.com/protoslang/protos/issues/1227). Trigger: DIST028 #1226. Independent top-level performance investigation; implementation not started.
 
 | Revision | CI evidence | Class duration | Result |
 | --- | --- | ---: | --- |

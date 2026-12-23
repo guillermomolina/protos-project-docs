@@ -2,7 +2,7 @@
 
 **Decision:** D225-A (partial, approved)
 **Owner approval:** 2026-10-30, exact user statement: "Apruebo D225-A".
-**Source issue:** [D225 #992](https://github.com/guillermomolina/protos/issues/992)
+**Source issue:** [D225 #992](https://github.com/protoslang/protos/issues/992)
 **Normative authority:** Not this record. I133 published [`spec/io/HTTP.md` §15.13](https://github.com/guillermomolina/protos/blob/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb/spec/io/HTTP.md) and [`spec/PROTOS_SPEC_CHANGELOG.md` revision 0.1.481](https://github.com/guillermomolina/protos/blob/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb/spec/PROTOS_SPEC_CHANGELOG.md) in the exact Protos product commit [`e88f4f0e510320ede0ec61bd67dfd671f30fc2cb`](https://github.com/guillermomolina/protos/commit/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb). The normative specification, not this decision record, owns observable behavior.
 **Implementation owner:** I133 (one atomic implementation slice; independently tracked Issue).
 
@@ -63,8 +63,8 @@ Research compared Go net/http handler closures, Rust axum explicit State, Python
 ## Evidence and references
 
 - [Decision investigation / comparison / acceptance matrix](../../evidence/D225/D225_A_RESEARCH_AND_APPROVAL.md)
-- [D225 #992](https://github.com/guillermomolina/protos/issues/992)
-- [D215 #961](https://github.com/guillermomolina/protos/issues/961), [D216 #964](https://github.com/guillermomolina/protos/issues/964), [D223 #987](https://github.com/guillermomolina/protos/issues/987), [D222 #986](https://github.com/guillermomolina/protos/issues/986)
+- [D225 #992](https://github.com/protoslang/protos/issues/992)
+- [D215 #961](https://github.com/protoslang/protos/issues/961), [D216 #964](https://github.com/protoslang/protos/issues/964), [D223 #987](https://github.com/protoslang/protos/issues/987), [D222 #986](https://github.com/protoslang/protos/issues/986)
 - `guillermomolina/protos:spec/io/{HTTP,NETWORK,PROCESS_IO}.md`, `spec/concurrency/ACTORS.md`, `spec/semantics/MODULES.md`
 - `guillermomolina/protos:protos/lib/http/{Host.protos,internal/HostWorker.protos,internal/HostLifecycle.protos}`
 

@@ -1,8 +1,8 @@
 # DOC014 — Fixed bitwise operators: runnable tutorial, cookbook and guide publication
 
-**Work item:** [DOC014 #1020](https://github.com/guillermomolina/protos/issues/1020), a single documentation/learning-material implementation slice in `guillermomolina/protos`.
+**Work item:** [DOC014 #1020](https://github.com/protoslang/protos/issues/1020), a single documentation/learning-material implementation slice in `guillermomolina/protos`.
 **Date:** 2026-11-01.
-**Language approval/implementation provenance:** [D233-B1 #1016](https://github.com/guillermomolina/protos/issues/1016) ratified/closed; [I137 #1017](https://github.com/guillermomolina/protos/issues/1017) shipped the operator grammar and ordinary-message lowering in `0.3.431-SNAPSHOT`, spec `0.1.486`.
+**Language approval/implementation provenance:** [D233-B1 #1016](https://github.com/protoslang/protos/issues/1016) ratified/closed; [I137 #1017](https://github.com/protoslang/protos/issues/1017) shipped the operator grammar and ordinary-message lowering in `0.3.431-SNAPSHOT`, spec `0.1.486`.
 **Evidence type:** exact GitHub publication/source verification plus separately attributed maintainer-provided local PASS. This record is not an independently executed test log or a normative language decision.
 
 ## Published product identity

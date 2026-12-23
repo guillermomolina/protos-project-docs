@@ -1,8 +1,8 @@
 # WEB001-B — Website repository, stack and deployment architecture audit
 
 GitHub coordination: Issue
-[#282](https://github.com/guillermomolina/protos/issues/282), child of
-WEB001 / [#278](https://github.com/guillermomolina/protos/issues/278).
+[#282](https://github.com/protoslang/protos/issues/282), child of
+WEB001 / [#278](https://github.com/protoslang/protos/issues/278).
 
 Status: **RATIFIED — CANDIDATE C SELECTED**
 

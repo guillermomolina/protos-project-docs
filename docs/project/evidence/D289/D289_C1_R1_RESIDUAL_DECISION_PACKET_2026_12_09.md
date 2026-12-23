@@ -1,7 +1,7 @@
 # D289-C1-R1 — Exact initial internationalization contract proposal
 
 Date: 2026-12-09.
-Live owner: [D289 #1397](https://github.com/guillermomolina/protos/issues/1397).
+Live owner: [D289 #1397](https://github.com/protoslang/protos/issues/1397).
 PROTOS_REVISION: `e59cdf750d4715aa9e4deb3c14985329fc5653f2`.
 Prior owner direction approval: [D289-C1 checkpoint](https://github.com/guillermomolina/protos-project-docs/blob/41ce604a55525497638a536e016358b9d62e4a37/docs/project/evidence/D289/D289_C1_DIRECTION_APPROVAL_AND_RESIDUAL_RESEARCH_2026_12_09.md).
 

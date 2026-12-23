@@ -1,7 +1,7 @@
 # DOC010-C — Standard Library and developer tooling guides publication
 
 Date: 2026-10-08
-Owning issue: https://github.com/guillermomolina/protos/issues/848
+Owning issue: https://github.com/protoslang/protos/issues/848
 
 ## Verified GitHub evidence
 

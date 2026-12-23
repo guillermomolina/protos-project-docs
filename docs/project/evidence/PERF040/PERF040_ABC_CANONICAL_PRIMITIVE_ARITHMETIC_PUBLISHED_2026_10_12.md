@@ -1,6 +1,6 @@
 # PERF040-A/B/C — Published canonical primitive numeric arithmetic
 
-**Date:** 2026-10-12. **Owner:** [PERF040/#862](https://github.com/guillermomolina/protos/issues/862). **Repository:** `guillermomolina/protos`. **Published product commit:** [`18f71b2a664c56ac808e2f508b6369984de02280`](https://github.com/guillermomolina/protos/commit/18f71b2a664c56ac808e2f508b6369984de02280), `0.3.342-SNAPSHOT`. **Before:** `1fc6899bbc6e18359bd84d2357bd63e78523b53c`, `0.3.341-SNAPSHOT`.
+**Date:** 2026-10-12. **Owner:** [PERF040/#862](https://github.com/protoslang/protos/issues/862). **Repository:** `guillermomolina/protos`. **Published product commit:** [`18f71b2a664c56ac808e2f508b6369984de02280`](https://github.com/guillermomolina/protos/commit/18f71b2a664c56ac808e2f508b6369984de02280), `0.3.342-SNAPSHOT`. **Before:** `1fc6899bbc6e18359bd84d2357bd63e78523b53c`, `0.3.341-SNAPSHOT`.
 
 This is non-normative implementation and validation evidence. It does not redefine D013 or the existing D196/D197 binary64, integer, Fraction, or numeric-family semantics. It does not assert a benchmark speedup or compiled-code allocation result.
 

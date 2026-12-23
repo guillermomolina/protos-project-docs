@@ -4,10 +4,10 @@ Date: 2026-11-25.
 
 This is durable non-normative publication evidence, not a new design decision or
 a public release. Canonical semantics remain in the product specification.
-Implementation owner: [I174 #1166](https://github.com/guillermomolina/protos/issues/1166).
-Design owner: [D261 #1158](https://github.com/guillermomolina/protos/issues/1158).
+Implementation owner: [I174 #1166](https://github.com/protoslang/protos/issues/1166).
+Design owner: [D261 #1158](https://github.com/protoslang/protos/issues/1158).
 The exact P4-C candidate was explicitly selected in the
-[owner approval](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7129273923) and
+[owner approval](https://github.com/protoslang/protos/issues/1158#issuecomment-7129273923) and
 [ratified decision record](https://github.com/guillermomolina/protos-project-docs/blob/89e99f2ee37c586bb82b0630655bd47420a603b2/docs/project/decisions/language/D261_R2_P4_C_EXACT_PUBLIC_FFM_CONTRACT_SELECTED_2026_11_24.md).
 The original [exact contract and GITHUB010/GITHUB021 review](https://github.com/guillermomolina/protos-project-docs/blob/e1b668d37f8e3973dab5081adec52f290fd28880/docs/project/evidence/D261/D261_R2_P4_EXACT_PUBLIC_CONTRACT_GITHUB010_GITHUB021_REVIEW_2026_11_24.md)
 remain unchanged.

@@ -1,10 +1,10 @@
 # PLAT086 — Stack-preserving resumable execution (P3)
 
-- Decision: [PLAT086 / #1563](https://github.com/guillermomolina/protos/issues/1563). Successor investigation to the administratively cancelled [D305 / #1562](https://github.com/guillermomolina/protos/issues/1562).
+- Decision: [PLAT086 / #1563](https://github.com/protoslang/protos/issues/1563). Successor investigation to the administratively cancelled [D305 / #1562](https://github.com/protoslang/protos/issues/1562).
 - Selection: **P3 — TruffleRuby-style stack-preserving execution on Truffle virtual threads.**
-- Approval: 2026-12-20. The project owner first selected the TruffleRuby model and waived the F0/F1/F2 measurement phases ("decido copiar a truffle ruby ... no hay nada que medir ... es pay as you grow"). After the invariant consequences below were presented, the owner explicitly approved the exact candidate ("sí, apruebo P3"). This is a report of approval in the active interaction, recorded in the [approval comment](https://github.com/guillermomolina/protos/issues/1563#issuecomment-7879938443). It is not a fabricated owner comment.
+- Approval: 2026-12-20. The project owner first selected the TruffleRuby model and waived the F0/F1/F2 measurement phases ("decido copiar a truffle ruby ... no hay nada que medir ... es pay as you grow"). After the invariant consequences below were presented, the owner explicitly approved the exact candidate ("sí, apruebo P3"). This is a report of approval in the active interaction, recorded in the [approval comment](https://github.com/protoslang/protos/issues/1563#issuecomment-7879938443). It is not a fabricated owner comment.
 - Product revision at approval: [a3f3ad97d0d463c06ffb46e1deb11d67e4d13049](https://github.com/guillermomolina/protos/tree/a3f3ad97d0d463c06ffb46e1deb11d67e4d13049); Graal/Truffle 25.6.5.1.
-- Implementation: [I217 / #1564](https://github.com/guillermomolina/protos/issues/1564).
+- Implementation: [I217 / #1564](https://github.com/protoslang/protos/issues/1564).
 - This is a non-normative architecture record. It makes no normative change and claims no performance measurement.
 
 ## Selected architecture
@@ -15,7 +15,7 @@
 
 ## Rationale and accepted costs
 
-The owner judged it established that the C′ suspension-result protocol penalizes Protos ordinary paths, whereas TruffleRuby's model does not. The owner accepted any per-suspension cost as pay-as-you-grow and waived the matched baseline and attribution phases. The inherited [D305 research packet](https://github.com/guillermomolina/protos/issues/1562#issuecomment-7879331419) remains historical context, not evidence of a selection.
+The owner judged it established that the C′ suspension-result protocol penalizes Protos ordinary paths, whereas TruffleRuby's model does not. The owner accepted any per-suspension cost as pay-as-you-grow and waived the matched baseline and attribution phases. The inherited [D305 research packet](https://github.com/protoslang/protos/issues/1562#issuecomment-7879331419) remains historical context, not evidence of a selection.
 
 On Graal 25.6.5.1, Native Image with Truffle runtime compilation backs `virtual(true)` threads with platform threads (`ContinuationsFeature` excludes runtime deoptimization; [oracle/graal#7520](https://github.com/oracle/graal/issues/7520)). On Native Image, each suspended execution therefore retains one OS thread until upstream supports continuations together with runtime compilation. On the JVM, suspended executions are unmounted virtual threads. The owner accepted this cost explicitly and treats future upstream support as a strategic assumption, not an existing capability.
 

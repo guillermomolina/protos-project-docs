@@ -1,7 +1,7 @@
 # CLI010 — standalone `--inspect` publication and validation evidence
 
 **Evidence date:** 2026-10-21.
-**Formal work:** [CLI010 / #938](https://github.com/guillermomolina/protos/issues/938).
+**Formal work:** [CLI010 / #938](https://github.com/protoslang/protos/issues/938).
 **Product revision:** [`guillermomolina/protos@e03e2c82ad1d2f4090e8e5baae631ad9790a09c6`](https://github.com/guillermomolina/protos/commit/e03e2c82ad1d2f4090e8e5baae631ad9790a09c6).
 **Implementation version:** `0.3.391-SNAPSHOT`.
 **Evidence class:** GitHub-verified product commit, published changelog, and maintainer-reported tests and diff check. The coordinating agent did not execute builds, test suites, or a Native executable.
@@ -42,7 +42,7 @@ CLI-specific regression coverage exercises authorized and denied file/`-e`/REPL 
 
 ## Coordination and remaining approval boundary
 
-The product publication and maintainer-reported technical validation are complete. The CLI010 Issue [#938](https://github.com/guillermomolina/protos/issues/938) explicitly designated the new **public CLI option contract**—name, entry forms, ordering, duplicate flags, and unsupported commands—as subject to an owner design-approval gate. No separate, exact owner approval of that contract is evidenced in the interaction used for this record. Publishing the implementation and passing tests must not be represented as formal design ratification.
+The product publication and maintainer-reported technical validation are complete. The CLI010 Issue [#938](https://github.com/protoslang/protos/issues/938) explicitly designated the new **public CLI option contract**—name, entry forms, ordering, duplicate flags, and unsupported commands—as subject to an owner design-approval gate. No separate, exact owner approval of that contract is evidenced in the interaction used for this record. Publishing the implementation and passing tests must not be represented as formal design ratification.
 
 At this evidence checkpoint, technical publication is **complete**, but formal issue closure remains subject to confirming explicit owner acceptance of the exact CLI surface. This is a coordination gate, not a claim that another code change or test failure exists. The D205 Standard Library contract remains ratified and unaffected; no new normative `spec/` artifact or public release was required.
 

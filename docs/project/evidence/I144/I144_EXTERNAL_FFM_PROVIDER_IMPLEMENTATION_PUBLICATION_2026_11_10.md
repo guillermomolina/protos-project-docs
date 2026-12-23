@@ -1,12 +1,12 @@
 # I144 — External Java 25 FFM provider implementation, publication and local validation
 
 **Date:** 2026-11-10  
-**Formal implementation owner:** [I144 #1050](https://github.com/guillermomolina/protos/issues/1050)  
-**Approved design:** [D238 #1047](https://github.com/guillermomolina/protos/issues/1047), [D238-B1-SQL-R1 ratification](../../decisions/language/D238_PROTOS_FIRST_NATIVE_FFI_B1_SQL_R1_RATIFIED.md)  
+**Formal implementation owner:** [I144 #1050](https://github.com/protoslang/protos/issues/1050)  
+**Approved design:** [D238 #1047](https://github.com/protoslang/protos/issues/1047), [D238-B1-SQL-R1 ratification](../../decisions/language/D238_PROTOS_FIRST_NATIVE_FFI_B1_SQL_R1_RATIFIED.md)  
 **PROTOS_REVISION:** `a7d9666aeb29a18905232907b83450fc82d034ec`  
 **Published product:** https://github.com/guillermomolina/protos/commit/a7d9666aeb29a18905232907b83450fc82d034ec  
 **Implementation version at that revision:** `0.3.460-SNAPSHOT`  
-**Documentation follow-up:** [DOC022 #1112](https://github.com/guillermomolina/protos/issues/1112) (open, ready, independent)  
+**Documentation follow-up:** [DOC022 #1112](https://github.com/protoslang/protos/issues/1112) (open, ready, independent)  
 
 ## Verified published product scope
 
@@ -47,7 +47,7 @@ At the exact published product revision,
 `sqlite3_prepare_v2`'s fifth `pzTail` argument as an explicit `null`
 using a private nullable opaque descriptor. A sentence in the initially
 published FFM guide still suggests the tests receive it as an opaque output;
-[DOC022 #1112](https://github.com/guillermomolina/protos/issues/1112)
+[DOC022 #1112](https://github.com/protoslang/protos/issues/1112)
 owns correcting the teaching prose to match executable source. That
 documentation mismatch does not authorize a new ABI or public `std:ffi`.
 
@@ -81,11 +81,11 @@ callbacks, generic native pointer arithmetic and arbitrary-library guest
 authority remain excluded.
 
 The public Protos-first `std:ffi` declaration layer belongs to
-[LIB028 #1051](https://github.com/guillermomolina/protos/issues/1051);
+[LIB028 #1051](https://github.com/protoslang/protos/issues/1051);
 the idiomatic SQLite connections/statements/transactions library belongs to
-[LIB029 #1052](https://github.com/guillermomolina/protos/issues/1052).
+[LIB029 #1052](https://github.com/protoslang/protos/issues/1052).
 The independent guide, progressive tutorials, real examples and executable
-learning-material harness belong to [DOC022 #1112](https://github.com/guillermomolina/protos/issues/1112).
+learning-material harness belong to [DOC022 #1112](https://github.com/protoslang/protos/issues/1112).
 None of these future deliverables is falsely claimed as implemented by I144.
 
 ```text

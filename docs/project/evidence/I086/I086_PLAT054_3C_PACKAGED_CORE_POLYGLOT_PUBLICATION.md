@@ -4,9 +4,9 @@
 **Date:** 2026-10-08  
 **Exact product revision:** [`2bc07f1b99d6fbb9bf8d53c46c64112fd0ffd7e3`](https://github.com/guillermomolina/protos/commit/2bc07f1b99d6fbb9bf8d53c46c64112fd0ffd7e3)  
 **Commit subject:** `I086 PLAT054-3C: package Core in the JAR for option-free Polyglot embedding`  
-**Issue:** [I086/#840](https://github.com/guillermomolina/protos/issues/840)  
-**Ratified design:** [PLAT054/#838](https://github.com/guillermomolina/protos/issues/838)  
-**Performance follow-on:** [PERF032/#831](https://github.com/guillermomolina/protos/issues/831)  
+**Issue:** [I086/#840](https://github.com/protoslang/protos/issues/840)  
+**Ratified design:** [PLAT054/#838](https://github.com/protoslang/protos/issues/838)  
+**Performance follow-on:** [PERF032/#831](https://github.com/protoslang/protos/issues/831)  
 **Product version:** `0.3.286-SNAPSHOT`; **normative spec:** `0.1.449`, unchanged.
 
 ## Exact publication and concurrent history

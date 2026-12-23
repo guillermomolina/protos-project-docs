@@ -4,10 +4,10 @@ Date: 2026-12-10. Non-normative decision evidence; not the final closure record.
 
 ## Authority and provenance
 
-- Operational owner: [D288 #1396](https://github.com/guillermomolina/protos/issues/1396).
+- Operational owner: [D288 #1396](https://github.com/protoslang/protos/issues/1396).
 - Original [D288-C1 selection](../../decisions/language/D288_C1_EXPLICIT_OBSERVABLES_SELECTED_2026_12_09.md), recorded at project-record revision `e7665bb98286eb8352a9d92ca52512278ebc8a1b`.
-- Exact [residual candidate](https://github.com/guillermomolina/protos/issues/1396#issuecomment-7582219477).
-- The owner explicitly stated “ok apruebo D288-C1-R1” on 2026-12-10 in the active interaction; [approval provenance](https://github.com/guillermomolina/protos/issues/1396#issuecomment-7582706788).
+- Exact [residual candidate](https://github.com/protoslang/protos/issues/1396#issuecomment-7582219477).
+- The owner explicitly stated “ok apruebo D288-C1-R1” on 2026-12-10 in the active interaction; [approval provenance](https://github.com/protoslang/protos/issues/1396#issuecomment-7582706788).
 - DECISION_APPROVAL_PROVENANCE=PASS for C1 and R1. R1 confirms the residual choices of the published C1 implementation; it does not replace the original selected contract or retroactively make the original implementation sequencing compliant.
 
 ## Exact approved residual contract

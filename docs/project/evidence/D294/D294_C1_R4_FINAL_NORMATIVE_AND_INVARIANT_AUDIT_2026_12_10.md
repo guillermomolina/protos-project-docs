@@ -2,12 +2,12 @@
 
 Date: 2026-12-10
 Product research revision: [`4617718b1758aa02b80eb490252598a1702bf9d5`](https://github.com/guillermomolina/protos/commit/4617718b1758aa02b80eb490252598a1702bf9d5)
-Issue: [D294 #1462](https://github.com/guillermomolina/protos/issues/1462)
+Issue: [D294 #1462](https://github.com/protoslang/protos/issues/1462)
 
 ## Authority and scope
 
-The owner selected [R3](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586379230) and then explicitly
-approved [R4](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7587460917) in [the recorded owner statement](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7587645548):
+The owner selected [R3](https://github.com/protoslang/protos/issues/1462#issuecomment-7586379230) and then explicitly
+approved [R4](https://github.com/protoslang/protos/issues/1462#issuecomment-7587460917) in [the recorded owner statement](https://github.com/protoslang/protos/issues/1462#issuecomment-7587645548):
 `apruebo D294-C1-R4, investiga exhaustivamente, no pares hasta que no me necesites`.
 The historical [R3 candidate and full approval chain](D294_C1_R3_EXACT_CANDIDATE_AND_OWNER_APPROVAL_2026_12_10.md)
 and [R4 falsification](D294_C1_R4_SCREEN_REPRESENTABILITY_FALSIFICATION_2026_12_10.md)
@@ -293,16 +293,16 @@ production Java method/annotation/behavior correspondence before editing;
 no invented infrastructure, no guest int, no legacy/bypass. I208 R4 uses
 existing Protos classifier, no new Java or ABI identified.
 
-- I207 [#1463](https://github.com/guillermomolina/protos/issues/1463): R3 clause 3, own
+- I207 [#1463](https://github.com/protoslang/protos/issues/1463): R3 clause 3, own
   FILESYSTEM/authority interaction, read bounds, actual filesystem and
   permission checks, no-clobber, sync/close, custody/cancellation and real
   JVM/Native acceptance.
-- I208 [#1464](https://github.com/guillermomolina/protos/issues/1464): R3 clauses 1–2 plus
+- I208 [#1464](https://github.com/protoslang/protos/issues/1464): R3 clauses 1–2 plus
   approved R4; shared Unicode 17 algorithm, GraphemeBreakTest, editor/history
   and regional presentation, strict old Screen regressions, optional
   null-classification and actual provider/restore failures. I206 #1460
   remains direct prerequisite.
-- TOOL019 [#1465](https://github.com/guillermomolina/protos/issues/1465): R3 clause 4,
+- TOOL019 [#1465](https://github.com/protoslang/protos/issues/1465): R3 clause 4,
   selected CLI grants, no additional Timing grant absent necessity,
   single event loop, explicit save outcomes, PTY interruption and restoration,
   JVM/Native packaging. Consumes I207 and I208; do not duplicate transitive

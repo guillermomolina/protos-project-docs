@@ -1,8 +1,8 @@
 # PLAT077 — Generic trusted FFM support in the installed Protos Native Image
 
 **Status:** RATIFIED, Candidate A, 2026-11-22. Architecture decision only; implementation and Native Image verification are pending.
-**Formal issue:** [PLAT077 #1146](https://github.com/guillermomolina/protos/issues/1146).
-**Implementation consumer:** [I170 #1148](https://github.com/guillermomolina/protos/issues/1148), independent I-family executable work.
+**Formal issue:** [PLAT077 #1146](https://github.com/protoslang/protos/issues/1146).
+**Implementation consumer:** [I170 #1148](https://github.com/protoslang/protos/issues/1148), independent I-family executable work.
 **Explicit owner approval:** On 2026-11-22, after the comparative recommendation of Candidate A and its finite ABI-envelope limitation, the owner replied **"ok apruebo la sugerencia"** and authorized durable project-record publication. The owner had previously clarified: the same `protos` executable must work with and without `--allow-library`; include only the **minimum necessary generic FFM infrastructure**, if unavoidable, and **do not compile or bundle any third-party library** for speculative use.
 **Source inspection revision:** [`guillermomolina/protos@1fa0c41728792596a1e4862f75298a2532b56bb1`](https://github.com/guillermomolina/protos/commit/1fa0c41728792596a1e4862f75298a2532b56bb1). This is the inspected product baseline, **not** an I170 implementation commit.
 **GITHUB010/GITHUB021 comparison and provenance:** [PLAT077 evidence](../../evidence/PLAT077/PLAT077_A_GITHUB010_GITHUB021_APPROVAL_AND_IMPLEMENTATION_GATES_2026_11_22.md).
@@ -59,7 +59,7 @@ The first command is the ordinary Protos execution path; no FFM session, Linker,
 
 ## Implementation handoff and hard acceptance gate
 
-[I170 #1148](https://github.com/guillermomolina/protos/issues/1148) owns a **single coherent edit slice** covering Native-only build staging, built-in provider registration, exact downcall metadata, early missing-signature rejection, CLI/debug/embedding behavior, regression/fixture tests, native distribution/installer validation and accurate docs. New production Java, if any, needs method/annotation/behavior equivalence in a **verified Truffle-language source** recorded in handoff evidence, not references to other runtimes in production names or comments.
+[I170 #1148](https://github.com/protoslang/protos/issues/1148) owns a **single coherent edit slice** covering Native-only build staging, built-in provider registration, exact downcall metadata, early missing-signature rejection, CLI/debug/embedding behavior, regression/fixture tests, native distribution/installer validation and accurate docs. New production Java, if any, needs method/annotation/behavior equivalence in a **verified Truffle-language source** recorded in handoff evidence, not references to other runtimes in production names or comments.
 
 Prove with **actual human-executed** JVM and Native builds/tests and a real installed Native artifact: unchanged SQLite source operations (memory and durable reopen/WAL/TEXT/BLOB), a different C library ABI, authorization/no-load negative cases, Actor/session resource integrity, no unregistered downcall crash, JVM external-provider parity, and Native guest Tier-2 JIT/release gates. Record exact product/toolchain and artifacts before claiming implemented.
 

@@ -1,6 +1,6 @@
 # I110 — Boolean boxing elimination in both Bytecode DSL roots: publication and closure evidence (2026-10-17)
 
-**Work item:** [I110/#912](https://github.com/guillermomolina/protos/issues/912), independent implementation related to [PLAT064/#911](https://github.com/guillermomolina/protos/issues/911); no new platform decision or measured performance gate.
+**Work item:** [I110/#912](https://github.com/protoslang/protos/issues/912), independent implementation related to [PLAT064/#911](https://github.com/protoslang/protos/issues/911); no new platform decision or measured performance gate.
 **Published product revision:** [`30b5c617fd135f7cc0759a34bb726fa30238f274`](https://github.com/guillermomolina/protos/commit/30b5c617fd135f7cc0759a34bb726fa30238f274) on `main`, following `e07340c2ea6ac26278a04495e145a08e3bb2cd4d`.
 **Implementation version:** `0.3.372-SNAPSHOT` in the same commit's `pom.xml` and `CHANGELOG.md`.
 **Publication provenance:** GitHub commit and version/source files inspected independently. The maintainer executed and reported validation and the final push; the recording agent did not rerun the tests.
@@ -34,6 +34,6 @@
 
 ## Boundary and disposition
 
-This is adoption of an owner-authorized normal Truffle Bytecode DSL facility, not a new Protos semantic rule, Closure/frame architecture revision, Native Image fix, compiler workaround, or performance campaign. No runtime speedup, Tier-2 benefit, Native Image acceptance or independently executed test run is claimed. [PLAT064/#911](https://github.com/guillermomolina/protos/issues/911) retains its separate investigation scope.
+This is adoption of an owner-authorized normal Truffle Bytecode DSL facility, not a new Protos semantic rule, Closure/frame architecture revision, Native Image fix, compiler workaround, or performance campaign. No runtime speedup, Tier-2 benefit, Native Image acceptance or independently executed test run is claimed. [PLAT064/#911](https://github.com/protoslang/protos/issues/911) retains its separate investigation scope.
 
-**Disposition:** I110 implementation, maintainer-reported full correctness gates, exact product publication and required version/changelog metadata are complete at the revision above. The [GitHub Issue](https://github.com/guillermomolina/protos/issues/912) is the live closure authority; this document is immutable revision-coupled evidence, not an additional approval or status source.
+**Disposition:** I110 implementation, maintainer-reported full correctness gates, exact product publication and required version/changelog metadata are complete at the revision above. The [GitHub Issue](https://github.com/protoslang/protos/issues/912) is the live closure authority; this document is immutable revision-coupled evidence, not an additional approval or status source.

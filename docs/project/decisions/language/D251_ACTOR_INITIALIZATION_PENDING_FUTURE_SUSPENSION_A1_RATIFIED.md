@@ -2,8 +2,8 @@
 
 **Decision:** D251-A1, **owner approved 2026-11-07; durable ratification record**. This record is non-normative: observable language semantics are owned by the corresponding published `spec/` documents, not by this project record.
 
-**Issue:** [D251 #1088](https://github.com/guillermomolina/protos/issues/1088).
-**Trigger / consumer:** [I156 #1083](https://github.com/guillermomolina/protos/issues/1083), originating from the asynchronous Linux confined Filesystem backend; also applicable to ordinary `Actor.spawn`, MODULE/SOURCE and other Future-producing I/O.
+**Issue:** [D251 #1088](https://github.com/protoslang/protos/issues/1088).
+**Trigger / consumer:** [I156 #1083](https://github.com/protoslang/protos/issues/1083), originating from the asynchronous Linux confined Filesystem backend; also applicable to ordinary `Actor.spawn`, MODULE/SOURCE and other Future-producing I/O.
 **Comparative and invariant audit:** [D251-A1 research and owner-approval evidence](../../evidence/D251/D251_A1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_07.md).
 **Exact product source inspection baseline:** [`08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe). This is **not** an implementation or normative-spec publication for D251. The motivating I156 code and tests were supplied as uncommitted/staged local diff; they are not attributed to that product revision.
 

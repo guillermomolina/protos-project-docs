@@ -4,7 +4,7 @@ Publication evidence, 2026-12-09. Non-normative; live coordination remains in th
 
 ## Publication identity
 
-- [PERF078 #1429](https://github.com/guillermomolina/protos/issues/1429).
+- [PERF078 #1429](https://github.com/protoslang/protos/issues/1429).
 - [PR #1431](https://github.com/guillermomolina/protos/pull/1431), merged 2026-12-09 07:28:13 UTC.
 - PROTOS_REVISION: [e59cdf750d4715aa9e4deb3c14985329fc5653f2](https://github.com/guillermomolina/protos/commit/e59cdf750d4715aa9e4deb3c14985329fc5653f2).
 - Measured implementation commit: [e4c839db75a00343a876d68754573a702b4bc260](https://github.com/guillermomolina/protos/commit/e4c839db75a00343a876d68754573a702b4bc260); measurements preceded the commit, on the owner's working-tree candidate.
@@ -17,7 +17,7 @@ Publication evidence, 2026-12-09. Non-normative; live coordination remains in th
 
 ## Engineering result
 
-The initial diagnosis arose in [I190's experimental frontend JFR](https://github.com/guillermomolina/protos/issues/1249#issuecomment-7510407555). The redundant parsing was then independently confirmed on main with the Java recognizers still present. The optimization is independent of the experimental frontend and applies the already integrated [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366) executable ownership policy.
+The initial diagnosis arose in [I190's experimental frontend JFR](https://github.com/protoslang/protos/issues/1249#issuecomment-7510407555). The redundant parsing was then independently confirmed on main with the Java recognizers still present. The optimization is independent of the experimental frontend and applies the already integrated [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366) executable ownership policy.
 
 Discovery now receives the invocation's existing RuntimeHost. Declaration/bootstrap, private helper imports and projection use explicitly selected, short-lived Contexts on its Engine. Independent per-source Prelude, numeric factory and module/activation state are preserved; the Contexts themselves are not pooled. The existing Context accounting and deterministic closure mechanism covers discovery. The projection Source is retained per installation. Existing admitted-source and ordinary Truffle source caching are reused; no additional cache, Engine, Java class or dispatch infrastructure is introduced. Ordinary hosted Process and deliberately unhosted harness routes remain intact; no discovery fallback to the implicit Engine route. Repository and external-project resolver policies remain distinct and converge on the same hosting mechanism.
 

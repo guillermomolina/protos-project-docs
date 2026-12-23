@@ -2,8 +2,8 @@
 
 ## Investigation identity
 
-- Owning work item: [TOOL009-F / #694](https://github.com/guillermomolina/protos/issues/694)
-- Phase-A intake: [TOOL009-F-A / #695](https://github.com/guillermomolina/protos/issues/695)
+- Owning work item: [TOOL009-F / #694](https://github.com/protoslang/protos/issues/694)
+- Phase-A intake: [TOOL009-F-A / #695](https://github.com/protoslang/protos/issues/695)
 - Investigated Protos revision: `2b3a88389da7228caed231a90b14091cf2841115`
 - Investigation type: read-only architecture/corpus investigation
 - Builds/tests/programs executed: none
@@ -911,9 +911,9 @@ publication script was executed.
 
 ### Investigation identity
 
-- Owning work item: [TOOL009-F / #694](https://github.com/guillermomolina/protos/issues/694)
-- Phase E: [TOOL009-F-E / #699](https://github.com/guillermomolina/protos/issues/699)
-- Phase F: [TOOL009-F-F / #700](https://github.com/guillermomolina/protos/issues/700)
+- Owning work item: [TOOL009-F / #694](https://github.com/protoslang/protos/issues/694)
+- Phase E: [TOOL009-F-E / #699](https://github.com/protoslang/protos/issues/699)
+- Phase F: [TOOL009-F-F / #700](https://github.com/protoslang/protos/issues/700)
 - Investigated Protos revision: `cf9b39b25dc9a3c4cd1c538749c3a363760ae45b`
 - Investigation type: read-only target-map and implementation-slicing reconciliation
 - Builds/tests/benchmarks/Protos programs executed: none

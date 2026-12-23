@@ -1,8 +1,8 @@
 # D179-C — Lexical dynamism and Bytecode DSL static-identity audit
 
 FORMAL_IDENTIFIER=D179-C
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/706
-PARENT=D179 / https://github.com/guillermomolina/protos/issues/703
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/706
+PARENT=D179 / https://github.com/protoslang/protos/issues/703
 WORK_STATE=COMPLETE
 WORK_KIND=INVESTIGATION / DESIGN EVIDENCE ONLY
 PROTOS_REVISION=3e8e6b565c95eb5098c2168d241536ba13ad19e9

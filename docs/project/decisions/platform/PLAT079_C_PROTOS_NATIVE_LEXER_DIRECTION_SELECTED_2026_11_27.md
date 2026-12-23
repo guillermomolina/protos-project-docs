@@ -3,8 +3,8 @@
 **Date:** 2026-11-27
 **Status:** OWNER-SELECTED DIRECTION; exact contract and full decision closure OPEN.
 **Authority:** Non-normative platform architecture checkpoint.
-**Live coordination:** [PLAT079 #1206](https://github.com/guillermomolina/protos/issues/1206).
-**Origin:** [INC005 #1031](https://github.com/guillermomolina/protos/issues/1031); first consumer [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12).
+**Live coordination:** [PLAT079 #1206](https://github.com/protoslang/protos/issues/1206).
+**Origin:** [INC005 #1031](https://github.com/protoslang/protos/issues/1031); first consumer [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12).
 
 ## Approval provenance and scope
 

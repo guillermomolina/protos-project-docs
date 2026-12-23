@@ -1,7 +1,7 @@
 # BUG024 — TOOL010 end-of-line comments after blank lines: publication and closure evidence
 
 Date: 2026-10-21. Non-normative, commit-bound evidence for
-[BUG024 / guillermomolina/protos#939](https://github.com/guillermomolina/protos/issues/939).
+[BUG024 / guillermomolina/protos#939](https://github.com/protoslang/protos/issues/939).
 
 ## Immutable product identity
 
@@ -79,10 +79,10 @@ unsupported-layout fail-closed guards. No source-layout facts are falsified or
 reclassified.
 
 This implements the pre-existing
-[D183 #791](https://github.com/guillermomolina/protos/issues/791)
+[D183 #791](https://github.com/protoslang/protos/issues/791)
 formatting-preservation policy under the single bundled-Protos formatter
 architecture of
-[PLAT050 #792](https://github.com/guillermomolina/protos/issues/792).
+[PLAT050 #792](https://github.com/protoslang/protos/issues/792).
 It does not authorize a second Java/VS Code formatter or new public syntax.
 
 ## Regression and validation evidence
@@ -132,7 +132,7 @@ above. The requested project evidence is this snapshot record in
 `guillermomolina/protos-project-docs`; its own commit identity must be
 verified after publication and linked in the final GitHub Issue comment.
 The most-specific live status and closure decision remain owned by
-[BUG024 #939](https://github.com/guillermomolina/protos/issues/939).
+[BUG024 #939](https://github.com/protoslang/protos/issues/939).
 
 BUG024 is a correctness repair to already-ratified behavior. It introduces no
 normative contract changes, and no further BUG024 implementation slice is

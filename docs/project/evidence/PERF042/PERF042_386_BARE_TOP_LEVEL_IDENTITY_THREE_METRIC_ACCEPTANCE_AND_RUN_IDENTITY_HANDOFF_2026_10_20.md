@@ -6,7 +6,7 @@
 
 **Benchmark harness:** `guillermomolina/protos-benchmarks@1b28b390b61d5a59e9b1573ea30e26306a6dde86`, GraalPy JVM dependencies **25.4.4.1.1**, inside Podman using the benchmark devcontainer image `protos-benchmarks-graalpy:25.4.4`. This benchmark run used an **untracked temporary Java driver** and files under `.work/`; no product or benchmark tracked sources were edited.
 
-**Live work:** [PERF042/#871](https://github.com/guillermomolina/protos/issues/871), [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930), [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924); completed implementation [I115/#931](https://github.com/guillermomolina/protos/issues/931).
+**Live work:** [PERF042/#871](https://github.com/protoslang/protos/issues/871), [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930), [PLAT066/#924](https://github.com/protoslang/protos/issues/924); completed implementation [I115/#931](https://github.com/protoslang/protos/issues/931).
 
 ## 1. Scope and exact programs
 
@@ -94,7 +94,7 @@ truffleRun = run
 
 Use the analogous **existing canonical Protos benchmark** from `guillermomolina/protos-benchmarks/truffle/workloads/primitive-closure-call/primitive-closure-call.protos`, not a rewritten TOP_LEVEL program or a hand-created call. Capture separately `run`, any remaining non-inlined `identity`, and framework/bootstrap targets that are materially necessary; report inlining and the one-root vs multi-root budget explicitly. Use **equivalent** GraalVM version, JVM/Native choice, guest program shape, method of Tier-2 admission and `After TruffleTier` graph extraction. No assumption that old GraalPy `run` **50** plus `identity` **52** represents bare TOP_LEVEL; that historical reference belongs to a different experiment.
 
-**Disposition:** Keep [PERF042/#871](https://github.com/guillermomolina/protos/issues/871) **open** for `run → identity` next. I115/#931 was **reopened by the maintainer at 2026-10-20T07:01:02Z**, independently of this measurement handoff; it is **OPEN / status:ready** at live verification. This accepted bare-case measurement does not decide the scope or disposition of that separate reopening and does not itself authorize a new implementation. Preserve PLAT066-C/#930 and PLAT066/#924 as separate open decision/research owners until their own completion gates are explicitly met. No production changes, specification changes or new tests are requested in this accepted evidence checkpoint.
+**Disposition:** Keep [PERF042/#871](https://github.com/protoslang/protos/issues/871) **open** for `run → identity` next. I115/#931 was **reopened by the maintainer at 2026-10-20T07:01:02Z**, independently of this measurement handoff; it is **OPEN / status:ready** at live verification. This accepted bare-case measurement does not decide the scope or disposition of that separate reopening and does not itself authorize a new implementation. Preserve PLAT066-C/#930 and PLAT066/#924 as separate open decision/research owners until their own completion gates are explicitly met. No production changes, specification changes or new tests are requested in this accepted evidence checkpoint.
 
 ## 4. Reference
 

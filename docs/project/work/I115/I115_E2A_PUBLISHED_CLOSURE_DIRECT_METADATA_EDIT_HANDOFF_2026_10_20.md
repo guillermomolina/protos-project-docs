@@ -4,7 +4,7 @@ Date: 2026-10-20
 Status: **owner-requested implementation handoff prepared; no production edit, test result, or Tier-1 comparison has been reported**.
 Repository to edit: `guillermomolina/protos`.
 Source baseline inspected: public `main` at `e2200088d42d0d8be90626a79b373ddad64978f5`. The human's local HEAD, including any E1 work, is authoritative; do not checkout/reset.
-Related: [I115/#931](https://github.com/guillermomolina/protos/issues/931) (historically closed for C/D), [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930), [PERF042/#871](https://github.com/guillermomolina/protos/issues/871).
+Related: [I115/#931](https://github.com/protoslang/protos/issues/931) (historically closed for C/D), [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930), [PERF042/#871](https://github.com/protoslang/protos/issues/871).
 Source evidence: [I115-E2-A source comparison](../../evidence/I115/I115_E2A_SOURCE_COMPARISON_AND_EDIT_HANDOFF_2026_10_20.md).
 
 ## Agent execution boundary

@@ -1,8 +1,8 @@
 # I162 — Standard String, Vector and Matrix `each`: publication and acceptance (2026-11-19)
 
 **Role:** revision-bound implementation and validation evidence, not a new language decision or normative specification.
-**Implementation issue:** [I162 / protos#1099](https://github.com/guillermomolina/protos/issues/1099).
-**Ratified authority:** [D252-C1 / protos#1098](https://github.com/guillermomolina/protos/issues/1098); [decision record](../../decisions/language/D252_COLLECTION_TRAVERSAL_STRING_VECTOR_MATRIX_C1_RATIFIED.md) and [owner approval/invariant evidence](../D252/D252_C1_OWNER_APPROVAL_AND_INVARIANT_RECONCILIATION_2026_11_09.md). D252 is an already-closed design decision; this record documents its subsequent implementation.
+**Implementation issue:** [I162 / protos#1099](https://github.com/protoslang/protos/issues/1099).
+**Ratified authority:** [D252-C1 / protos#1098](https://github.com/protoslang/protos/issues/1098); [decision record](../../decisions/language/D252_COLLECTION_TRAVERSAL_STRING_VECTOR_MATRIX_C1_RATIFIED.md) and [owner approval/invariant evidence](../D252/D252_C1_OWNER_APPROVAL_AND_INVARIANT_RECONCILIATION_2026_11_09.md). D252 is an already-closed design decision; this record documents its subsequent implementation.
 **Exact published product revision:** [`guillermomolina/protos@c30c7dc42424a34a6a6fd8c41987316030d2992c`](https://github.com/guillermomolina/protos/commit/c30c7dc42424a34a6a6fd8c41987316030d2992c).
 **Commit subject:** `I162: Implement standard String, Vector and Matrix each traversal`.
 **Product version in this commit:** `0.4.178-SNAPSHOT` (`pom.xml`, with matching `CHANGELOG.md` entry).
@@ -45,7 +45,7 @@ Observable C1 contract: `String.each` yields one semantic String per Unicode sca
 ## Coordination and adjacent work
 
 - I162 completes the already-approved D252-C1 implementation. GitHub's native parent of I162 is D252 #1098; no replacement decision or child implementation issue is needed.
-- [DOC021 #1089](https://github.com/guillermomolina/protos/issues/1089) remains a **separate open documentation-only** cross-family capability-matrix task. I162 publishes its own affected guides, but does not by itself prove DOC021's wider table/examples complete. DOC021's old baseline statement that these families lacked `each` is historical and must be read against the published `c30c7dc4` state.
+- [DOC021 #1089](https://github.com/protoslang/protos/issues/1089) remains a **separate open documentation-only** cross-family capability-matrix task. I162 publishes its own affected guides, but does not by itself prove DOC021's wider table/examples complete. DOC021's old baseline statement that these families lacked `each` is historical and must be read against the published `c30c7dc4` state.
 - Keep D252's 2026-11-09 original decision and baseline evidence as historical truth: its at-ratification implementation-pending statement was correct at that time.
 
 ## Compact evidence markers
@@ -53,7 +53,7 @@ Observable C1 contract: `String.each` yields one semantic String per Unicode sca
 ```text
 WORK_ITEM=I162
 OWNER_DECISION=D252_C1_RATIFIED
-ISSUE=https://github.com/guillermomolina/protos/issues/1099
+ISSUE=https://github.com/protoslang/protos/issues/1099
 NATIVE_PARENT=D252_1098_VERIFIED
 PROTOS_REVISION=c30c7dc42424a34a6a6fd8c41987316030d2992c
 PROTOS_REVISION_VERIFIED=PASS

@@ -1,6 +1,6 @@
 # DIST031 — Protos v0.4.287 public JVM + Native prerelease verification (2026-12-13)
 
-Formal owner: [DIST031 #1455](https://github.com/guillermomolina/protos/issues/1455).
+Formal owner: [DIST031 #1455](https://github.com/protoslang/protos/issues/1455).
 Public release: [v0.4.287](https://github.com/guillermomolina/protos/releases/tag/v0.4.287).
 This is a durable evidence snapshot, not live issue or scheduling authority.
 
@@ -9,7 +9,7 @@ This is a durable evidence snapshot, not live issue or scheduling authority.
 - Development baseline: [994dd4b6514bdada8f7d285da2e627eefe1d7ea3](https://github.com/guillermomolina/protos/commit/994dd4b6514bdada8f7d285da2e627eefe1d7ea3), 0.4.287-SNAPSHOT.
 - Public release-only candidate: [e55197acf55b418941d427b86f218deeb43e2a4e](https://github.com/guillermomolina/protos/commit/e55197acf55b418941d427b86f218deeb43e2a4e).
 - Core specification 0.1.527; JVM_PLUS_NATIVE; GitHub Release ID 480319643; published 2026-12-13T10:58:07Z; prerelease=true; draft=false.
-- The maintainer explicitly approved [baseline selection](https://github.com/guillermomolina/protos/issues/1455#issuecomment-7670843646) and separately [exact publication](https://github.com/guillermomolina/protos/issues/1455#issuecomment-7670932621) of the candidate and manifest SHA-256 `2a289933e4f6daf1c375569e0ab0c3a70afdb86231fb8fdd76ac5936cce317dc`.
+- The maintainer explicitly approved [baseline selection](https://github.com/protoslang/protos/issues/1455#issuecomment-7670843646) and separately [exact publication](https://github.com/protoslang/protos/issues/1455#issuecomment-7670932621) of the candidate and manifest SHA-256 `2a289933e4f6daf1c375569e0ab0c3a70afdb86231fb8fdd76ac5936cce317dc`.
 - Independent GitHub tag and commit inspection confirms a lightweight tag at the authorized candidate, with exactly one parent (the selected baseline) and only the root pom.xml version transition from 0.4.287-SNAPSHOT to 0.4.287. Main remained at the consolidated baseline during publication.
 
 ## Prerequisites and validation
@@ -42,7 +42,7 @@ Native: Linux x86_64, declared glibc minimum 2.39, observed maximum GLIBC symbol
 - [Native ZIP](https://github.com/guillermomolina/protos/releases/download/v0.4.287/protos-0.4.287-native-linux-x86_64.zip)
 - [Portable JVM ZIP](https://github.com/guillermomolina/protos/releases/download/v0.4.287/protos-0.4.287-posix-jvm.zip)
 - [Release manifest](https://github.com/guillermomolina/protos/releases/download/v0.4.287/RELEASE_MANIFEST.txt)
-- [Live verification checkpoint](https://github.com/guillermomolina/protos/issues/1455#issuecomment-7670960745)
+- [Live verification checkpoint](https://github.com/protoslang/protos/issues/1455#issuecomment-7670960745)
 
 ## Release delta and limitations
 
@@ -52,7 +52,7 @@ Compatibility changes: standalone Filesystem grants default to portable mode; re
 
 ## Development-cycle handoff
 
-The maintainer [explicitly selected 0.4.288-SNAPSHOT](https://github.com/guillermomolina/protos/issues/1455#issuecomment-7670980000). The maintainer reported the cycle-opening PR merged, but at independent inspection [PR #1507](https://github.com/guillermomolina/protos/pull/1507) was still open with squash auto-merge enabled and head 7a18020274e9022ba490a38db8d741e7306a89f8; [required CI](https://github.com/guillermomolina/protos/actions/runs/49101335517) was in progress. The PR changes only the root Maven version; main still reported the selected 0.4.287-SNAPSHOT baseline. Final integration and issue closure remain pending independent verification. This does not affect the completed public release.
+The maintainer [explicitly selected 0.4.288-SNAPSHOT](https://github.com/protoslang/protos/issues/1455#issuecomment-7670980000). The maintainer reported the cycle-opening PR merged, but at independent inspection [PR #1507](https://github.com/guillermomolina/protos/pull/1507) was still open with squash auto-merge enabled and head 7a18020274e9022ba490a38db8d741e7306a89f8; [required CI](https://github.com/guillermomolina/protos/actions/runs/49101335517) was in progress. The PR changes only the root Maven version; main still reported the selected 0.4.287-SNAPSHOT baseline. Final integration and issue closure remain pending independent verification. This does not affect the completed public release.
 
 English announcements are prepared for maintainer publication. Actual GitHub Discussions, Reddit and X publication URLs are not available; social publication is not a release artifact gate.
 

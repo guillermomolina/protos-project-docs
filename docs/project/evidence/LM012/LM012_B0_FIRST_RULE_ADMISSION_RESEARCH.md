@@ -2,7 +2,7 @@
 
 **TYPE=INVESTIGATION. Status: COMPLETE — RULE-SPECIFIC OWNER SELECTION PENDING. No implementation, tests or builds.**
 
-Date: 2026-10-08. Parent: [LM012/#671](https://github.com/guillermomolina/protos/issues/671). Governing policy: [D194/#842](https://github.com/guillermomolina/protos/issues/842), explicit owner-approved modified B ratified at [the canonical tooling decision](../../decisions/tooling/D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md), docs revision `2b12b4a59cbc6bce49356911ff1bb9e46f176bd9`.
+Date: 2026-10-08. Parent: [LM012/#671](https://github.com/protoslang/protos/issues/671). Governing policy: [D194/#842](https://github.com/protoslang/protos/issues/842), explicit owner-approved modified B ratified at [the canonical tooling decision](../../decisions/tooling/D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md), docs revision `2b12b4a59cbc6bce49356911ff1bb9e46f176bd9`.
 
 Published source reference inspected: `guillermomolina/protos@3bb1278d91ee5cea98031462be2a5c4dd3c89019` during LM012-A0. This follow-up is **reasoned source inspection only**; any concurrent product revision must be rechecked immediately before implementation. No execution, benchmarks, local parser probes, automated checks, code changes or source revision bumps were performed.
 

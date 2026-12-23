@@ -1,7 +1,7 @@
 # I115-E1 — experimental branch A/B acceptance and next non-E2 candidate
 
 Date: 2026-10-20
-Formal references: [I115/#931](https://github.com/guillermomolina/protos/issues/931), [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930), [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924), [PERF042/#871](https://github.com/guillermomolina/protos/issues/871).
+Formal references: [I115/#931](https://github.com/protoslang/protos/issues/931), [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930), [PLAT066/#924](https://github.com/protoslang/protos/issues/924), [PERF042/#871](https://github.com/protoslang/protos/issues/871).
 **State at publication:** implementation committed to the **experimental** branch; maintainer reports targeted acceptance and A/B evidence; not integrated into product `main`, no integrated suite or post-merge acceptance has been reported. The issue I115/#931 remains closed for the earlier C/D publication; recording E1 must not silently reopen it.
 
 ## 1. Verified GitHub artifacts and provenance

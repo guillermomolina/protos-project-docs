@@ -6,9 +6,9 @@
 
 - **Product:** [`guillermomolina/protos@a5e4d6089a0764d4a55ebc033ac47cb2c7e0ccc2`](https://github.com/guillermomolina/protos/commit/a5e4d6089a0764d4a55ebc033ac47cb2c7e0ccc2), version **`0.4.188-SNAPSHOT`**, 17 changed paths.
 - **Commit subject:** `I115: Construct canonical Ranges and iterate Range each/eachStep internally behind runtime identity proofs and refresh the PE baselines`.
-- **Formal implementation issue:** [I115 #931](https://github.com/guillermomolina/protos/issues/931), previously **closed/completed** on 2026-11-20 after the 18-workload structural campaign; this later product commit does not invalidate or retroactively alter that closure.
-- **Independent performance investigation:** [PERF045 #889](https://github.com/guillermomolina/protos/issues/889), still **open/ready**. Its full each-family causal/physical-performance acceptance is not implied by this I115 slice.
-- **Separate diagnostics defect:** [BUG039 #1143](https://github.com/guillermomolina/protos/issues/1143), remains **open/ready**.
+- **Formal implementation issue:** [I115 #931](https://github.com/protoslang/protos/issues/931), previously **closed/completed** on 2026-11-20 after the 18-workload structural campaign; this later product commit does not invalidate or retroactively alter that closure.
+- **Independent performance investigation:** [PERF045 #889](https://github.com/protoslang/protos/issues/889), still **open/ready**. Its full each-family causal/physical-performance acceptance is not implied by this I115 slice.
+- **Separate diagnostics defect:** [BUG039 #1143](https://github.com/protoslang/protos/issues/1143), remains **open/ready**.
 
 ## Published implementation
 
@@ -39,7 +39,7 @@ Earlier human-supplied local evidence in this iteration included `make check-ran
 
 Two local experimental variants were separately reported as **669/558** and **737/626**; they were deemed regressions against 608/497 and discarded. They are diagnostic history, **not** accepted results or measurements of the published product.
 
-The conformance debugging also found that `Array.each` returns its Array receiver. An assertion helper ending in `Array(frozen, plain).each(...)` inadvertently returned an Array containing a mutable object, failing isolated logical Case result-copy. The helper was corrected to return `null` after its assertions. That **fixture correction** does not fix the independent [BUG039 Test Tool error-reporting defect](https://github.com/guillermomolina/protos/issues/1143), which can expose only a bare `INFRA` Error instead of the underlying transfer failure.
+The conformance debugging also found that `Array.each` returns its Array receiver. An assertion helper ending in `Array(frozen, plain).each(...)` inadvertently returned an Array containing a mutable object, failing isolated logical Case result-copy. The helper was corrected to return `null` after its assertions. That **fixture correction** does not fix the independent [BUG039 Test Tool error-reporting defect](https://github.com/protoslang/protos/issues/1143), which can expose only a bare `INFRA` Error instead of the underlying transfer failure.
 
 ## Limits and follow-up
 
@@ -48,4 +48,4 @@ The conformance debugging also found that `Array.each` returns its Array receive
 - **BUG039 #1143:** retain **open/ready**, independently actionable diagnostic propagation defect, despite the corrected Range test case.
 - Existing D013 dynamic call selection, lexical shadowing, callback contexts, arbitrary-precision values and standard per-collection result contracts remain normative; this record neither changes nor approves new semantics.
 
-**Source of truth:** [product commit `a5e4d608`](https://github.com/guillermomolina/protos/commit/a5e4d6089a0764d4a55ebc033ac47cb2c7e0ccc2), [I115 live issue #931](https://github.com/guillermomolina/protos/issues/931), [PERF045 live issue #889](https://github.com/guillermomolina/protos/issues/889), [BUG039 #1143](https://github.com/guillermomolina/protos/issues/1143). Earlier independently accepted structural campaign: [I115 final evidence](I115_FINAL_CLOSURE_ALL_WORKLOADS_STRUCTURAL_CONVERGENCE_2026_11_20.md).
+**Source of truth:** [product commit `a5e4d608`](https://github.com/guillermomolina/protos/commit/a5e4d6089a0764d4a55ebc033ac47cb2c7e0ccc2), [I115 live issue #931](https://github.com/protoslang/protos/issues/931), [PERF045 live issue #889](https://github.com/protoslang/protos/issues/889), [BUG039 #1143](https://github.com/protoslang/protos/issues/1143). Earlier independently accepted structural campaign: [I115 final evidence](I115_FINAL_CLOSURE_ALL_WORKLOADS_STRUCTURAL_CONVERGENCE_2026_11_20.md).

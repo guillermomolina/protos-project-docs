@@ -2,7 +2,7 @@
 
 **Status:** OWNER-RATIFIED (2026-11-10). **No semantic change, no implementation authorization.**
 
-- Authoritative decision: [D254 #1103](https://github.com/guillermomolina/protos/issues/1103).
+- Authoritative decision: [D254 #1103](https://github.com/protoslang/protos/issues/1103).
 - Owner's explicit selection (2026-11-10): “ok elijo A ... (que es sin cambios)”.
 - This is a **non-normative** decision-history record. The existing product specification is unchanged and remains authoritative: [CALLABLES.md §§13–14](https://github.com/guillermomolina/protos/blob/main/spec/semantics/CALLABLES.md), [ERRORS.md](https://github.com/guillermomolina/protos/blob/main/spec/semantics/ERRORS.md), [EXECUTION_AND_CONTROL.md](https://github.com/guillermomolina/protos/blob/main/spec/semantics/EXECUTION_AND_CONTROL.md).
 - [Approval and invariant evidence](../../evidence/D254/D254_A_OWNER_APPROVAL_AND_NO_CHANGE_RECONCILIATION_2026_11_10.md).
@@ -23,6 +23,6 @@ No `escapedBlock:`, `cannotReturn:`, substitute-value handler, new receiver/cont
 
 ## Consequences and separation of ownership
 
-This resolves **only D254's policy question**. There is no product/specification delta, no new Ixxx, no new tests required *by this decision*, and no version bump. [I115 #931](https://github.com/guillermomolina/protos/issues/931) independently owns restoration or correction of any implementation regression against the **already existing** return-home contract; this ratification is not evidence that I115 is fixed or tested.
+This resolves **only D254's policy question**. There is no product/specification delta, no new Ixxx, no new tests required *by this decision*, and no version bump. [I115 #931](https://github.com/protoslang/protos/issues/931) independently owns restoration or correction of any implementation regression against the **already existing** return-home contract; this ratification is not evidence that I115 is fixed or tested.
 
 Reconsidering Smalltalk-style recovery later requires a new explicit owner decision, with complete receiver/payload/unwind/boundary consequences surfaced before changing the normative specification.

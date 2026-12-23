@@ -2,8 +2,8 @@
 
 Owner-selected and ratified design, 2026-12-17. Durable non-normative decision record. The normative reconciliation and implementation remain to be delivered in Protos under LIB035; this document does not itself change the specifications.
 
-- Owning decision: [D304 #1552](https://github.com/guillermomolina/protos/issues/1552) (Part C; Part A ratified separately; Part B, color-coded diagnostic severity, remains undecided).
-- Triggering work: [LIB035 #1551](https://github.com/guillermomolina/protos/issues/1551).
+- Owning decision: [D304 #1552](https://github.com/protoslang/protos/issues/1552) (Part C; Part A ratified separately; Part B, color-coded diagnostic severity, remains undecided).
+- Triggering work: [LIB035 #1551](https://github.com/protoslang/protos/issues/1551).
 - Exact selection target: [Part C packet at 806b6a39](https://github.com/guillermomolina/protos-project-docs/blob/806b6a3974b705662add50d0b3801033bad5b5a5/docs/project/work/D304/D304_C_WIDGET_OWNED_ENABLEMENT_PACKET.md), section 6, candidate C1.
 - Related ratification: [D304-A at 806b6a39](https://github.com/guillermomolina/protos-project-docs/blob/806b6a3974b705662add50d0b3801033bad5b5a5/docs/project/decisions/language/D304_A_OVERLAY_DEFAULT_AND_CANCEL_BUTTONS_RATIFIED_2026_12_17.md).
 

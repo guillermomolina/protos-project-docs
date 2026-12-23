@@ -4,7 +4,7 @@ Date: 2026-12-13 (UTC). This is a publication and diagnostic checkpoint, not a n
 
 ## Authority and exact product identity
 
-- Owning work: [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366).
+- Owning work: [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366).
 - Preserve the already approved and ratified [PLAT084-C architecture](../../decisions/platform/PLAT084_C_SHARED_EXECUTABLE_OWNERSHIP_RATIFIED_2026_12_07.md), including the bounded ownership supersession, independent Context/Actor state and authority, and one Bytecode DSL backend. The historical 2026-12-07 publication remains valid; the current checkpoint adds implementation convergence work, not new approval or a semantic delta.
 - [PR #1490](https://github.com/guillermomolina/protos/pull/1490), merged 2026-12-13 04:52:47 UTC.
 - PROTOS_REVISION: [65a7fcc7dd31defb4fc3b313390c55080b484107](https://github.com/guillermomolina/protos/commit/65a7fcc7dd31defb4fc3b313390c55080b484107).
@@ -55,5 +55,5 @@ The diagnostic used the existing gate machinery with CompilationFailureAction=Pr
 - Resume from the accepted main revision in a new branch; preserve the archive and existing causal evidence.
 - Batch 19 begins with structural matching capture accumulation/materialization, whose reported compilation warnings involved List.isEmpty, List.size and List.get. Verify the exact method, applicable annotation and equivalent behavior in release-aligned GraalPy before any production Java edit; do not treat an unexecuted proposed patch as accepted.
 - Continue causal investigation of continuation resumption, exception/profile deoptimization cycles, graph/code-size expansion, overlong/stuck compilations and ValuePhi failures. Distinguish ordinary warm-up deoptimizations from persistent cycles and independent failure roots.
-- Coordinate systematic gate repairs with [BUG055 #1449](https://github.com/guillermomolina/protos/issues/1449); do not duplicate patches or close that issue based on the functional PR. Preserve the strict audit settings. The unmodified synchronous and background gate must ultimately pass with complete coverage, zero permanent failures and no performance-warning failures. Keep Native runtime compilation and affected PE/BCI guards, correctness, ownership and performance obligations.
+- Coordinate systematic gate repairs with [BUG055 #1449](https://github.com/protoslang/protos/issues/1449); do not duplicate patches or close that issue based on the functional PR. Preserve the strict audit settings. The unmodified synchronous and background gate must ultimately pass with complete coverage, zero permanent failures and no performance-warning failures. Keep Native runtime compilation and affected PE/BCI guards, correctness, ownership and performance obligations.
 - Preserve the user's explicit incremental-publication boundary: the remaining audit is not resolved and PLAT084 requires further work; do not reopen the selected architecture merely to track implementation residuals. No new priority, dependency, semantic decision or issue allocation is established by this record.

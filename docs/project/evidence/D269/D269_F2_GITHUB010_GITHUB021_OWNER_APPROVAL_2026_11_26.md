@@ -1,6 +1,6 @@
 # D269-F2 — GITHUB010/GITHUB021 research and owner-selection evidence
 
-Date: 2026-11-26. [D269 #1197](https://github.com/guillermomolina/protos/issues/1197); [selected decision record](../../decisions/language/D269_F2_EXPLICIT_MONOTONIC_TIMING_AND_DEADLINE_OBSERVATION_SELECTED_2026_11_26.md); [I181 #1200](https://github.com/guillermomolina/protos/issues/1200); [D270 #1201](https://github.com/guillermomolina/protos/issues/1201). Product baseline: [1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70). Owner explicitly approved the presented F2 recommendation in the active interaction: “ok apruebo la recomendación.” This is agent-recorded approval provenance, not a purported GitHub comment authored by the owner.
+Date: 2026-11-26. [D269 #1197](https://github.com/protoslang/protos/issues/1197); [selected decision record](../../decisions/language/D269_F2_EXPLICIT_MONOTONIC_TIMING_AND_DEADLINE_OBSERVATION_SELECTED_2026_11_26.md); [I181 #1200](https://github.com/protoslang/protos/issues/1200); [D270 #1201](https://github.com/protoslang/protos/issues/1201). Product baseline: [1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70). Owner explicitly approved the presented F2 recommendation in the active interaction: “ok apruebo la recomendación.” This is agent-recorded approval provenance, not a purported GitHub comment authored by the owner.
 
 ## GITHUB010 comparison
 

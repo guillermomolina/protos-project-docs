@@ -2,7 +2,7 @@
 
 Date: 2026-11-26.
 
-Owning issue: [D268 #1196](https://github.com/guillermomolina/protos/issues/1196).
+Owning issue: [D268 #1196](https://github.com/protoslang/protos/issues/1196).
 Motivating consumer: [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12).
 Research baseline: [Protos 1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70), verified as main during the investigation and approval checkpoint.
 

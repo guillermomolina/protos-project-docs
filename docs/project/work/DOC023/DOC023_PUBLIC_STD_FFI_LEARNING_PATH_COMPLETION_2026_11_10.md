@@ -1,8 +1,8 @@
 # DOC023 — Public Protos-first `std:ffi` learning-path completion
 
 **Date:** 2026-11-10
-**Formal owner:** [DOC023 #1114](https://github.com/guillermomolina/protos/issues/1114)
-**Source prerequisite:** [LIB028 #1051](https://github.com/guillermomolina/protos/issues/1051), the implemented public R1 API over [I144 #1050](https://github.com/guillermomolina/protos/issues/1050)
+**Formal owner:** [DOC023 #1114](https://github.com/protoslang/protos/issues/1114)
+**Source prerequisite:** [LIB028 #1051](https://github.com/protoslang/protos/issues/1051), the implemented public R1 API over [I144 #1050](https://github.com/protoslang/protos/issues/1050)
 **Approved design:** [D238-B1-SQL-R1](../../decisions/language/D238_PROTOS_FIRST_NATIVE_FFI_B1_SQL_R1_RATIFIED.md)
 **PROTOS_REVISION:** `fcae8c544347d53841b35e4cdebf69d168ca9f05`
 **Published source:** https://github.com/guillermomolina/protos/commit/fcae8c544347d53841b35e4cdebf69d168ca9f05
@@ -12,7 +12,7 @@
 
 ## Distinct ownership and purpose
 
-DOC023 completes the public-language teaching route opened after LIB028-S1. It adds no FFI semantics or runtime support: the API, declaration composition, ordinary Closures and Arrays already exist in source. The independent [DOC022 #1112](https://github.com/guillermomolina/protos/issues/1112) deliberately remains an explanation of the provider-private I144 operations, such as `signature`, `param`, `borrowed`, `preserving` and `copy`; DOC023 starts with the public `FFI.bind` and never treats those provider members as public `std:ffi` operations.
+DOC023 completes the public-language teaching route opened after LIB028-S1. It adds no FFI semantics or runtime support: the API, declaration composition, ordinary Closures and Arrays already exist in source. The independent [DOC022 #1112](https://github.com/protoslang/protos/issues/1112) deliberately remains an explanation of the provider-private I144 operations, such as `signature`, `param`, `borrowed`, `preserving` and `copy`; DOC023 starts with the public `FFI.bind` and never treats those provider members as public `std:ffi` operations.
 
 ## Published learning deliverables
 
@@ -34,7 +34,7 @@ The maintainer explicitly reported the DOC023-S1 source pushed, `git diff --chec
 
 Public R1 intentionally has no `FFI.copy`, `FFI.borrowed`, `FFI.preserving`, TEXT/BLOB bindings, arbitrary library authority, native callbacks, numeric pointers or Native Image dynamic external provider. The C library runs trusted in-process and is not sandboxed. Session-level custody remains the backup for resources not explicitly released on exception, without promising a language-level `finally` or automated public `Closable` lifecycle.
 
-[LIB029 #1052](https://github.com/guillermomolina/protos/issues/1052) independently owns the higher-level SQLite Connection/Statement library. DOC023 does not implement or validate LIB029.
+[LIB029 #1052](https://github.com/protoslang/protos/issues/1052) independently owns the higher-level SQLite Connection/Statement library. DOC023 does not implement or validate LIB029.
 
 ```text
 FORMAL_IDENTIFIER=DOC023

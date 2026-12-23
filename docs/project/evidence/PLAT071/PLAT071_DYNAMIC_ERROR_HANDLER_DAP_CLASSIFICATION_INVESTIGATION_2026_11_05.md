@@ -3,8 +3,8 @@
 ## Authority and provenance
 
 - **Investigation date:** 2026-11-05
-- **Live decision owner:** [PLAT071 / #1054](https://github.com/guillermomolina/protos/issues/1054), exact-candidate approval **not given**; `status:needs-decision`.
-- **Triggered by:** [BUG025 / #940](https://github.com/guillermomolina/protos/issues/940), the earlier incorrect DAP stop on a valid `^`.
+- **Live decision owner:** [PLAT071 / #1054](https://github.com/protoslang/protos/issues/1054), exact-candidate approval **not given**; `status:needs-decision`.
+- **Triggered by:** [BUG025 / #940](https://github.com/protoslang/protos/issues/940), the earlier incorrect DAP stop on a valid `^`.
 - **Exact product source:** [`6787089691803824d7596e02c98ab69c4d3c92e3`](https://github.com/guillermomolina/protos/commit/6787089691803824d7596e02c98ab69c4d3c92e3), `0.3.444-SNAPSHOT`, with GraalVM Community / Truffle `25.5.5.0.3`.
 - **Pinned upstream source inspection:** Oracle Graal `e3cb74fceaf6ee4f50366d5ab2bbf602e464475d` (read-only source inspection). Source paths and conclusions are specifically bound to that revision; no claim of a future upstream contract.
 - **Observation source:** Maintainer-provided terminal output from a *locally modified, uncommitted* `ProtosI026FDapBehaviorTest` matrix (6 tests, 0 failures/errors; `BUILD SUCCESS`). **The matrix is not in product commit `6787089691803824d7596e02c98ab69c4d3c92e3`**. Retain this distinction in any final closure claim.
@@ -36,7 +36,7 @@ These findings extend the earlier [published PLAT070 source / validation record]
 - The selected handler frame is consumed/inactivated **before** the unwind crosses `ensure`. Its handler Closure must not recatch its own new Error. A later Error in cleanup may supersede the selected transfer and must search only still-active handlers. Nonmatching Errors continue outward.
 - Task-local dynamic handler frames do not move to child Tasks, Actors, Processes, or consumer Future observations. The Future stores Error object identity, not handler authority; each `Future.value()` failure observation re-signals the same Error as a fresh exception occurrence in the current consumer context.
 - Valid `^` and internal Task cancellation are direct `ControlFlowException`-based transfers after PLAT070, not guest `Error` exception breakpoints. `Cancelled` signalled by Future observation is different from internal cancellation unwind.
-- Ratified platform constraints: [PLAT005 / #228](https://github.com/guillermomolina/protos/issues/228) semantic tool tags; [PLAT026 / #375](https://github.com/guillermomolina/protos/issues/375) semantic-versus-helper roots; PLAT034 explicitly defers `TryBlockTag`; PLAT049 failure-only immutable stack diagnostics; PLAT067 unified proof-optimized Bytecode stream/lazy tooling. No debug-only AST runtime, all-call stack walk or global handler registry.
+- Ratified platform constraints: [PLAT005 / #228](https://github.com/protoslang/protos/issues/228) semantic tool tags; [PLAT026 / #375](https://github.com/protoslang/protos/issues/375) semantic-versus-helper roots; PLAT034 explicitly defers `TryBlockTag`; PLAT049 failure-only immutable stack diagnostics; PLAT067 unified proof-optimized Bytecode stream/lazy tooling. No debug-only AST runtime, all-call stack walk or global handler registry.
 
 ## Product execution and error authority
 

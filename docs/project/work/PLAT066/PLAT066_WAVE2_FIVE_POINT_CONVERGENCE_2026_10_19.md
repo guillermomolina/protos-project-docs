@@ -4,7 +4,7 @@
 
 **Product evidence baseline, NOT a checkout request:** `guillermomolina/protos@27cb31d20e517d8377e58963ea595e5ec16bfd15` (0.3.382-SNAPSHOT). The user/implementer works on the **current local HEAD** and preserves concurrent edits. **Assume ONE execution/lowering mode.** No legacy NORMAL/DEBUG analysis, branch, coordination prerequisite, or new execution-profile guard belongs in this work.
 
-Related: [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924), [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930), [I115/#931](https://github.com/guillermomolina/protos/issues/931), [D013/#171](https://github.com/guillermomolina/protos/issues/171), [D207/#932](https://github.com/guillermomolina/protos/issues/932), [R1 TruffleRuby proof](../PLAT066-C/PLAT066_C_R1_TRUFFLERUBY_INVALIDATABLE_PIC_2026_10_19.md). **D013 remains in force, D207 remains independent and unresolved.**
+Related: [PLAT066/#924](https://github.com/protoslang/protos/issues/924), [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930), [I115/#931](https://github.com/protoslang/protos/issues/931), [D013/#171](https://github.com/protoslang/protos/issues/171), [D207/#932](https://github.com/protoslang/protos/issues/932), [R1 TruffleRuby proof](../PLAT066-C/PLAT066_C_R1_TRUFFLERUBY_INVALIDATABLE_PIC_2026_10_19.md). **D013 remains in force, D207 remains independent and unresolved.**
 
 ## Five implementation points, exact boundaries
 

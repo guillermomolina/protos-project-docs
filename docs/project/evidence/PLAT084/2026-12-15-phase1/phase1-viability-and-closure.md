@@ -1,6 +1,6 @@
 # PLAT084 — Phase 1 viability, evidence and research closure
 
-Date: 2026-12-15. Formal owner: [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366). Research-only checkpoint; no product publication or new performance result. Maintainer explicitly accepted the Phase 1 Batch 10C hybrid-storage proposal in the active conversation ("ok acepto la propuesta.") and authorized bounded direct project-record publication. The selected architecture and revised phase routing are in [the durable decision](../../../decisions/platform/PLAT084_HYBRID_LEXICAL_STORAGE_RATIFIED_2026_12_15.md).
+Date: 2026-12-15. Formal owner: [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366). Research-only checkpoint; no product publication or new performance result. Maintainer explicitly accepted the Phase 1 Batch 10C hybrid-storage proposal in the active conversation ("ok acepto la propuesta.") and authorized bounded direct project-record publication. The selected architecture and revised phase routing are in [the durable decision](../../../decisions/platform/PLAT084_HYBRID_LEXICAL_STORAGE_RATIFIED_2026_12_15.md).
 
 ## Identity and provenance
 

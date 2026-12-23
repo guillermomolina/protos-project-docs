@@ -4,7 +4,7 @@ Date: 2026-11-26. Status: published; automatic main acceptance pending at inspec
 
 ## Revision and scope
 
-- [GITHUB026 #1176](https://github.com/guillermomolina/protos/issues/1176); [BUG043 #1189](https://github.com/guillermomolina/protos/issues/1189); [I178 #1185](https://github.com/guillermomolina/protos/issues/1185); [D264 #1180](https://github.com/guillermomolina/protos/issues/1180).
+- [GITHUB026 #1176](https://github.com/protoslang/protos/issues/1176); [BUG043 #1189](https://github.com/protoslang/protos/issues/1189); [I178 #1185](https://github.com/protoslang/protos/issues/1185); [D264 #1180](https://github.com/protoslang/protos/issues/1180).
 - PROTOS_REVISION: [1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/commit/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70), 0.4.230-SNAPSHOT, published to main by fast-forward without changing the validated candidate.
 - Phase 1 remains accepted: [prior evidence](https://github.com/guillermomolina/protos-project-docs/blob/35aa7a02b9aa49ce4ee342dc9fc272641d86a3f4/docs/project/evidence/GITHUB026/GITHUB026_CI_RECOVERY_2026_11_26.md).
 - Four Protos suite runners, two workers each, independent full-plan runner; four Java partitions, serial Java, prepare, compilerability, foreign providers, Native Image, and mandatory aggregate retained. Local default remains unsharded. No duplicate Test Tool selection implementation or production Java changes in the CI integration.

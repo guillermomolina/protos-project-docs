@@ -4,11 +4,11 @@ Date: 2026-12-09. Durable non-normative selection and comparative evidence.
 
 ## Authority and provenance
 
-- Operational owner: [D288 #1396](https://github.com/guillermomolina/protos/issues/1396).
+- Operational owner: [D288 #1396](https://github.com/protoslang/protos/issues/1396).
 - Product research baseline: [f706f6b9725f87493138831e60461f1d77c61202](https://github.com/guillermomolina/protos/tree/f706f6b9725f87493138831e60461f1d77c61202).
 - Exact owner approval in the active interaction on 2026-12-09: “apruebo D288-C1.” The owner also requests one I-family follow-up including normative reconciliation, implementation, documentation, tutorials and examples, and explicitly authorizes bounded publication in this repository.
 - DECISION_APPROVAL_PROVENANCE=PASS for the presented C1 proposal. This record is selection evidence, not normative specification, implementation evidence, or final ratification. Whole-document normative review was explicitly incomplete in the presented investigation; no build, test, or prototype was executed. Do not infer approval of a materially new residual choice.
-- [INC001 #994](https://github.com/guillermomolina/protos/issues/994) is motivation, not a parent or dependency. Existing [D290-C1-R1](https://github.com/guillermomolina/protos/issues/1399) widgets remain independent.
+- [INC001 #994](https://github.com/protoslang/protos/issues/994) is motivation, not a parent or dependency. Existing [D290-C1-R1](https://github.com/protoslang/protos/issues/1399) widgets remain independent.
 
 ## Selected proposal (as presented)
 

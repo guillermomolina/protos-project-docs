@@ -1,6 +1,6 @@
 # D200 — Boolean result and `elseIf` comparative evidence (2026-10-13)
 
-**Decision authority:** [D200/#880](https://github.com/guillermomolina/protos/issues/880).  
+**Decision authority:** [D200/#880](https://github.com/protoslang/protos/issues/880).  
 **Ratification:** [D200 additive selector decision](../../decisions/language/D200_BOOLEAN_ADDITIVE_CHAINED_MESSAGES.md).  
 **Product baseline at research/ratification:** `guillermomolina/protos@57a43b6d94697f9a6256e36c7a775dfa4a1218d7` (`0.3.343-SNAPSHOT`).  
 **Scope:** additive messages `if` and `else`, no `elseIf`; strictly separate from D201/#882 and PERF044/#883.  

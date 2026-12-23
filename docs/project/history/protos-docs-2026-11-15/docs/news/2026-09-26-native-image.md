@@ -67,6 +67,6 @@ not establish that the existing Protos performance gap has been closed.
 
 ## Technical evidence
 
-- [Native Image implementation and closure](https://github.com/guillermomolina/protos/issues/711#issuecomment-5843249816)
+- [Native Image implementation and closure](https://github.com/protoslang/protos/issues/711#issuecomment-5843249816)
 - [Retained implementation evidence](https://github.com/guillermomolina/protos-project-docs/blob/69e72ca85a9d8d9c1af596a7d027900fb05928e2/docs/project/evidence/I069/I069_NATIVE_IMAGE_GUEST_RUNTIME_COMPILATION_IMPLEMENTATION.md)
 - [Protos repository](https://github.com/guillermomolina/protos)

@@ -2,7 +2,7 @@
 
 **Evidence date:** 2026-10-30.
 **Type:** immutable/snapshot-like design investigation and approval evidence, **not** a normative specification or implementation proof.
-**Formal owner:** [D225 #992](https://github.com/guillermomolina/protos/issues/992).
+**Formal owner:** [D225 #992](https://github.com/protoslang/protos/issues/992).
 **Selected decision record:** [D225-B1](../../decisions/language/D225_B1_OPT_IN_ROOT_ACTOR_MESSAGE_SERVICE_BOOTSTRAP.md).
 **Prior selected/implemented decision:** [D225-A](../../decisions/language/D225_EXPLICIT_HTTP_HOST_WORKER_FACTORY.md), [I133 implementation evidence](../I133/I133_0_3_422_HTTP_HOST_WORKER_FACTORY_COMPLETION_2026_10_30.md).
 **Inspected baseline:** [Protos `e88f4f0e510320ede0ec61bd67dfd671f30fc2cb`](https://github.com/guillermomolina/protos/commit/e88f4f0e510320ede0ec61bd67dfd671f30fc2cb), spec revision `0.1.481`; **not** a published B1 revision.

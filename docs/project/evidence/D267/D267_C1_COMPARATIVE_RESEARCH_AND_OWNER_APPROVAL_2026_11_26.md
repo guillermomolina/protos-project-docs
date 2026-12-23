@@ -1,7 +1,7 @@
 # D267-C1 comparative research and owner approval
 
 Date: 2026-11-26.  
-Decision: [D267 #1195](https://github.com/guillermomolina/protos/issues/1195), [C1 architecture selection](../../decisions/language/D267_C1_STRUCTURED_HTML_COMBINATORS_SELECTED_2026_11_26.md). Implementation tracking: [I179 #1198](https://github.com/guillermomolina/protos/issues/1198).
+Decision: [D267 #1195](https://github.com/protoslang/protos/issues/1195), [C1 architecture selection](../../decisions/language/D267_C1_STRUCTURED_HTML_COMBINATORS_SELECTED_2026_11_26.md). Implementation tracking: [I179 #1198](https://github.com/protoslang/protos/issues/1198).
 
 ## Evidence and scope
 
@@ -30,7 +30,7 @@ Scores are qualitative architecture estimates, not measured performance. C1 is t
 
 Protos revision: 1afc4ceeb4b6df9878fb2d2f168235277f8e7e70. Website revision inspected: 115a2d459e508f826ef4c08dc248597de54c3c8a.
 
-Relevant inspected Protos material: AGENTS.md; AGENTS.work/DESIGN.md, REFERENCE.md and COORDINATION.md; spec/AGENTS.md and protos/AGENTS.md; relevant sections of spec/semantics/VALUES_AND_COLLECTIONS.md, CALLABLES.md, MODULES.md and ERRORS.md; spec/PROTOS_GRAMMAR.md; spec/io/TEXT_IO.md; protos/lib/uri/module.protos; protos/lib/json/json/module.protos; closure/module guides and D237 argument tutorials. The existing website renderer and its tests are [live-docs-markdown.js](https://github.com/guillermomolina/protos-website/blob/115a2d459e508f826ef4c08dc248597de54c3c8a/src/scripts/live-docs-markdown.js) and [live-docs-markdown.test.mjs](https://github.com/guillermomolina/protos-website/blob/115a2d459e508f826ef4c08dc248597de54c3c8a/tests/live-docs-markdown.test.mjs). D266 [#1194](https://github.com/guillermomolina/protos/issues/1194), D268 [#1196](https://github.com/guillermomolina/protos/issues/1196) and WEB016 [#12](https://github.com/guillermomolina/protos-website/issues/12) are adjacent boundaries.
+Relevant inspected Protos material: AGENTS.md; AGENTS.work/DESIGN.md, REFERENCE.md and COORDINATION.md; spec/AGENTS.md and protos/AGENTS.md; relevant sections of spec/semantics/VALUES_AND_COLLECTIONS.md, CALLABLES.md, MODULES.md and ERRORS.md; spec/PROTOS_GRAMMAR.md; spec/io/TEXT_IO.md; protos/lib/uri/module.protos; protos/lib/json/json/module.protos; closure/module guides and D237 argument tutorials. The existing website renderer and its tests are [live-docs-markdown.js](https://github.com/guillermomolina/protos-website/blob/115a2d459e508f826ef4c08dc248597de54c3c8a/src/scripts/live-docs-markdown.js) and [live-docs-markdown.test.mjs](https://github.com/guillermomolina/protos-website/blob/115a2d459e508f826ef4c08dc248597de54c3c8a/tests/live-docs-markdown.test.mjs). D266 [#1194](https://github.com/protoslang/protos/issues/1194), D268 [#1196](https://github.com/protoslang/protos/issues/1196) and WEB016 [#12](https://github.com/guillermomolina/protos-website/issues/12) are adjacent boundaries.
 
 GITHUB021 invariant/delta review for the selected direction: preserve ordinary value composition, strict D237 association, Actor isolation, RFC3986 authority, separate consumer URL/catalogue policy and inert source HTML; no new Core type, Java infrastructure, syntax, template/parser or hidden scope. The structural direction replaces the previously recommended string-escaping/direct-projection direction, without overriding security boundaries. Exact semantic details are not ratified.
 

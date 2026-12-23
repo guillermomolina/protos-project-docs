@@ -1,7 +1,7 @@
 # D179 — Execution context object-model capability boundary
 
 FORMAL_IDENTIFIER=D179  
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/703  
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/703  
 DECISION_STATE=RATIFIED / C0 RESTORED AFTER POST-I068 RECONSIDERATION
 DECISION_KIND=LANGUAGE / OBJECT-MODEL SEMANTICS  
 TRIGGER=PLAT036 / #702  

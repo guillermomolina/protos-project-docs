@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-11. **Owner's exact approval:** “apruebo D256-C1”; the same message requested coordination of `guillermomolina/protos` issues and explicitly authorized direct commits/pushes to `guillermomolina/protos-project-docs`. Approval was given after the C1 design packet; **the packet reserved two hard feasibility gates** (effective durable authority and synchronous execution/cancellation). Ratification records the architecture, **not a verified host enforcement method**.
 
-[Live D256 #1118](https://github.com/guillermomolina/protos/issues/1118) · [Architecture record](../../decisions/language/D256_C1_PROTOS_FIRST_SQLITE_ARCHITECTURE_APPROVED_2026_11_11.md) · [Handoff](../../work/D256/D256_C1_IMPLEMENTATION_BOUNDARIES_2026_11_11.md).
+[Live D256 #1118](https://github.com/protoslang/protos/issues/1118) · [Architecture record](../../decisions/language/D256_C1_PROTOS_FIRST_SQLITE_ARCHITECTURE_APPROVED_2026_11_11.md) · [Handoff](../../work/D256/D256_C1_IMPLEMENTATION_BOUNDARIES_2026_11_11.md).
 
 ## Inspected evidence and limitations
 

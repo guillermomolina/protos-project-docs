@@ -1,6 +1,6 @@
 # DOC019 — Protos-first accessibility documentation completion
 
-**Date:** 2026-11-03. **Owner:** [DOC019 #1045](https://github.com/guillermomolina/protos/issues/1045). **Classification:** independent non-normative public documentation. **Product publication:** [`guillermomolina/protos@250b89bf2faf3e580980a67c2d69aa94d10e4df3`](https://github.com/guillermomolina/protos/commit/250b89bf2faf3e580980a67c2d69aa94d10e4df3).
+**Date:** 2026-11-03. **Owner:** [DOC019 #1045](https://github.com/protoslang/protos/issues/1045). **Classification:** independent non-normative public documentation. **Product publication:** [`guillermomolina/protos@250b89bf2faf3e580980a67c2d69aa94d10e4df3`](https://github.com/guillermomolina/protos/commit/250b89bf2faf3e580980a67c2d69aa94d10e4df3).
 
 ## Scope and authority
 
@@ -24,7 +24,7 @@ The published GitHub patch adds 112 lines to `ACCESSIBILITY.md`, two lines to `R
 
 **Maintainer attestation, after the DOC019 edits:** `git diff --check` clean; local `make test` PASS; local `make check` PASS; commit and push completed. The coordinator independently inspected the published GitHub commit and exact three-file patch, not the maintainer's local command output. The coordinator did not rerun the suites or independently assert a complete website, editor, or assistive-technology accessibility audit.
 
-The [immutable publication and validation evidence](../../evidence/DOC019/DOC019_ACCESSIBILITY_PUBLICATION_AND_VALIDATION_2026_11_03.md) records the exact verified product revision and distinguishes maintainer-reported validation from GitHub-observed publication. Live state and closure belong to [DOC019 #1045](https://github.com/guillermomolina/protos/issues/1045), not to this durable record.
+The [immutable publication and validation evidence](../../evidence/DOC019/DOC019_ACCESSIBILITY_PUBLICATION_AND_VALIDATION_2026_11_03.md) records the exact verified product revision and distinguishes maintainer-reported validation from GitHub-observed publication. Live state and closure belong to [DOC019 #1045](https://github.com/protoslang/protos/issues/1045), not to this durable record.
 
 ```text
 WORK_ITEM=DOC019

@@ -1,11 +1,11 @@
 # AUD025 — Standard Library Protos-first implementation ownership
 
-**Work item:** [AUD025 / #1209](https://github.com/guillermomolina/protos/issues/1209).  
+**Work item:** [AUD025 / #1209](https://github.com/protoslang/protos/issues/1209).  
 **Date:** 2026-11-27.  
 **Status:** open umbrella audit; F implemented, B/C/D resolved by retention, E implemented and maintainer-validated; A remains outstanding.\
 **Product inspection revision:** [52591e7ce5c7e068f98101db94e77e68a64320da](https://github.com/guillermomolina/protos/tree/52591e7ce5c7e068f98101db94e77e68a64320da).  
 **Prior project-record inspection revision:** [1989f40f3e4e794f111a6ae7b20c69491c97044f](https://github.com/guillermomolina/protos-project-docs/tree/1989f40f3e4e794f111a6ae7b20c69491c97044f).  
-**Source-backed investigation:** [initial census and source references](https://github.com/guillermomolina/protos/issues/1209#issuecomment-7209250239).
+**Source-backed investigation:** [initial census and source references](https://github.com/protoslang/protos/issues/1209#issuecomment-7209250239).
 
 ## Owner-directed adjustment
 
@@ -49,21 +49,21 @@ This census is evidence for prioritizing work, not a complete transitive call gr
 
 ## Historical reconciliation
 
-- [AUD017 #804](https://github.com/guillermomolina/protos/issues/804) / I079: duplicate guest TOML engines consolidated. Preserve the single dialect-aware implementation.
-- [AUD020 #872](https://github.com/guillermomolina/protos/issues/872) / I093: IP domain behavior moved to source and host NIO decoupled. Do not reopen indiscriminately.
-- [AUD021 #874](https://github.com/guillermomolina/protos/issues/874) / I094: Path domain behavior moved into source; architectural boundary improvement did not imply net Java removal.
-- [I128 #972](https://github.com/guillermomolina/protos/issues/972): residual HTTP private helper consolidation; HTTP is already predominantly guest-owned.
+- [AUD017 #804](https://github.com/protoslang/protos/issues/804) / I079: duplicate guest TOML engines consolidated. Preserve the single dialect-aware implementation.
+- [AUD020 #872](https://github.com/protoslang/protos/issues/872) / I093: IP domain behavior moved to source and host NIO decoupled. Do not reopen indiscriminately.
+- [AUD021 #874](https://github.com/protoslang/protos/issues/874) / I094: Path domain behavior moved into source; architectural boundary improvement did not imply net Java removal.
+- [I128 #972](https://github.com/protoslang/protos/issues/972): residual HTTP private helper consolidation; HTTP is already predominantly guest-owned.
 
 ## Approved work order and allocations
 
 | Order | Original phase | Issue | Kind and scope |
 |---|---|---|---|
-| 1 | F | [I186 #1210](https://github.com/guillermomolina/protos/issues/1210) | Implement cohesive modularization: TOML, JSON, Regex, CommandLine, FFI, URI and Array where warranted. Preserve exports, public identity, dialects, semantics and bootstrap. No forced file count. |
-| 2 | A | [I187 #1211](https://github.com/guillermomolina/protos/issues/1211) | Published and maintainer-validated: private Protos occurrence buffers and exact-sized positional allocation; dedicated Java facility and bootstrap registration removed. See implementation evidence below. |
-| 3 | B | [PLAT080 #1212](https://github.com/guillermomolina/protos/issues/1212) | Owner-approved retention of current native fundamental operations; prefer source for naturally composable higher-level algorithms. [Decision and final evidence](../../evidence/PLAT080/PLAT080_NATIVE_LINEAR_ALGEBRA_RETENTION_2026_11_27.md). No I required. |
-| 4 | C | [PLAT081 #1213](https://github.com/guillermomolina/protos/issues/1213) | [PLAT081-A owner-approved disposition](../../decisions/platform/PLAT081_BUFFERED_BYTE_IO_SOURCE_OWNERSHIP_A_RATIFIED_2026_11_27.md): retain the existing operation-owned private runtime boundary and source-owned higher-level policy. No migration I required; independent static defect hypotheses are recorded without implementation allocation. |
-| 5 | D | [PLAT082 #1214](https://github.com/guillermomolina/protos/issues/1214) | [PLAT082-C0 owner-approved disposition](../../decisions/platform/PLAT082_ENCODING_TEXT_IO_RUNTIME_BOUNDARY_C0_RATIFIED_2026_11_27.md): retain fundamental codecs and standard Text I/O runtime boundary, with higher-level policies Protos-first. No migration I required; independent static TextWriter commitment hypothesis remains unverified. |
-| 6 | E | [I188 #1215](https://github.com/guillermomolina/protos/issues/1215) | Published and maintainer-validated: shared private Protos shortest-decimal implementation; removed Java numeric facility; retain non-dispatch Logging recognition and existing Regex Unicode/transfer boundaries. See implementation evidence below. |
+| 1 | F | [I186 #1210](https://github.com/protoslang/protos/issues/1210) | Implement cohesive modularization: TOML, JSON, Regex, CommandLine, FFI, URI and Array where warranted. Preserve exports, public identity, dialects, semantics and bootstrap. No forced file count. |
+| 2 | A | [I187 #1211](https://github.com/protoslang/protos/issues/1211) | Published and maintainer-validated: private Protos occurrence buffers and exact-sized positional allocation; dedicated Java facility and bootstrap registration removed. See implementation evidence below. |
+| 3 | B | [PLAT080 #1212](https://github.com/protoslang/protos/issues/1212) | Owner-approved retention of current native fundamental operations; prefer source for naturally composable higher-level algorithms. [Decision and final evidence](../../evidence/PLAT080/PLAT080_NATIVE_LINEAR_ALGEBRA_RETENTION_2026_11_27.md). No I required. |
+| 4 | C | [PLAT081 #1213](https://github.com/protoslang/protos/issues/1213) | [PLAT081-A owner-approved disposition](../../decisions/platform/PLAT081_BUFFERED_BYTE_IO_SOURCE_OWNERSHIP_A_RATIFIED_2026_11_27.md): retain the existing operation-owned private runtime boundary and source-owned higher-level policy. No migration I required; independent static defect hypotheses are recorded without implementation allocation. |
+| 5 | D | [PLAT082 #1214](https://github.com/protoslang/protos/issues/1214) | [PLAT082-C0 owner-approved disposition](../../decisions/platform/PLAT082_ENCODING_TEXT_IO_RUNTIME_BOUNDARY_C0_RATIFIED_2026_11_27.md): retain fundamental codecs and standard Text I/O runtime boundary, with higher-level policies Protos-first. No migration I required; independent static TextWriter commitment hypothesis remains unverified. |
+| 6 | E | [I188 #1215](https://github.com/protoslang/protos/issues/1215) | Published and maintainer-validated: shared private Protos shortest-decimal implementation; removed Java numeric facility; retain non-dispatch Logging recognition and existing Regex Unicode/transfer boundaries. See implementation evidence below. |
 
 The ordering is owner direction, not a hard dependency chain or explicit priority assignment. Live lifecycle authority remains in GitHub Issues/Project. The parent stays open until the dispositions of these phases and warranted approved implementation follow-through are resolved; progressively reconcile its checklist.
 
@@ -79,7 +79,7 @@ The owner explicitly authorized direct publication to the project-record reposit
 
 ## I186 — Phase F implementation evidence (2026-11-27)
 
-- Work item: [I186 #1210](https://github.com/guillermomolina/protos/issues/1210), child of [AUD025 #1209](https://github.com/guillermomolina/protos/issues/1209).
+- Work item: [I186 #1210](https://github.com/protoslang/protos/issues/1210), child of [AUD025 #1209](https://github.com/protoslang/protos/issues/1209).
 - Product revision: [`5f2b40910f09f163e2c2987a4731c0d0d499b373`](https://github.com/guillermomolina/protos/commit/5f2b40910f09f163e2c2987a4731c0d0d499b373), confirmed on `main` at inspection; implementation version `0.4.253-SNAPSHOT`.
 - Published commit: `I186: Modularize Standard Library implementations into private Protos SOURCE components`.
 - Source changes: canonical public module entry points retained; private SOURCE components separate CommandLine specification, normalization, parsing and help; Array traversal, editing, ordering and parallel operations; FFI descriptors, layout, native types, bindings, memory and projection; JSON nodes, lexical/number algorithms, tree/event parsing, encoding and reader/writer adapters; Regex compilation, matching, captures, ranges, Unicode and replacement; TOML document, key, value, numeric, temporal and string parsing plus encoding; URI parsing, formatting, authority, components and resolution.
@@ -93,7 +93,7 @@ Owner explicitly approved justified retention after the source-backed feasibilit
 
 ## I188 — Phase E implementation evidence (2026-11-27)
 
-- Work item: [I188 #1215](https://github.com/guillermomolina/protos/issues/1215), native child of [AUD025 #1209](https://github.com/guillermomolina/protos/issues/1209).
+- Work item: [I188 #1215](https://github.com/protoslang/protos/issues/1215), native child of [AUD025 #1209](https://github.com/protoslang/protos/issues/1209).
 - Product revision: [`e6f42526ebe86e4df1d53a6afefd934a7c2c2ea7`](https://github.com/guillermomolina/protos/commit/e6f42526ebe86e4df1d53a6afefd934a7c2c2ea7), verified as the published main tip at inspection. Parent revision `5f2b40910f09f163e2c2987a4731c0d0d499b373`; implementation version `0.4.254-SNAPSHOT`.
 - Commit: `I188: Move Logging shortest-decimal calculation to shared private Protos source`.
 - New private `protos/lib/logging/internal/Decimal.protos` implements exact binary64 magnitude-to-decimal selection with exact Integer powers and rational conversion, shortest round-tripping coefficient/exponent, nearest distance, ties to even and trailing-zero normalization. Both text and JSON formatters import this same component. Public formatter behavior is preserved by the implementation contract and regression coverage.
@@ -104,11 +104,11 @@ Owner explicitly approved justified retention after the source-backed feasibilit
 
 ## AUD025 — PLAT closure reconciliation (2026-11-27)
 
-PLAT080, PLAT081 and PLAT082 are closed as completed decisions, retaining the existing implementations. Their respective final closure comments are [PLAT080](https://github.com/guillermomolina/protos/issues/1212#issuecomment-7222501878), [PLAT081](https://github.com/guillermomolina/protos/issues/1213#issuecomment-7222503281) and [PLAT082](https://github.com/guillermomolina/protos/issues/1214#issuecomment-7222505016). Native parent/sub-issue structure re-read. Independent unverified static defect hypotheses are not claimed resolved. Live closure authority remains GitHub. I187 is the only outstanding implementation after I188 closure; AUD025 remains open.
+PLAT080, PLAT081 and PLAT082 are closed as completed decisions, retaining the existing implementations. Their respective final closure comments are [PLAT080](https://github.com/protoslang/protos/issues/1212#issuecomment-7222501878), [PLAT081](https://github.com/protoslang/protos/issues/1213#issuecomment-7222503281) and [PLAT082](https://github.com/protoslang/protos/issues/1214#issuecomment-7222505016). Native parent/sub-issue structure re-read. Independent unverified static defect hypotheses are not claimed resolved. Live closure authority remains GitHub. I187 is the only outstanding implementation after I188 closure; AUD025 remains open.
 
 ## I187 — Phase A implementation evidence (2026-11-27)
 
-- Work item: [I187 #1211](https://github.com/guillermomolina/protos/issues/1211), native child of [AUD025 #1209](https://github.com/guillermomolina/protos/issues/1209).
+- Work item: [I187 #1211](https://github.com/protoslang/protos/issues/1211), native child of [AUD025 #1209](https://github.com/protoslang/protos/issues/1209).
 - Product revision: [`475101ed0af626b3f15b63869c5f1767bab40d0c`](https://github.com/guillermomolina/protos/commit/475101ed0af626b3f15b63869c5f1767bab40d0c), verified as published `main` tip at inspection. Parent `e6f42526ebe86e4df1d53a6afefd934a7c2c2ea7`; implementation version `0.4.255-SNAPSHOT`.
 - Commit: `I187: Replace CommandLine native Array builder with ordinary Protos accumulation`.
 - `protos/lib/cli/command_line/internal/Parser.protos` owns invocation-local option and raw-positional buffers in ordinary Protos, separates logical count from backing Array capacity, doubles a full buffer with ordinary spread, populates it through indexed assignment, and materializes an exact-sized Array through the existing `std:collections/array` slice. Positional allocation copies `rawPositionals` to a fresh exact-sized Array and writes each occurrence at its existing index. The module exports `Parser.slotValue("parse")` without capturing a native factory. The geometric growth design avoids the historical balanced-chunk repeated-copy pattern identified by AUD006; this is a source-level complexity argument, not a measured benchmark or a claim of native-equivalent allocation cost.

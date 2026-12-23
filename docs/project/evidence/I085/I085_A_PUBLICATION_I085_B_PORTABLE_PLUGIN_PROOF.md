@@ -2,9 +2,9 @@
 
 Date: 2026-10-08
 
-Live I085: https://github.com/guillermomolina/protos/issues/839
+Live I085: https://github.com/protoslang/protos/issues/839
 
-Audit parent: https://github.com/guillermomolina/protos/issues/818
+Audit parent: https://github.com/protoslang/protos/issues/818
 
 ## Product publication verified
 

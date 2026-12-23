@@ -1,13 +1,13 @@
 # I205 / D287 — Wayland clipboard integration and validation
 
 Date: 2026-12-10.
-Implementation: [I205 #1452](https://github.com/guillermomolina/protos/issues/1452).
-Decision: [D287 #1395](https://github.com/guillermomolina/protos/issues/1395).
+Implementation: [I205 #1452](https://github.com/protoslang/protos/issues/1452).
+Decision: [D287 #1395](https://github.com/protoslang/protos/issues/1395).
 PR: [#1456](https://github.com/guillermomolina/protos/pull/1456), squash merged 2026-12-10 08:49:06 UTC.
 PROTOS_REVISION: [d41399fc898b8c35c39624a5f9ebcbbd580784b6](https://github.com/guillermomolina/protos/commit/d41399fc898b8c35c39624a5f9ebcbbd580784b6).
 Validated PR head: `f5ed72df0842b52d2fdad613764cb7a25487a7f4`.
 Both commits have tree `da0bb396a80cdc20671ff8d887899a31e3a3d2b4`, independently verified through GitHub.
-Owner selection: [D287 minimal Wayland selection and research evidence](../../decisions/language/D287_MINIMAL_WAYLAND_CLIPBOARD_SELECTED_2026_12_09.md), originally published at `87790cf0cb36ae646d329c56edf78841194df95e`; [selection comment](https://github.com/guillermomolina/protos/issues/1395#issuecomment-7557713678). The merged normative owner explicitly records owner approval of the residual public contract for I205.
+Owner selection: [D287 minimal Wayland selection and research evidence](../../decisions/language/D287_MINIMAL_WAYLAND_CLIPBOARD_SELECTED_2026_12_09.md), originally published at `87790cf0cb36ae646d329c56edf78841194df95e`; [selection comment](https://github.com/protoslang/protos/issues/1395#issuecomment-7557713678). The merged normative owner explicitly records owner approval of the residual public contract for I205.
 
 ## Published contract and invariant reconciliation
 

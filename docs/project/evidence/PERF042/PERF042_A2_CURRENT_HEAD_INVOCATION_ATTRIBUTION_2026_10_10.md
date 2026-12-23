@@ -1,7 +1,7 @@
 # PERF042-A2 — Current HEAD direct Closure Call1 investigation and bounded final research handoff
 
 Date: 2026-10-10  
-Formal owner: [PERF042/#871](https://github.com/guillermomolina/protos/issues/871)  
+Formal owner: [PERF042/#871](https://github.com/protoslang/protos/issues/871)  
 Type: **INVESTIGATION** (not implementation or architecture approval)  
 Product repository: `guillermomolina/protos`  
 Benchmark repository: `guillermomolina/protos-benchmarks`  

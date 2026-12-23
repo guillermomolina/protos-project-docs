@@ -87,8 +87,8 @@ The next investigation must inspect the **three** published BGV/derived graph tr
 
 ## References
 
-- [PERF032 issue](https://github.com/guillermomolina/protos/issues/831)
-- [PERF033 issue](https://github.com/guillermomolina/protos/issues/832)
+- [PERF032 issue](https://github.com/protoslang/protos/issues/831)
+- [PERF033 issue](https://github.com/protoslang/protos/issues/832)
 - [PERF032-F reference matrix](PERF032_F_CROSS_TRUFFLE_GRAPH_PARITY_MATRIX.md)
 - [Raw PERF032-F results](https://github.com/guillermomolina/protos-benchmarks/tree/e221bb056a208693c9102891df2e13d65e61eefb/results/perf032-f)
 - [Measured Protos Semantic Bytecode root](https://github.com/guillermomolina/protos/blob/c0ac98971df115d64b7bc9f146e8b02e11da30e6/src/main/java/com/guillermomolina/protos/execution/ProtosSemanticBytecodeRootNode.java)

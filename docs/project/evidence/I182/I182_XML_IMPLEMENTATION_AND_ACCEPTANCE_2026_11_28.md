@@ -2,7 +2,7 @@
 
 Date: 2026-11-28.
 
-This is revision-bound, non-normative completion evidence for [I182 #1202](https://github.com/guillermomolina/protos/issues/1202), consuming [D268 #1196](https://github.com/guillermomolina/protos/issues/1196). GitHub Issues remain live coordination authority.
+This is revision-bound, non-normative completion evidence for [I182 #1202](https://github.com/protoslang/protos/issues/1202), consuming [D268 #1196](https://github.com/protoslang/protos/issues/1196). GitHub Issues remain live coordination authority.
 
 ## Publication identity and decision authority
 

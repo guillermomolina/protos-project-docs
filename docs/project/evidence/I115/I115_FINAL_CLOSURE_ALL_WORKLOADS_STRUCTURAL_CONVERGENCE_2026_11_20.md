@@ -4,7 +4,7 @@
 
 ## Authority and final product
 
-- Formal issue: [I115 / guillermomolina/protos#931](https://github.com/guillermomolina/protos/issues/931).
+- Formal issue: [I115 / guillermomolina/protos#931](https://github.com/protoslang/protos/issues/931).
 - Owner closure instruction (2026-11-20): “ok ya tengo menos o casi igual de nodos que graalpy en todos los casos, quiero cerrar por fin I115. el git diff check esta limpio. todos los tests pasan en local.” The maintainer explicitly authorizes closure based on the completed campaign; the test and diff statuses are **owner-reported**, not independently rerun by the coordination agent.
 - Final measured Protos source: [`guillermomolina/protos@2df251847ead94012f8d5a87c2b81d2d981882c7`](https://github.com/guillermomolina/protos/commit/2df251847ead94012f8d5a87c2b81d2d981882c7), version `0.4.186-SNAPSHOT`. This is the latest specifically measured and published I115 baseline, not an assertion about any later HEAD.
 - Benchmark harness producer: `guillermomolina/protos-benchmarks@51b1f3fa137f3db1ab2498afde320ca8242b8785`.
@@ -64,9 +64,9 @@ The 17 workloads common to H6 and the new 18-workload catalog were compared func
 
 - **Close I115/#931 as COMPLETED** at owner's explicit direction. Final source implementation is published; the maintainer states all local tests PASS and `git diff --check` clean; benchmark and structural acceptance evidence is durably published.
 - Historical I115-A through I115-H and later compilation/lexical/boolean/shape/storage/Native slices remain in the issue history; this final closure does not replace their detailed source-based evidence or alter D013, D179, B5/B5+, ReturnHome, Future, Error or Native semantics.
-- [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924) was retired independently; [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930) was closed `NOT_PLANNED` as a false lead. Do not relabel that rejected investigation as completed.
+- [PLAT066/#924](https://github.com/protoslang/protos/issues/924) was retired independently; [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930) was closed `NOT_PLANNED` as a false lead. Do not relabel that rejected investigation as completed.
 - Independent PERF issues (e.g. PERF040 numeric hot paths, PERF042 Closure-call latency and further case-specific timing/causality) **are not implicitly completed** by structural convergence. Node count is not timing. Preserve their own acceptance gates.
-- [PLAT069/#1048](https://github.com/guillermomolina/protos/issues/1048) was owner-paused until I115 finishes; this prerequisite is now met, but its issue explicitly requires **separate owner instruction to resume**. Therefore PLAT069 remains PAUSED pending a later direction, not automatically resumed or completed.
+- [PLAT069/#1048](https://github.com/protoslang/protos/issues/1048) was owner-paused until I115 finishes; this prerequisite is now met, but its issue explicitly requires **separate owner instruction to resume**. Therefore PLAT069 remains PAUSED pending a later direction, not automatically resumed or completed.
 - No additional production changes, tests, compiler runs, new GraalPy captures, or semantic changes are claimed as part of this coordination action.
 
 ## Source of truth

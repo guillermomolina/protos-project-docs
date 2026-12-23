@@ -1,7 +1,7 @@
 # D218 — Explicit-duplex HTTP/1.1 client: comparative research (2026-10-28)
 
 **State:** RESEARCH / PROPOSED CANDIDATE, **NOT OWNER-RATIFIED**.
-**Issue:** https://github.com/guillermomolina/protos/issues/969
+**Issue:** https://github.com/protoslang/protos/issues/969
 **Read-only source baseline:** `guillermomolina/protos@b0ae444f30951f8d85a6776bab7c057bed8d0a3d` (2026-10-28; I126-A, specification 0.1.474).
 **Durable store:** `guillermomolina/protos-project-docs`. This record is non-normative, cannot substitute for an approved `spec/io/HTTP.md` revision, and claims no test or code execution.
 **Work decomposition:** exactly one design investigation and, only after exact owner approval, one consolidated Ixxx implementation slice. No separate DNS, TLS, URL, pooling or redirects work is authorized here.

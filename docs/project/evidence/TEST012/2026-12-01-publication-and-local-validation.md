@@ -1,6 +1,6 @@
 # TEST012 — Scoped Java validation and local smoke gate
 
-Date: 2026-12-01. Live owner: [TEST012 #1234](https://github.com/guillermomolina/protos/issues/1234).
+Date: 2026-12-01. Live owner: [TEST012 #1234](https://github.com/protoslang/protos/issues/1234).
 
 PROTOS_REVISION=473d7b59f395bb19becedbd633eda7e12f60616e
 

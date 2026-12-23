@@ -1,6 +1,6 @@
 # BUG039 — Safe Test Tool INFRA diagnostic publication (2026-11-21)
 
-**Record type:** Revision-bound, non-normative implementation and validation evidence. The authoritative issue is [BUG039 #1143](https://github.com/guillermomolina/protos/issues/1143). This record does not change Protos semantics.
+**Record type:** Revision-bound, non-normative implementation and validation evidence. The authoritative issue is [BUG039 #1143](https://github.com/protoslang/protos/issues/1143). This record does not change Protos semantics.
 
 ## Published source identity
 
@@ -40,4 +40,4 @@ The original Range test fixture that surfaced BUG039 was corrected independently
 
 The publication resolves the user-visible **bare INFRA for a nontransferable logical Case result** by presenting an exact Case reference and safe transfer reason through the authoritative Protos Test Tool reporter. It also covers rematerialization and cancellation reasons where the existing completion establishes them. Independent host failure reason/Throwable provenance remains deliberately unavailable in the public contract; it must not be described as implemented.
 
-**Evidence references:** [BUG039 #1143](https://github.com/guillermomolina/protos/issues/1143), [source commit `3b7e9a8f`](https://github.com/guillermomolina/protos/commit/3b7e9a8fe01008b310d8bc5108b5b571d5a1c970), [Test Tool public guide](https://github.com/guillermomolina/protos/blob/3b7e9a8fe01008b310d8bc5108b5b571d5a1c970/docs/guide/tools/test-tool.md).
+**Evidence references:** [BUG039 #1143](https://github.com/protoslang/protos/issues/1143), [source commit `3b7e9a8f`](https://github.com/guillermomolina/protos/commit/3b7e9a8fe01008b310d8bc5108b5b571d5a1c970), [Test Tool public guide](https://github.com/guillermomolina/protos/blob/3b7e9a8fe01008b310d8bc5108b5b571d5a1c970/docs/guide/tools/test-tool.md).

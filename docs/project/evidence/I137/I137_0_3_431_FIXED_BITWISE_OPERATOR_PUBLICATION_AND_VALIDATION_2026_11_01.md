@@ -1,8 +1,8 @@
 # I137 — Fixed bitwise operator sugar: publication and validation evidence (0.3.431)
 
 **Date:** 2026-11-01
-**Implementation owner:** [I137 #1017](https://github.com/guillermomolina/protos/issues/1017), one atomic slice in `guillermomolina/protos`.
-**Previously ratified design:** [D233-B1 / D233 #1016](https://github.com/guillermomolina/protos/issues/1016), with [immutable language decision](../../decisions/language/D233_FIXED_BITWISE_OPERATOR_SUGAR_B1.md) and [comparison/owner approval evidence](../D233/D233_B1_COMPARATIVE_AND_APPROVAL_2026_11_01.md).
+**Implementation owner:** [I137 #1017](https://github.com/protoslang/protos/issues/1017), one atomic slice in `guillermomolina/protos`.
+**Previously ratified design:** [D233-B1 / D233 #1016](https://github.com/protoslang/protos/issues/1016), with [immutable language decision](../../decisions/language/D233_FIXED_BITWISE_OPERATOR_SUGAR_B1.md) and [comparison/owner approval evidence](../D233/D233_B1_COMPARATIVE_AND_APPROVAL_2026_11_01.md).
 **Evidence type:** independently read GitHub publication facts, source-backed traceability, and separately attributed human maintainer validation report. Not a test-run log or a new normative decision.
 
 ## Exact publication identity
@@ -73,7 +73,7 @@ The product revision and the owner's validation attestation jointly support I137
 - **Approval provenance:** the separate D233-B1 owner approval and ratified decision remain authoritative; this document does not approve new semantics.
 - **Product:** one atomic commit at `c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5`, implementing exactly the selected source forms, Protos-first formatter and conformance.
 - **Required durable project evidence:** this revision-coupled record, to be cited from I137's closure comment using its exact published project-docs commit.
-- **Next coordination action:** close [I137 #1017](https://github.com/guillermomolina/protos/issues/1017) as `completed` after publication/verification of this record and a final issue closure comment; retain `family:I`, remove stale `status:ready`. D233 #1016 stays closed with optional post-ratification delivery cross-reference.
+- **Next coordination action:** close [I137 #1017](https://github.com/protoslang/protos/issues/1017) as `completed` after publication/verification of this record and a final issue closure comment; retain `family:I`, remove stale `status:ready`. D233 #1016 stays closed with optional post-ratification delivery cross-reference.
 
 ```text
 WORK_ITEM=I137

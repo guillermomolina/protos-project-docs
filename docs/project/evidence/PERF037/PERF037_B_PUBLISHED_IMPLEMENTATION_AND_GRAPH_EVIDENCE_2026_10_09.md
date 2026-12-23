@@ -2,7 +2,7 @@
 
 **Role:** revision-bound, non-normative implementation and measurement evidence; the owning GitHub Issue remains the authority for live status.
 
-- **Owning issue:** [PERF037/#851](https://github.com/guillermomolina/protos/issues/851).
+- **Owning issue:** [PERF037/#851](https://github.com/protoslang/protos/issues/851).
 - **Published Protos implementation:** [`1c02b5d11c6e771910b22e213bc5fa76bc5315f7`](https://github.com/guillermomolina/protos/commit/1c02b5d11c6e771910b22e213bc5fa76bc5315f7), `PERF037-B: eliminate avoidable object-slot-read overhead (#851)`; published after `248b097e` (PERF038-B), without overwriting that concurrent implementation.
 - **Before-reference Protos revision:** [`d59da442fd9bc6cf590fb9b2c82d3ff55c0391ae`](https://github.com/guillermomolina/protos/commit/d59da442fd9bc6cf590fb9b2c82d3ff55c0391ae), `0.3.312-SNAPSHOT`.
 - **Published reference graph corpus:** [`guillermomolina/protos-benchmarks/results/global-20261008-graphs`](https://github.com/guillermomolina/protos-benchmarks/tree/bf5af4dc1e6a30c3e614379a5b673d2cfb7c57ff/results/global-20261008-graphs/primitive-object-slot-read), repository HEAD `bf5af4dc1e6a30c3e614379a5b673d2cfb7c57ff); reference graph producer recorded as `98abc9af7a05a45a7d4056b72f36aef5889cb76f`.
@@ -106,4 +106,4 @@ Implement a semantically transparent, structurally guarded cached owner/presence
 - This record documents **human-provided** local measured output and directly inspected source, without claiming that the coordinating agent ran commands or profilers.
 - The **new raw graph corpus** is local and must be published separately in `guillermomolina/protos-benchmarks` if independently downloadable BGV/trace evidence is required. The existing public `global-20261008-graphs` corpus is the *before* reference.
 - The product commit is published; the target was not fully achieved and the performance Issue is not closable yet.
-- The canonical live next action belongs in [PERF037/#851](https://github.com/guillermomolina/protos/issues/851).
+- The canonical live next action belongs in [PERF037/#851](https://github.com/protoslang/protos/issues/851).

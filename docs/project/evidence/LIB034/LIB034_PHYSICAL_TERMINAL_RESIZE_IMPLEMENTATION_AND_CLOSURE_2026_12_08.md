@@ -4,7 +4,7 @@ Date: 2026-12-08. Historical, non-normative implementation and acceptance eviden
 
 ## Publication and authority
 
-- [LIB034 #1389](https://github.com/guillermomolina/protos/issues/1389) completes the explicitly deferred follow-up to [LIB032 #1152](https://github.com/guillermomolina/protos/issues/1152). D260 #1154 and PLAT078 #1155 remain governing; D281 #1377 / I195 #1380 provided the generic variadic FFM prerequisite.
+- [LIB034 #1389](https://github.com/protoslang/protos/issues/1389) completes the explicitly deferred follow-up to [LIB032 #1152](https://github.com/protoslang/protos/issues/1152). D260 #1154 and PLAT078 #1155 remain governing; D281 #1377 / I195 #1380 provided the generic variadic FFM prerequisite.
 - [PR #1405](https://github.com/guillermomolina/protos/pull/1405) merged on 2026-12-08 at 04:54:17 UTC. PROTOS_REVISION: [2465200bf0b31db07d5e94d893cb56f2de44ce17](https://github.com/guillermomolina/protos/commit/2465200bf0b31db07d5e94d893cb56f2de44ce17). Exact final PR head: `53343fe0a8f5bf9d3fa222a76915b19104dd8999`; base: `fe734dcfccf33d24d9782f9163dab65be399a61d` (I197). PR inventory: 20 changed files, 1,118 additions, 108 deletions.
 - Development cycle remains 0.4.286-SNAPSHOT; no new public release is asserted.
 - [LIB032 initial closure evidence](../LIB032/LIB032_D260_INITIAL_SCREEN_IMPLEMENTATION_AND_CLOSURE_2026_12_07.md) remains historical; its deferred resize limitation is superseded by this product publication, not retroactively rewritten.

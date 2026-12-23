@@ -1,6 +1,6 @@
 # LM010-A — published static Hover implementation and LM010-B0 completion handoff
 
-**Date:** 2026-10-08. **Live owner:** [LM010 / guillermomolina/protos#493](https://github.com/guillermomolina/protos/issues/493). **Role:** revision-bound, non-normative implementation/evidence checkpoint and next-slice technical handoff. This record is not a normative Protos language contract or an independently observed test log.
+**Date:** 2026-10-08. **Live owner:** [LM010 / guillermomolina/protos#493](https://github.com/protoslang/protos/issues/493). **Role:** revision-bound, non-normative implementation/evidence checkpoint and next-slice technical handoff. This record is not a normative Protos language contract or an independently observed test log.
 
 ```text
 PRODUCT_REPOSITORY=guillermomolina/protos
@@ -70,7 +70,7 @@ Later phases remain LM010-C signature help and LM010-D integrated editor accepta
 
 - Product initial audit HEAD: `3bb1278d91ee5cea98031462be2a5c4dd3c89019`.
 - Product implementation commit: `15ac29dbc3bcc1779fb0b15235cfda64f16ecee5`.
-- Issues and design gates: [LM010 #493](https://github.com/guillermomolina/protos/issues/493); D110, D124, D131, PLAT024 remain governed by their existing records.
+- Issues and design gates: [LM010 #493](https://github.com/protoslang/protos/issues/493); D110, D124, D131, PLAT024 remain governed by their existing records.
 - Working discipline: `AGENTS.md`, `AGENTS.work/IMPLEMENTATION.md`, `AGENTS.work/COORDINATION.md`, `AGENTS.work/DESIGN.md`, scoped source/spec instructions.
 - Product source inspected for this checkpoint: published commit file list; `ProtosStaticAnalysisCore.java`, `ProtosStaticHover.java`, `ProtosStaticHoverResult.java`, `ProtosStaticAnalysisSession.java`, `ProtosLanguageServer.java`, `ProtosTextDocumentService.java`, `ProtosParser.java`, `ProtosLexer.java`, `ProtosLspSourcePositions.java`, Hover tests; targeted normative `CALLABLES.md`, `EXECUTION_AND_CONTROL.md`, `PROTOS_GRAMMAR.md`.
 

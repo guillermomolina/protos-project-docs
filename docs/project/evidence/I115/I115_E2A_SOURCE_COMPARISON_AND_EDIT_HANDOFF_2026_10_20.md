@@ -2,7 +2,7 @@
 
 Date: 2026-10-20
 Status: **research and exact file-edit instructions published**, **no E2-A implementation/validation claim**.
-Genuine formal owner: historical [I115/#931](https://github.com/guillermomolina/protos/issues/931), currently closed following I115-C/D; physical-gap follow-up [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930), parent [PLAT066/#924](https://github.com/guillermomolina/protos/issues/924), measurement [PERF042/#871](https://github.com/guillermomolina/protos/issues/871).
+Genuine formal owner: historical [I115/#931](https://github.com/protoslang/protos/issues/931), currently closed following I115-C/D; physical-gap follow-up [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930), parent [PLAT066/#924](https://github.com/protoslang/protos/issues/924), measurement [PERF042/#871](https://github.com/protoslang/protos/issues/871).
 Verified public product HEAD at research publication: [`e2200088d42d0d8be90626a79b373ddad64978f5`](https://github.com/guillermomolina/protos/commit/e2200088d42d0d8be90626a79b373ddad64978f5). **Not a claim about an uninspected human local checkout.**
 Edit-only implementation handoff: [I115_E2A_PUBLISHED_CLOSURE_DIRECT_METADATA_EDIT_HANDOFF_2026_10_20.md](../../work/I115/I115_E2A_PUBLISHED_CLOSURE_DIRECT_METADATA_EDIT_HANDOFF_2026_10_20.md).
 Prior independent graph evidence: [PERF042_I115_E1_TWO_ROOT_TIER1_IR_COMPARISON_2026_10_20.md](../PERF042/PERF042_I115_E1_TWO_ROOT_TIER1_IR_COMPARISON_2026_10_20.md).

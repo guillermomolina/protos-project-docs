@@ -2,8 +2,8 @@
 
 **Record role:** immutable, non-normative, read-only architecture evidence and implementation handoff. This is **not** a final AUD020 audit, a ratification of D172/D173, a product implementation, or a benchmark result.
 
-- Audit: [AUD020/#872](https://github.com/guillermomolina/protos/issues/872).
-- Implementation owner: [I093/#873](https://github.com/guillermomolina/protos/issues/873).
+- Audit: [AUD020/#872](https://github.com/protoslang/protos/issues/872).
+- Implementation owner: [I093/#873](https://github.com/protoslang/protos/issues/873).
 - Pinned current inspected product: `guillermomolina/protos@97404f1cc1c1d678c66ef598b47cf62d32014f21`.
 - Inspected documentation baseline: `guillermomolina/protos-project-docs@7c1666c4739980341ac4fad6e82d912fe2a31983`.
 - Earlier owner-approved bounded direction: [AUD020 evidence, 2026-10-11](./AUD020_PROTOS_FIRST_HOST_NETWORK_BOUNDARY_OWNER_DIRECTION_2026_10_11.md).

@@ -1,7 +1,7 @@
 # I103-D — Published runtime Java layout (2026-10-15)
 
 **Record type:** exact-revision intermediate implementation publication and maintainer-reported validation; not closure of I103.
-**Live work:** [I103 / guillermomolina/protos#897](https://github.com/guillermomolina/protos/issues/897).
+**Live work:** [I103 / guillermomolina/protos#897](https://github.com/protoslang/protos/issues/897).
 **Published product revision:** [`d12d890db64a0a4f7b9c512521774c2c4ecaa283`](https://github.com/guillermomolina/protos/commit/d12d890db64a0a4f7b9c512521774c2c4ecaa283).
 **Product version:** `0.3.364-SNAPSHOT` in published `pom.xml` and root `CHANGELOG.md`.
 **Parent implementation:** I103, 30 direct tracked regular files per first-party directory.

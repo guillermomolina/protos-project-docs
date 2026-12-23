@@ -1,6 +1,6 @@
 # PLAT084 F08F — Boolean boxing policy investigation and ratification evidence
 
-Date: 2026-12-16. Owner: [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366). Tested PROTOS_REVISION=[`e52bf22e64b44f675edc6598dfbf352822df9ee8`](https://github.com/guillermomolina/protos/commit/e52bf22e64b44f675edc6598dfbf352822df9ee8), 0.4.298-SNAPSHOT, GraalVM CE 25.6.5.1+2.1. This is a fixed research baseline, not a new product publication. [Ratified F08F-R1](../../../decisions/platform/PLAT084_F08F_R1_BOOLEAN_BOXING_POLICY_RATIFIED_2026_12_16.md).
+Date: 2026-12-16. Owner: [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366). Tested PROTOS_REVISION=[`e52bf22e64b44f675edc6598dfbf352822df9ee8`](https://github.com/guillermomolina/protos/commit/e52bf22e64b44f675edc6598dfbf352822df9ee8), 0.4.298-SNAPSHOT, GraalVM CE 25.6.5.1+2.1. This is a fixed research baseline, not a new product publication. [Ratified F08F-R1](../../../decisions/platform/PLAT084_F08F_R1_BOOLEAN_BOXING_POLICY_RATIFIED_2026_12_16.md).
 
 ## Evidence identity
 
@@ -32,4 +32,4 @@ The pinned [Protos root annotation](https://github.com/guillermomolina/protos/bl
 
 ## Disposition and limitations
 
-Retain the existing I115 policy. No alternative production Java is justified by these data; no candidate was built and no matched boolean-enabled A/B test was run. No claim of absolute absence of boxing in the final compiled graph, general performance superiority, Native Image acceptance, current-main revalidation, or integrated Phase 10 acceptance. No product tests were rerun during documentation publication. Preserve separate [BUG058 #1543](https://github.com/guillermomolina/protos/issues/1543) and Phase 2/4 work; both unchanged strict audit modes remain mandatory for final PLAT084 acceptance.
+Retain the existing I115 policy. No alternative production Java is justified by these data; no candidate was built and no matched boolean-enabled A/B test was run. No claim of absolute absence of boxing in the final compiled graph, general performance superiority, Native Image acceptance, current-main revalidation, or integrated Phase 10 acceptance. No product tests were rerun during documentation publication. Preserve separate [BUG058 #1543](https://github.com/protoslang/protos/issues/1543) and Phase 2/4 work; both unchanged strict audit modes remain mandatory for final PLAT084 acceptance.

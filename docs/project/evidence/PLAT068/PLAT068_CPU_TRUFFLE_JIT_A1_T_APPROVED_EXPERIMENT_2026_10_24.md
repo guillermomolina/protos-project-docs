@@ -2,7 +2,7 @@
 
 **Status:** pre-decision research checkpoint; **PLAT068 remains OPEN**. It approves a comparison agenda, **not** the CPU/GPU production backend, an R2 representation, a changed float policy, or a ratified platform decision.
 
-- [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959); [I123 #960](https://github.com/guillermomolina/protos/issues/960); [D214 #955](https://github.com/guillermomolina/protos/issues/955).
+- [PLAT068 #959](https://github.com/protoslang/protos/issues/959); [I123 #960](https://github.com/protoslang/protos/issues/960); [D214 #955](https://github.com/protoslang/protos/issues/955).
 - [Earlier twelve-dimension and CPU/GPU eligibility screen](PLAT068_PREDECISION_CPU_SIMD_GPU_RESEARCH_2026_10_24.md).
 - [Human-run I123 measurement and validation checkpoint](../I123/I123_CPU_RUNTIME_JIT_MEASUREMENT_CHECKPOINT_2026_10_24.md).
 - **Product source actually inspected:** [`3f37ef3fdd507504720bf30008317b6304ccffa6`](https://github.com/guillermomolina/protos/commit/3f37ef3fdd507504720bf30008317b6304ccffa6); human checkout may have different local/unpublished I123 files.

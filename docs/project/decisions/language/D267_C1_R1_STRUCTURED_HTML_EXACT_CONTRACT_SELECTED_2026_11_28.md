@@ -1,6 +1,6 @@
 # D267-C1-R1 — Owner-approved structured HTML public contract
 
-Date: 2026-11-28. Design owner: [D267 #1195](https://github.com/guillermomolina/protos/issues/1195); implementation: [I179 #1198](https://github.com/guillermomolina/protos/issues/1198); blocker B013. Product baseline [475101ed0af626b3f15b63869c5f1767bab40d0c](https://github.com/guillermomolina/protos/tree/475101ed0af626b3f15b63869c5f1767bab40d0c).
+Date: 2026-11-28. Design owner: [D267 #1195](https://github.com/protoslang/protos/issues/1195); implementation: [I179 #1198](https://github.com/protoslang/protos/issues/1198); blocker B013. Product baseline [475101ed0af626b3f15b63869c5f1767bab40d0c](https://github.com/guillermomolina/protos/tree/475101ed0af626b3f15b63869c5f1767bab40d0c).
 
 **Owner-approved exact R1 selection; product normative publication pending.** This is a durable non-normative decision record. The original [C1 architecture selection](D267_C1_STRUCTURED_HTML_COMBINATORS_SELECTED_2026_11_26.md) remains historical. R1 supersedes its pending contract questions to the extent explicitly answered below.
 

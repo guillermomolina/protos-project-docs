@@ -1,6 +1,6 @@
 # AUD023 — Revision-bound collection protocol evidence (2026-11-07)
 
-**Issue:** [AUD023 #1087](https://github.com/guillermomolina/protos/issues/1087).
+**Issue:** [AUD023 #1087](https://github.com/protoslang/protos/issues/1087).
 **Exact product tree:** [guillermomolina/protos@08c27760eb3f85105277e5b1b1b159abbca67ebe](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe).
 **Maintained audit interpretation:** [AUD023 cross-family assessment](../../work/AUD023/AUD023_COLLECTION_PROTOCOL_COHERENCE_AUDIT.md).
 **Nature:** source-reading snapshot / documentation-only; **no executable test, build, benchmark, local validation or normative edit** performed for AUD023. The original product commit is a pre-audit immutable baseline, *not* an AUD023 implementation commit.
@@ -69,11 +69,11 @@
 
 ## Historical authority checked in the durable project record repository
 
-- [AUD009-B9 Array/Map/IdentityMap review](../../work/AUD009/AUD009_B9_ARRAY_MAP_IDENTITYMAP_REVIEW.md), live [#620](https://github.com/guillermomolina/protos/issues/620).
-- [AUD009-E1 stdlib collections review](../../work/AUD009/AUD009_E1_STDLIB_COLLECTIONS_REVIEW.md), live [#646](https://github.com/guillermomolina/protos/issues/646). Historical record predates promotion of Range to Core; do not misread the old module shape as current.
+- [AUD009-B9 Array/Map/IdentityMap review](../../work/AUD009/AUD009_B9_ARRAY_MAP_IDENTITYMAP_REVIEW.md), live [#620](https://github.com/protoslang/protos/issues/620).
+- [AUD009-E1 stdlib collections review](../../work/AUD009/AUD009_E1_STDLIB_COLLECTIONS_REVIEW.md), live [#646](https://github.com/protoslang/protos/issues/646). Historical record predates promotion of Range to Core; do not misread the old module shape as current.
 - [LIB001 collections design](../../work/LIB001/LIB001_COLLECTIONS_DESIGN.md), especially Set/IdentitySet underlying Map invariant and deferred hierarchy.
-- [D213 ratified library API](../../decisions/language/D213_COLLECTIONS_LIBRARY_API.md), live [#949](https://github.com/guillermomolina/protos/issues/949).
-- [D214 ratified Vector/Matrix](../../decisions/language/D214_VECTOR_MATRIX.md), live [#955](https://github.com/guillermomolina/protos/issues/955).
+- [D213 ratified library API](../../decisions/language/D213_COLLECTIONS_LIBRARY_API.md), live [#949](https://github.com/protoslang/protos/issues/949).
+- [D214 ratified Vector/Matrix](../../decisions/language/D214_VECTOR_MATRIX.md), live [#955](https://github.com/protoslang/protos/issues/955).
 - [D231 contextual for](../../decisions/language/D231_CONTEXTUAL_FOR_F2_PURE_SELECTED.md) and [D235 Range Core](../../decisions/language/D235_RANGE_CORE_PRELUDE_B1F_SELECTED.md).
 - [D192 foreign each](../../decisions/language/D192_FOREIGN_EACH_NORMAL_COMPLETION_RESULT.md); Product `spec/semantics/VALUES_AND_COLLECTIONS.md` owns its current normative meaning.
 

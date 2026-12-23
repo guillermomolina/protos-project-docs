@@ -2,7 +2,7 @@
 
 Date: 2026-11-25
 
-- Owning issue: [I176 #1173](https://github.com/guillermomolina/protos/issues/1173).
+- Owning issue: [I176 #1173](https://github.com/protoslang/protos/issues/1173).
 - Ratified design: [D263-C](https://github.com/guillermomolina/protos-project-docs/blob/dce1659fef6e0795f1fbc9fb2a5ef38feae688db/docs/project/decisions/language/D263_CONTEXTUAL_MATCH_IMPLICIT_LAZY_ARM_CLOSURES_C_RATIFIED.md).
 - PROTOS_REVISION: [381bcf7cea43f36d49cb7a112bc822d5b5968450](https://github.com/guillermomolina/protos/commit/381bcf7cea43f36d49cb7a112bc822d5b5968450).
 - Superseded initial publication: [a37f7703216b6e6b80bebd59f0dd92797d692213](https://github.com/guillermomolina/protos/commit/a37f7703216b6e6b80bebd59f0dd92797d692213).
@@ -47,6 +47,6 @@ The supplied local validation transcript identifies the pre-publication checkout
 
 The initial product commit omitted the global specification changelog. The maintainer subsequently reported the rewritten main publication at 381bcf7cea43f36d49cb7a112bc822d5b5968450. The current main HEAD and the D263-C / I176 entry at 0.1.516 in spec/PROTOS_SPEC_CHANGELOG.md are verified. Comparison of the two commit file-patch inventories found all 36 original file patches identical, no removed paths, and exactly one additional patch (spec/PROTOS_SPEC_CHANGELOG.md). Thus the earlier validation remains applicable to the unchanged executable implementation; no new test execution is claimed. Implementation version remains 0.4.223-SNAPSHOT. The publication-metadata omission is resolved.
 
-The shared Map/Object rendering defect was closed independently as BUG040. Guest-policy comparison coverage is not production whole-document acceptance integration: [I177 #1177](https://github.com/guillermomolina/protos/issues/1177) owns that separate work. [PERF044 #883](https://github.com/guillermomolina/protos/issues/883) owns shared matching performance specialization; no performance claim is made here. Additional instructional material and selective first-party adoption are tracked in [DOC029 #1179](https://github.com/guillermomolina/protos/issues/1179).
+The shared Map/Object rendering defect was closed independently as BUG040. Guest-policy comparison coverage is not production whole-document acceptance integration: [I177 #1177](https://github.com/protoslang/protos/issues/1177) owns that separate work. [PERF044 #883](https://github.com/protoslang/protos/issues/883) owns shared matching performance specialization; no performance claim is made here. Additional instructional material and selective first-party adoption are tracked in [DOC029 #1179](https://github.com/protoslang/protos/issues/1179).
 
 This evidence record retains the reported local validation and verified exact final product revision. The required specification-changelog reconciliation is complete; no remaining I176 acceptance blocker is identified.

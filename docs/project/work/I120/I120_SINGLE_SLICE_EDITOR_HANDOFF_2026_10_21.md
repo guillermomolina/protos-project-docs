@@ -1,10 +1,10 @@
 # I120 — One-slice contextual if/else adoption: Claude editor and human executor
 
 **Date:** 2026-10-21  
-**Formal implementation issue:** [I120 / #946](https://github.com/guillermomolina/protos/issues/946) — **ONE atomic source-style migration slice**, not investigation.  
+**Formal implementation issue:** [I120 / #946](https://github.com/protoslang/protos/issues/946) — **ONE atomic source-style migration slice**, not investigation.  
 **Product repository:** `guillermomolina/protos` (two occurrences of `mo` in `guillermomolina`).  
 **Published predecessor:** [I119 product `2a3d373d06792384f0c62cb06845b1f1d62bea6f`](https://github.com/guillermomolina/protos/commit/2a3d373d06792384f0c62cb06845b1f1d62bea6f), `0.3.396-SNAPSHOT`, spec `0.1.466`.  
-**Precedent:** [I118 / #943](https://github.com/guillermomolina/protos/issues/943) — one complete contextual-while adoption patch; [I118 published evidence](../../evidence/I118/I118_SINGLE_SLICE_CONTEXTUAL_WHILE_MIGRATION_PUBLISHED_2026_10_21.md).  
+**Precedent:** [I118 / #943](https://github.com/protoslang/protos/issues/943) — one complete contextual-while adoption patch; [I118 published evidence](../../evidence/I118/I118_SINGLE_SLICE_CONTEXTUAL_WHILE_MIGRATION_PUBLISHED_2026_10_21.md).  
 **Language and style authority:** `spec/PROTOS_GRAMMAR.md` §36; `spec/PROTOS_LANGUAGE_SPEC.md` §33; `spec/semantics/VALUES_AND_COLLECTIONS.md` §16; `docs/guide/SOURCE_STYLE.md`; `protos/AGENTS.md`.
 
 ## Definitive Claude implementation prompt — FILE EDITS ONLY
@@ -114,6 +114,6 @@ Report:
 3. Any updated source-shape-only fixtures, no semantic modifications.
 4. Human validation commands in cheapest-first order, including `git diff --check`, `python3 scripts/source_style_guard.py` (check accepted CLI options in local script first), focused suites and the required integrated `make check` and `make test`. The agent must **not execute them**.
 
-Stop after file edits and the report. Human runs all required checks and reports outcomes; after explicit human green, metadata finalization from current HEAD occurs once, human commits/pushes exactly one single-line message `I120: adopt contextual if/else in first-party Protos sources`, no tests after metadata. **Only afterward** publish revision-bound evidence to this docs repository and close [I120 / #946](https://github.com/guillermomolina/protos/issues/946).
+Stop after file edits and the report. Human runs all required checks and reports outcomes; after explicit human green, metadata finalization from current HEAD occurs once, human commits/pushes exactly one single-line message `I120: adopt contextual if/else in first-party Protos sources`, no tests after metadata. **Only afterward** publish revision-bound evidence to this docs repository and close [I120 / #946](https://github.com/protoslang/protos/issues/946).
 
 **Known inspected authority/source paths for this handoff:** `AGENTS.md`, `AGENTS.work/IMPLEMENTATION.md`, `AGENTS.work/COORDINATION.md`, `AGENTS.work/REFERENCE.md`, `protos/AGENTS.md`, `docs/guide/SOURCE_STYLE.md`, `spec/PROTOS_GRAMMAR.md` §36, `spec/PROTOS_LANGUAGE_SPEC.md` §33, `spec/semantics/VALUES_AND_COLLECTIONS.md` §16, `CHANGELOG.md`, `spec/PROTOS_SPEC_CHANGELOG.md`, `protos/lib/core/Path.protos`, `protos/lib/core/Fraction.protos`, `AGENTS.md` (docs repository), and I118 published evidence. Concrete source-file names above are grounded in repository code-search results; repository search indexing may lag behind today's published I119 commit, so **the local current HEAD always wins**.

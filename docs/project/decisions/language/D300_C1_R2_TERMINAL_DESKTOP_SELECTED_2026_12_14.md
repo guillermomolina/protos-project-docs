@@ -2,10 +2,10 @@
 
 Date: 2026-12-14 (Europe/Madrid). Durable non-normative selected decision record. Normative owners remain product spec/io/TERMINAL.md and spec/ui/WIDGETS.md; reconcile them within corresponding I-family implementation, not a separate Issue.
 
-- [D300 #1511](https://github.com/guillermomolina/protos/issues/1511)
-- C1 explicit [approval and orientation requirement](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681177106).
-- R1 explicit [approval](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681364913).
-- R2 explicit [approval and bounded publication authorization](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7686401791).
+- [D300 #1511](https://github.com/protoslang/protos/issues/1511)
+- C1 explicit [approval and orientation requirement](https://github.com/protoslang/protos/issues/1511#issuecomment-7681177106).
+- R1 explicit [approval](https://github.com/protoslang/protos/issues/1511#issuecomment-7681364913).
+- R2 explicit [approval and bounded publication authorization](https://github.com/protoslang/protos/issues/1511#issuecomment-7686401791).
 - Product research revision [3e1625d67dbcdb026cc7032ab7e7833b794ff080](https://github.com/guillermomolina/protos/commit/3e1625d67dbcdb026cc7032ab7e7833b794ff080).
 - Application baseline [fe89f1612145f3472bedcb905f43e0e56ca2ee6c](https://github.com/guillermomolina/protos-tools/commit/fe89f1612145f3472bedcb905f43e0e56ca2ee6c).
 - Project-docs research baseline 3cc6c418811524e2f0f156ba223fed5ff3aa3c55.
@@ -15,7 +15,7 @@ The selected contract is C1 + R1 + R2 in that precedence order (latest exact del
 
 ## Selected C1 direction
 
-Source: [immutable proposal as approved](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681094219). Historical proposal-status wording below is retained as provenance; approval is established by the explicit records above. R2 supersedes only conflicting R1 residual wording; R1 supersedes C1 where it makes the direction exact.
+Source: [immutable proposal as approved](https://github.com/protoslang/protos/issues/1511#issuecomment-7681094219). Historical proposal-status wording below is retained as provenance; approval is established by the explicit records above. R2 supersedes only conflicting R1 residual wording; R1 supersedes C1 where it makes the direction exact.
 
 
 Research baseline: product [3e1625d67dbcdb026cc7032ab7e7833b794ff080](https://github.com/guillermomolina/protos/commit/3e1625d67dbcdb026cc7032ab7e7833b794ff080), application [fe89f1612145f3472bedcb905f43e0e56ca2ee6c](https://github.com/guillermomolina/protos-tools/commit/fe89f1612145f3472bedcb905f43e0e56ca2ee6c), project records [3cc6c418811524e2f0f156ba223fed5ff3aa3c55](https://github.com/guillermomolina/protos-project-docs/commit/3cc6c418811524e2f0f156ba223fed5ff3aa3c55). Owner asks for TVision/RHIDE interaction, not its historical colors, and upstream reusable widgets first. No owner approval of this candidate is claimed.
@@ -78,11 +78,11 @@ A fails requested functionality; B1/B2/B3 are credible reduced alternatives, but
 
 ## Selected C1-R1 exact contract
 
-Source: [immutable proposal as approved](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681281477). Historical proposal-status wording below is retained as provenance; approval is established by the explicit records above. R2 supersedes only conflicting R1 residual wording; R1 supersedes C1 where it makes the direction exact.
+Source: [immutable proposal as approved](https://github.com/protoslang/protos/issues/1511#issuecomment-7681281477). Historical proposal-status wording below is retained as provenance; approval is established by the explicit records above. R2 supersedes only conflicting R1 residual wording; R1 supersedes C1 where it makes the direction exact.
 
 
 #### Authority and coverage
-C1 direction selected in the active interaction: [exact direction](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681094219), [owner provenance and added horizontal/vertical-tabs requirement](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681177106). This proposal does not claim R1 approval. Same product and application main revisions as C1 (3e1625d67dbcdb026cc7032ab7e7833b794ff080 / fe89f1612145f3472bedcb905f43e0e56ca2ee6c). The new orientation requirement is part of the selected direction, not a second manager.
+C1 direction selected in the active interaction: [exact direction](https://github.com/protoslang/protos/issues/1511#issuecomment-7681094219), [owner provenance and added horizontal/vertical-tabs requirement](https://github.com/protoslang/protos/issues/1511#issuecomment-7681177106). This proposal does not claim R1 approval. Same product and application main revisions as C1 (3e1625d67dbcdb026cc7032ab7e7833b794ff080 / fe89f1612145f3472bedcb905f43e0e56ca2ee6c). The new orientation requirement is part of the selected direction, not a second manager.
 
 #### 1. Exact ownership and additive public surfaces
 Keep existing std:ui prototypes, legacy role sets and public modal/presentationOn/editorOn behavior, signatures, state and exact input profiles unchanged. Add ordinary, receiver-local, structurally queried objects:
@@ -141,10 +141,10 @@ Orientation alternatives: separate managers (reject: duplicated identity and dir
 
 ## Selected C1-R2 residual delta
 
-Source: [immutable proposal as approved](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681406548). Historical proposal-status wording below is retained as provenance; approval is established by the explicit records above. R2 supersedes only conflicting R1 residual wording; R1 supersedes C1 where it makes the direction exact.
+Source: [immutable proposal as approved](https://github.com/protoslang/protos/issues/1511#issuecomment-7681406548). Historical proposal-status wording below is retained as provenance; approval is established by the explicit records above. R2 supersedes only conflicting R1 residual wording; R1 supersedes C1 where it makes the direction exact.
 
 
-Owner approved C1 and exact R1, see [direction](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681177106), [R1](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681281477) and [approval provenance](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681364913). R1 remains immutable. No reversal of the approved architecture, orientation, arrangements, input profiles, Editor or publication semantics is proposed. This delta resolves concrete observable ambiguities discovered in the post-selection review; no inference of R2 approval from continuation.
+Owner approved C1 and exact R1, see [direction](https://github.com/protoslang/protos/issues/1511#issuecomment-7681177106), [R1](https://github.com/protoslang/protos/issues/1511#issuecomment-7681281477) and [approval provenance](https://github.com/protoslang/protos/issues/1511#issuecomment-7681364913). R1 remains immutable. No reversal of the approved architecture, orientation, arrangements, input profiles, Editor or publication semantics is proposed. This delta resolves concrete observable ambiguities discovered in the post-selection review; no inference of R2 approval from continuation.
 
 Research revisions remain product 3e1625d67dbcdb026cc7032ab7e7833b794ff080, application fe89f1612145f3472bedcb905f43e0e56ca2ee6c, project docs 3cc6c418811524e2f0f156ba223fed5ff3aa3c55. Full direct normative owners WIDGETS (858 lines, 8bce161bc8c95d1b6ee16e1a09efdb697b5d8fec) and TERMINAL (574 lines, ed28a8256e28f1a1cde995d4607be9c9c650afa7) remain the exact previously read blobs. Re-read all nine selected R1 clauses and current governance, reviewed prior D294/D295 owner coverage and current FILESYSTEM §20.5, PROCESS_IO §§22/28.1, and current Interaction, Resources, MouseAbi and editor projection. Prior full-owner coverage plus exact unchanged blobs and inspected section deltas is used where applicable; not a claim of a new whole-Core audit. D298 changes remain REPL-only. D296 assurance and D297 interruption remain exactly distinct from UI requests. No new production Java, Core or Truffle mechanism.
 

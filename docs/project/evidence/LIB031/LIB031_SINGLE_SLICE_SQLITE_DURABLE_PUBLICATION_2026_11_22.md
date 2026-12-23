@@ -1,8 +1,8 @@
 # LIB031 — Single-slice Protos-first durable SQLite publication and maintainer validation
 
 **Publication date:** 2026-11-22  
-**Formal work:** [LIB031 #1120](https://github.com/guillermomolina/protos/issues/1120)  
-**Approved design:** [D256 #1118](https://github.com/guillermomolina/protos/issues/1118)  
+**Formal work:** [LIB031 #1120](https://github.com/protoslang/protos/issues/1120)  
+**Approved design:** [D256 #1118](https://github.com/protoslang/protos/issues/1118)  
 **Product revision:** [`8b275264db144e50a7039eaeeebac6cd61a7919c`](https://github.com/guillermomolina/protos/commit/8b275264db144e50a7039eaeeebac6cd61a7919c)  
 **Previous product revision:** [`356fbffbff502c7d76253c07ffd6533a5196676d`](https://github.com/guillermomolina/protos/commit/356fbffbff502c7d76253c07ffd6533a5196676d)  
 **Owner's exact contract ratification:** [revision-pinned D256-C1R record](../D256/D256_C1R_EXACT_PUBLIC_CONTRACT_OWNER_RATIFICATION_2026_11_22.md)  
@@ -60,7 +60,7 @@ The independent tool calls for this record verified the commit, changed-path inv
 
 The 2026-11-22 product commit `8b275264db144e50a7039eaeeebac6cd61a7919c` **does include** `spec/semantics/SQLITE.md`, but its header still states **“PENDING OWNER RATIFICATION AND NORMATIVE PUBLICATION.”** This statement was correct when drafted but is now stale: the owner explicitly answered **“apruebo”** to the exact six-point public contract before this product commit. The global `spec/PROTOS_SPEC_CHANGELOG.md` at `8b275264db144e50a7039eaeeebac6cd61a7919c` still has latest revision **`0.1.506`**, with **no new SQLite normative entry**.
 
-Therefore the code/tests/version/changelog were published, while **the product-side normative text has not yet been advanced to a valid ratified specification revision**. This discrepancy must be resolved as a bounded normative-publication correction under [D256 #1118](https://github.com/guillermomolina/protos/issues/1118). It does not authorize a new LIB031 implementation slice or reinterpret the owner's accepted API.
+Therefore the code/tests/version/changelog were published, while **the product-side normative text has not yet been advanced to a valid ratified specification revision**. This discrepancy must be resolved as a bounded normative-publication correction under [D256 #1118](https://github.com/protoslang/protos/issues/1118). It does not authorize a new LIB031 implementation slice or reinterpret the owner's accepted API.
 
 **LIB031 closure scope:** the implementation and validated delivery in this published commit may close as completed.  
 **D256 closure scope:** keep open until the stale pending header and global specification changelog are reconciled and actually published in `guillermomolina/protos`; the exact owner decision itself is already ratified in the durable record.

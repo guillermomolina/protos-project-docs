@@ -6,7 +6,7 @@ normative authority, or a claim of measured speedup for this slice.
 
 ## Exact publication and validation identities
 
-- Owning issue: [PERF084 #1560](https://github.com/guillermomolina/protos/issues/1560).
+- Owning issue: [PERF084 #1560](https://github.com/protoslang/protos/issues/1560).
 - [PR #1568](https://github.com/guillermomolina/protos/pull/1568), merged into main
   on 2026-12-21 at 06:30:12 UTC.
 - PROTOS_REVISION: [e028ec0b30431d8887256fbeab308681ceb8a579](https://github.com/guillermomolina/protos/commit/e028ec0b30431d8887256fbeab308681ceb8a579),
@@ -73,7 +73,7 @@ publication already ran their prepared plan.
 
 ## Cold first-call evidence preceding the patch
 
-The related [issue diagnosis](https://github.com/guillermomolina/protos/issues/1560#issuecomment-7901261843)
+The related [issue diagnosis](https://github.com/protoslang/protos/issues/1560#issuecomment-7901261843)
 and [raw diagnostic archive](https://github.com/guillermomolina/protos-benchmarks/tree/a6fa7be5836af3dd392cb153820fd883eec2eeda/results/experiments/cold-first-call-2026-12-21)
 pin the product to the pre-patch base
 `05e0b4b3d4b20953c9d76ba04784c09a71351a49`; recorded benchmark revision

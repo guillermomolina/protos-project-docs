@@ -1,8 +1,8 @@
 # PLAT054 — Standard Polyglot embedding intake and owner-approved direction
 
 Date: 2026-10-08
-Issue: https://github.com/guillermomolina/protos/issues/838
-Parent performance owner: https://github.com/guillermomolina/protos/issues/831
+Issue: https://github.com/protoslang/protos/issues/838
+Parent performance owner: https://github.com/protoslang/protos/issues/831
 
 ## Proven blocker
 

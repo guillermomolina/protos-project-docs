@@ -1,8 +1,8 @@
 # D211 — Contextual result-producing if/else and removal of redundant Boolean action messages
 
 **Status:** RATIFIED — owner approved the inseparable A+B+C bundle, 2026-10-21.  
-**Owning design issue:** [D211/#944](https://github.com/guillermomolina/protos/issues/944).  
-**Approval provenance:** [explicit owner-approval checkpoint](https://github.com/guillermomolina/protos/issues/944#issuecomment-6314980398), following [falsification](https://github.com/guillermomolina/protos/issues/944#issuecomment-6314847624) and [GITHUB010 matrix](https://github.com/guillermomolina/protos/issues/944#issuecomment-6314883087).  
+**Owning design issue:** [D211/#944](https://github.com/protoslang/protos/issues/944).  
+**Approval provenance:** [explicit owner-approval checkpoint](https://github.com/protoslang/protos/issues/944#issuecomment-6314980398), following [falsification](https://github.com/protoslang/protos/issues/944#issuecomment-6314847624) and [GITHUB010 matrix](https://github.com/protoslang/protos/issues/944#issuecomment-6314883087).  
 **Evidence:** [D211 falsification and approval](../../evidence/D211/D211_CONTEXTUAL_IF_FALSIFICATION_AND_RATIFICATION_2026_10_21.md).  
 **Observed product baseline:** [`7a122cdeeed91ca31690e2d39412dadad3518f72`](https://github.com/guillermomolina/protos/commit/7a122cdeeed91ca31690e2d39412dadad3518f72) (before implementation, NOT a D211 implementation revision).  
 **Normative owners requiring implementation publication:** `spec/PROTOS_GRAMMAR.md`, `spec/PROTOS_LANGUAGE_SPEC.md`, `spec/semantics/VALUES_AND_COLLECTIONS.md`, with ordinary lookup, invocation and control governed by `OBJECT_MODEL.md`, `CALLABLES.md`, and `EXECUTION_AND_CONTROL.md`.

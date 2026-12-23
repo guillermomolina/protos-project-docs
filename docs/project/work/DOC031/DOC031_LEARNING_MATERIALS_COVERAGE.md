@@ -2,7 +2,7 @@
 
 Date: 2026-12-09
 
-- Owning issue: [DOC031 #1433](https://github.com/guillermomolina/protos/issues/1433).
+- Owning issue: [DOC031 #1433](https://github.com/protoslang/protos/issues/1433).
 - Prior coverage: [DOC030](../DOC030/DOC030_LEARNING_MATERIALS_COVERAGE.md), product revision `91be82fb223f7039fbc04360bdade52f5da1ed3b`.
 - Inspected implementation baseline: [e59cdf750d4715aa9e4deb3c14985329fc5653f2](https://github.com/guillermomolina/protos/commit/e59cdf750d4715aa9e4deb3c14985329fc5653f2).
 - Reviewed PR head: [d05854b099af7b78fbe2c39c2eb3ff99ca4c7c7a](https://github.com/guillermomolina/protos/commit/d05854b099af7b78fbe2c39c2eb3ff99ca4c7c7a).
@@ -76,7 +76,7 @@ Change reconciliation from editing inventory: LIB032/LIB034 (Screen and resize),
 
 ## Handoff
 
-DOC031 acceptance is complete with the explicit visual-rendering limitation and link-scan scope above. [DIST030 #1434](https://github.com/guillermomolina/protos/issues/1434) may begin baseline/release preparation; this is not selection of a public version or authorization to publish. I202 remains its own implementation work, including documentation.
+DOC031 acceptance is complete with the explicit visual-rendering limitation and link-scan scope above. [DIST030 #1434](https://github.com/protoslang/protos/issues/1434) may begin baseline/release preparation; this is not selection of a public version or authorization to publish. I202 remains its own implementation work, including documentation.
 
 Public announcement drafts prepared for human publication; no actual discussion, Reddit or X publication URLs available yet. Record publication URLs when provided; do not duplicate news archives here.
 

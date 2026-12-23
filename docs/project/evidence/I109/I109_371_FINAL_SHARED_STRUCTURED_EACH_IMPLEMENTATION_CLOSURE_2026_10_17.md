@@ -1,7 +1,7 @@
 # I109 — shared structured standard `each`: final implementation acceptance and publication (2026-10-17)
 
-**Formal work:** [I109/#910](https://github.com/guillermomolina/protos/issues/910) (single grouped implementation slice I109-A).
-**Architectural authority:** [PLAT063-C/#908](https://github.com/guillermomolina/protos/issues/908), exact owner-approved candidate C; [ratified decision](../../decisions/platform/PLAT063_SHARED_STRUCTURED_STANDARD_EACH_LOWERING.md) and [four-family decision evidence](../PLAT063/PLAT063_C_FOUR_FAMILY_AUDIT_AND_APPROVAL_2026_10_17.md).
+**Formal work:** [I109/#910](https://github.com/protoslang/protos/issues/910) (single grouped implementation slice I109-A).
+**Architectural authority:** [PLAT063-C/#908](https://github.com/protoslang/protos/issues/908), exact owner-approved candidate C; [ratified decision](../../decisions/platform/PLAT063_SHARED_STRUCTURED_STANDARD_EACH_LOWERING.md) and [four-family decision evidence](../PLAT063/PLAT063_C_FOUR_FAMILY_AUDIT_AND_APPROVAL_2026_10_17.md).
 **Final product revision:** [`e07340c2ea6ac26278a04495e145a08e3bb2cd4d`](https://github.com/guillermomolina/protos/commit/e07340c2ea6ac26278a04495e145a08e3bb2cd4d) on `main` — implementation version **`0.3.371-SNAPSHOT`**.
 **Functional product revision:** [`eed3098b59ee86af4639e2710ce38999a4707d39`](https://github.com/guillermomolina/protos/commit/eed3098b59ee86af4639e2710ce38999a4707d39), exactly one commit after prior [`c00b36c0edaf6678b7d8101de3a405124f179644`](https://github.com/guillermomolina/protos/commit/c00b36c0edaf6678b7d8101de3a405124f179644) / `0.3.370-SNAPSHOT`.
 **Historical checkpoint:** [I109-A code publication and temporary metadata gap](I109_A_SHARED_STRUCTURED_EACH_IMPLEMENTATION_CHECKPOINT_2026_10_17.md); retain as historically accurate evidence rather than rewriting it.
@@ -38,6 +38,6 @@ Canonical standard collection `each` retains dynamic selected-standard admission
 
 The ratified PLAT063-C structural consolidation has been implemented and published. No new `RootCallTarget` per element, interpreter, optimizer, public iteration protocol, semantic change or new `Task`/Actor/Process overhead is claimed or authorized. Structural Bytecode reductions are **not** proof of improved Graal IR, CPU latency, throughput, compilation stability, allocation, Native Image support or Tier-2 performance.
 
-[PERF045/#889](https://github.com/guillermomolina/protos/issues/889) remains the independently scoped measured `each` performance/inlining investigation. [I108/#909](https://github.com/guillermomolina/protos/issues/909) independently owns ordinary Closure-invocation operation consolidation.
+[PERF045/#889](https://github.com/protoslang/protos/issues/889) remains the independently scoped measured `each` performance/inlining investigation. [I108/#909](https://github.com/protoslang/protos/issues/909) independently owns ordinary Closure-invocation operation consolidation.
 
 **Disposition:** I109 implementation, full human-reported gates, structural metric, reviewed BCI guard, published implementation and required `0.3.371-SNAPSHOT` metadata are **COMPLETE** at the exact final product SHA. GitHub I109/#910 remains the live closure authority; this evidence supports `completed` closure without claiming unperformed measurements.

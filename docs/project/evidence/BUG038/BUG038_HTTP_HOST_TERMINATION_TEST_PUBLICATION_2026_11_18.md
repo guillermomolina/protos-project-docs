@@ -4,7 +4,7 @@
 
 ## Publication identities
 
-- Owning Issue: [BUG038 / protos#1132](https://github.com/guillermomolina/protos/issues/1132).
+- Owning Issue: [BUG038 / protos#1132](https://github.com/protoslang/protos/issues/1132).
 - Exact published product commit: [`guillermomolina/protos@91b92332f6870fd9f0903c829c2728a644d0dca4`](https://github.com/guillermomolina/protos/commit/91b92332f6870fd9f0903c829c2728a644d0dca4).
 - Commit subject: `BUG038: Synchronize HTTP hosting failure and abort tests with termination before requiring connection EOF`.
 - Version: **0.4.158-SNAPSHOT**.
@@ -42,7 +42,7 @@ Relevant normative owner: [`spec/io/HTTP.md` §§15.6–15.10](https://github.co
 | `git diff --check` | **PASS** | Maintainer terminal output after test-only change |
 | Final local tests | **All local tests PASS, reported by maintainer after push** | Owner summary; exact final `make test` and `make check` transcript, counts and post-commit test SHA not separately provided |
 
-This evidence supports the revised test synchronization under representative related concurrency. It does not prove the absence of all potential HTTP Host races or attribute every historical shutdown problem to a test-ordering error. [BUG028 / #979](https://github.com/guillermomolina/protos/issues/979) is an earlier, separately closed HTTP shutdown investigation and is not rewritten by this correction.
+This evidence supports the revised test synchronization under representative related concurrency. It does not prove the absence of all potential HTTP Host races or attribute every historical shutdown problem to a test-ordering error. [BUG028 / #979](https://github.com/protoslang/protos/issues/979) is an earlier, separately closed HTTP shutdown investigation and is not rewritten by this correction.
 
 ## Acceptance and limits
 

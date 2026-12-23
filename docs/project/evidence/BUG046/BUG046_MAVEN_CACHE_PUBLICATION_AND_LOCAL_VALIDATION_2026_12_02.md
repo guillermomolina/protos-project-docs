@@ -4,11 +4,11 @@ Date: 2026-12-02.
 
 ## Revision and scope
 
-- Issue: [BUG046 #1244](https://github.com/guillermomolina/protos/issues/1244).
+- Issue: [BUG046 #1244](https://github.com/protoslang/protos/issues/1244).
 - PROTOS_REVISION: [819e1da7cbceb4db1057156d3fbd12d9dacc4b6c](https://github.com/guillermomolina/protos/commit/819e1da7cbceb4db1057156d3fbd12d9dacc4b6c).
 - Prior baseline: [c9c78f68882bc73c4b9920957ba9556f4133eaf2](https://github.com/guillermomolina/protos/commit/c9c78f68882bc73c4b9920957ba9556f4133eaf2).
 - Implementation version: 0.4.265-SNAPSHOT; no version bump for CI-only work.
-- Related: [TOOL015 #1216](https://github.com/guillermomolina/protos/issues/1216), [GITHUB026 #1176](https://github.com/guillermomolina/protos/issues/1176); independent acceptance.
+- Related: [TOOL015 #1216](https://github.com/protoslang/protos/issues/1216), [GITHUB026 #1176](https://github.com/protoslang/protos/issues/1176); independent acceptance.
 
 ## Root cause and evidence
 

@@ -1,6 +1,6 @@
 # PLAT064-E — Source locations, diagnostics and trace integration after I111/I112
 
-**Research date:** 2026-10-18. **Issue:** [PLAT064-E/#917](https://github.com/guillermomolina/protos/issues/917); **parent:** [PLAT064/#911](https://github.com/guillermomolina/protos/issues/911).
+**Research date:** 2026-10-18. **Issue:** [PLAT064-E/#917](https://github.com/protoslang/protos/issues/917); **parent:** [PLAT064/#911](https://github.com/protoslang/protos/issues/911).
 **Exact Protos evidence baseline:** [edcb758fadb0e749cd45711cd664044d0b6db6bd](https://github.com/guillermomolina/protos/commit/edcb758fadb0e749cd45711cd664044d0b6db6bd), 0.3.377-SNAPSHOT (I111 unified interpreter published; I112 terminal continuation already present).
 **Type:** INVESTIGATION ONLY. No product code/spec/test, benchmark, new platform decision or implementation issue authorized by this research. Source-only review; no builds/tests run during the investigation. The maintainer separately reports local tests PASS and git diff --check clean, which are not represented as investigation execution.
 

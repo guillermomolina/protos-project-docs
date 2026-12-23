@@ -1,6 +1,6 @@
 # DIST025 — Protos v0.4.192 public JVM + Native prerelease verification (2026-11-23)
 
-**Formal owner:** [DIST025 — guillermomolina/protos#1151](https://github.com/guillermomolina/protos/issues/1151)  
+**Formal owner:** [DIST025 — guillermomolina/protos#1151](https://github.com/protoslang/protos/issues/1151)  
 **Public release:** [Protos v0.4.192](https://github.com/guillermomolina/protos/releases/tag/v0.4.192)  
 **Evidence role:** Immutable, revision-bound publication record. GitHub Issues remain the live work-state authority.
 
@@ -37,9 +37,9 @@ The maintainer selected the clean, synchronized `0.4.192-SNAPSHOT` baseline afte
 
 The maintainer then reported the candidate's exact one-parent, POM-only lineage and clean worktrees; local `sha256sum -c` returned `OK` for both archives. After discovering an unwanted trailing character in an early display of the release-note limitation, the existing `dist/prepare_release_metadata.py` regenerated the metadata from the **unchanged** Native and JVM ZIPs. `dist/verify_release_metadata.py` returned `DIST005_D1_MULTI_ASSET_ENVELOPE: PASS`. The final notes contain the correct qualification that Native external OS process execution is not yet verified. The earlier manifest SHA-256 `083187601e1192db426b40eb7489d8be0dc1875633da791e5e414020bbd94d6f` was superseded and was **not** the authorized public artifact.
 
-Following inspection of the exact final manifest and notes hashes, the maintainer explicitly replied **“autorizo”** to publishing **candidate `45801061...` and manifest `63ae6e...`** as `v0.4.192` prerelease. The exact authorization and its scope are recorded in [DIST025's owner-authorization comment](https://github.com/guillermomolina/protos/issues/1151#issuecomment-7094137994); the preceding [prepublication audit](https://github.com/guillermomolina/protos/issues/1151#issuecomment-7094113409) explicitly reserved publication pending this decision.
+Following inspection of the exact final manifest and notes hashes, the maintainer explicitly replied **“autorizo”** to publishing **candidate `45801061...` and manifest `63ae6e...`** as `v0.4.192` prerelease. The exact authorization and its scope are recorded in [DIST025's owner-authorization comment](https://github.com/protoslang/protos/issues/1151#issuecomment-7094137994); the preceding [prepublication audit](https://github.com/protoslang/protos/issues/1151#issuecomment-7094113409) explicitly reserved publication pending this decision.
 
-The maintainer executed the existing `dist/publish_release.py` with that authorization and supplied `DIST005_RELEASE_PUBLICATION: PASS`, `PUBLIC_TAG_IDENTITY=PASS`, and exact release candidate/version/tag lines. The terminal excerpt was truncated after those lines; this record does **not** claim the remaining individual publisher PASS markers appeared in that excerpt. Public tag, release metadata and all five published-asset digests were **independently verified** through the GitHub API and recorded in [DIST025's public verification comment](https://github.com/guillermomolina/protos/issues/1151#issuecomment-7094211152).
+The maintainer executed the existing `dist/publish_release.py` with that authorization and supplied `DIST005_RELEASE_PUBLICATION: PASS`, `PUBLIC_TAG_IDENTITY=PASS`, and exact release candidate/version/tag lines. The terminal excerpt was truncated after those lines; this record does **not** claim the remaining individual publisher PASS markers appeared in that excerpt. Public tag, release metadata and all five published-asset digests were **independently verified** through the GitHub API and recorded in [DIST025's public verification comment](https://github.com/protoslang/protos/issues/1151#issuecomment-7094211152).
 
 ## Independently verified five-asset public envelope
 
@@ -67,7 +67,7 @@ The public notes explicitly limit the release to experimental Core 0.1 semantics
 
 ## Durable record coordinates
 
-The publishing commit in `guillermomolina/protos-project-docs` is the authority for this document's own Git revision; avoid embedding a self-referential SHA inside the evidence file. After the index is updated, refer to the exact published documentation revision from [DIST025 #1151](https://github.com/guillermomolina/protos/issues/1151).
+The publishing commit in `guillermomolina/protos-project-docs` is the authority for this document's own Git revision; avoid embedding a self-referential SHA inside the evidence file. After the index is updated, refer to the exact published documentation revision from [DIST025 #1151](https://github.com/protoslang/protos/issues/1151).
 
 ```text
 WORK_ITEM=DIST025
@@ -92,7 +92,7 @@ PROJECT_RECORD_REVISION=SEE_PUBLISHING_COMMIT_AND_LIVE_ISSUE
 ## Sources
 
 - [Public release and five downloadable files](https://github.com/guillermomolina/protos/releases/tag/v0.4.192).
-- [DIST025 tracker and publication audit](https://github.com/guillermomolina/protos/issues/1151).
-- [Exact owner authorization](https://github.com/guillermomolina/protos/issues/1151#issuecomment-7094137994).
-- [Independent GitHub verification](https://github.com/guillermomolina/protos/issues/1151#issuecomment-7094211152).
+- [DIST025 tracker and publication audit](https://github.com/protoslang/protos/issues/1151).
+- [Exact owner authorization](https://github.com/protoslang/protos/issues/1151#issuecomment-7094137994).
+- [Independent GitHub verification](https://github.com/protoslang/protos/issues/1151#issuecomment-7094211152).
 - Project release policy in `guillermomolina/protos` `AGENTS.work/RELEASE.md`, `dist/prepare_release.py` and `dist/publish_release.py`.

@@ -6,7 +6,7 @@ This addendum closes the single evidence gap left by the [publication and valida
 
 ## Identity
 
-- [I212 #1512](https://github.com/guillermomolina/protos/issues/1512); [PR #1516](https://github.com/guillermomolina/protos/pull/1516).
+- [I212 #1512](https://github.com/protoslang/protos/issues/1512); [PR #1516](https://github.com/guillermomolina/protos/pull/1516).
 - PROTOS_REVISION: `f40ebca19777d39e2c550cb4f530dd43437a98a3`, an ancestor of current main (0.4.290-SNAPSHOT, specification 0.1.528).
 
 ## Outstanding item and its resolution

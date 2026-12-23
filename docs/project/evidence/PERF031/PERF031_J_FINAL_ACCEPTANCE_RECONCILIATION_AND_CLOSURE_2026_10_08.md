@@ -4,7 +4,7 @@ Date: 2026-10-08
 
 ## Authority and identity
 
-- **Owning issue:** [PERF031 / #787](https://github.com/guillermomolina/protos/issues/787)
+- **Owning issue:** [PERF031 / #787](https://github.com/protoslang/protos/issues/787)
 - **Investigation:** PERF031-J, read-only source/evidence review; no product edits, builds, tests, benchmarks, or specification decisions
 - **Current product revision reviewed:** [`guillermomolina/protos@6dab6ecc08c9a2102a388e00908c710a15cf2a4c`](https://github.com/guillermomolina/protos/commit/6dab6ecc08c9a2102a388e00908c710a15cf2a4c)
 - **Final PERF031 implementation:** [`d0f8ea1c6f917dd1e0c16d7529d8b94e5310b039`](https://github.com/guillermomolina/protos/commit/d0f8ea1c6f917dd1e0c16d7529d8b94e5310b039), 0.3.297-SNAPSHOT

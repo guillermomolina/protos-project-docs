@@ -4,7 +4,7 @@ Date: 2026-12-07. Historical, non-normative implementation evidence.
 
 ## Publication and authority
 
-- [LIB032 #1152](https://github.com/guillermomolina/protos/issues/1152), [D260 #1154](https://github.com/guillermomolina/protos/issues/1154), [PLAT078 #1155](https://github.com/guillermomolina/protos/issues/1155).
+- [LIB032 #1152](https://github.com/protoslang/protos/issues/1152), [D260 #1154](https://github.com/protoslang/protos/issues/1154), [PLAT078 #1155](https://github.com/protoslang/protos/issues/1155).
 - [PR #1385](https://github.com/guillermomolina/protos/pull/1385) merged into main at 17:38 UTC, 2026-12-07 (4 commits, 49 changed files).
 - PROTOS_REVISION: [ed35345de97e308a085029d3834eec6c3c82e524](https://github.com/guillermomolina/protos/commit/ed35345de97e308a085029d3834eec6c3c82e524).
 - Exact validated PR head: `ee36de8baeb941425eb31e2e36c817c9940ac410`.
@@ -29,6 +29,6 @@ Final [CI run 47874207324](https://github.com/guillermomolina/protos/actions/run
 
 Initial backend documented for Linux x86-64. Resize notifications depend on the backend receiving SIGWINCH; an embedding host's own handler is preserved and may prevent delivery. No universal resize or concurrent independent native screen guarantee, general widget toolkit, or support for arbitrary grapheme sequences is claimed.
 
-[D281 #1377](https://github.com/guillermomolina/protos/issues/1377) and [I195 #1380](https://github.com/guillermomolina/protos/issues/1380) are independent generic variadic FFM work; I195 was already published at [33e5220d0efc3bde2d2b91f2db7db52b58b8a73b](https://github.com/guillermomolina/protos/commit/33e5220d0efc3bde2d2b91f2db7db52b58b8a73b). Direct physical geometry observation independent of the host signal handler is a separate terminal follow-up, not implemented or validated by this PR and not a blocker of the initial approved delivery.
+[D281 #1377](https://github.com/protoslang/protos/issues/1377) and [I195 #1380](https://github.com/protoslang/protos/issues/1380) are independent generic variadic FFM work; I195 was already published at [33e5220d0efc3bde2d2b91f2db7db52b58b8a73b](https://github.com/guillermomolina/protos/commit/33e5220d0efc3bde2d2b91f2db7db52b58b8a73b). Direct physical geometry observation independent of the host signal handler is a separate terminal follow-up, not implemented or validated by this PR and not a blocker of the initial approved delivery.
 
 LIB032 initial implementation and D260 normative publication have met their integration gates. PLAT078 remains completed. This record supplies durable publication evidence for LIB032 and D260; actual Issue closure and Project projection are separate live coordination operations. Native hierarchy and Project routing were not independently inspected by the available connector during this reconciliation.

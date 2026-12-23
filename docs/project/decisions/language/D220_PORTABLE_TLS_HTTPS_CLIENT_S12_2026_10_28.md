@@ -4,7 +4,7 @@
 **Owner provenance:** Guillermo Adrián Molina, active conversation 2026-10-28, explicitly:
 > APRUEBO D220–S12: el contrato público, de seguridad, confianza, identidad DNS/IP, TLS/ALPN, Future/Byte I/O, cancelación, cierre, errores y alcance diferido presentado en el paquete de decisión D220 del 28-10-2026.
 
-**Owning coordination:** [D220 #975](https://github.com/guillermomolina/protos/issues/975). **Research/scope evidence:** [D220 previous record](../../evidence/D220/D220_TLS_RESEARCH_AND_OWNER_SCOPE_2026_10_28.md).
+**Owning coordination:** [D220 #975](https://github.com/protoslang/protos/issues/975). **Research/scope evidence:** [D220 previous record](../../evidence/D220/D220_TLS_RESEARCH_AND_OWNER_SCOPE_2026_10_28.md).
 **Product revision inspected at ratification:** [guillermomolina/protos@7f3113ad5c29a15584053c6440640bff6911e60a](https://github.com/guillermomolina/protos/commit/7f3113ad5c29a15584053c6440640bff6911e60a).
 **Status distinction:** The **decision** below is owner selected; this non-normative record is not a product implementation or a normative `spec/` publication. D220 remains open until its normative product-side publication and revision-bound closure checks are complete. No tests or feasibility probes have been executed.
 

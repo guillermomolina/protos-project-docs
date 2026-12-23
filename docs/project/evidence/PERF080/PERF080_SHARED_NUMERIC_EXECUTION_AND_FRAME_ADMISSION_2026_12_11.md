@@ -4,7 +4,7 @@ Date: 2026-12-11. Historical evidence of a published implementation slice, not f
 
 ## Exact publication and validation identities
 
-- Owning issue: [PERF080 #1468](https://github.com/guillermomolina/protos/issues/1468).
+- Owning issue: [PERF080 #1468](https://github.com/protoslang/protos/issues/1468).
 - Product publication: [PR #1472](https://github.com/guillermomolina/protos/pull/1472), merged into main at 2026-12-11 11:54:04 UTC.
 - PROTOS_REVISION: [39ac84993e81eec7df8391a293b27286ac407c63](https://github.com/guillermomolina/protos/commit/39ac84993e81eec7df8391a293b27286ac407c63).
 - PR head: [626f8da6b44d3dcf917d8685ac7e85a5a030a95c](https://github.com/guillermomolina/protos/commit/626f8da6b44d3dcf917d8685ac7e85a5a030a95c).

@@ -4,10 +4,10 @@ Date: 2026-12-10. Non-normative project record. The normative contract remains i
 
 ## Authority and approval
 
-- [D288 #1396](https://github.com/guillermomolina/protos/issues/1396) is the decision owner.
-- [I203 #1435](https://github.com/guillermomolina/protos/issues/1435) owns implementation and normative reconciliation.
+- [D288 #1396](https://github.com/protoslang/protos/issues/1396) is the decision owner.
+- [I203 #1435](https://github.com/protoslang/protos/issues/1435) owns implementation and normative reconciliation.
 - [C1 selection, 2026-12-09](https://github.com/guillermomolina/protos-project-docs/blob/e7665bb98286eb8352a9d92ca52512278ebc8a1b/docs/project/decisions/language/D288_C1_EXPLICIT_OBSERVABLES_SELECTED_2026_12_09.md): owner explicitly approved D288-C1.
-- [Exact residual C1-R1 proposal](https://github.com/guillermomolina/protos/issues/1396#issuecomment-7582219477) and [approval on 2026-12-10](https://github.com/guillermomolina/protos/issues/1396#issuecomment-7582706788): owner stated “ok apruebo D288-C1-R1”.
+- [Exact residual C1-R1 proposal](https://github.com/protoslang/protos/issues/1396#issuecomment-7582219477) and [approval on 2026-12-10](https://github.com/protoslang/protos/issues/1396#issuecomment-7582706788): owner stated “ok apruebo D288-C1-R1”.
 - [Durable residual approval and review](https://github.com/guillermomolina/protos-project-docs/blob/de8ea6602f60aeabf4eb866805f0d73b9ad0bdc9/docs/project/evidence/D288/D288_C1_R1_RESIDUAL_APPROVAL_AND_REVIEW_2026_12_10.md).
 
 C1 remains in force with the explicitly approved R1 confirmations. The owner did not approve any additional behavior. The historical sequencing deviation (functional I203 integration before final residual ratification) is preserved in the earlier records; this ratification does not retroactively erase it.

@@ -1,9 +1,9 @@
 # I095 — Published canonical Boolean inline checkpoint and validation
 
 **Evidence date:** 2026-10-13
-**Product owner:** [I095 / #878](https://github.com/guillermomolina/protos/issues/878)
-**Performance investigation:** [PERF041 / #863](https://github.com/guillermomolina/protos/issues/863)
-**New broader architectural investigation:** [PLAT057 / #881](https://github.com/guillermomolina/protos/issues/881)
+**Product owner:** [I095 / #878](https://github.com/protoslang/protos/issues/878)
+**Performance investigation:** [PERF041 / #863](https://github.com/protoslang/protos/issues/863)
+**New broader architectural investigation:** [PLAT057 / #881](https://github.com/protoslang/protos/issues/881)
 **PROTOS_REVISION:** `57a43b6d94697f9a6256e36c7a775dfa4a1218d7`
 **Published version:** `0.3.343-SNAPSHOT`
 **Previous published main:** `55be9274bf90677a2ac243c77450476150b1c8c6`
@@ -43,8 +43,8 @@ After these three reported PASS gates, `pom.xml` and `CHANGELOG.md` were updated
 
 The project owner directed that **I095 remain open but paused** after publication, rather than be closed or expanded into a collection of `ifTrue`-specific micro-optimizations. The central discovered question is *general* Closure/method inlining: local block bindings and captured scopes should not by themselves bar a semantics-preserving physical inline expansion. The conceptual precedents from Self and Smalltalk (including Dolphin's optimized lexical scope relocation) motivate the research, not a selected Protos implementation.
 
-[PLAT057/#881](https://github.com/guillermomolina/protos/issues/881) now owns that unresolved runtime/compiler architecture investigation. It must distinguish source-to-bytecode lowering from Truffle/Graal CallTarget inlining, virtual lexical scope/activation rematerialization and all semantic/tooling/deopt obligations. Comparative research, falsification, 12-axis scoring and **explicit project-owner approval** are required before any durable new architecture is ratified.
+[PLAT057/#881](https://github.com/protoslang/protos/issues/881) now owns that unresolved runtime/compiler architecture investigation. It must distinguish source-to-bytecode lowering from Truffle/Graal CallTarget inlining, virtual lexical scope/activation rematerialization and all semantic/tooling/deopt obligations. Comparative research, falsification, 12-axis scoring and **explicit project-owner approval** are required before any durable new architecture is ratified.
 
-PERF041 remains the specialized current/revised `primitive-if-true` graph attribution owner; [PERF042/#871](https://github.com/guillermomolina/protos/issues/871) separately owns direct ordinary Closure-call cost. These performance investigations supply evidence to PLAT057; their historical benchmark captures do not prove a general architecture or its speedup.
+PERF041 remains the specialized current/revised `primitive-if-true` graph attribution owner; [PERF042/#871](https://github.com/protoslang/protos/issues/871) separately owns direct ordinary Closure-call cost. These performance investigations supply evidence to PLAT057; their historical benchmark captures do not prove a general architecture or its speedup.
 
 **No normative specification change and no architectural ratification are recorded by this evidence document.** GitHub issues remain the live status authority.

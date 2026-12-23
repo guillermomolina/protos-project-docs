@@ -2,16 +2,16 @@
 
 **2026-11-10 — Decision ratification evidence, not product implementation or test evidence.**
 
-- Decision: [D249 #1075](https://github.com/guillermomolina/protos/issues/1075).
+- Decision: [D249 #1075](https://github.com/protoslang/protos/issues/1075).
 - [Exact ratified contract](../../decisions/tooling/D249_EXPLICIT_RESOLVER_CLI_RATIFIED.md).
-- Implementation issue: [I164 #1109](https://github.com/guillermomolina/protos/issues/1109), still open.
+- Implementation issue: [I164 #1109](https://github.com/protoslang/protos/issues/1109), still open.
 - Product inspection baseline: [`c9da7ff3e6c95f7a88948e875f61d67007fdeaa5`](https://github.com/guillermomolina/protos/commit/c9da7ff3e6c95f7a88948e875f61d67007fdeaa5). This revision is **not** a D249 implementation.
 
 ## 1. Explicit owner selection and provenance
 
 In the active conversation on **2026-11-10**, after presentation of the proposed D249-A1 exact contract and the comparative investigation, the project owner replied **“Apruebo D249-A1”** and authorized Issue updates and durable evidence publication. This is direct approval of the named A1 proposal, **not** a general authorization for new DNS policies, child-Process authority, backend rearchitecture or silently changed Resolver semantics.
 
-This evidence is agent-written documentation of an approval given in conversation; it is not an owner-authored GitHub comment. The selected candidate is the simple independent boolean `--allow-resolver` (default absent) with all eligible application entries and independent Network authority, strict rejection in Tools/LSP and no implicit Actor inheritance. [D223-A1 #987](https://github.com/guillermomolina/protos/issues/987) continues to own resolver semantics. [D247-C #1073](https://github.com/guillermomolina/protos/issues/1073) explicitly did not grant Resolver via `--allow-network`.
+This evidence is agent-written documentation of an approval given in conversation; it is not an owner-authored GitHub comment. The selected candidate is the simple independent boolean `--allow-resolver` (default absent) with all eligible application entries and independent Network authority, strict rejection in Tools/LSP and no implicit Actor inheritance. [D223-A1 #987](https://github.com/protoslang/protos/issues/987) continues to own resolver semantics. [D247-C #1073](https://github.com/protoslang/protos/issues/1073) explicitly did not grant Resolver via `--allow-network`.
 
 ## 2. Governing evidence inspected
 
@@ -117,4 +117,4 @@ A major implementation falsification target is the current workspace path with e
 
 ## 8. Publication and verification boundary
 
-The D249 decision record is durable in `guillermomolina/protos-project-docs` and references [I164 #1109](https://github.com/guillermomolina/protos/issues/1109) for future implementation. This record names the exact inspected Protos baseline and deliberately records no implementation or validation outcome. Human execution of focal tests, `make test`, `make check`, Native integration and product publication remains outstanding under I164, and must not be conflated with D249's completed design ratification.
+The D249 decision record is durable in `guillermomolina/protos-project-docs` and references [I164 #1109](https://github.com/protoslang/protos/issues/1109) for future implementation. This record names the exact inspected Protos baseline and deliberately records no implementation or validation outcome. Human execution of focal tests, `make test`, `make check`, Native integration and product publication remains outstanding under I164, and must not be conflated with D249's completed design ratification.

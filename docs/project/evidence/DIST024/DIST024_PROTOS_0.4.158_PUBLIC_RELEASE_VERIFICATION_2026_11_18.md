@@ -1,6 +1,6 @@
 # DIST024 — Protos v0.4.158 public JVM + Native release verification (2026-11-18)
 
-**Formal owner:** [DIST024 — guillermomolina/protos#1129](https://github.com/guillermomolina/protos/issues/1129)  
+**Formal owner:** [DIST024 — guillermomolina/protos#1129](https://github.com/protoslang/protos/issues/1129)  
 **Published GitHub Release:** [Protos v0.4.158](https://github.com/guillermomolina/protos/releases/tag/v0.4.158)  
 **Evidence type:** Revision-bound public publication and release-admission evidence. This document is non-normative; live GitHub coordination remains authoritative.
 
@@ -27,9 +27,9 @@ The public lightweight Git ref `refs/tags/v0.4.158` points directly to candidate
 
 ## Explicit selection and authorization provenance
 
-- The maintainer selected the new `0.4.158-SNAPSHOT` baseline after [BUG036 #1130](https://github.com/guillermomolina/protos/issues/1130) corrected the obsolete Native interpreter-only archive gate. The previous `0.4.156` candidate failed release preparation and **was not published or reused**.
+- The maintainer selected the new `0.4.158-SNAPSHOT` baseline after [BUG036 #1130](https://github.com/protoslang/protos/issues/1130) corrected the obsolete Native interpreter-only archive gate. The previous `0.4.156` candidate failed release preparation and **was not published or reused**.
 - The maintainer reported `DIST024_SELECTION=PASS`, with baseline `91b92332...`, version `0.4.158`, spec `0.1.502` and `release_publication_authorized=false`.
-- Following the complete preparation and read-only prepublication hash review, the maintainer explicitly replied **“autorizo”** to the request to publish **this exact candidate SHA and manifest SHA-256** as GitHub prerelease. The exact authorization was recorded [in DIST024](https://github.com/guillermomolina/protos/issues/1129#issuecomment-6969071137).
+- Following the complete preparation and read-only prepublication hash review, the maintainer explicitly replied **“autorizo”** to the request to publish **this exact candidate SHA and manifest SHA-256** as GitHub prerelease. The exact authorization was recorded [in DIST024](https://github.com/protoslang/protos/issues/1129#issuecomment-6969071137).
 - The human executor then reported `DIST024_PUBLICATION_AUTHORIZATION=PASS` using the externally stored official authorization record, and executed the unchanged `dist/publish_release.py` with candidate and release-envelope paths.
 
 This approval is scoped to `v0.4.158`, candidate `6b66acf...`, and manifest digest `915ef9...`; it is not authorization to publish any other revision or artifact.
@@ -82,7 +82,7 @@ The release is **experimental** (Core v0.1 specification draft). No stable cross
 
 ## Durable closure markers
 
-The exact `PROJECT_RECORD_REVISION` must be recorded from the **actual commit that publishes this file** in `guillermomolina/protos-project-docs`; do not invent it and do not place a self-referential revision in this file. Re-read the file at that exact revision and cross-reference it from [DIST024](https://github.com/guillermomolina/protos/issues/1129) before issue closure.
+The exact `PROJECT_RECORD_REVISION` must be recorded from the **actual commit that publishes this file** in `guillermomolina/protos-project-docs`; do not invent it and do not place a self-referential revision in this file. Re-read the file at that exact revision and cross-reference it from [DIST024](https://github.com/protoslang/protos/issues/1129) before issue closure.
 
 ```text
 WORK_ITEM=DIST024
@@ -107,6 +107,6 @@ PROJECT_RECORD_REVISION=SEE_PUBLISHING_COMMIT_AND_LIVE_ISSUE
 ## Sources
 
 - [Public release and files](https://github.com/guillermomolina/protos/releases/tag/v0.4.158), GitHub ref/commit/asset API responses.
-- [DIST024 tracker](https://github.com/guillermomolina/protos/issues/1129) and [owner authorization](https://github.com/guillermomolina/protos/issues/1129#issuecomment-6969071137).
-- [BUG036 correction](https://github.com/guillermomolina/protos/commit/cac6502df4cb8b88b73fbe7ebf83adf946b8d2b8) and [BUG036 tracker](https://github.com/guillermomolina/protos/issues/1130).
+- [DIST024 tracker](https://github.com/protoslang/protos/issues/1129) and [owner authorization](https://github.com/protoslang/protos/issues/1129#issuecomment-6969071137).
+- [BUG036 correction](https://github.com/guillermomolina/protos/commit/cac6502df4cb8b88b73fbe7ebf83adf946b8d2b8) and [BUG036 tracker](https://github.com/protoslang/protos/issues/1130).
 - Project policy: `guillermomolina/protos` `AGENTS.md`, `AGENTS.work/RELEASE.md`, `AGENTS.work/COORDINATION.md`, `dist/prepare_release.py`, and `dist/publish_release.py`.

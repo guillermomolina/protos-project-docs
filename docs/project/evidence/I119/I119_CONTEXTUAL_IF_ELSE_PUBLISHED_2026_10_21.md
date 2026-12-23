@@ -1,7 +1,7 @@
 # I119 — Published contextual if/else (D211 A+B+C)
 
 **Date:** 2026-10-21  
-**Formal work:** [I119 / #945](https://github.com/guillermomolina/protos/issues/945), implementation of ratified [D211 / #944](https://github.com/guillermomolina/protos/issues/944).  
+**Formal work:** [I119 / #945](https://github.com/protoslang/protos/issues/945), implementation of ratified [D211 / #944](https://github.com/protoslang/protos/issues/944).  
 **Exact product revision:** [`2a3d373d06792384f0c62cb06845b1f1d62bea6f`](https://github.com/guillermomolina/protos/commit/2a3d373d06792384f0c62cb06845b1f1d62bea6f).  
 **Exact product commit message:** `I119: add contextual if/else lowering to ifTrue/ifTrueIfFalse and remove standard Object.if/else (0.3.396)`.  
 **Implementation version:** `0.3.396-SNAPSHOT` (published `CHANGELOG.md`).  

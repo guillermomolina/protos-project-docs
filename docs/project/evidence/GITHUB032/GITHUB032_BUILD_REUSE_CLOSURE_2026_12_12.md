@@ -4,14 +4,14 @@ Date: 2026-12-12.
 
 ## Publication identity
 
-- [GITHUB032 #1418](https://github.com/guillermomolina/protos/issues/1418); [PR #1481](https://github.com/guillermomolina/protos/pull/1481), merged into main at 18:47:42 UTC.
+- [GITHUB032 #1418](https://github.com/protoslang/protos/issues/1418); [PR #1481](https://github.com/guillermomolina/protos/pull/1481), merged into main at 18:47:42 UTC.
 - PROTOS_REVISION: [`a8a683239da2c89f7142a66e81d07804c0635929`](https://github.com/guillermomolina/protos/commit/a8a683239da2c89f7142a66e81d07804c0635929).
 - PR head: `02a9829cb75ea9cef114bd693924d2b579af6423`. Nine files changed, 784 additions and 42 deletions.
 - Development cycle remains 0.4.287-SNAPSHOT; [pending changelog](https://github.com/guillermomolina/protos/blob/a8a683239da2c89f7142a66e81d07804c0635929/changelog/pending/GITHUB032.md).
 
 ## Diagnosis and delivered scope
 
-The [December 8 reproduction](https://github.com/guillermomolina/protos/issues/1418#issuecomment-7508626840) identified 376/558 main and 627/829 test physical/package path mismatches under Maven Compiler Plugin 3.13.0. No primary class was missing. Source mapping and cascading dependency invalidation were both observed; the no-source-edit build took 2:05. Later counts were 376/560 and 627/825 respectively. The original prepared-bootstrap regeneration observation belonged to the I190 branch, not the integrated main change.
+The [December 8 reproduction](https://github.com/protoslang/protos/issues/1418#issuecomment-7508626840) identified 376/558 main and 627/829 test physical/package path mismatches under Maven Compiler Plugin 3.13.0. No primary class was missing. Source mapping and cascading dependency invalidation were both observed; the no-source-edit build took 2:05. Later counts were 376/560 and 627/825 respectively. The original prepared-bootstrap regeneration observation belonged to the I190 branch, not the integrated main change.
 
 The integrated local check now performs one JVM package preparation and consumes its outputs for Native Image analysis, direct Surefire smoke execution and Core validation. Standalone targets retain preparation. The Core Ant packaging uses content comparison and checks file/directory inventory, missing/changed/residual entries and metadata; unchanged content is reused. Existing compiler controls and exhaustive PR CI remain in force. No production Java or Protos source or normative contract changed.
 

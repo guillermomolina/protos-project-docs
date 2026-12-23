@@ -1,8 +1,8 @@
 # D198 — Owner approval of Candidate B: non-finite Float components
 
 **Date:** 2026-10-12  
-**Formal decision:** [D198/#876](https://github.com/guillermomolina/protos/issues/876)  
-**Consuming implementation:** [I090/#868](https://github.com/guillermomolina/protos/issues/868)  
+**Formal decision:** [D198/#876](https://github.com/protoslang/protos/issues/876)  
+**Consuming implementation:** [I090/#868](https://github.com/protoslang/protos/issues/868)  
 **Approved independently:** [Architecture Candidate C](D198_C_ARCHITECTURE_OWNER_SELECTION_2026_10_12.md)  
 **Prior analysis:** [Non-finite component comparative study](D198_NONFINITE_COMPLEX_COMPONENT_POLICY_RESEARCH_2026_10_12.md) (documentation snapshot [`ab2a5f0572ac2b944c4052591753941fe6e2a950`](https://github.com/guillermomolina/protos-project-docs/commit/ab2a5f0572ac2b944c4052591753941fe6e2a950))  
 **State:** Owner selected **Candidate B only for component admission**. D198 as a whole is **OPEN and not fully ratified**.

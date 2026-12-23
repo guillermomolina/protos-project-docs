@@ -1,7 +1,7 @@
 # PERF041-A2 — Causal topology of `primitive-if-true` After TruffleTier graph
 
 **Status:** Investigation evidence published; **no implementation or new architectural decision approved by this record**.
-**Owner:** [PERF041 / guillermomolina/protos#863](https://github.com/guillermomolina/protos/issues/863).
+**Owner:** [PERF041 / guillermomolina/protos#863](https://github.com/protoslang/protos/issues/863).
 **Product revision:** [`0db24f00ff2d92d642351d7f7535517fe01a55ce`](https://github.com/guillermomolina/protos/commit/0db24f00ff2d92d642351d7f7535517fe01a55ce).
 **Published benchmarks repository revision read during investigation:** [`527035f01107e6c71f860e95f438b7553a5428a2`](https://github.com/guillermomolina/protos-benchmarks/commit/527035f01107e6c71f860e95f438b7553a5428a2).
 **Capture metadata's recorded `harness_git_head`:** `d9719253b628faad1ca296daef4a7ed566196216`; **`harness_dirty=true`**. The specific source hashes retained in the capture carry reproducibility identity; do not describe this as a clean harness checkout.

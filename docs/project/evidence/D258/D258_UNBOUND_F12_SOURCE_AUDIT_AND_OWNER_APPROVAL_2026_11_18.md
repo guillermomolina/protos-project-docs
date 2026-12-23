@@ -2,7 +2,7 @@
 
 **Type:** revision-bound investigation and ratification evidence, not post-implementation validation.
 **Canonical approved decision:** [D258-B durable decision](../../decisions/tooling/D258_UNBOUND_DOCUMENT_LOCAL_GO_TO_DEFINITION_AUTHORITY.md).
-**Live:** [D258 #1134](https://github.com/guillermomolina/protos/issues/1134), implementation [I168 #1135](https://github.com/guillermomolina/protos/issues/1135).
+**Live:** [D258 #1134](https://github.com/protoslang/protos/issues/1134), implementation [I168 #1135](https://github.com/protoslang/protos/issues/1135).
 **Product research revision:** `guillermomolina/protos@91b92332f6870fd9f0903c829c2728a644d0dca4`.
 **Runtime observed:** official `v0.4.158`; VS Code extension source `guillermomolina/protos-vscode-extension@9216e0b06f19497de7c5030f4f36de500a020f64`, extension package `0.2.4`.
 

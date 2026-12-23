@@ -2,7 +2,7 @@
 
 Date: 2026-11-26
 
-Live coordination: [BUG042 #1186](https://github.com/guillermomolina/protos/issues/1186).
+Live coordination: [BUG042 #1186](https://github.com/protoslang/protos/issues/1186).
 
 ## Exact product publication
 

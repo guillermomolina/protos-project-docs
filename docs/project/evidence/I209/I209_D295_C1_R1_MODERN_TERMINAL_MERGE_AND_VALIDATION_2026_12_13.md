@@ -4,13 +4,13 @@ Date: 2026-12-13. Historical, non-normative implementation evidence.
 
 ## Publication identity
 
-- Owning issue: [I209 #1471](https://github.com/guillermomolina/protos/issues/1471), closed as completed.
+- Owning issue: [I209 #1471](https://github.com/protoslang/protos/issues/1471), closed as completed.
 - [PR #1491](https://github.com/guillermomolina/protos/pull/1491) merged into main at 05:21:53 UTC.
 - PROTOS_REVISION: [f64a5f6fb6a88cf1fee80888cd194b27a5e25d04](https://github.com/guillermomolina/protos/commit/f64a5f6fb6a88cf1fee80888cd194b27a5e25d04).
 - PR head: `79b3ac45bd63f8e1be61ae959a0909c481185db8`; parent of integrated commit: `65a7fcc7dd31defb4fc3b313390c55080b484107`.
 - Candidate and integrated commit have the identical Git root tree `84639f5afea9d837638449790e948e655bfa97f0`.
 - Development version remains 0.4.287-SNAPSHOT under release-cycle versioning. The implementation and normative pending fragments are present.
-- [D295 #1466](https://github.com/guillermomolina/protos/issues/1466) is already closed; its selected R1 contract is unchanged. The [approved decision](../../decisions/language/D295_C1_R1_MODERN_TERMINAL_APPEARANCE_SELECTED_2026_12_11.md) and [normative audit](../D295/D295_C1_R1_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_11.md) remain the historical design authority. [I208 #1464](https://github.com/guillermomolina/protos/issues/1464) supplied the R4 prerequisite.
+- [D295 #1466](https://github.com/protoslang/protos/issues/1466) is already closed; its selected R1 contract is unchanged. The [approved decision](../../decisions/language/D295_C1_R1_MODERN_TERMINAL_APPEARANCE_SELECTED_2026_12_11.md) and [normative audit](../D295/D295_C1_R1_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_11.md) remain the historical design authority. [I208 #1464](https://github.com/protoslang/protos/issues/1464) supplied the R4 prerequisite.
 
 ## Delivered scope
 

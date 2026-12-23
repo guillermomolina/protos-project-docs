@@ -1,6 +1,6 @@
 # LM010-A0 — static Hover audit closure and bounded LM010-A implementation scope
 
-**Recorded:** 2026-10-08. **Owner:** [LM010 / protos#493](https://github.com/guillermomolina/protos/issues/493). **Role:** non-normative, revision-bound technical evidence and owner-selected feature acceptance scope. This is neither executable validation nor a new Protos language specification.
+**Recorded:** 2026-10-08. **Owner:** [LM010 / protos#493](https://github.com/protoslang/protos/issues/493). **Role:** non-normative, revision-bound technical evidence and owner-selected feature acceptance scope. This is neither executable validation nor a new Protos language specification.
 
 ```text
 PRODUCT_REPOSITORY=guillermomolina/protos
@@ -81,7 +81,7 @@ LM010-B completion, LM010-C signature help, LM010-D integrated editor evidence/c
 
 ## Source/revision and validation honesty
 
-Original activation evidence: [LM010-A0 reactivation handoff](LM010_A0_REACTIVATION_AND_HOVER_AUDIT_HANDOFF.md). Live tracking: [LM010 #493](https://github.com/guillermomolina/protos/issues/493).
+Original activation evidence: [LM010-A0 reactivation handoff](LM010_A0_REACTIVATION_AND_HOVER_AUDIT_HANDOFF.md). Live tracking: [LM010 #493](https://github.com/protoslang/protos/issues/493).
 
 ```text
 READ_ONLY_A0_AUDIT=COMPLETE

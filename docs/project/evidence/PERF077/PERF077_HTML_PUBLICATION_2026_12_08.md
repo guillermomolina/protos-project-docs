@@ -4,7 +4,7 @@ Publication evidence, 2026-12-08. Non-normative; live coordination remains in th
 
 ## Publication identity
 
-- [PERF077 #1419](https://github.com/guillermomolina/protos/issues/1419).
+- [PERF077 #1419](https://github.com/protoslang/protos/issues/1419).
 - [PR #1424](https://github.com/guillermomolina/protos/pull/1424), merged 2026-12-08 10:42:54 UTC.
 - PROTOS_REVISION: [f706f6b9725f87493138831e60461f1d77c61202](https://github.com/guillermomolina/protos/commit/f706f6b9725f87493138831e60461f1d77c61202).
 - Validated PR head: a8488600e39c866c9e1ab5923daf9dbbd34cc23e.

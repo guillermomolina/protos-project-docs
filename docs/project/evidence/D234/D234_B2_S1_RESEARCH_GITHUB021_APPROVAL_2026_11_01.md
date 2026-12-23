@@ -1,6 +1,6 @@
 # D234-B2-S1 — Comparative evidence, attempted falsification, GITHUB021 and owner approval
 
-**Date:** 2026-11-01. **D issue:** https://github.com/guillermomolina/protos/issues/1018 . **Exact source baseline:** `guillermomolina/protos@c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5`, product 0.3.431-SNAPSHOT, spec 0.1.486. **Durable ratification:** [D234-B2-S1](../../decisions/language/D234_RETURN_CONTEXTUAL_SUGAR_B2_S1.md). **No build/test/product edit has been run or claimed.**
+**Date:** 2026-11-01. **D issue:** https://github.com/protoslang/protos/issues/1018 . **Exact source baseline:** `guillermomolina/protos@c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5`, product 0.3.431-SNAPSHOT, spec 0.1.486. **Durable ratification:** [D234-B2-S1](../../decisions/language/D234_RETURN_CONTEXTUAL_SUGAR_B2_S1.md). **No build/test/product edit has been run or claimed.**
 
 ## Research and approval provenance
 

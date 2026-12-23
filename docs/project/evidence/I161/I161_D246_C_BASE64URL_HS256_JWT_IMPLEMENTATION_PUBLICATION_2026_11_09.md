@@ -1,7 +1,7 @@
 # I161 — D246-C strict Base64url and HS256 JWT implementation evidence
 
 **Date:** 2026-11-09  
-**Work item:** [I161 #1094](https://github.com/guillermomolina/protos/issues/1094), implementation child of [D246 #1072](https://github.com/guillermomolina/protos/issues/1072).  
+**Work item:** [I161 #1094](https://github.com/protoslang/protos/issues/1094), implementation child of [D246 #1072](https://github.com/protoslang/protos/issues/1072).  
 **Design authority:** [D246-C ratified decision](../../decisions/language/D246_STRICT_HS256_JWT_C_RATIFIED_2026_11_07.md).  
 **PROTOS_REVISION:** `a5d8c7a0b8f8dcd3dfc96c9c055cc8b36b16d49b`  
 **Implementation version:** `0.3.457-SNAPSHOT`; **normative specification revision:** `0.1.500`.  

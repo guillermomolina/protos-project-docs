@@ -4,7 +4,7 @@ Date: 2026-12-02. Non-normative implementation and closure evidence.
 
 ## Publication identity
 
-- Owning issue: [TOOL016 #1237](https://github.com/guillermomolina/protos/issues/1237).
+- Owning issue: [TOOL016 #1237](https://github.com/protoslang/protos/issues/1237).
 - PROTOS_REVISION: [ea056158166b9c281855697a3d44661689fe1de9](https://github.com/guillermomolina/protos/commit/ea056158166b9c281855697a3d44661689fe1de9).
 - Commit: `TOOL016: Derive Standard Library progress groups from canonical library ownership`.
 - Implementation version: `0.4.261-SNAPSHOT`, matching the published root changelog.

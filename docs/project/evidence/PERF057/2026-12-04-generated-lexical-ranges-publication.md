@@ -4,7 +4,7 @@ Date: 2026-12-04.
 
 ## Publication and scope
 
-- Owning issue: [PERF057 #1286](https://github.com/guillermomolina/protos/issues/1286).
+- Owning issue: [PERF057 #1286](https://github.com/protoslang/protos/issues/1286).
 - PROTOS_REVISION: [df0cf5867b85804b9e163e6ecaa9e435042541cf](https://github.com/guillermomolina/protos/commit/df0cf5867b85804b9e163e6ecaa9e435042541cf).
 - Source version: 0.4.285-SNAPSHOT; not a distributed release claim.
 - Commit: PERF057: replace manual lexical accessors with generated Truffle ranges.
@@ -41,4 +41,4 @@ The initial PEGraphDecode graphs contained the field load; it was absent in the 
 
 ## Disposition and residual scope
 
-Published implementation accepted by owner with local checks green. No new comparative compilation-time, heap, Native Image or throughput measurements were acquired; no speedup is asserted. Do not repeat benchmarks solely for closure. Record the implementation-alignment result, the bounded PE elimination witness and remaining limitations without treating this as completed bootstrap serialization. [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241) retains exact candidate C technical ratification, and [I190 #1249](https://github.com/guillermomolina/protos/issues/1249) retains integrated metadata/constant-codec reconstruction, serialization replay, Native and cutover acceptance. Reuse the published change and probe evidence; do not overwrite active i190-b work, invent a new codec, or infer that either issue is unblocked. CI remains a separate publication-validation obligation.
+Published implementation accepted by owner with local checks green. No new comparative compilation-time, heap, Native Image or throughput measurements were acquired; no speedup is asserted. Do not repeat benchmarks solely for closure. Record the implementation-alignment result, the bounded PE elimination witness and remaining limitations without treating this as completed bootstrap serialization. [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241) retains exact candidate C technical ratification, and [I190 #1249](https://github.com/protoslang/protos/issues/1249) retains integrated metadata/constant-codec reconstruction, serialization replay, Native and cutover acceptance. Reuse the published change and probe evidence; do not overwrite active i190-b work, invent a new codec, or infer that either issue is unblocked. CI remains a separate publication-validation obligation.

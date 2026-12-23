@@ -1,6 +1,6 @@
 # I140 — Human executor: one atomic D236-B1 Protos-first implementation
 
-**Type: IMPLEMENTATION, not research.** Product repository: `guillermomolina/protos` (two “mo” sequences), local checkout already at its intended HEAD. Source authority: ratified [D236 #1028](https://github.com/guillermomolina/protos/issues/1028), exact owner approval **“ok apruebo B1”** (2026-11-01), project-docs decision/evidence at SHA `55783cc92ebec20ba63c3b1c0ee027ce0178f325`. **Single one-slice I140 #1029**; no I140-A/B, no external repo reads/web required by the editor.
+**Type: IMPLEMENTATION, not research.** Product repository: `guillermomolina/protos` (two “mo” sequences), local checkout already at its intended HEAD. Source authority: ratified [D236 #1028](https://github.com/protoslang/protos/issues/1028), exact owner approval **“ok apruebo B1”** (2026-11-01), project-docs decision/evidence at SHA `55783cc92ebec20ba63c3b1c0ee027ce0178f325`. **Single one-slice I140 #1029**; no I140-A/B, no external repo reads/web required by the editor.
 
 Paired autonomous editing prompt: [I140_AGENT_ONE_SLICE_PROMPT.md](I140_AGENT_ONE_SLICE_PROMPT.md). Pass that document's **complete contents** to the editing agent. Merely passing a link would violate its no-other-repo/no-web independence; do not ask the agent to open project-docs. The agent reads only local Protos HEAD and edits; this human executor owns all command execution and product publication.
 

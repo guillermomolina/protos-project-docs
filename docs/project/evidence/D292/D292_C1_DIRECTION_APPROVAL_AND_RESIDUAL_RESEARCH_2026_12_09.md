@@ -1,8 +1,8 @@
 # D292-C1 — Direction approval and residual research checkpoint
 
 Date: 2026-12-09.
-Live owner: [D292 #1428](https://github.com/guillermomolina/protos/issues/1428).
-Origin: [INC001 #994](https://github.com/guillermomolina/protos/issues/994).
+Live owner: [D292 #1428](https://github.com/protoslang/protos/issues/1428).
+Origin: [INC001 #994](https://github.com/protoslang/protos/issues/994).
 PROTOS_REVISION (investigated snapshot): `f706f6b9725f87493138831e60461f1d77c61202`.
 
 **State: OWNER-APPROVED DIRECTION / OPEN RESIDUAL DESIGN. Not ratified. No implementation authorization.**
@@ -36,7 +36,7 @@ The screen sketches and numerical examples in the investigation were illustrativ
 - [ProtosCli.java](https://github.com/guillermomolina/protos/blob/f706f6b9725f87493138831e60461f1d77c61202/src/main/java/com/guillermomolina/protos/cli/ProtosCli.java#L400-L429): application permissions rejected for bundled tools; no existing general test native grant.
 - [ProtosTestLogicalCaseAttemptBridge.java](https://github.com/guillermomolina/protos/blob/f706f6b9725f87493138831e60461f1d77c61202/src/main/java/com/guillermomolina/protos/execution/tools/test/cases/ProtosTestLogicalCaseAttemptBridge.java), [ProtosPolyglotRuntimeHost.java](https://github.com/guillermomolina/protos/blob/f706f6b9725f87493138831e60461f1d77c61202/src/main/java/com/guillermomolina/protos/execution/host/embedding/ProtosPolyglotRuntimeHost.java) and [ProtosPolyglotProcessContext.java](https://github.com/guillermomolina/protos/blob/f706f6b9725f87493138831e60461f1d77c61202/src/main/java/com/guillermomolina/protos/execution/host/embedding/ProtosPolyglotProcessContext.java): Cases reuse the host and the host's provider registry. Blanket authorization could enlarge Case authority. FFI's RootActor restriction alone is insufficient because Cases have independent RootActors.
 - [FFI.md](https://github.com/guillermomolina/protos/blob/f706f6b9725f87493138831e60461f1d77c61202/spec/semantics/FFI.md): host authorization, trusted native code, no guest widening.
-- [D176 #674](https://github.com/guillermomolina/protos/issues/674), [watchdog facility](https://github.com/guillermomolina/protos/blob/f706f6b9725f87493138831e60461f1d77c61202/src/main/java/com/guillermomolina/protos/execution/tools/test/reporting/ProtosTestToolStalledCaseDiagnosticFacility.java) and [reporter](https://github.com/guillermomolina/protos/blob/f706f6b9725f87493138831e60461f1d77c61202/src/main/java/com/guillermomolina/protos/execution/tools/test/reporting/ProtosTestToolStalledCaseReporter.java): independent host watchdog, 30 seconds without terminal progress, maximum eight references plus omitted count, one report per episode; writes directly to stderr. Screen and stderr may contend. Direct host mutation of Actor-local Protos state is not an acceptable remedy.
+- [D176 #674](https://github.com/protoslang/protos/issues/674), [watchdog facility](https://github.com/guillermomolina/protos/blob/f706f6b9725f87493138831e60461f1d77c61202/src/main/java/com/guillermomolina/protos/execution/tools/test/reporting/ProtosTestToolStalledCaseDiagnosticFacility.java) and [reporter](https://github.com/guillermomolina/protos/blob/f706f6b9725f87493138831e60461f1d77c61202/src/main/java/com/guillermomolina/protos/execution/tools/test/reporting/ProtosTestToolStalledCaseReporter.java): independent host watchdog, 30 seconds without terminal progress, maximum eight references plus omitted count, one report per episode; writes directly to stderr. Screen and stderr may contend. Direct host mutation of Actor-local Protos state is not an acceptable remedy.
 
 ## Alternatives and prior-art findings retained
 

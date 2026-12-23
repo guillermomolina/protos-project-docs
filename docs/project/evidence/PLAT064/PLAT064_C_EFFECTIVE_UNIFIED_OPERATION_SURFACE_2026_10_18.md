@@ -1,6 +1,6 @@
 # PLAT064-C — Effective Bytecode DSL operation surface after I111 (source-only evidence)
 
-**Date:** 2026-10-18. **Issue:** [PLAT064-C/#915](https://github.com/guillermomolina/protos/issues/915); **parent:** [PLAT064/#911](https://github.com/guillermomolina/protos/issues/911).
+**Date:** 2026-10-18. **Issue:** [PLAT064-C/#915](https://github.com/protoslang/protos/issues/915); **parent:** [PLAT064/#911](https://github.com/protoslang/protos/issues/911).
 **Type:** INVESTIGATION; no design selection or implementation authorization.
 **Product snapshot / current HEAD checked during research:** [`edcb758fadb0e749cd45711cd664044d0b6db6bd`](https://github.com/guillermomolina/protos/commit/edcb758fadb0e749cd45711cd664044d0b6db6bd) (`0.3.377-SNAPSHOT`).
 **Evidence owner:** `guillermomolina/protos-project-docs:docs/project/evidence/PLAT064/`.
@@ -11,7 +11,7 @@
 
 ## Executive result and owner gate
 
-One `@GenerateBytecode` root remains after [I111/#919](https://github.com/guillermomolina/protos/issues/919): [`ProtosBytecodeRootNode.java`](https://github.com/guillermomolina/protos/blob/edcb758fadb0e749cd45711cd664044d0b6db6bd/src/main/java/com/guillermomolina/protos/execution/bytecode/activation/ProtosBytecodeRootNode.java). The historical 235/175/76 two-root counts are obsolete. I112 already owns `@Prolog`, `@EpilogReturn`, terminal `InvokeClosure*Tail`, and suspended-only continuation transport.
+One `@GenerateBytecode` root remains after [I111/#919](https://github.com/protoslang/protos/issues/919): [`ProtosBytecodeRootNode.java`](https://github.com/guillermomolina/protos/blob/edcb758fadb0e749cd45711cd664044d0b6db6bd/src/main/java/com/guillermomolina/protos/execution/bytecode/activation/ProtosBytecodeRootNode.java). The historical 235/175/76 two-root counts are obsolete. I112 already owns `@Prolog`, `@EpilogReturn`, terminal `InvokeClosure*Tail`, and suspended-only continuation transport.
 
 The current **declaration** census is **347 `@Operation` + 9 `@OperationProxy` = 356**. This is neither the number of generated quickened variants nor the number of instructions in guest programs. The source-emitter mapping examined yields **324 explicit `emitX`/`beginX` consumers**, **one additional Java-only required method owner** (`MaterializeReturnCarrier` from the epilogue), **one test/contractual direct Java consumer** (`AdmitsStraightLineSourceCall`), and **30 declarations in five `*Each` families without a demonstrated builder emission**. Classification: **325 REQUIRED; 1 TEST_ONLY_OR_CONTRACTUAL; 30 NO_CONSUMER_DEMONSTRATED; 0 assigned INCONCLUSIVE in this bounded census**. `NO_CONSUMER_DEMONSTRATED` does **not** assert that the backing Java protocol is dead or that elimination is safe.
 

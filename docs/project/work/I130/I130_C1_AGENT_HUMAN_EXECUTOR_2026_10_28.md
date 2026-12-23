@@ -1,7 +1,7 @@
 # I130-C1 — Portable TLS record-limit hardening: agent and Human Executor
 
 **WORK:** IMPLEMENTATION, exclusively in guillermomolina/protos.
-**Formal owner:** [I130 #977](https://github.com/guillermomolina/protos/issues/977), under [D220 #975](https://github.com/guillermomolina/protos/issues/975). No new Issue is required for this cohesive slice.
+**Formal owner:** [I130 #977](https://github.com/protoslang/protos/issues/977), under [D220 #975](https://github.com/protoslang/protos/issues/975). No new Issue is required for this cohesive slice.
 **Published TLS prerequisite:** protos@07ca92be06c7139cfff4b35c47b2452e2ff50e28 (I130-B; 0.3.416; global spec 0.1.478). On 2026-10-29 product HEAD had advanced to ce6cdec09a615a31edf668e22bd022be6cac2626 (I131 installer); use current local HEAD and preserve unrelated work.
 **Authority:** approved D220–S12 and normative current spec/io/TLS.md. This handoff is NON-NORMATIVE; it does not approve new semantics or close D220.
 

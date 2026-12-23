@@ -1,6 +1,6 @@
 # LIB025 — HTTP/1.1 single-request server: 0.3.404 publication and closure gate
 
-Date: 2026-10-25. Revision-bound, non-normative implementation evidence for [LIB025 #962](https://github.com/guillermomolina/protos/issues/962). The project owner confirms the published implementation and all local tests PASS, but **formal Issue closure remains pending** for the normative error-precedence clarification identified below.
+Date: 2026-10-25. Revision-bound, non-normative implementation evidence for [LIB025 #962](https://github.com/protoslang/protos/issues/962). The project owner confirms the published implementation and all local tests PASS, but **formal Issue closure remains pending** for the normative error-precedence clarification identified below.
 
 ## Exact published identity
 
@@ -66,14 +66,14 @@ The implementation's `attemptEmptyResponse(status, preserveOriginal)` follows th
 
 ## Coordination and closure disposition
 
-- [D215 #961](https://github.com/guillermomolina/protos/issues/961) was previously owner-ratified, normatively published, and **closed**. No D215 reopening or new semantic decision is implied by this narrow editorial reconciliation.
-- [LIB025 #962](https://github.com/guillermomolina/protos/issues/962) has its public 0.3.404 code shipped and maintainer-reported local tests green, but stays **open pending the already-approved normative correction** and verification of the issue's required integrated `make test` gate. Neither should be invented as already done.
+- [D215 #961](https://github.com/protoslang/protos/issues/961) was previously owner-ratified, normatively published, and **closed**. No D215 reopening or new semantic decision is implied by this narrow editorial reconciliation.
+- [LIB025 #962](https://github.com/protoslang/protos/issues/962) has its public 0.3.404 code shipped and maintainer-reported local tests green, but stays **open pending the already-approved normative correction** and verification of the issue's required integrated `make test` gate. Neither should be invented as already done.
 - HTTP client, TLS, public listener, untrusted Internet deployment and multi-request keep-alive are not part of the D215 single-request server implementation and are not silently marked completed.
 
 ## Exact references
 
-- [LIB025 formal issue #962](https://github.com/guillermomolina/protos/issues/962)
-- [D215 closed normative decision #961](https://github.com/guillermomolina/protos/issues/961)
+- [LIB025 formal issue #962](https://github.com/protoslang/protos/issues/962)
+- [D215 closed normative decision #961](https://github.com/protoslang/protos/issues/961)
 - [0.3.404 product commit](https://github.com/guillermomolina/protos/commit/01535c8609831bcca50da481583190b657242eda)
 - [0.3.403 private-message-head predecessor](LIB025_A_MESSAGE_HEAD_PUBLICATION_2026_10_25.md)
 - [Original D215 normative ratification evidence](../D215/D215_NORMATIVE_PUBLICATION_2026_10_25.md)

@@ -1,7 +1,7 @@
 # I091 — BigInteger containment and closure audit at 0.3.331-SNAPSHOT
 
 **Audit date:** 2026-10-10
-**Issue:** [I091 / #869](https://github.com/guillermomolina/protos/issues/869), **OPEN / NOT READY FOR CLOSURE**.
+**Issue:** [I091 / #869](https://github.com/protoslang/protos/issues/869), **OPEN / NOT READY FOR CLOSURE**.
 **Product revision:** `PROTOS_REVISION=ced3746f9664ec5ceb562461c077bdf0627e5663` ([immutable commit](https://github.com/guillermomolina/protos/commit/ced3746f9664ec5ceb562461c077bdf0627e5663)).
 **Published product version:** `0.3.331-SNAPSHOT`.
 **Parent product revision:** `70ee9504224c59c033c647f9185bf8fb9b266b93` (I092).

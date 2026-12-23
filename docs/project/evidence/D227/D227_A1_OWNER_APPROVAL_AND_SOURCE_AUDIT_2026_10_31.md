@@ -2,10 +2,10 @@
 
 **Classification:** bounded design approval, source inspection and counterexample evidence; **not** product implementation/validation evidence.
 
-- Formal design owner: [D227/#999](https://github.com/guillermomolina/protos/issues/999).
-- Consumer: [CLI011/#988](https://github.com/guillermomolina/protos/issues/988).
+- Formal design owner: [D227/#999](https://github.com/protoslang/protos/issues/999).
+- Consumer: [CLI011/#988](https://github.com/protoslang/protos/issues/988).
 - Ratified decision: [D227-A1 revised](../../decisions/tooling/D227_REPL_TAB_COMPLETION_CANDIDATE_AUTHORITY_AND_LIVE_SESSION_VISIBILITY.md).
-- Investigation log: [D227 investigation comment #6538204270](https://github.com/guillermomolina/protos/issues/999#issuecomment-6538204270).
+- Investigation log: [D227 investigation comment #6538204270](https://github.com/protoslang/protos/issues/999#issuecomment-6538204270).
 - Exact published product baseline inspected: [`guillermomolina/protos@0ff5c9828e64b9a127d945f4e2cb98053dcb7c23`](https://github.com/guillermomolina/protos/commit/0ff5c9828e64b9a127d945f4e2cb98053dcb7c23), not a new D227 or CLI011 publication.
 - Approval: explicit project-owner **"si apruebo D227-A1"**, 2026-10-31, following a report which recommended the **revised** candidate with the names-only, deferred-context, Actor-observation and conservative-incomplete-source constraints. The owner additionally authorized GitHub Issue coordination and bounded direct publication in `guillermomolina/protos-project-docs`.
 

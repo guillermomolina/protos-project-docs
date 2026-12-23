@@ -1,8 +1,8 @@
 # I168 — Document-local Go to Definition implementation publication and validation (2026-11-18)
 
 **Type:** revision-bound implementation evidence and validation checkpoint; not a final claim of installed VS Code F12 acceptance.
-**Owning work item:** [I168 / protos#1135](https://github.com/guillermomolina/protos/issues/1135).
-**Approved source-authority decision:** [D258-B / protos#1134](https://github.com/guillermomolina/protos/issues/1134), [ratified record](../../decisions/tooling/D258_UNBOUND_DOCUMENT_LOCAL_GO_TO_DEFINITION_AUTHORITY.md).
+**Owning work item:** [I168 / protos#1135](https://github.com/protoslang/protos/issues/1135).
+**Approved source-authority decision:** [D258-B / protos#1134](https://github.com/protoslang/protos/issues/1134), [ratified record](../../decisions/tooling/D258_UNBOUND_DOCUMENT_LOCAL_GO_TO_DEFINITION_AUTHORITY.md).
 **Exact published Protos implementation commit:** [`guillermomolina/protos@e59693eafa634f81eb5708a20925c3847ee41e52`](https://github.com/guillermomolina/protos/commit/e59693eafa634f81eb5708a20925c3847ee41e52).
 **Commit subject:** `I168: Prove local slot and own-member definitions with conservative context-write invalidation`.
 **Version recorded in that exact commit:** `0.4.167-SNAPSHOT` (`pom.xml`; `CHANGELOG.md` has matching I168 entry).

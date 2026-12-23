@@ -1,6 +1,6 @@
 # D251-A1 — Owner-approval provenance, comparison and GITHUB021 invariant audit
 
-**Date:** 2026-11-07. **Formal issue:** [D251 #1088](https://github.com/guillermomolina/protos/issues/1088). **Approved candidate:** A1 — explicit pending-Future suspension of Actor initial MODULE/SOURCE/bootstrap without an implicit Task or Actor reentrancy.
+**Date:** 2026-11-07. **Formal issue:** [D251 #1088](https://github.com/protoslang/protos/issues/1088). **Approved candidate:** A1 — explicit pending-Future suspension of Actor initial MODULE/SOURCE/bootstrap without an implicit Task or Actor reentrancy.
 
 **Exact published source baseline:** [`guillermomolina/protos@08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe).
 **Decision record:** [D251-A1 ratification](../../decisions/language/D251_ACTOR_INITIALIZATION_PENDING_FUTURE_SUSPENSION_A1_RATIFIED.md).

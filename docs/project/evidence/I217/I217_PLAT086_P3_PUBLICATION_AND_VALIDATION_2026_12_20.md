@@ -4,7 +4,7 @@ Date: 2026-12-20. Historical, non-normative implementation evidence.
 
 ## Publication identity
 
-- [I217 #1564](https://github.com/guillermomolina/protos/issues/1564); [D306 #1565](https://github.com/guillermomolina/protos/issues/1565).
+- [I217 #1564](https://github.com/protoslang/protos/issues/1564); [D306 #1565](https://github.com/protoslang/protos/issues/1565).
 - [PLAT086 ratification](https://github.com/guillermomolina/protos-project-docs/blob/3390b13368aca40f0955f2cb282b02f1a2cee2b6/docs/project/decisions/platform/PLAT086_P3_STACK_PRESERVING_EXECUTION_RATIFIED_2026_12_20.md); [D306-A ratification](https://github.com/guillermomolina/protos-project-docs/blob/208add683a201659f28e16207c8361083240a64d/docs/project/decisions/language/D306_A_SUSPENSION_WITHOUT_GUEST_THREADS_RATIFIED_2026_12_20.md).
 - [PR #1566](https://github.com/guillermomolina/protos/pull/1566), merged 2026-12-20 19:21:25 UTC.
 - PROTOS_REVISION: `05e0b4b3d4b20953c9d76ba04784c09a71351a49`.

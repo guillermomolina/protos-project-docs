@@ -4,7 +4,7 @@
 
 ## Identity and provenance
 
-- **Owning live issue:** [PERF037 / `guillermomolina/protos#851`](https://github.com/guillermomolina/protos/issues/851).
+- **Owning live issue:** [PERF037 / `guillermomolina/protos#851`](https://github.com/protoslang/protos/issues/851).
 - **Published product commit expected from capture path:** [`3e94ba7d01cf94852555d3daa18a3208d3908e35`](https://github.com/guillermomolina/protos/commit/3e94ba7d01cf94852555d3daa18a3208d3908e35), `PERF037-D: profile captured owner-frame selection branches (#851)`.
 - **Earlier D1 implementation evidence:** [published owner-frame branch profiling](PERF037_D1_PUBLISHED_OWNER_BRANCH_PROFILING_2026_10_09.md).
 - **Prior exact C revision:** `d88ed6b83e977a1bf02f425825a015e9e577ec3e`; accepted graph has 151 nodes.

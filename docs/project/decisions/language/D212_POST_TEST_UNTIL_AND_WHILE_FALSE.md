@@ -1,10 +1,10 @@
 # D212 — Post-test Closure loops, contextual suffix until, and pre-test whileFalse
 
 **Status:** RATIFIED language design (owner-approved 2026-10-21); I121-A and I121-B product publication complete by 2026-10-22. Normative ownership remains in `guillermomolina/protos/spec/`.
-**Issue:** [D212/#947](https://github.com/guillermomolina/protos/issues/947).
-**Implementation:** [I121/#948](https://github.com/guillermomolina/protos/issues/948), both A and B slices published: [A `dafee2cb`](https://github.com/guillermomolina/protos/commit/dafee2cb0c145fb6ed8a2a33ba8854526a448631) (`0.3.397-SNAPSHOT`, specification `0.1.467`) and [B `7af62b8`](https://github.com/guillermomolina/protos/commit/7af62b8394b04790b678029501031a12d9d13c4d) (`0.3.398-SNAPSHOT`, specification `0.1.468`).
-**Explicit approval:** Owner's active-chat statement: “Ok apruebo bodyClosure.untilFalse(conditionClosure) y untilTrue, y el sintactic sugar de untilTrue como {} until(condition). Y agregar el whileFalse”. Recorded without claiming the owner directly authored the [GitHub transcription](https://github.com/guillermomolina/protos/issues/947#issuecomment-6319758145).
-**Previous decision, narrowly reopened:** [D210/#941](https://github.com/guillermomolina/protos/issues/941), [cross-reference](https://github.com/guillermomolina/protos/issues/941#issuecomment-6319782484).
+**Issue:** [D212/#947](https://github.com/protoslang/protos/issues/947).
+**Implementation:** [I121/#948](https://github.com/protoslang/protos/issues/948), both A and B slices published: [A `dafee2cb`](https://github.com/guillermomolina/protos/commit/dafee2cb0c145fb6ed8a2a33ba8854526a448631) (`0.3.397-SNAPSHOT`, specification `0.1.467`) and [B `7af62b8`](https://github.com/guillermomolina/protos/commit/7af62b8394b04790b678029501031a12d9d13c4d) (`0.3.398-SNAPSHOT`, specification `0.1.468`).
+**Explicit approval:** Owner's active-chat statement: “Ok apruebo bodyClosure.untilFalse(conditionClosure) y untilTrue, y el sintactic sugar de untilTrue como {} until(condition). Y agregar el whileFalse”. Recorded without claiming the owner directly authored the [GitHub transcription](https://github.com/protoslang/protos/issues/947#issuecomment-6319758145).
+**Previous decision, narrowly reopened:** [D210/#941](https://github.com/protoslang/protos/issues/941), [cross-reference](https://github.com/protoslang/protos/issues/941#issuecomment-6319782484).
 **Evidence:** [D212 comparative evidence and invariant audit](../../evidence/D212/D212_LOOP_PROTOCOL_SYNTAX_RESEARCH_AND_INVARIANT_AUDIT_2026_10_21.md).
 **Authority:** Non-normative ratification record; normative ownership stays in `guillermomolina/protos/spec/`. The product commits above are verified; local `make test`/`make check` results are maintainer-reported, not independently run here.
 

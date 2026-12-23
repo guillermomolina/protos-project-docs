@@ -4,11 +4,11 @@
 
 ## Publication identities
 
-- Owning Issue: [BUG037 / protos#1131](https://github.com/guillermomolina/protos/issues/1131).
+- Owning Issue: [BUG037 / protos#1131](https://github.com/protoslang/protos/issues/1131).
 - Exact published product commit: [`guillermomolina/protos@afa18073e0fd48804c24b66c2d8d3e26aaa5cbcb`](https://github.com/guillermomolina/protos/commit/afa18073e0fd48804c24b66c2d8d3e26aaa5cbcb).
 - Commit subject: `BUG037: Admit carried-cell inline callbacks, keep transported cells for custom-selected callbacks, and complete logical Cases on host stack overflow`.
 - Product implementation version: **0.4.157-SNAPSHOT**; the same commit updates `pom.xml` and `CHANGELOG.md`.
-- Subsequent, independently owned HTTP test synchronization: [BUG038 / #1132](https://github.com/guillermomolina/protos/issues/1132), product [`91b92332f6870fd9f0903c829c2728a644d0dca4`](https://github.com/guillermomolina/protos/commit/91b92332f6870fd9f0903c829c2728a644d0dca4) / 0.4.158-SNAPSHOT.
+- Subsequent, independently owned HTTP test synchronization: [BUG038 / #1132](https://github.com/protoslang/protos/issues/1132), product [`91b92332f6870fd9f0903c829c2728a644d0dca4`](https://github.com/guillermomolina/protos/commit/91b92332f6870fd9f0903c829c2728a644d0dca4) / 0.4.158-SNAPSHOT.
 
 ## Actual published delta
 
@@ -39,7 +39,7 @@ The integrated failure was `ProtosHttpHostFactoryIntegrationTest.rootActorFailur
 
 ## Boundaries and disposition
 
-- The Test Tool fix establishes **Future completion on host overflow**, not that every recursive Protos program executes 10,000 nested calls successfully. [BUG008 / #681](https://github.com/guillermomolina/protos/issues/681) owns historical deep-recursion stack behavior.
+- The Test Tool fix establishes **Future completion on host overflow**, not that every recursive Protos program executes 10,000 nested calls successfully. [BUG008 / #681](https://github.com/protoslang/protos/issues/681) owns historical deep-recursion stack behavior.
 - The published commit deliberately includes compiler/callback changes alongside the Test Tool correction; this evidence reports the actual published delta rather than claiming they were separately committed.
 - No Native executable run or benchmark improvement is inferred from the 24 focused Java tests.
 - This snapshot is not a new release, branch, tag or normative design decision. Live Issue state and closure belong to the linked GitHub Issue.

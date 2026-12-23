@@ -1,8 +1,8 @@
 # I129-A — Private HTTP facility `invokable` deduplication (0.3.411)
 
 **Recorded:** 2026-10-28. **Role:** exact-revision implementation and human-validation evidence; not normative authority.
-**Implementation issue:** [I129 #974](https://github.com/guillermomolina/protos/issues/974).
-**Ratified decision:** [D219-B #973](https://github.com/guillermomolina/protos/issues/973), with [owner-approved decision record](../../work/D219/D219_PRIVATE_RUNTIME_CAPABILITIES_RATIFICATION_2026_10_28.md).
+**Implementation issue:** [I129 #974](https://github.com/protoslang/protos/issues/974).
+**Ratified decision:** [D219-B #973](https://github.com/protoslang/protos/issues/973), with [owner-approved decision record](../../work/D219/D219_PRIVATE_RUNTIME_CAPABILITIES_RATIFICATION_2026_10_28.md).
 **Exact published Protos revision:** [`guillermomolina/protos@7f3113ad5c29a15584053c6440640bff6911e60a`](https://github.com/guillermomolina/protos/commit/7f3113ad5c29a15584053c6440640bff6911e60a) on `main`.
 **Implementation version:** `0.3.411-SNAPSHOT`. **Specification:** unchanged by I129.
 **Product commit title:** `I129-A: remove redundant invokable from ProtosHttpAsyncFacility in favor of provides(value, \"call\") (0.3.411)`.

@@ -1,6 +1,6 @@
 # I123 — Post-I124 SIMD assessment and owner-approved deferral C (2026-10-25)
 
-**Role:** revision-bound, non-normative investigation and decision evidence. **Owner:** [I123 #960](https://github.com/guillermomolina/protos/issues/960). **Related platform decision:** [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959). **Implemented baseline:** [I124 #963](https://github.com/guillermomolina/protos/issues/963).
+**Role:** revision-bound, non-normative investigation and decision evidence. **Owner:** [I123 #960](https://github.com/protoslang/protos/issues/960). **Related platform decision:** [PLAT068 #959](https://github.com/protoslang/protos/issues/959). **Implemented baseline:** [I124 #963](https://github.com/protoslang/protos/issues/963).
 
 **Owner decision:** on 2026-10-25, after receiving the bounded I123 investigation recommending **C — retain I124 and defer SIMD**, the maintainer explicitly answered **“apruebo C”**. This accepts a no-further-implementation disposition for the present evidence, **not** evidence that SIMD is absent, that it is emitted, or that speedup has been demonstrated. It does not authorize a new CPU/GPU/backend implementation.
 
@@ -48,8 +48,8 @@ Two **proposed, not executed** human Surefire runs were bounded to approximately
 **C — Keep I124 and defer SIMD implementation.** The present production kernel remains authoritative. The evidence fails to establish (A) that the kernel already emits packed SIMD arithmetic or (B) sufficient production-representative benefit to justify immediate column-lane implementation. This is a decision under uncertainty, **not a negative hardware capability finding**.
 
 - Do **not** create a new `Ixxx`, replace `floatMatmul`, add Java Vector API, FMA, GPU/BLAS/native machinery, public dtype, or new runtime flags.
-- Keep [I123 #960](https://github.com/guillermomolina/protos/issues/960) **open but paused**: the source diagnostics are published, yet its original stable guest baseline/attribution and compiler-evidence acceptance remain unsatisfied. Pausing does not falsify completion or delete those acceptance criteria.
-- Keep [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959) **open** with prior R2-Float ratification intact. Its SIMD branch is deferred; separate CPU matrix ISA/native/GPU questions are not decided by C.
+- Keep [I123 #960](https://github.com/protoslang/protos/issues/960) **open but paused**: the source diagnostics are published, yet its original stable guest baseline/attribution and compiler-evidence acceptance remain unsatisfied. Pausing does not falsify completion or delete those acceptance criteria.
+- Keep [PLAT068 #959](https://github.com/protoslang/protos/issues/959) **open** with prior R2-Float ratification intact. Its SIMD branch is deferred; separate CPU matrix ISA/native/GPU questions are not decided by C.
 - Reconsider a narrowly scoped R2 `floatMatmul` column-lane slice only upon new direct method-linked compiler evidence and/or stable protocol/guest cost attribution demonstrating non-marginal benefit, while retaining every D214-F1 invariant and obtaining a separate owner implementation approval.
 - GITHUB021 consistency: **PASS for non-change**. The selection preserves all eight earlier C1/S1 constraints; no approved R2 behavior is superseded.
 

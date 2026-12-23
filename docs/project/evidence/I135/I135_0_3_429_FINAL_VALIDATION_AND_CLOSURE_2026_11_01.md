@@ -1,13 +1,13 @@
 # I135 — Final maintainer validation attestation and closure, 0.3.429
 
-**Date:** 2026-11-01. **Evidence class:** later, independently attributable maintainer attestation for [I135 #1012](https://github.com/guillermomolina/protos/issues/1012), following the [initial publication evidence](I135_0_3_429_CORE_INTEGER_BITWISE_PUBLICATION_2026_11_01.md). This record is non-normative; it preserves the original record as a faithful snapshot of what was known at that time rather than editing its previously unconfirmed test results.
+**Date:** 2026-11-01. **Evidence class:** later, independently attributable maintainer attestation for [I135 #1012](https://github.com/protoslang/protos/issues/1012), following the [initial publication evidence](I135_0_3_429_CORE_INTEGER_BITWISE_PUBLICATION_2026_11_01.md). This record is non-normative; it preserves the original record as a faithful snapshot of what was known at that time rather than editing its previously unconfirmed test results.
 
 ## Immutable product and decision identities
 
 - **Product:** [`guillermomolina/protos@fba47c40c4b79b6e580df1c1f78a3fcecbd067e2`](https://github.com/guillermomolina/protos/commit/fba47c40c4b79b6e580df1c1f78a3fcecbd067e2); confirmed GitHub `main` HEAD when this final attestation was prepared.
 - **Publication message:** `I135: implement Core Integer bitwise messages (0.3.429)`.
 - **Implementation version:** `0.3.429-SNAPSHOT`; **normative spec revision:** `0.1.484`.
-- **Authority:** ratified [D230-C1](../../decisions/language/D230_CORE_INTEGER_BITWISE_OPERATIONS_C1.md), [D230 #1011](https://github.com/guillermomolina/protos/issues/1011), completed and published by the one atomic I135 commit.
+- **Authority:** ratified [D230-C1](../../decisions/language/D230_CORE_INTEGER_BITWISE_OPERATIONS_C1.md), [D230 #1011](https://github.com/protoslang/protos/issues/1011), completed and published by the one atomic I135 commit.
 - **Original documentation revision:** [`c2f13c51d92e33d640aa628bbf47b71df6914338`](https://github.com/guillermomolina/protos-project-docs/commit/c2f13c51d92e33d640aa628bbf47b71df6914338). Initial publication evidence intentionally reports integrated tests as `NOT_ATTESTED` **at that earlier checkpoint**.
 
 ## Human-executor validation outcome — newly attested
@@ -36,7 +36,7 @@ The maintainer had previously reported the focused I135 tests passing. For closu
 
 The published product is one atomic I135 implementation with ten files: six standard named Core Integer bitwise operations, signed-64 and arbitrary-precision behavior, SHA-256 migration, 16-case conformance source and registry, native-boundary architecture expectations, exact normative `VALUES_AND_COLLECTIONS.md` update, specification changelog, version and implementation changelog. No separate implementation slice or unresolved design candidate remains.
 
-Shared runtime/Core/library changes are **FULL executable impact** under `AGENTS.work/IMPLEMENTATION.md`; `make test` and `make check` are now both confirmed PASS by the human executor. Exact published product state and durable documentation cross-references were checked through GitHub. Therefore I135's validation/publication closure condition is satisfied; [I135 #1012](https://github.com/guillermomolina/protos/issues/1012) can be closed with reason `completed`. This record does not itself mutate live Issue state.
+Shared runtime/Core/library changes are **FULL executable impact** under `AGENTS.work/IMPLEMENTATION.md`; `make test` and `make check` are now both confirmed PASS by the human executor. Exact published product state and durable documentation cross-references were checked through GitHub. Therefore I135's validation/publication closure condition is satisfied; [I135 #1012](https://github.com/protoslang/protos/issues/1012) can be closed with reason `completed`. This record does not itself mutate live Issue state.
 
 ```text
 WORK_ITEM=I135

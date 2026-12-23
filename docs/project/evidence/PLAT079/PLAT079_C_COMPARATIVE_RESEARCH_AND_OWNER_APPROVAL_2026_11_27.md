@@ -1,7 +1,7 @@
 # PLAT079-C — Comparative research and owner approval evidence
 
 **Date:** 2026-11-27. **State:** direction selected, research/contract not complete.
-**Issue:** [PLAT079 #1206](https://github.com/guillermomolina/protos/issues/1206).
+**Issue:** [PLAT079 #1206](https://github.com/protoslang/protos/issues/1206).
 **Owner approval:** "APRUEBO PLAT079-C" in the active interaction after the seven-candidate proposal and explicit incomplete-research disclosure. No public chat permalink is available; this is a bounded record of the actual owner statement, not a fabricated GitHub owner comment or verbatim chat transcript.
 
 ## Revision-bound observations
@@ -9,7 +9,7 @@
 - Protos [facde992e6f6d9f11ae1a3ed64e9140a70976e50](https://github.com/guillermomolina/protos/tree/facde992e6f6d9f11ae1a3ed64e9140a70976e50).
 - Website [67d8e311452b98fa997d738cf5852c312e539e01](https://github.com/guillermomolina/protos-website/tree/67d8e311452b98fa997d738cf5852c312e539e01).
 - Website lock pins Protos sources at 9c56aba2c8b84a9c44440cb361db85b53fcf30b4 and [extension grammar at 82ceb83872b3ef25362b4b817352b088d21cee59](https://github.com/guillermomolina/protos-vscode-extension/blob/82ceb83872b3ef25362b4b817352b088d21cee59/syntaxes/protos.tmLanguage.json); grammar blob 7bb5fcce1fa11abccdfd20a9fb282dff60de40ce. These are distinct from the inspected Protos main revision, not deployment equivalence.
-- [Research checkpoint](https://github.com/guillermomolina/protos/issues/1206#issuecomment-7208663520) and [corpus checkpoint](https://github.com/guillermomolina/protos/issues/1206#issuecomment-7208676131).
+- [Research checkpoint](https://github.com/protoslang/protos/issues/1206#issuecomment-7208663520) and [corpus checkpoint](https://github.com/protoslang/protos/issues/1206#issuecomment-7208676131).
 
 Inspected Protos paths include root AGENTS.md; AGENTS.work/{DESIGN,REFERENCE,COORDINATION}.md; src/AGENTS.md, protos/AGENTS.md and spec/AGENTS.md; spec/PROTOS_GRAMMAR.md (targeted lexical/contextual sections), spec/PROTOS_LANGUAGE_SPEC.md and spec/semantics/VALUES_AND_COLLECTIONS.md (targeted String sections); docs/guide/library/{regex,text}.md; protos/lib/regex/regex/module.protos; tools/generate_unicode17_data.py; src/main/java/com/guillermomolina/protos/lexer/{ProtosLexer,Token,TokenType,TokenOccurrence,UnicodeXid,UnicodeData17}.java; source/SourceSpan.java; parser/ProtosParser.java and parser/ProtosParserSourceFacts.java search results; analysis/ProtosSourceLayoutView.java; execution/host/tooling/{ProtosSourceLayoutToolBridge,ProtosFormatterToolBootstrap}.java; protos/tools/formatter/main/module.protos; and lexical tests ProtosLexerTest, ProtosLexerSourceSpanTest, UnicodeXid17ConformanceTest and UnicodeNfc17ConformanceTest. The full applicable normative audit is not claimed complete.
 

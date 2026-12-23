@@ -1,6 +1,6 @@
 # PERF062 — Markdown optimization publication and acceptance
 
-Date: 2026-12-05. Non-normative evidence for the Markdown slice of [PERF062 #1313](https://github.com/guillermomolina/protos/issues/1313), not closure of the cross-library investigation.
+Date: 2026-12-05. Non-normative evidence for the Markdown slice of [PERF062 #1313](https://github.com/protoslang/protos/issues/1313), not closure of the cross-library investigation.
 
 ## Revision and publication
 
@@ -25,7 +25,7 @@ Maintainer-supplied local logs: `git diff HEAD --check` clean; `make test-protos
 
 [Required FULL CI 47548222525](https://github.com/guillermomolina/protos/actions/runs/47548222525): final attempt 2 completed successfully; 20/20 jobs PASS including `protos-pr-exhaustive`, four Java parallel shards, Java serial, compilerability, native-image, foreign providers and all eight Protos suite shards.
 
-Attempt 1 [Core shard 2 job 145762508197](https://github.com/guillermomolina/protos/actions/runs/47548222525/job/145762508197) reported 806/807 passing and infrastructure-aborted on the unchanged 10,000-deep recursive Closure regression. The test blob is identical at baseline and integrated revision (`4229f3af7e05d23bb2abc5f479e4ff1332f8f29f`). This is consistent with [BUG044 #1225](https://github.com/guillermomolina/protos/issues/1225), blocked by [upstream #15311](https://github.com/oracle/graal/issues/15311); the job log does not reveal the original exception. Successful retry is not a BUG044 fix or proof that the underlying problem is resolved.
+Attempt 1 [Core shard 2 job 145762508197](https://github.com/guillermomolina/protos/actions/runs/47548222525/job/145762508197) reported 806/807 passing and infrastructure-aborted on the unchanged 10,000-deep recursive Closure regression. The test blob is identical at baseline and integrated revision (`4229f3af7e05d23bb2abc5f479e4ff1332f8f29f`). This is consistent with [BUG044 #1225](https://github.com/protoslang/protos/issues/1225), blocked by [upstream #15311](https://github.com/oracle/graal/issues/15311); the job log does not reveal the original exception. Successful retry is not a BUG044 fix or proof that the underlying problem is resolved.
 
 ## Limits and disposition
 

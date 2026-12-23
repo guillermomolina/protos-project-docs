@@ -1,8 +1,8 @@
 # D217 — Actor-delegable TCP accept-only capability (M3-local)
 
 **Status:** **RATIFIED AND NORMATIVELY PUBLISHED** (2026-10-26); runtime implementation pending.
-**Canonical decision:** [D217 #965](https://github.com/guillermomolina/protos/issues/965).
-**Related dependent decision:** [D216 #964](https://github.com/guillermomolina/protos/issues/964) (continuous HTTP hosting).
+**Canonical decision:** [D217 #965](https://github.com/protoslang/protos/issues/965).
+**Related dependent decision:** [D216 #964](https://github.com/protoslang/protos/issues/964) (continuous HTTP hosting).
 **Original research baseline:** [`205420a03d4ebb1c5c125ca891c04147bd0c752c`](https://github.com/guillermomolina/protos/commit/205420a03d4ebb1c5c125ca891c04147bd0c752c), specification `0.1.472` (2026-10-25).
 **Exact normative publication:** [`5f95dc086fc9bc853afb712915db47ab28547417`](https://github.com/guillermomolina/protos/commit/5f95dc086fc9bc853afb712915db47ab28547417), specification **`0.1.473`** (2026-10-26).
 **Publication evidence:** [D217 specification 0.1.473](../../evidence/D217/D217_SPEC_0_1_473_PUBLICATION_2026_10_26.md).

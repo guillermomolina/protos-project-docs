@@ -1,8 +1,8 @@
 # I093-B1 — Published TCP connect host-descriptor and Actor-completion boundary
 
 - **Date:** 2026-10-14.
-- **Work item:** [I093 / guillermomolina/protos#873](https://github.com/guillermomolina/protos/issues/873).
-- **Related architectural audit:** [AUD020 / #872](https://github.com/guillermomolina/protos/issues/872).
+- **Work item:** [I093 / guillermomolina/protos#873](https://github.com/protoslang/protos/issues/873).
+- **Related architectural audit:** [AUD020 / #872](https://github.com/protoslang/protos/issues/872).
 - **Prior handoff:** [AUD020 source-pinned I093-B review](../AUD020/AUD020_I093_B_DESCRIPTOR_AND_ACTOR_HANDOFF_SOURCE_REVIEW_2026_10_14.md), published at `d11a7ce55233e3ede7d213da3a72c351e4a81d34`.
 - **PROTOS_REVISION:** `cf39ddbc0921a2af0f99bcb68a396e40a03a99a5` ([published product commit](https://github.com/guillermomolina/protos/commit/cf39ddbc0921a2af0f99bcb68a396e40a03a99a5)).
 - **Implementation version:** `0.3.354-SNAPSHOT`.

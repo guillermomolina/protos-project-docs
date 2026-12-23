@@ -1,10 +1,10 @@
 # D216 — Optional continuous HTTP/1.1 hosting contract
 
 **Status:** **RATIFIED AND NORMATIVELY PUBLISHED** (2026-10-27).
-**Owning decision:** [D216 #964](https://github.com/guillermomolina/protos/issues/964).
+**Owning decision:** [D216 #964](https://github.com/protoslang/protos/issues/964).
 **Exact normative publication:** [`guillermomolina/protos@636e545de6f8ae193940d6a2138b08889c91472e`](https://github.com/guillermomolina/protos/commit/636e545de6f8ae193940d6a2138b08889c91472e), specification **0.1.474**.
-**Previous TCP dependency:** [D217 #965](https://github.com/guillermomolina/protos/issues/965), specification 0.1.473; [I125 #966](https://github.com/guillermomolina/protos/issues/966) provides the implementation through product 0.3.407.
-**Previous single-request HTTP:** [D215 #961](https://github.com/guillermomolina/protos/issues/961) and [LIB025 #962](https://github.com/guillermomolina/protos/issues/962), unchanged.
+**Previous TCP dependency:** [D217 #965](https://github.com/protoslang/protos/issues/965), specification 0.1.473; [I125 #966](https://github.com/protoslang/protos/issues/966) provides the implementation through product 0.3.407.
+**Previous single-request HTTP:** [D215 #961](https://github.com/protoslang/protos/issues/961) and [LIB025 #962](https://github.com/protoslang/protos/issues/962), unchanged.
 
 This is a **non-normative decision record**. Authoritative semantics are in [`spec/io/HTTP.md` §15](https://github.com/guillermomolina/protos/blob/636e545de6f8ae193940d6a2138b08889c91472e/spec/io/HTTP.md), with the revision entry in [`spec/PROTOS_SPEC_CHANGELOG.md`](https://github.com/guillermomolina/protos/blob/636e545de6f8ae193940d6a2138b08889c91472e/spec/PROTOS_SPEC_CHANGELOG.md). This record does not implement the hosting module.
 

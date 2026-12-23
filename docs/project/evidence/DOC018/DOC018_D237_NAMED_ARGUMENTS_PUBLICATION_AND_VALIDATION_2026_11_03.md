@@ -1,6 +1,6 @@
 # DOC018 — D237 named arguments: immutable publication and validation evidence
 
-**Date:** 2026-11-03. **Formal owner:** [DOC018 #1040](https://github.com/guillermomolina/protos/issues/1040). **Evidence kind:** exact product publication identity, published change scope, and attributed maintainer validation (not an additional normative design decision).
+**Date:** 2026-11-03. **Formal owner:** [DOC018 #1040](https://github.com/protoslang/protos/issues/1040). **Evidence kind:** exact product publication identity, published change scope, and attributed maintainer validation (not an additional normative design decision).
 
 ## Published product identity
 
@@ -31,9 +31,9 @@
 
 ## Authority and closure provenance
 
-- [D237 #1038](https://github.com/guillermomolina/protos/issues/1038) and the immutable [ratified design record](../../decisions/language/D237_NAMED_ARGUMENTS_CONTEXTUAL_MIX_C_R3_RATIFIED.md) define the approved intent.
-- [I143 #1039](https://github.com/guillermomolina/protos/issues/1039) delivered the source grammar/runtime and normative specification prior to DOC018.
-- [DOC018 maintained work record](../../work/DOC018/DOC018_D237_NAMED_ARGUMENTS_LEARNING_COMPLETION_2026_11_03.md) describes the published instructional deliverable; [DOC018 #1040](https://github.com/guillermomolina/protos/issues/1040) is authoritative for live completion.
+- [D237 #1038](https://github.com/protoslang/protos/issues/1038) and the immutable [ratified design record](../../decisions/language/D237_NAMED_ARGUMENTS_CONTEXTUAL_MIX_C_R3_RATIFIED.md) define the approved intent.
+- [I143 #1039](https://github.com/protoslang/protos/issues/1039) delivered the source grammar/runtime and normative specification prior to DOC018.
+- [DOC018 maintained work record](../../work/DOC018/DOC018_D237_NAMED_ARGUMENTS_LEARNING_COMPLETION_2026_11_03.md) describes the published instructional deliverable; [DOC018 #1040](https://github.com/protoslang/protos/issues/1040) is authoritative for live completion.
 - A final Issue closure comment must reference **the exact docs-publication revision** after the record and navigation links are published and reread. An Issue comment alone is not a substitute for this record.
 
 ```text

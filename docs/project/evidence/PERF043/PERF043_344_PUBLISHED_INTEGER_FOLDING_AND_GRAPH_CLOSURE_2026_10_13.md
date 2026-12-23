@@ -2,7 +2,7 @@
 
 Date: 2026-10-13
 
-Formal authority: [PERF043/#877](https://github.com/guillermomolina/protos/issues/877).
+Formal authority: [PERF043/#877](https://github.com/protoslang/protos/issues/877).
 
 **Disposition:** completed bounded implementation and retained graph-evidence scope. No proven steady-state timing speedup is claimed.
 
@@ -60,4 +60,4 @@ The historical Protos difference (2,771 -> 42 nodes) is a real structural observ
 
 ## Closure boundary
 
-PERF043/#877's bounded source transformation, integrated correctness checks, exact-version publication and stable, raw-retained graph proof are completed. The independently scoped PERF040 numeric arithmetic and I095/PLAT057 general Closure inlining are not closed or reassigned by this record. Live formal closure and status belong exclusively to [PERF043/#877](https://github.com/guillermomolina/protos/issues/877).
+PERF043/#877's bounded source transformation, integrated correctness checks, exact-version publication and stable, raw-retained graph proof are completed. The independently scoped PERF040 numeric arithmetic and I095/PLAT057 general Closure inlining are not closed or reassigned by this record. Live formal closure and status belong exclusively to [PERF043/#877](https://github.com/protoslang/protos/issues/877).

@@ -2,8 +2,8 @@
 
 **Date:** 2026-11-07. **Status:** RATIFICATION EVIDENCE ONLY; no I154 source, build, Native TCP test or release was produced by this research/coordination work.
 
-- Decision: [D247/#1073](https://github.com/guillermomolina/protos/issues/1073).
-- Implementation: [I154/#1076](https://github.com/guillermomolina/protos/issues/1076).
+- Decision: [D247/#1073](https://github.com/protoslang/protos/issues/1073).
+- Implementation: [I154/#1076](https://github.com/protoslang/protos/issues/1076).
 - [Durable ratified contract](../../decisions/tooling/D247_EXPLICIT_NETWORK_ROOTACTOR_SERVICE_CLI_RATIFIED.md).
 - **Exact inspected Protos source:** [`8a6366e486d0b58b58cce17ce627734d9cadcc2d`](https://github.com/guillermomolina/protos/commit/8a6366e486d0b58b58cce17ce627734d9cadcc2d) (0.3.450-SNAPSHOT). HEAD advanced one I152 package-manifest migration from prior D247 baseline `9088e87d339558af168676a4dd3f31774e016b65`; that movement changed package files/docs, not the Network authority decision.
 

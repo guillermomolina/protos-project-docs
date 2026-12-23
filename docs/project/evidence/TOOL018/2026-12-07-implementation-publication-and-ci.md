@@ -4,7 +4,7 @@ Date: 2026-12-07. Non-normative implementation and closure evidence.
 
 ## Publication identity
 
-- Owning issue: [TOOL018 #1367](https://github.com/guillermomolina/protos/issues/1367), closed by the merge.
+- Owning issue: [TOOL018 #1367](https://github.com/protoslang/protos/issues/1367), closed by the merge.
 - Pull request: [#1368](https://github.com/guillermomolina/protos/pull/1368), squash-merged on 2026-12-07 at 08:37:36 UTC.
 - PROTOS_REVISION: [52c37d8a8bff0ec602657579ee1e5b43498148e3](https://github.com/guillermomolina/protos/commit/52c37d8a8bff0ec602657579ee1e5b43498148e3).
 - Validated PR head: [cc4261d3cef353466bce7414a04b9fbe7a9952b2](https://github.com/guillermomolina/protos/commit/cc4261d3cef353466bce7414a04b9fbe7a9952b2).

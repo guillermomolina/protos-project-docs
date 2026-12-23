@@ -1,9 +1,9 @@
 # I211 — Standalone cooperative interruption delivery
 
-Issue: [I211 #1493](https://github.com/guillermomolina/protos/issues/1493).
+Issue: [I211 #1493](https://github.com/protoslang/protos/issues/1493).
 Authority: [D297-C1-R1 selected contract](../../decisions/tooling/D297_C1_R1_STANDALONE_COOPERATIVE_INTERRUPTION_SELECTED_2026_12_13.md) at
 [013939c23bb35df19a0295bd9194c7039a898c8e](https://github.com/guillermomolina/protos-project-docs/commit/013939c23bb35df19a0295bd9194c7039a898c8e).
-Approval provenance: [D297 #1488 exact selection](https://github.com/guillermomolina/protos/issues/1488#issuecomment-7666181113).
+Approval provenance: [D297 #1488 exact selection](https://github.com/protoslang/protos/issues/1488#issuecomment-7666181113).
 
 ## Scope
 

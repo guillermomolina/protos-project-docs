@@ -1,6 +1,6 @@
 # PLAT064 — Cross-implementation Truffle Bytecode DSL infrastructure divergence triage (2026-10-17)
 
-**Owner:** [PLAT064 / #911](https://github.com/guillermomolina/protos/issues/911)  
+**Owner:** [PLAT064 / #911](https://github.com/protoslang/protos/issues/911)  
 **Type:** investigation-only platform evidence; **not** an implementation approval, design selection, test result, or performance claim.  
 **Product snapshot:** [`guillermomolina/protos@c00b36c0edaf6678b7d8101de3a405124f179644`](https://github.com/guillermomolina/protos/tree/c00b36c0edaf6678b7d8101de3a405124f179644).  
 **Declared Truffle/GraalVM dependency:** 25.4.4.1.1 (product `pom.xml`).  
@@ -13,12 +13,12 @@ This is a **multi-implementation, bounded host-framework integration audit**. It
 
 Binding constraints: product `AGENTS.md`, `AGENTS.work/DESIGN.md`, `AGENTS.work/REFERENCE.md`, `src/AGENTS.md`, `spec/AGENTS.md`, directly governing normative specification, and ratified platform decisions. In particular:
 
-- PLAT036 [#702](https://github.com/guillermomolina/protos/issues/702): frame-backed **single authority**, stable first-class execution contexts, captured lexical references and dynamic overflow.
-- D179 [#703](https://github.com/guillermomolina/protos/issues/703), I071 [#717](https://github.com/guillermomolina/protos/issues/717): **C0 was restored**; legal `PRESENT -> ABSENT` and subsequent creation are supported on open contexts. The earlier monotonic-C3 model is superseded.
-- PLAT042 [#760](https://github.com/guillermomolina/protos/issues/760) and PLAT043 [#763](https://github.com/guillermomolina/protos/issues/763): tagged semantic root versus untagged auxiliary root, with approved standard Boolean ownership exception. **Do not merge roots by inference**.
-- PLAT062 [#907](https://github.com/guillermomolina/protos/issues/907) owns Closure/call lowering; PLAT063 [#908](https://github.com/guillermomolina/protos/issues/908) owns emitted semantic-operation granularity.
-- AUD016 [#701](https://github.com/guillermomolina/protos/issues/701) is a completed earlier capability audit: consume its resolved findings, do not re-run or overwrite historical decisions.
-- I110 [#912](https://github.com/guillermomolina/protos/issues/912) is already independently **owner-authorized but not yet implemented**: include `boolean.class` in boxing elimination in both roots, without a speedup gate. Not a PLAT064 dependency or newly requested design decision.
+- PLAT036 [#702](https://github.com/protoslang/protos/issues/702): frame-backed **single authority**, stable first-class execution contexts, captured lexical references and dynamic overflow.
+- D179 [#703](https://github.com/protoslang/protos/issues/703), I071 [#717](https://github.com/protoslang/protos/issues/717): **C0 was restored**; legal `PRESENT -> ABSENT` and subsequent creation are supported on open contexts. The earlier monotonic-C3 model is superseded.
+- PLAT042 [#760](https://github.com/protoslang/protos/issues/760) and PLAT043 [#763](https://github.com/protoslang/protos/issues/763): tagged semantic root versus untagged auxiliary root, with approved standard Boolean ownership exception. **Do not merge roots by inference**.
+- PLAT062 [#907](https://github.com/protoslang/protos/issues/907) owns Closure/call lowering; PLAT063 [#908](https://github.com/protoslang/protos/issues/908) owns emitted semantic-operation granularity.
+- AUD016 [#701](https://github.com/protoslang/protos/issues/701) is a completed earlier capability audit: consume its resolved findings, do not re-run or overwrite historical decisions.
+- I110 [#912](https://github.com/protoslang/protos/issues/912) is already independently **owner-authorized but not yet implemented**: include `boolean.class` in boxing elimination in both roots, without a speedup gate. Not a PLAT064 dependency or newly requested design decision.
 - UPSTREAM004/BUG013 and Native guest JIT are **not** PLAT064's goal or acceptance gate.
 
 Normative counterexamples include captured-context removal/recreation, `PRESENT(null) != ABSENT`, lexical-before-receiver lookup, assignment destination fixed before RHS, parameter activation/default ordering, return-home/Task validity, Error handler consumption *before crossed ensure cleanup*, and **suspension is not scope exit**.
@@ -85,11 +85,11 @@ The `ISSUE-SLICE-BOUNDARY` rule permits dedicated child Issues because the scope
 
 | Child | Parent scope | Independent completion question |
 | --- | --- | --- |
-| [PLAT064-A / #913](https://github.com/guillermomolina/protos/issues/913) | 1, 2, 3, 16 | Are all materialized/frame-local accesses valid through scope, cached/uncached, yield, capture and escape? |
-| [PLAT064-B / #914](https://github.com/guillermomolina/protos/issues/914) | 4 | Which, if any, root lifecycle responsibilities exactly match standard DSL hooks? |
-| [PLAT064-C / #915](https://github.com/guillermomolina/protos/issues/915) | 5, 6, 7, 12 | Which declarations/operations are required or shared, and which have truly no current consumers? |
-| [PLAT064-D / #916](https://github.com/guillermomolina/protos/issues/916) | 8, 9 | Does helper tag infrastructure have actual debug/instrumentation consumers? |
-| [PLAT064-E / #917](https://github.com/guillermomolina/protos/issues/917) | 18 | Could supported Truffle APIs replace any custom source/trace responsibilities exactly? |
+| [PLAT064-A / #913](https://github.com/protoslang/protos/issues/913) | 1, 2, 3, 16 | Are all materialized/frame-local accesses valid through scope, cached/uncached, yield, capture and escape? |
+| [PLAT064-B / #914](https://github.com/protoslang/protos/issues/914) | 4 | Which, if any, root lifecycle responsibilities exactly match standard DSL hooks? |
+| [PLAT064-C / #915](https://github.com/protoslang/protos/issues/915) | 5, 6, 7, 12 | Which declarations/operations are required or shared, and which have truly no current consumers? |
+| [PLAT064-D / #916](https://github.com/protoslang/protos/issues/916) | 8, 9 | Does helper tag infrastructure have actual debug/instrumentation consumers? |
+| [PLAT064-E / #917](https://github.com/protoslang/protos/issues/917) | 18 | Could supported Truffle APIs replace any custom source/trace responsibilities exactly? |
 
 Investigation completion is **not** design ratification or implementation. If a finding is a routine internal framework-alignment change, propose an independently bounded `Ixxx` after owner direction. If it changes a ratified architecture or observable semantics, prepare the full GITHUB010 12-axis candidate comparison, explicit counterexamples and GITHUB021 invariant audit, then stop for the owner's decision. An investigation can conclude **KEEP**.
 
@@ -115,7 +115,7 @@ Counts above are **textual current-source observations** and selected-producer s
 ## PLAT064-A — Final child reconciliation (2026-10-17)
 
 **Update type:** additive, revision-pinned disposition to the historical triage snapshot above; this does not retroactively alter its preliminary findings.  
-**Owning child:** [PLAT064-A / #913](https://github.com/guillermomolina/protos/issues/913), native sub-issue of [PLAT064 / #911](https://github.com/guillermomolina/protos/issues/911).  
+**Owning child:** [PLAT064-A / #913](https://github.com/protoslang/protos/issues/913), native sub-issue of [PLAT064 / #911](https://github.com/protoslang/protos/issues/911).  
 **Fresh product baseline:** [`e07340c2ea6ac26278a04495e145a08e3bb2cd4d`](https://github.com/guillermomolina/protos/commit/e07340c2ea6ac26278a04495e145a08e3bb2cd4d) / `0.3.371-SNAPSHOT`.  
 **Dossier:** [PLAT064-A BCI/scope/materialized-local final KEEP evidence](PLAT064_A_BCI_SCOPE_MATERIALIZED_LOCAL_KEEP_2026_10_17.md).  
 **Owner disposition:** `KEEP / NO_ACTION`; no product mutation, new Ixxx, further speculative proof-search or performance gate.

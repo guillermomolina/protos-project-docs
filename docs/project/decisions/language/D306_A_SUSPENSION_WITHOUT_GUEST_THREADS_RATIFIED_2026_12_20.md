@@ -2,8 +2,8 @@
 
 Owner-selected and ratified design, 2026-12-20. Durable non-normative decision record. The normative text is in Protos commit `6aef96839` on branch `i217-task-threads` (unpublished at the time of recording). Implementation is delivered by I217-C.
 
-- Owning decision: [D306 #1565](https://github.com/guillermomolina/protos/issues/1565).
-- Triggering work: [I217 #1564](https://github.com/guillermomolina/protos/issues/1564), implementing [PLAT086 #1563](https://github.com/guillermomolina/protos/issues/1563).
+- Owning decision: [D306 #1565](https://github.com/protoslang/protos/issues/1565).
+- Triggering work: [I217 #1564](https://github.com/protoslang/protos/issues/1564), implementing [PLAT086 #1563](https://github.com/protoslang/protos/issues/1563).
 - Exact selection target: [decision packet](../../work/D306/D306_SUSPENSION_WITHOUT_GUEST_THREADS_PACKET.md), candidate A.
 
 ## Approval and precedence

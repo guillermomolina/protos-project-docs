@@ -1,6 +1,6 @@
 # PLAT070 — Truffle direct unwind for internal control transfers
 
-- Decision: [PLAT070 / #1049](https://github.com/guillermomolina/protos/issues/1049).
+- Decision: [PLAT070 / #1049](https://github.com/protoslang/protos/issues/1049).
 - Selection: **`ADOPT_UNWIND_EXCEPTIONS`**, as implemented in main.
 - Approval: 2026-12-21. The candidate was presented as already implemented in main: direct unwind for `ProtosNonLocalReturnException` and `ProtosTaskCancellationException`, with active `TryFinally` cleanup and no visibility to guest `catch` handlers. The project owner then explicitly approved it ("sí, apruebo el diseño, cerrá PLAT070"). This reports approval in the active interaction. It is not a fabricated owner comment, and it is not inferred from the earlier implementation commit.
 - Product revision at approval: [`05e0b4b3d4b20953c9d76ba04784c09a71351a49`](https://github.com/guillermomolina/protos/tree/05e0b4b3d4b20953c9d76ba04784c09a71351a49) (0.4.305-SNAPSHOT).
@@ -35,4 +35,4 @@ DECISION_INVARIANT_CONSISTENCY=PASS
 ## Limits
 
 - No pre/post performance measurement was reported. Removing the stack walk on a valid non-local return is a verified mechanism, not a measured speedup.
-- [BUG025 / #940](https://github.com/guillermomolina/protos/issues/940) was closed on its own evidence. [PLAT071 / #1054](https://github.com/guillermomolina/protos/issues/1054), dynamic guest Error catch classification, remains independent. [PLAT069 / #1048](https://github.com/guillermomolina/protos/issues/1048) is closed and unaffected.
+- [BUG025 / #940](https://github.com/protoslang/protos/issues/940) was closed on its own evidence. [PLAT071 / #1054](https://github.com/protoslang/protos/issues/1054), dynamic guest Error catch classification, remains independent. [PLAT069 / #1048](https://github.com/protoslang/protos/issues/1048) is closed and unaffected.

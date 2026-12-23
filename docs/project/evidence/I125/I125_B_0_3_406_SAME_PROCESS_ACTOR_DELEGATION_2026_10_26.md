@@ -1,8 +1,8 @@
 # I125-B — same-Process Actor.spawn TcpAcceptor delegation checkpoint (0.3.406)
 
 **Date:** 2026-10-26. **Role:** published implementation evidence, not normative authority.
-**Owning implementation:** [I125 #966](https://github.com/guillermomolina/protos/issues/966) (OPEN for final end-to-end conformance/closure).
-**Ratified design:** [D217 #965](https://github.com/guillermomolina/protos/issues/965), [specification 0.1.473](https://github.com/guillermomolina/protos/commit/5f95dc086fc9bc853afb712915db47ab28547417).
+**Owning implementation:** [I125 #966](https://github.com/protoslang/protos/issues/966) (OPEN for final end-to-end conformance/closure).
+**Ratified design:** [D217 #965](https://github.com/protoslang/protos/issues/965), [specification 0.1.473](https://github.com/guillermomolina/protos/commit/5f95dc086fc9bc853afb712915db47ab28547417).
 **Exact product publication:** [`guillermomolina/protos@da71217a4d4ecaba4b399e905aee119aef9d14fd`](https://github.com/guillermomolina/protos/commit/da71217a4d4ecaba4b399e905aee119aef9d14fd), **0.3.406-SNAPSHOT**.
 **Parent product commit:** [I125-A `bc3730539d73c94bb0f95cb9b699e4f2de0dde2d`](https://github.com/guillermomolina/protos/commit/bc3730539d73c94bb0f95cb9b699e4f2de0dde2d).
 **Source verification:** GitHub's exact product commit, main ref, changed-path inventory, and selected runtime/coverage files were inspected. No local tests were independently executed by this coordinator.
@@ -16,7 +16,7 @@ The 15-file product commit implements the ratified **same-Process, Actor.spawn-i
 - `ProtosTcpAcceptorValue`, `ProtosTcpListenerFlow`, `ProtosNetworkAcquisitionInvocation`, `ProtosIoOperation` and `ProtosIoLifecycle` support the shared logical listener with an operation, Future, and accepted connection owned by the accepting Actor. The listener owner alone retains close authority.
 - Cancellation, cutover and discarded committed completions retire the lifecycle registration and release an undelivered host connection without duplication. A dropped foreign operation does not indefinitely hold listener close.
 - TCP listener release callbacks not reported synchronously from the owner's own close call are published through the existing owner-targeted queue; guest `IOError` construction and close Future settlement happen in the owner domain. A terminating owner uses host-only cleanup. This mode is TCP-listener opt-in; Filesystem/Text I/O families retain their existing lifecycle behavior.
-- No continuous `std:http` API, cross-Process acceptor RPC, ambient Network authority or generic live-socket transfer was added. The separate [D216 #964](https://github.com/guillermomolina/protos/issues/964) remains open for an exact HTTP hosting contract.
+- No continuous `std:http` API, cross-Process acceptor RPC, ambient Network authority or generic live-socket transfer was added. The separate [D216 #964](https://github.com/protoslang/protos/issues/964) remains open for an exact HTTP hosting contract.
 
 ## Verified changed-path and test evidence
 

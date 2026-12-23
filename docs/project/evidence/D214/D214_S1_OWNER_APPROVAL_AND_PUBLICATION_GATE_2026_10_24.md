@@ -1,6 +1,6 @@
 # D214-S1 — owner approval and normative-publication gate (2026-10-24)
 
-**Formal owner:** [D214/#955](https://github.com/guillermomolina/protos/issues/955) — **OPEN**, `status:in-progress`. **Approval record:** [GitHub comment 6380265698](https://github.com/guillermomolina/protos/issues/955#issuecomment-6380265698). **Durable selected semantics:** [D214 C1/S1 decision](../../decisions/language/D214_VECTOR_MATRIX.md).
+**Formal owner:** [D214/#955](https://github.com/protoslang/protos/issues/955) — **OPEN**, `status:in-progress`. **Approval record:** [GitHub comment 6380265698](https://github.com/protoslang/protos/issues/955#issuecomment-6380265698). **Durable selected semantics:** [D214 C1/S1 decision](../../decisions/language/D214_VECTOR_MATRIX.md).
 
 ## Provenance and scope
 

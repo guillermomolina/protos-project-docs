@@ -5,9 +5,9 @@ Date: 2026-11-25
 Status: owner-selected and ratified design; normative specification and executable
 implementation pending in guillermomolina/protos.
 
-Design authority: [D263 / #1172](https://github.com/guillermomolina/protos/issues/1172).
+Design authority: [D263 / #1172](https://github.com/protoslang/protos/issues/1172).
 Exact candidate and comparative evidence:
-[research packet](https://github.com/guillermomolina/protos/issues/1172#issuecomment-7154024506).
+[research packet](https://github.com/protoslang/protos/issues/1172#issuecomment-7154024506).
 
 `PROTOS_REVISION=510a2c71e9c62cc3c147dea447c70d26e18d9d36` (investigation and
 ratification baseline, not an implementation publication).

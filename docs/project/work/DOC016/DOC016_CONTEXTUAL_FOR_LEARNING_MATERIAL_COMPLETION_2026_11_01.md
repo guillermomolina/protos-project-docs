@@ -1,6 +1,6 @@
 # DOC016 — Contextual for guide, tutorial and cookbook: completed
 
-**Owner:** [DOC016 #1032](https://github.com/guillermomolina/protos/issues/1032). **Date:** 2026-11-01. **Classification:** documentation, not new syntax or runtime work. **Published product revision:** [fadb184409fc9b985e19db4a75ca76461592ff6b](https://github.com/guillermomolina/protos/commit/fadb184409fc9b985e19db4a75ca76461592ff6b) (DOC016: add Protos-first contextual for tutorial, example and guide links).
+**Owner:** [DOC016 #1032](https://github.com/protoslang/protos/issues/1032). **Date:** 2026-11-01. **Classification:** documentation, not new syntax or runtime work. **Published product revision:** [fadb184409fc9b985e19db4a75ca76461592ff6b](https://github.com/guillermomolina/protos/commit/fadb184409fc9b985e19db4a75ca76461592ff6b) (DOC016: add Protos-first contextual for tutorial, example and guide links).
 
 ## Published result
 
@@ -15,6 +15,6 @@ The product commit (parent I141 at 1c774003a2c697b7c2adae9967b562872b8d652a) con
 
 The maintainer reported the DOC016 commit pushed, clean git diff --check, make test PASS and make check PASS locally. The coordinator independently verified the exact published GitHub commit and seven-path delta, the published tutorial, example, control-flow guide and the existing CLI learning-material discovery mechanism. The assistant did not execute commands, standalone programs, integrated tests or Native Image checks. Exact stdout comparison was not separately attested; printed expected outputs remain expectations.
 
-The language implementation is previously completed [I141 #1030](https://github.com/guillermomolina/protos/issues/1030), founded on [D231 #1013](https://github.com/guillermomolina/protos/issues/1013), product version 0.3.435-SNAPSHOT and normative revision 0.1.490. Ordinary first-party source migration remains independently owned by [I142 #1033](https://github.com/guillermomolina/protos/issues/1033).
+The language implementation is previously completed [I141 #1030](https://github.com/protoslang/protos/issues/1030), founded on [D231 #1013](https://github.com/protoslang/protos/issues/1013), product version 0.3.435-SNAPSHOT and normative revision 0.1.490. Ordinary first-party source migration remains independently owned by [I142 #1033](https://github.com/protoslang/protos/issues/1033).
 
 See the [revision-bound evidence](../../evidence/DOC016/DOC016_PROTOS_FIRST_CONTEXTUAL_FOR_PUBLICATION_AND_VALIDATION_2026_11_01.md). The live DOC016 Issue records the exact published project-record revision after readback and owns closure.

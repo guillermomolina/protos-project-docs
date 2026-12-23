@@ -2,8 +2,8 @@
 
 **Kind:** non-normative, immutable implementation/publication evidence. No public semantic decision, independent test execution, performance benchmark, or full I093-C acceptance is asserted.
 
-- **Implementation issue:** [I093/#873](https://github.com/guillermomolina/protos/issues/873).
-- **Audit owner:** [AUD020/#872](https://github.com/guillermomolina/protos/issues/872) (independently OPEN).
+- **Implementation issue:** [I093/#873](https://github.com/protoslang/protos/issues/873).
+- **Audit owner:** [AUD020/#872](https://github.com/protoslang/protos/issues/872) (independently OPEN).
 - **PROTOS_REVISION:** `8c1a54c9bfff2b09deb693eab8ad8fa11b18f0ff` ([published product commit](https://github.com/guillermomolina/protos/commit/8c1a54c9bfff2b09deb693eab8ad8fa11b18f0ff)).
 - **Parent checkpoint:** I093-B2 at `f8e2d4e3dcf9b5e13d4850e14605248cae326125` ([publication evidence](./I093_B2_TCP_LISTEN_ACCEPT_HOST_DESCRIPTOR_ACTOR_COMPLETION_PUBLICATION_2026_10_14.md)).
 - **Implementation version:** `0.3.356-SNAPSHOT` (`pom.xml` and `CHANGELOG.md` in the same product commit).

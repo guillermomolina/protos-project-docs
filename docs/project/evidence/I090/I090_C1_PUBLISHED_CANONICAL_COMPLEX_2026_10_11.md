@@ -1,7 +1,7 @@
 # I090-C1 — Published canonical Complex numeric family, exact components and isolated transfer
 
 **Record date:** 2026-10-11  
-**Formal implementation issue:** [I090 / #868](https://github.com/guillermomolina/protos/issues/868)  
+**Formal implementation issue:** [I090 / #868](https://github.com/protoslang/protos/issues/868)  
 **Ratified language decision:** [D197-C](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md)  
 **Architecture:** PLAT056-C primitive-first numeric execution  
 **PROTOS_REVISION:** `c75dea75b8db045eb6833aeab1d5b8710eaa0556`  
@@ -42,7 +42,7 @@ I091/PLAT056 physical containment, independent networking work I093, and PERF040
 ## Exact-revision links
 
 - [I090-C1 product commit](https://github.com/guillermomolina/protos/commit/c75dea75b8db045eb6833aeab1d5b8710eaa0556)
-- [I090 implementation issue](https://github.com/guillermomolina/protos/issues/868)
+- [I090 implementation issue](https://github.com/protoslang/protos/issues/868)
 - [D197 approved numeric-tower decision](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md)
 - [I090-B published evidence](I090_B_PUBLISHED_EXACT_FRACTION_ARITHMETIC_2026_10_11.md)
 - [I090-A published evidence](I090_A_PUBLISHED_SMALL_AND_BIG_INTEGER_FAMILIES_2026_10_11.md)

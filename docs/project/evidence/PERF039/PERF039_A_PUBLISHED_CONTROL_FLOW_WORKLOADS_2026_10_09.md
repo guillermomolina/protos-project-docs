@@ -2,7 +2,7 @@
 
 **Role:** Revision-bound, non-normative benchmark implementation evidence. The live issue in `guillermomolina/protos` controls status and closure; this record does not define Protos semantics.
 
-- **Issue:** [PERF039 / #858](https://github.com/guillermomolina/protos/issues/858).
+- **Issue:** [PERF039 / #858](https://github.com/protoslang/protos/issues/858).
 - **Implementation repository:** `guillermomolina/protos-benchmarks`.
 - **Verified published commit:** [`175e5b2c4bf740164cdef1f02b40e2165b61afcd`](https://github.com/guillermomolina/protos-benchmarks/commit/175e5b2c4bf740164cdef1f02b40e2165b61afcd), message `PERF039-A: add minimal ifTrue and whileTrue workloads`; inspected as `main` at evidence preparation.
 - **Product repository:** `guillermomolina/protos` — no product implementation or specification files are changed by this benchmark commit.

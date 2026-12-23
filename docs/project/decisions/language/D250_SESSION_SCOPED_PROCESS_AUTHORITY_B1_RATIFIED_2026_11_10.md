@@ -2,8 +2,8 @@
 
 **Status: RATIFIED — D250-B1 (owner approval, 2026-11-10).** This is a durable **non-normative** decision record about the semantics and hosting boundary of Protos execution domains. Observable semantics remain authoritative only when incorporated into the applicable `spec/` documents in `guillermomolina/protos`; this record is neither an implementing commit nor evidence of validated host-derived Filesystems.
 
-- Decision owner: [D250 #1080](https://github.com/guillermomolina/protos/issues/1080).
-- Separate implementation owner: [I165 #1110](https://github.com/guillermomolina/protos/issues/1110), **not yet implemented**. The native sub-issue association must be checked separately; the textual link alone does not certify it.
+- Decision owner: [D250 #1080](https://github.com/protoslang/protos/issues/1080).
+- Separate implementation owner: [I165 #1110](https://github.com/protoslang/protos/issues/1110), **not yet implemented**. The native sub-issue association must be checked separately; the textual link alone does not certify it.
 - [Exact B1 research, approval, counterexamples and GITHUB021 audit](../../evidence/D250/D250_B1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_10.md).
 - **Product inspection baseline only:** [`c9da7ff3e6c95f7a88948e875f61d67007fdeaa5`](https://github.com/guillermomolina/protos/commit/c9da7ff3e6c95f7a88948e875f61d67007fdeaa5). No Protos product/specification change, validation or Native acceptance is attributed to that revision by this ratification.
 - Prior approved shell-session invariant: [D248-B](../tooling/D248_EXPLICIT_CONFINED_FILESYSTEM_CLI_RATIFIED.md) and [D248 owner evidence](../../evidence/D248/D248_B_OWNER_APPROVAL_RESEARCH_AND_INVARIANT_AUDIT_2026_11_07.md).
@@ -34,7 +34,7 @@ A Protos Process is a logical execution/isolation/failure domain, **not** an OS 
 - No direct guest acquisition of host authority, and no new transferable live Filesystem category or implicit Actor/P proxy.
 - No immediate read-only *live* filesystem derived mode, arbitrary rights/operation ACL DSL, multi-root/disjoint namespace model, mutable Process-global cwd, new File/Filesystem operation, or foreign-provider bypass.
 - No automatic kill cascading from the requesting Process to other Processes, no distribution/lease/remote launch contract, no OS process sandbox claim, and no changes to D229.
-- No mandatory implementation in the current D250 ratification transaction. [I165](https://github.com/guillermomolina/protos/issues/1110) independently owns future product/spec/test delivery; new public guest launch semantics require **another explicit owner design decision** if needed.
+- No mandatory implementation in the current D250 ratification transaction. [I165](https://github.com/protoslang/protos/issues/1110) independently owns future product/spec/test delivery; new public guest launch semantics require **another explicit owner design decision** if needed.
 
 ## 4. Integration with existing normative owners
 

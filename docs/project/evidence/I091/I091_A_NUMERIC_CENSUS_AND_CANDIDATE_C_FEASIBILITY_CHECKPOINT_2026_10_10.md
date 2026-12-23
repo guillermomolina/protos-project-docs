@@ -1,8 +1,8 @@
 # I091-A — Numeric dependency census and Candidate C feasibility checkpoint
 
 **Date:** 2026-10-10.  
-**Issue:** [I091/#869](https://github.com/guillermomolina/protos/issues/869).  
-**Selected architecture:** [PLAT056/#866](https://github.com/guillermomolina/protos/issues/866), ratified Candidate C.  
+**Issue:** [I091/#869](https://github.com/protoslang/protos/issues/869).  
+**Selected architecture:** [PLAT056/#866](https://github.com/protoslang/protos/issues/866), ratified Candidate C.  
 **PROTOS_REVISION:** [`76de43651079172d90be5bc6b1f535336ae47cfb`](https://github.com/guillermomolina/protos/commit/76de43651079172d90be5bc6b1f535336ae47cfb).  
 **Parent published mixed-arithmetic baseline:** [`eba6250f96aa6873829f7011a3a1aee7b6969887`](https://github.com/guillermomolina/protos/commit/eba6250f96aa6873829f7011a3a1aee7b6969887), I089/#867.  
 **No implementation version change:** this checkpoint changes only two audit tools and one JUnit test file, not production code or normative specification.

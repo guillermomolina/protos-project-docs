@@ -1,7 +1,7 @@
 # I159 — D244-C HMAC-SHA256 implementation publication evidence
 
 **Date:** 2026-11-08
-**Work item:** [I159 #1092](https://github.com/guillermomolina/protos/issues/1092), native child of [D244 #1070](https://github.com/guillermomolina/protos/issues/1070).
+**Work item:** [I159 #1092](https://github.com/protoslang/protos/issues/1092), native child of [D244 #1070](https://github.com/protoslang/protos/issues/1070).
 **Ratified authority:** [D244-C](../../decisions/language/D244_HMAC_SHA256_PRIVATE_BACKEND_C_RATIFIED_2026_11_07.md).
 **PROTOS_REVISION:** `52b6da5da98e7eedb525ab4eb5111258c136193e`
 **Version:** `0.3.456-SNAPSHOT`; **normative spec revision:** `0.1.499`.

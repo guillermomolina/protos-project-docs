@@ -1,6 +1,6 @@
 # PLAT062-B — Source evidence, owner approval and falsification gates (2026-10-16)
 
-**Work:** [PLAT062/#907](https://github.com/guillermomolina/protos/issues/907).
+**Work:** [PLAT062/#907](https://github.com/protoslang/protos/issues/907).
 **Decision:** [PLAT062 owner-ratified B](../../decisions/platform/PLAT062_SPECIALIZED_CLOSURE_INVOCATION_OPERATION_BOUNDARY.md).
 **Product baseline:** [c00b36c0edaf6678b7d8101de3a405124f179644](https://github.com/guillermomolina/protos/commit/c00b36c0edaf6678b7d8101de3a405124f179644), 0.3.370-SNAPSHOT.
 **Research baseline:** GraalPy 25.3.4.1 source commit `6bd9d25023bf713ae3dd7e83ee620c897a2c51d0`; comparative first-party peer source links below.

@@ -1,6 +1,6 @@
 # PLAT065-A — Explicit owner approval, precedent and invariant record (2026-10-17)
 
-**Issue:** [PLAT065/#918](https://github.com/guillermomolina/protos/issues/918)
+**Issue:** [PLAT065/#918](https://github.com/protoslang/protos/issues/918)
 **Ratified mechanism:** [PLAT065 platform decision](../../decisions/platform/PLAT065_SELECTIVE_SEMANTIC_ROOT_TAG_SINGLE_BYTECODE_INTERPRETER.md)
 **Inspected product baseline:** `62ca4eb602432f3457c080954b716f8466b76983` (0.3.373-SNAPSHOT), after I108.
 **Prior records:** [baseline](PLAT065_INTERPRETER_UNIFICATION_BASELINE_2026_10_17.md), [research-only agent/human handoff (historical version)](PLAT065_AGENT_HUMAN_EXECUTOR_RESEARCH_HANDOFF_2026_10_17.md).

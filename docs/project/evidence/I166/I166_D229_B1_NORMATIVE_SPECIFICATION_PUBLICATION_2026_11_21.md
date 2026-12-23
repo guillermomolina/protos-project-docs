@@ -1,8 +1,8 @@
 # I166 / D229-B1 — External OS execution normative specification publication (2026-11-21)
 
 **Role:** revision-bound evidence of published normative integration; **not** evidence that external OS execution is implemented.  
-**Implementation issue:** [I166 #1111](https://github.com/guillermomolina/protos/issues/1111) — open; normative prerequisite satisfied, implementation not yet delivered.  
-**Approved design:** [D229 #1008](https://github.com/guillermomolina/protos/issues/1008), [ratified D229-B1 record](../../decisions/language/D229_B1_EXTERNAL_OS_EXECUTION_CAPABILITY_RATIFIED.md) at exact project-record commit `29343718dbc0f8b4e36abc343a8e65a831e6da1a`.  
+**Implementation issue:** [I166 #1111](https://github.com/protoslang/protos/issues/1111) — open; normative prerequisite satisfied, implementation not yet delivered.  
+**Approved design:** [D229 #1008](https://github.com/protoslang/protos/issues/1008), [ratified D229-B1 record](../../decisions/language/D229_B1_EXTERNAL_OS_EXECUTION_CAPABILITY_RATIFIED.md) at exact project-record commit `29343718dbc0f8b4e36abc343a8e65a831e6da1a`.  
 **Exact published normative product commit:** [`guillermomolina/protos@38789e6f3a9bc43bfcf38f94f3200a2159daa51e`](https://github.com/guillermomolina/protos/commit/38789e6f3a9bc43bfcf38f94f3200a2159daa51e).  
 **Published commit subject:** `D229-B1: Publish explicit external OS execution normative specification`.  
 **Global specification revision:** `0.1.505`, dated 2026-11-21; `0.1.504` is the previous entry.
@@ -41,9 +41,9 @@ These are **maintainer-reported local results**. No named test command, test cou
 
 ## Coordination after publication
 
-- [I166 #1111](https://github.com/guillermomolina/protos/issues/1111): **open, normative blocker satisfied; ready for implementation**. Work must implement the now-published contract and satisfy its own tests, host security, Actor/P/Context boundaries, cleanup, JVM and Native acceptance. Respect Protos-first implementation and verified Truffle-language precedents for any Java production change.
-- [D229 #1008](https://github.com/guillermomolina/protos/issues/1008): design already ratified and closed; no reopening or reapproval is needed.
-- [LIB027 #1009](https://github.com/guillermomolina/protos/issues/1009): **still blocked** until the external-execution implementation has been published and verified; normative publication alone does not establish a working command/pipeline library.
+- [I166 #1111](https://github.com/protoslang/protos/issues/1111): **open, normative blocker satisfied; ready for implementation**. Work must implement the now-published contract and satisfy its own tests, host security, Actor/P/Context boundaries, cleanup, JVM and Native acceptance. Respect Protos-first implementation and verified Truffle-language precedents for any Java production change.
+- [D229 #1008](https://github.com/protoslang/protos/issues/1008): design already ratified and closed; no reopening or reapproval is needed.
+- [LIB027 #1009](https://github.com/protoslang/protos/issues/1009): **still blocked** until the external-execution implementation has been published and verified; normative publication alone does not establish a working command/pipeline library.
 
 The ratification record's historical `SPECIFICATION_PUBLISHED=NO` referred to the state at its original 2026-11-10 design publication; this later exact-revision evidence records the change in state without overwriting that historical source.
 

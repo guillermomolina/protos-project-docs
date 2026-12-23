@@ -2,13 +2,13 @@
 
 **Status: RATIFIED DESIGN — owner-approved D243-C, 2026-11-07.** This is a **non-normative decision/rationale record**, not a claim that Protos already implements an entropy API or a substitute for the normative `spec/` contract.
 
-- Decision: [D243/#1069](https://github.com/guillermomolina/protos/issues/1069).
-- Implementation: [I157/#1090](https://github.com/guillermomolina/protos/issues/1090), **open** at decision publication.
-- Motivation: [I153 RealWorld/#1068](https://github.com/guillermomolina/protos/issues/1068); the result is general-purpose Protos, not an application-private crypto workaround.
+- Decision: [D243/#1069](https://github.com/protoslang/protos/issues/1069).
+- Implementation: [I157/#1090](https://github.com/protoslang/protos/issues/1090), **open** at decision publication.
+- Motivation: [I153 RealWorld/#1068](https://github.com/protoslang/protos/issues/1068); the result is general-purpose Protos, not an application-private crypto workaround.
 - Approval provenance: in the active 2026-11-07 D243 conversation, after the comprehensive A–G comparison and a brief explanation naming **C** as the recommendation rather than D, the owner replied **«ok apruebo tu elección de C»** and explicitly asked for GitHub issue/evidence publication. This approves **C**, not the optional D Actor delegation path or unrelated cryptography designs.
 - Exact inspected product revision: [`guillermomolina/protos@08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe) (Java 25, 0.3.453-SNAPSHOT; pre-I157).
 - Research and approval/invariant audit: [D243 evidence](../../evidence/D243/D243_C_RESEARCH_APPROVAL_INVARIANT_AUDIT_2026_11_07.md).
-- Separate unapproved work: [D244/HMAC #1070](https://github.com/guillermomolina/protos/issues/1070), [D245/password hashing #1071](https://github.com/guillermomolina/protos/issues/1071), [D246/JWT #1072](https://github.com/guillermomolina/protos/issues/1072).
+- Separate unapproved work: [D244/HMAC #1070](https://github.com/protoslang/protos/issues/1070), [D245/password hashing #1071](https://github.com/protoslang/protos/issues/1071), [D246/JWT #1072](https://github.com/protoslang/protos/issues/1072).
 
 ## 1. Decision and why it exists
 
@@ -72,7 +72,7 @@ Neither `Closure.parallel` nor the runtime automatically gains entropy authority
 
 ## 6. Normative and implementation consequences
 
-The durable decision **does not itself alter product source or `spec/`**. [I157/#1090](https://github.com/guillermomolina/protos/issues/1090) must publish the normative source of truth (with `spec/PROTOS_SPEC_CHANGELOG.md`), CLI/embedding bootstrap wiring, the public capability, JVM/Native backend, cancellation/close, tests, tutorials and developer-facing documentation. Primary new authority owner should be `spec/io/PROCESS_IO.md` for bootstrap plus an appropriate concrete capability specification section; share cross-cutting rules with `IO_CORE.md` rather than duplicating them.
+The durable decision **does not itself alter product source or `spec/`**. [I157/#1090](https://github.com/protoslang/protos/issues/1090) must publish the normative source of truth (with `spec/PROTOS_SPEC_CHANGELOG.md`), CLI/embedding bootstrap wiring, the public capability, JVM/Native backend, cancellation/close, tests, tutorials and developer-facing documentation. Primary new authority owner should be `spec/io/PROCESS_IO.md` for bootstrap plus an appropriate concrete capability specification section; share cross-cutting rules with `IO_CORE.md` rather than duplicating them.
 
 I157 must test 0/maximum/invalid requests, exact independent `Bytes`, import/Tool/Actor/P denial, root-only grant, Native Image RNG safety, no insecure fallback, Future commitment/cancel-close races, per-Process revocation, and the HTTP Worker broker path. A passed build is not cryptographic proof, and a clean static review is not a successful JVM or Native execution.
 

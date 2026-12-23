@@ -1,6 +1,6 @@
 # DOC015 — Protos-first contextual return tutorials, example and guides: completion evidence
 
-**Date:** 2026-11-01. **Owning formal work:** [DOC015 #1025](https://github.com/guillermomolina/protos/issues/1025). **Category:** completed documentation/tutorial/example publication, not a normative language revision or new runtime implementation.
+**Date:** 2026-11-01. **Owning formal work:** [DOC015 #1025](https://github.com/protoslang/protos/issues/1025). **Category:** completed documentation/tutorial/example publication, not a normative language revision or new runtime implementation.
 
 This record distinguishes **GitHub-fetched publication facts**, **inspection of published source and README links**, and **the human maintainer's reported validations**. The assistant did not execute the Protos CLI, Maven tests, `make test`, `make check`, or a local Git diff.
 
@@ -12,7 +12,7 @@ This record distinguishes **GitHub-fetched publication facts**, **inspection of 
 - **Published date:** 2026-11-01, as recorded in the GitHub commit.
 - **Commit parent:** `a7b1a66dc6bb73c97ec0d52bb603bd9836600737` (prior I139 product publication). The head `pom.xml` contains `0.3.433-SNAPSHOT`; DOC015 does **not** change this version.
 - **Commit delta:** exactly 7 product paths (2 new Protos source programs and 5 maintained Markdown files), 216 additions, zero deletions.
-- **Normative basis:** previously ratified [D234-B2-S1](../../decisions/language/D234_RETURN_CONTEXTUAL_SUGAR_B2_S1.md), [I138 #1021](https://github.com/guillermomolina/protos/issues/1021) published at [`ab637aa264ddbb2b99fdb03cb19207cc19651f45`](https://github.com/guillermomolina/protos/commit/ab637aa264ddbb2b99fdb03cb19207cc19651f45), which introduced `return expression` as exact `^expression` alias under specification revision `0.1.487`. The I138 [revision-bound evidence](../I138/I138_0_3_432_CONTEXTUAL_RETURN_PUBLICATION_AND_VALIDATION_2026_11_01.md) is unchanged.
+- **Normative basis:** previously ratified [D234-B2-S1](../../decisions/language/D234_RETURN_CONTEXTUAL_SUGAR_B2_S1.md), [I138 #1021](https://github.com/protoslang/protos/issues/1021) published at [`ab637aa264ddbb2b99fdb03cb19207cc19651f45`](https://github.com/guillermomolina/protos/commit/ab637aa264ddbb2b99fdb03cb19207cc19651f45), which introduced `return expression` as exact `^expression` alias under specification revision `0.1.487`. The I138 [revision-bound evidence](../I138/I138_0_3_432_CONTEXTUAL_RETURN_PUBLICATION_AND_VALIDATION_2026_11_01.md) is unchanged.
 
 No `spec/`, `src/`, `protos/lib/`, `pom.xml`, `CHANGELOG.md`, test harness or runtime file is part of the DOC015 commit.
 
@@ -60,4 +60,4 @@ These expectations are retained for reproducible follow-up checks, not misrepres
 
 - Product publication and reported integrated validation satisfy the core documentation and executable-program delivery evidence. The Source, tutorials, guide text and closure semantics were not rewritten as a new language specification.
 - The independently observed GitHub product artifact provides durable identity; this separate `protos-project-docs` record fulfills DOC015's explicit revision-bound evidence commitment. The exact `PROJECT_RECORD_REVISION` is recorded in DOC015's live GitHub closure note after this evidence is published and reread.
-- DOC015 does not claim completion of [TEST011 #1023](https://github.com/guillermomolina/protos/issues/1023) or [BUG032 #1024](https://github.com/guillermomolina/protos/issues/1024), which concern independently tracked pre-existing test/formatter issues. No new feature, normative authority or further product work is implied.
+- DOC015 does not claim completion of [TEST011 #1023](https://github.com/protoslang/protos/issues/1023) or [BUG032 #1024](https://github.com/protoslang/protos/issues/1024), which concern independently tracked pre-existing test/formatter issues. No new feature, normative authority or further product work is implied.

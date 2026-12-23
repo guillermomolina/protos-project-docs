@@ -2,9 +2,9 @@
 
 **Status: RATIFIED — explicitly owner-approved D228-A1, 2026-10-31.**
 
-- Formal decision: [D228/#1001](https://github.com/guillermomolina/protos/issues/1001).
-- Implementation consumer: [I134/#1002](https://github.com/guillermomolina/protos/issues/1002), **one atomic implementation slice**.
-- Earlier authority: [D227-A1 revised](D227_REPL_TAB_COMPLETION_CANDIDATE_AUTHORITY_AND_LIVE_SESSION_VISIBILITY.md), [D227/#999](https://github.com/guillermomolina/protos/issues/999).
+- Formal decision: [D228/#1001](https://github.com/protoslang/protos/issues/1001).
+- Implementation consumer: [I134/#1002](https://github.com/protoslang/protos/issues/1002), **one atomic implementation slice**.
+- Earlier authority: [D227-A1 revised](D227_REPL_TAB_COMPLETION_CANDIDATE_AUTHORITY_AND_LIVE_SESSION_VISIBILITY.md), [D227/#999](https://github.com/protoslang/protos/issues/999).
 - [Owner approval and source audit](../../evidence/D228/D228_A1_OWNER_APPROVAL_AND_SOURCE_AUDIT_2026_10_31.md).
 - Inspected product HEAD: [`guillermomolina/protos@d555458978c2979a496b36bfa2df19dc964da4c3`](https://github.com/guillermomolina/protos/commit/d555458978c2979a496b36bfa2df19dc964da4c3), **read-only baseline**, not implementation publication.
 - Classification: **implementation-independent interactive tooling policy**, not Protos language or Standard Library semantics. Normative authority remains under `spec/`.

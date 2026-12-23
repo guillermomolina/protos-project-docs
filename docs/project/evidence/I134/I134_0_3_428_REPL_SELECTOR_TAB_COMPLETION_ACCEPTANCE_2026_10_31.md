@@ -1,11 +1,11 @@
 # I134 — REPL receiver-selector TAB completion, 0.3.428
 
-**Date:** 2026-10-31. **Role:** immutable implementation and maintainer-acceptance evidence for [I134 #1002](https://github.com/guillermomolina/protos/issues/1002). Non-normative; live Issue state belongs to GitHub and language semantics remain under `protos/spec/`.
+**Date:** 2026-10-31. **Role:** immutable implementation and maintainer-acceptance evidence for [I134 #1002](https://github.com/protoslang/protos/issues/1002). Non-normative; live Issue state belongs to GitHub and language semantics remain under `protos/spec/`.
 
 - **Exact published product revision:** [`guillermomolina/protos@02e32411ac614ae69b974757430d8a29d291619d`](https://github.com/guillermomolina/protos/commit/02e32411ac614ae69b974757430d8a29d291619d).
 - **Commit subject:** `I134: add REPL selector Tab completion (0.3.428)`.
 - **Published Maven version:** `0.3.428-SNAPSHOT` (release-series shorthand `0.3.428`).
-- **Approved design:** [D228-A1](../../decisions/tooling/D228_REPL_RECEIVER_SELECTOR_TAB_COMPLETION_AUTHORITY_AND_DELEGATION.md) / [D228 #1001](https://github.com/guillermomolina/protos/issues/1001), ratified in this documentation repository at [`2327f7196d19125d38e031d080ab020831d5e81c`](https://github.com/guillermomolina/protos-project-docs/commit/2327f7196d19125d38e031d080ab020831d5e81c). Preserves the prior D227-A1 / CLI011 bare-lexical-name completion contract.
+- **Approved design:** [D228-A1](../../decisions/tooling/D228_REPL_RECEIVER_SELECTOR_TAB_COMPLETION_AUTHORITY_AND_DELEGATION.md) / [D228 #1001](https://github.com/protoslang/protos/issues/1001), ratified in this documentation repository at [`2327f7196d19125d38e031d080ab020831d5e81c`](https://github.com/guillermomolina/protos-project-docs/commit/2327f7196d19125d38e031d080ab020831d5e81c). Preserves the prior D227-A1 / CLI011 bare-lexical-name completion contract.
 
 ## Exact product publication
 
@@ -55,4 +55,4 @@ NATIVE_INTERACTIVE_TAB=PASS_MAINTAINER_REPORTED
 DOCS_PUBLICATION=THIS_REVISION_BOUND_RECORD
 ```
 
-This revision-coupled evidence supports formal closure of [I134 #1002](https://github.com/guillermomolina/protos/issues/1002) once the exact documentation publication revision is verified and cited by the final Issue closure comment.
+This revision-coupled evidence supports formal closure of [I134 #1002](https://github.com/protoslang/protos/issues/1002) once the exact documentation publication revision is verified and cited by the final Issue closure comment.

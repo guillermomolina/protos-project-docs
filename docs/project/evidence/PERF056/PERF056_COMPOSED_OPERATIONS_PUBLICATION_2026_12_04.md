@@ -4,7 +4,7 @@ Date: 2026-12-04.
 
 ## Publication identity
 
-- Work item: [PERF056 #1284](https://github.com/guillermomolina/protos/issues/1284).
+- Work item: [PERF056 #1284](https://github.com/protoslang/protos/issues/1284).
 - PROTOS_REVISION: [3ec91f914328067144e6dacdf3a05a8b1472a96c](https://github.com/guillermomolina/protos/commit/3ec91f914328067144e6dacdf3a05a8b1472a96c).
 - Source version: 0.4.283-SNAPSHOT; no distributed release is asserted.
 - Commit: PERF056: Specialize composed unary calls and eliminate indexed primitive carrier materialization.
@@ -30,7 +30,7 @@ The regression coverage includes nested/staged equivalence, mixed indexed repres
 
 ## Scope and limitations
 
-This is independent Core work originating in [PERF055 #1278](https://github.com/guillermomolina/protos/issues/1278); its earlier diagnostics are preserved in [PERF055 evidence](https://github.com/guillermomolina/protos-project-docs/blob/38d53c142de5709294bd487128d0f133f9a05f3b/docs/project/evidence/PERF055/PERF055_BYTES_DISPATCH_PUBLICATION.md).
+This is independent Core work originating in [PERF055 #1278](https://github.com/protoslang/protos/issues/1278); its earlier diagnostics are preserved in [PERF055 evidence](https://github.com/guillermomolina/protos-project-docs/blob/38d53c142de5709294bd487128d0f133f9a05f3b/docs/project/evidence/PERF055/PERF055_BYTES_DISPATCH_PUBLICATION.md).
 
 The maintainer accepted publication and local validation as the closure gate without requesting repeated benchmarks. The original 115/112/115 instruction counts were pre-change diagnostics, not post-change measurements. No controlled speedup, allocation rate, OSR/deoptimization resolution, independent Native timing, or website deployment acceptance is established by this record. Remote CI [47334671530](https://github.com/guillermomolina/protos/actions/runs/47334671530) was in progress at inspection; its outcome is not claimed. WEB016 production integration remains independently owned.
 

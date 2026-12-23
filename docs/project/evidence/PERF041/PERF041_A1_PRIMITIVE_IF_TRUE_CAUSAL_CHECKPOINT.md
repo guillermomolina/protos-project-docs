@@ -1,7 +1,7 @@
 # PERF041-A1 — primitive-if-true: source-path and retained-graph causal checkpoint
 
 **Status:** PUBLISHED INVESTIGATION EVIDENCE; **not** an implementation authorization, design approval, exhaustive BGV topology audit, or issue closure.
-**Formal owner:** [PERF041 / guillermomolina/protos#863](https://github.com/guillermomolina/protos/issues/863)
+**Formal owner:** [PERF041 / guillermomolina/protos#863](https://github.com/protoslang/protos/issues/863)
 **Investigation scope:** `true.ifTrue() { 1 }`; `primitive-if-false` diagnostic control, `primitive-return-literal` root reference; `whileTrue` explicitly outside implementation scope.
 **Product revision examined:** [`0db24f00ff2d92d642351d7f7535517fe01a55ce`](https://github.com/guillermomolina/protos/commit/0db24f00ff2d92d642351d7f7535517fe01a55ce) (same HEAD as the retained capture when checked).
 **Benchmarks repository revision examined:** [`527035f01107e6c71f860e95f438b7553a5428a2`](https://github.com/guillermomolina/protos-benchmarks/commit/527035f01107e6c71f860e95f438b7553a5428a2).
@@ -16,8 +16,8 @@
 - [Trailing Closure grammar](https://github.com/guillermomolina/protos/blob/0db24f00ff2d92d642351d7f7535517fe01a55ce/spec/PROTOS_GRAMMAR.md): `true.ifTrue() {1}` appends an ordinary zero-parameter Closure value, not a privileged conditional AST statement.
 - `spec/semantics/CALLABLES.md`, `OBJECT_MODEL.md`, `EXECUTION_AND_CONTROL.md`: ordinary lookup/selection, receiver and methodHome, callback callability, capture, context, semantic activation/ReturnHome, dynamic control and continuation behavior remain authoritative.
 - [PLAT040 Candidate F-prime](../../decisions/platform/PLAT040_TRUFFLE_HOT_PATH_INVOCATION_ARCHITECTURE.md): stable selected-send guard/invalidation, compact invocation state, conditional rich materialization, exact fallback, allowed standard-protocol specialization **after** ordinary selection.
-- [PLAT043/#763](https://github.com/guillermomolina/protos/issues/763): locally orchestrated standard Boolean control in the semantic Bytecode root, no structured helper root for admitted Boolean dispatch.
-- [PLAT044 Candidate B-prime](../../decisions/platform/PLAT044_SEMANTIC_CLOSURE_PHYSICAL_ROOT_BOUNDARY.md), [PERF026-B/#767](https://github.com/guillermomolina/protos/issues/767): admitted immediate literal callback executes in the source root under preserved semantic activation and custom RootTag, **without** a distinct physical callback RootCallTarget/FrameInstance; approved debugger/stack delta and exact generic fallback stand.
+- [PLAT043/#763](https://github.com/protoslang/protos/issues/763): locally orchestrated standard Boolean control in the semantic Bytecode root, no structured helper root for admitted Boolean dispatch.
+- [PLAT044 Candidate B-prime](../../decisions/platform/PLAT044_SEMANTIC_CLOSURE_PHYSICAL_ROOT_BOUNDARY.md), [PERF026-B/#767](https://github.com/protoslang/protos/issues/767): admitted immediate literal callback executes in the source root under preserved semantic activation and custom RootTag, **without** a distinct physical callback RootCallTarget/FrameInstance; approved debugger/stack delta and exact generic fallback stand.
 - No new Dxxx/PLATxxx decision selected in this investigation. The approved architectural bounds do **not** imply a particular new guard/deopt technique is already proven correct.
 
 ## 2. Exact source route and discriminators

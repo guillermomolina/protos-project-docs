@@ -1,6 +1,6 @@
 # TEST010 — Final logical-Case reachability inventory and closure evidence
 
-**Date:** 2026-10-30. **Owner:** [TEST010 #991](https://github.com/guillermomolina/protos/issues/991). **Role:** additional immutable, non-normative acceptance evidence for the [original TEST010 publication record](TEST010_0_3_425_REPOSITORY_REGISTRATION_EVIDENCE_2026_10_30.md). This supplement supersedes the earlier record's *pending numerical inventory* qualification, without altering its historical observation.
+**Date:** 2026-10-30. **Owner:** [TEST010 #991](https://github.com/protoslang/protos/issues/991). **Role:** additional immutable, non-normative acceptance evidence for the [original TEST010 publication record](TEST010_0_3_425_REPOSITORY_REGISTRATION_EVIDENCE_2026_10_30.md). This supplement supersedes the earlier record's *pending numerical inventory* qualification, without altering its historical observation.
 
 ## Exact source and method
 
@@ -103,4 +103,4 @@ AUTHORITY_MISMATCHES=0
 COMPLETENESS_GUARD=PASS
 ```
 
-The exact product revision, this durable Git publication, and the final [TEST010 #991](https://github.com/guillermomolina/protos/issues/991) closure comment together provide the stable cross-referenced record. This document does not modify Protos source, normative semantics, or live Issue/Project status.
+The exact product revision, this durable Git publication, and the final [TEST010 #991](https://github.com/protoslang/protos/issues/991) closure comment together provide the stable cross-referenced record. This document does not modify Protos source, normative semantics, or live Issue/Project status.

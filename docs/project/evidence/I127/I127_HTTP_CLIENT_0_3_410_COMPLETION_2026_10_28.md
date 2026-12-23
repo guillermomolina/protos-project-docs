@@ -1,8 +1,8 @@
 # I127 — `std:http/Client` single-exchange HTTP/1.1 implementation closure (0.3.410)
 
 **Recorded:** 2026-10-28. **Role:** exact-revision implementation and human-validation evidence; not normative authority.
-**Implementation issue:** [I127 #970](https://github.com/guillermomolina/protos/issues/970).
-**Approved design:** [D218-B #969](https://github.com/guillermomolina/protos/issues/969), [exact owner approval](https://github.com/guillermomolina/protos/issues/969#issuecomment-6460926536) and [D218 decision record](../../decisions/language/D218_HTTP_1_1_EXPLICIT_DUPLEX_CLIENT.md).
+**Implementation issue:** [I127 #970](https://github.com/protoslang/protos/issues/970).
+**Approved design:** [D218-B #969](https://github.com/protoslang/protos/issues/969), [exact owner approval](https://github.com/protoslang/protos/issues/969#issuecomment-6460926536) and [D218 decision record](../../decisions/language/D218_HTTP_1_1_EXPLICIT_DUPLEX_CLIENT.md).
 **Exact published Protos revision:** [`guillermomolina/protos@6b80a8f70325e20999f55add0ccf8e9c6ec7c8ba`](https://github.com/guillermomolina/protos/commit/6b80a8f70325e20999f55add0ccf8e9c6ec7c8ba) on `main`.
 **Implementation version:** `0.3.410-SNAPSHOT`. **Normative global specification revision:** `0.1.476`.
 **Commit title:** `I127: add std:http/Client single-exchange HTTP/1.1 client in Protos (0.3.410)`.

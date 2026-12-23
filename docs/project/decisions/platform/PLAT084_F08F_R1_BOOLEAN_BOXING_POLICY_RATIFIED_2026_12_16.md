@@ -1,6 +1,6 @@
 # PLAT084-F08F-R1 — Retain existing boolean boxing elimination policy
 
-**RATIFIED — 2026-12-16.** The project owner explicitly stated “ok ratifico **PLAT084-F08F-R1**” in the active interaction and authorized bounded publication in this repository. This closes Phase 8F research, not [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366) or any implementation gate. [Revision-bound evidence](../../evidence/PLAT084/2026-12-16-f08f/boolean-boxing-policy.md).
+**RATIFIED — 2026-12-16.** The project owner explicitly stated “ok ratifico **PLAT084-F08F-R1**” in the active interaction and authorized bounded publication in this repository. This closes Phase 8F research, not [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366) or any implementation gate. [Revision-bound evidence](../../evidence/PLAT084/2026-12-16-f08f/boolean-boxing-policy.md).
 
 ## Selected disposition
 
@@ -16,4 +16,4 @@ The observed reference representation is a standard Truffle API consequence, not
 
 ## Coordination
 
-Phase 8F is a bounded sub-slice of Phase 8, not a separate formal Issue. F08F experimental variant and A/B validation do not proceed. Phases 2 and 4 retain their independent scopes; other Phase 8 obligations and final Phase 10 integration gates remain unchanged. [BUG058 #1543](https://github.com/guillermomolina/protos/issues/1543) remains independent and unresolved; the selected bubble-sort evidence does not certify the strict SYNC corpus or waive either strict audit mode. No dependency edge, scheduling priority, assignment or milestone change is inferred. No Native, integrated-suite or CI acceptance is claimed for F08F.
+Phase 8F is a bounded sub-slice of Phase 8, not a separate formal Issue. F08F experimental variant and A/B validation do not proceed. Phases 2 and 4 retain their independent scopes; other Phase 8 obligations and final Phase 10 integration gates remain unchanged. [BUG058 #1543](https://github.com/protoslang/protos/issues/1543) remains independent and unresolved; the selected bubble-sort evidence does not certify the strict SYNC corpus or waive either strict audit mode. No dependency edge, scheduling priority, assignment or milestone change is inferred. No Native, integrated-suite or CI acceptance is claimed for F08F.

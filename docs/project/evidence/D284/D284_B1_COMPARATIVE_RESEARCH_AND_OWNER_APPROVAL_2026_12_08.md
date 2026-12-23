@@ -1,6 +1,6 @@
 # D284-B1 — Comparative research, native feasibility and owner approval
 
-Date: 2026-12-08. Non-normative evidence. [D284 #1391](https://github.com/guillermomolina/protos/issues/1391).
+Date: 2026-12-08. Non-normative evidence. [D284 #1391](https://github.com/protoslang/protos/issues/1391).
 
 ## Approval and source identity
 

@@ -2,7 +2,7 @@
 
 ## Authority and scope
 
-The project owner explicitly directed “si cerremos D251” on 2026-11-10. This record supplements the already-published [D251-A1 ratification](../../decisions/language/D251_ACTOR_INITIALIZATION_PENDING_FUTURE_SUSPENSION_A1_RATIFIED.md) and [original owner approval and research](D251_A1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_07.md). It documents the live coordination gate previously marked pending in [D251 #1088](https://github.com/guillermomolina/protos/issues/1088); it is **not** a new semantic decision or a new implementation validation.
+The project owner explicitly directed “si cerremos D251” on 2026-11-10. This record supplements the already-published [D251-A1 ratification](../../decisions/language/D251_ACTOR_INITIALIZATION_PENDING_FUTURE_SUSPENSION_A1_RATIFIED.md) and [original owner approval and research](D251_A1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_07.md). It documents the live coordination gate previously marked pending in [D251 #1088](https://github.com/protoslang/protos/issues/1088); it is **not** a new semantic decision or a new implementation validation.
 
 ## Verified GitHub REST relationships (2026-11-10)
 

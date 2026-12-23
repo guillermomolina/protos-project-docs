@@ -1,8 +1,8 @@
 # D198 — Owner approval of G1 and G2-B (GITHUB021)
 
 **Date:** 2026-10-12
-**Live decision:** [D198 #876](https://github.com/guillermomolina/protos/issues/876)
-**Implementation owner:** [I090 #868](https://github.com/guillermomolina/protos/issues/868)
+**Live decision:** [D198 #876](https://github.com/protoslang/protos/issues/876)
+**Implementation owner:** [I090 #868](https://github.com/protoslang/protos/issues/868)
 **Decision:** G1 and G2-B **OWNER APPROVED**, with normative-spec publication and final D198 closure still pending.
 
 ## Approval provenance

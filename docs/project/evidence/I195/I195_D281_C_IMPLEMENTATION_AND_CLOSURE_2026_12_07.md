@@ -4,8 +4,8 @@ Date: 2026-12-07.
 
 ## Stable identities
 
-- Owning Issue: [I195 #1380](https://github.com/guillermomolina/protos/issues/1380).
-- Ratified parent: [D281 #1377](https://github.com/guillermomolina/protos/issues/1377); [owner approval](https://github.com/guillermomolina/protos/issues/1377#issuecomment-7483647259).
+- Owning Issue: [I195 #1380](https://github.com/protoslang/protos/issues/1380).
+- Ratified parent: [D281 #1377](https://github.com/protoslang/protos/issues/1377); [owner approval](https://github.com/protoslang/protos/issues/1377#issuecomment-7483647259).
 - [Selected D281-C contract](https://github.com/guillermomolina/protos-project-docs/blob/6c1beace1c0c2b824ac34a320faf4debf0ba0da2/docs/project/decisions/language/D281_C_EXPLICIT_VARIADIC_FFM_BINDINGS_SELECTED_2026_12_07.md) and [comparative research](https://github.com/guillermomolina/protos-project-docs/blob/6c1beace1c0c2b824ac34a320faf4debf0ba0da2/docs/project/evidence/D281/D281_C_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md).
 - [PR #1383](https://github.com/guillermomolina/protos/pull/1383), merged 2026-12-07 15:51:37 UTC.
 - PROTOS_REVISION: [33e5220d0efc3bde2d2b91f2db7db52b58b8a73b](https://github.com/guillermomolina/protos/commit/33e5220d0efc3bde2d2b91f2db7db52b58b8a73b); verified against main.

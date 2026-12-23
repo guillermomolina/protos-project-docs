@@ -3,7 +3,7 @@
 **Evidence class:** read-only design/source investigation; no product code change or execution.
 **Owner selection:** D197 approved in active conversation on 2026-10-09; authoritative proposed future semantics are recorded in [D197 decision](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md).
 **Product baseline reviewed:** `guillermomolina/protos@0db24f00ff2d92d642351d7f7535517fe01a55ce`.
-**Issues:** [D197/#865](https://github.com/guillermomolina/protos/issues/865), [D006/#164](https://github.com/guillermomolina/protos/issues/164), [D156/#616](https://github.com/guillermomolina/protos/issues/616), [D196/#864](https://github.com/guillermomolina/protos/issues/864), [PLAT056/#866](https://github.com/guillermomolina/protos/issues/866), [I089/#867](https://github.com/guillermomolina/protos/issues/867).
+**Issues:** [D197/#865](https://github.com/protoslang/protos/issues/865), [D006/#164](https://github.com/protoslang/protos/issues/164), [D156/#616](https://github.com/protoslang/protos/issues/616), [D196/#864](https://github.com/protoslang/protos/issues/864), [PLAT056/#866](https://github.com/protoslang/protos/issues/866), [I089/#867](https://github.com/protoslang/protos/issues/867).
 
 ## Comparison grounded in reference implementations and language definitions
 

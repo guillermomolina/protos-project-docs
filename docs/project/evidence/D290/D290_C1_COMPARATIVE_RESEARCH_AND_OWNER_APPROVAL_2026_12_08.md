@@ -1,7 +1,7 @@
 # D290-C1 — Comparative research and owner approval evidence
 
 Date: 2026-12-08. Non-normative evidence. [Selected proposal](../../decisions/language/D290_C1_MINIMAL_WIDGET_LIBRARY_SELECTED_2026_12_08.md).
-[D290 #1399](https://github.com/guillermomolina/protos/issues/1399), [INC001 #994](https://github.com/guillermomolina/protos/issues/994).
+[D290 #1399](https://github.com/protoslang/protos/issues/1399), [INC001 #994](https://github.com/protoslang/protos/issues/994).
 PROTOS_REVISION: [4f340f8d22278587e12f03e24e03367f367e692d](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d).
 Owner's exact active-conversation approval: “Apruebo D290-C1”; documentation
 publication separately authorized in the same request. The decision record

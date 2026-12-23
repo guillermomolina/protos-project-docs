@@ -4,7 +4,7 @@ Date: 2026-12-09
 
 ## Authority and publication
 
-- [I202 #1430](https://github.com/guillermomolina/protos/issues/1430); [D292 #1428](https://github.com/guillermomolina/protos/issues/1428).
+- [I202 #1430](https://github.com/protoslang/protos/issues/1430); [D292 #1428](https://github.com/protoslang/protos/issues/1428).
 - Exact owner-approved [R1 contract](https://github.com/guillermomolina/protos-project-docs/blob/2af2ec2006049f70fb304c644502ef90f3aafbcf/docs/project/evidence/D292/D292_C1_RESIDUAL_DECISION_PACKET_2026_12_09.md) and [final normative ratification](https://github.com/guillermomolina/protos-project-docs/blob/788fb47bfb894ba7fb98e5043cec13276602f41b/docs/project/evidence/D292/D292_C1_R1_FINAL_NORMATIVE_REVIEW_AND_RATIFICATION_2026_12_09.md).
 - [PR #1444](https://github.com/guillermomolina/protos/pull/1444), merged 2026-12-09 at 13:46:11 UTC.
 - PROTOS_REVISION: [9f79bb5b0b16fdb73bd46c13bfa094e0ab7dd296](https://github.com/guillermomolina/protos/commit/9f79bb5b0b16fdb73bd46c13bfa094e0ab7dd296); PR base 1657516761332b97ad87fe8c9486daa511c7293f; final PR head 46a3430be0ebeac7e793901f56be6b7423cae1c1.
@@ -46,4 +46,4 @@ Remote independently verified: initial [CI 48306671986](https://github.com/guill
 
 ## Closure boundary
 
-The merged implementation and normative fragments satisfy the bounded I202/D292 publication scope. D293 [#1440](https://github.com/guillermomolina/protos/issues/1440) remains independent open design work for richer dashboard and execution controls; no pause/resume, live failure navigation or widget expansion is claimed here. The prior ratification is unchanged. No unrelated Observable work is part of this closure. Live Project field verification is unavailable through the connector; GitHub Issues remain authoritative. The final Issue comments must identify this record at its exact project-record revision.
+The merged implementation and normative fragments satisfy the bounded I202/D292 publication scope. D293 [#1440](https://github.com/protoslang/protos/issues/1440) remains independent open design work for richer dashboard and execution controls; no pause/resume, live failure navigation or widget expansion is claimed here. The prior ratification is unchanged. No unrelated Observable work is part of this closure. Live Project field verification is unavailable through the connector; GitHub Issues remain authoritative. The final Issue comments must identify this record at its exact project-record revision.

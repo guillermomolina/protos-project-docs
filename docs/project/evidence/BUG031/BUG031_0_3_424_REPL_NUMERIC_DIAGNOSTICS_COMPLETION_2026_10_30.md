@@ -1,6 +1,6 @@
 # BUG031 — Exact Fraction and Complex REPL diagnostic rendering (0.3.424)
 
-**Date:** 2026-10-30. **Role:** immutable, non-normative implementation-publication and validation evidence for [BUG031 #997](https://github.com/guillermomolina/protos/issues/997).
+**Date:** 2026-10-30. **Role:** immutable, non-normative implementation-publication and validation evidence for [BUG031 #997](https://github.com/protoslang/protos/issues/997).
 
 ## Published identity
 
@@ -55,8 +55,8 @@ The evidence-recording agent did not run Maven, `make`, or the REPL independentl
 
 ## Authority and closure scope
 
-- [D063 #314](https://github.com/guillermomolina/protos/issues/314): bounded non-evaluating CLI inspection, independent of program output and serialization.
-- [BUG031 #997](https://github.com/guillermomolina/protos/issues/997): acceptance and live closure coordination.
+- [D063 #314](https://github.com/protoslang/protos/issues/314): bounded non-evaluating CLI inspection, independent of program output and serialization.
+- [BUG031 #997](https://github.com/protoslang/protos/issues/997): acceptance and live closure coordination.
 - Normative numeric family behavior stays in `spec/semantics/VALUES_AND_COLLECTIONS.md` of the product repository; no normative change is made here.
 
 The final Issue closure comment records this evidence publication's exact `PROJECT_RECORD_REVISION`. This record deliberately carries the immutable product SHA rather than a moving `main` reference.

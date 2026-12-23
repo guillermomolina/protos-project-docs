@@ -1,7 +1,7 @@
 # PLAT061 — Composable proven compiler facts and bounded emission planning
 
 **Status:** RATIFIED — revised Candidate B, 2026-10-16.
-**Authority:** [PLAT061/#903](https://github.com/guillermomolina/protos/issues/903).
+**Authority:** [PLAT061/#903](https://github.com/protoslang/protos/issues/903).
 **Exact owner approval:** “apruebo B”, following explicit corrections that compiler components can both consume and produce facts, that the lowerer is just one consumer, and that physical strategy can be selected before lowering. Approval is for this exact bounded B, not a generic optimizer.
 **Product source checkpoint:** [guillermomolina/protos@42c602fc629873436bbc52748acc77391bdb2fc3](https://github.com/guillermomolina/protos/commit/42c602fc629873436bbc52748acc77391bdb2fc3), 0.3.368-SNAPSHOT.
 **Research:** [PLAT061 GITHUB010/GITHUB021 evidence](../../evidence/PLAT061/PLAT061_B_COMPOSABLE_FACTS_RESEARCH_RATIFICATION_2026_10_16.md).
@@ -42,7 +42,7 @@ Do not conflate (a) enclosing-scope dependence, (b) persistence of the callee's 
 
 ## First implementation boundary
 
-[I106/#904](https://github.com/guillermomolina/protos/issues/904) should establish a small reusable pre-Builder proof/planning integration for **existing** Closure-related facts, including multiple real consumers, while preserving all existing behavior and avoiding duplicate computation. Reuse rather than replace binding, signature, ReturnHome, frame and candidate-inlining analyses. An unused `CompilationFacts` wrapper does not count. A compiler refactor that changes emitted Bytecode must pass independent handwritten Builder-oracle and complete group/reparse checks. No new physical Closure representation, ABI or benchmark-specific shortcut is part of the first approved implementation.
+[I106/#904](https://github.com/protoslang/protos/issues/904) should establish a small reusable pre-Builder proof/planning integration for **existing** Closure-related facts, including multiple real consumers, while preserving all existing behavior and avoiding duplicate computation. Reuse rather than replace binding, signature, ReturnHome, frame and candidate-inlining analyses. An unused `CompilationFacts` wrapper does not count. A compiler refactor that changes emitted Bytecode must pass independent handwritten Builder-oracle and complete group/reparse checks. No new physical Closure representation, ABI or benchmark-specific shortcut is part of the first approved implementation.
 
 **Agent edits Java/tests only; human executor runs builds, tests, validation, Git commit/push in `guillermomolina/protos`.** Product `pom.xml`/`CHANGELOG.md` only after owner-reported green tests and immediately before human commit/push; no subsequent tests after those metadata edits. User reports baseline `git diff --check` clean and all local tests PASS, but no exact independent run identity; no PLAT061 product changes/tests/benchmark results are implied.
 

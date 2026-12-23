@@ -2,7 +2,7 @@
 
 **Role:** durable, non-normative evidence. This record describes human-reported executions and read-only GitHub verification; it does not replace retained raw benchmark artifacts or the live GitHub Issue.
 
-**Owner:** [PERF035 / protos#846](https://github.com/guillermomolina/protos/issues/846).
+**Owner:** [PERF035 / protos#846](https://github.com/protoslang/protos/issues/846).
 **Published implementation:** [`guillermomolina/protos@203c0f912be52db1b1adf4e528851e7622c41d95`](https://github.com/guillermomolina/protos/commit/203c0f912be52db1b1adf4e528851e7622c41d95), version `0.3.302-SNAPSHOT`.
 **Benchmark repository:** `guillermomolina/protos-benchmarks` (exact benchmark HEAD was not supplied; source hashes were subsequently verified).
 **Workload:** `primitive-object-slot-write`, result `2`, unchanged reference policy.
@@ -61,4 +61,4 @@ The two retained BGVs, at budgets 16000 and 64000, passed the `After TruffleTier
 
 ## Workstream routing
 
-The project owner has explicitly **paused PERF032's graph-node research** until the separate [PERF034 local-read issue](https://github.com/guillermomolina/protos/issues/845) is repaired/validated. The demonstrated PERF035 compiler stabilization is retained; it is not a reason to resume arbitrary-node-count investigation or to reopen the discontinued broad PERF024/PERF030 campaigns. PERF035/#846 stays open for its clean provenance acceptance gate.
+The project owner has explicitly **paused PERF032's graph-node research** until the separate [PERF034 local-read issue](https://github.com/protoslang/protos/issues/845) is repaired/validated. The demonstrated PERF035 compiler stabilization is retained; it is not a reason to resume arbitrary-node-count investigation or to reopen the discontinued broad PERF024/PERF030 campaigns. PERF035/#846 stays open for its clean provenance acceptance gate.

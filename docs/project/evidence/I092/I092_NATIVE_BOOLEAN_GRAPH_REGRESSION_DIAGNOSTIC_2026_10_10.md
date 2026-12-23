@@ -2,7 +2,7 @@
 
 **Recorded:** 2026-10-10. **Classification:** retained non-normative investigation checkpoint; `I092/#870` remains open. **This document does not approve an optimization or alter Protos semantics.**
 
-- **Formal owner:** [I092 / guillermomolina/protos#870](https://github.com/guillermomolina/protos/issues/870); upstream research [PERF041/#863](https://github.com/guillermomolina/protos/issues/863) is already completed and should remain closed.
+- **Formal owner:** [I092 / guillermomolina/protos#870](https://github.com/protoslang/protos/issues/870); upstream research [PERF041/#863](https://github.com/protoslang/protos/issues/863) is already completed and should remain closed.
 - **Product before:** [`guillermomolina/protos@7b609c4ad0e146d6f02a7a3d036c6ff938ccad08`](https://github.com/guillermomolina/protos/commit/7b609c4ad0e146d6f02a7a3d036c6ff938ccad08), published I092 guarded compact Boolean.
 - **Product commit at new capture:** [`guillermomolina/protos@70ee9504224c59c033c647f9185bf8fb9b266b93`](https://github.com/guillermomolina/protos/commit/70ee9504224c59c033c647f9185bf8fb9b266b93), independently native `ifTrue` lowering, plus **uncommitted I091 changes**. The effective product source state for **all three captured cases** is `abf804007e73e6c7e2783c337d2b68c8b3029f7519907064d50e99d92a510c0e` (not reconstructable from product HEAD alone).
 - **Published benchmark evidence:** [`guillermomolina/protos-benchmarks@ce67cbd358f5edd1dcc1056ed3540d5da13fcf32/results/i092-70ee9504-dirty-diagnostic/`](https://github.com/guillermomolina/protos-benchmarks/tree/ce67cbd358f5edd1dcc1056ed3540d5da13fcf32/results/i092-70ee9504-dirty-diagnostic). This commit also publishes the I091-compatible `ProtosSurfaceSupport.integerOutcome` interop projection patch.

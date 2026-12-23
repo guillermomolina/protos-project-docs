@@ -4,7 +4,7 @@ Date: 2026-12-05
 
 ## Publication identity
 
-- Owning issue: [PERF059 #1290](https://github.com/guillermomolina/protos/issues/1290).
+- Owning issue: [PERF059 #1290](https://github.com/protoslang/protos/issues/1290).
 - [PR #1304](https://github.com/guillermomolina/protos/pull/1304), merged at 08:31:51 UTC.
 - Integrated product revision: [bdc770dfd54acc1ceab8bbc670abff631f58697e](https://github.com/guillermomolina/protos/commit/bdc770dfd54acc1ceab8bbc670abff631f58697e).
 - Implementation commit: 342e2676d666a48f15d40f1c84f50d38988bd362; updated PR head: cce9968d87f4414f43cbd1c7b3bcd2bacd0537fd; PR base: 8ac1aae557f69b32003522cb529788173345f700.

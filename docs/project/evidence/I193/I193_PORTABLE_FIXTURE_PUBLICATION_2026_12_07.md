@@ -4,12 +4,12 @@ Date: 2026-12-07. Non-normative implementation and closure evidence.
 
 ## Publication identity
 
-- Owning issue: [I193 #1372](https://github.com/guillermomolina/protos/issues/1372).
+- Owning issue: [I193 #1372](https://github.com/protoslang/protos/issues/1372).
 - [PR #1378](https://github.com/guillermomolina/protos/pull/1378), squash-merged 2026-12-07 at 13:18:36 UTC.
 - PROTOS_REVISION: [c5e7099f5038fe4c38521899debaa4413f94cd43](https://github.com/guillermomolina/protos/commit/c5e7099f5038fe4c38521899debaa4413f94cd43), verified on main.
 - Validated PR head: [bdcbc63703bf0e2960ee1ec501744e336fafbb54](https://github.com/guillermomolina/protos/commit/bdcbc63703bf0e2960ee1ec501744e336fafbb54); base 52c37d8a8bff0ec602657579ee1e5b43498148e3. Exact Git tree identity was not independently exposed by the connector.
 - Authority: [D280-P1 ratification](../../decisions/language/D280_P1_PORTABLE_FILESYSTEM_AUTHORITY_RATIFIED_2026_12_07.md), [research and approval](../D280/D280_P1_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md); project-record revision d4dd568abceda4a5df624ea3be8381b54145efb3.
-- Diagnostic provenance: [BUG052 #1370](https://github.com/guillermomolina/protos/issues/1370), closed as not planned under the former contract. D279 is partially superseded by D280, not reopened.
+- Diagnostic provenance: [BUG052 #1370](https://github.com/protoslang/protos/issues/1370), closed as not planned under the former contract. D279 is partially superseded by D280, not reopened.
 - 17 changed files, 2,004 insertions and 168 deletions. Development cycle 0.4.286-SNAPSHOT; no new release claimed.
 
 ## Implemented scope
@@ -43,4 +43,4 @@ Remote [FULL PR CI 47826641502](https://github.com/guillermomolina/protos/action
 
 ## Owner-directed closure and limits
 
-The owner explicitly directed that downstream website validation (24 repository and 91 functional cases) be performed by the website repository, and requested integration/closure based on the focused Protos acceptance. No downstream rerun or installed public release acceptance is claimed. Windows/macOS execution and the precise real-provider acquisition/revocation race remain unverified; shared cancellation regressions passed. The backend exceeds the preferred size guideline. Ordinary authorization depends on the documented controlled-namespace conditions, not adversarial topology protection. The owner accepts closure of the bounded fixture implementation; application opt-in [I194 #1375](https://github.com/guillermomolina/protos/issues/1375) and reinforced acquisition research [PLAT085 #1373](https://github.com/guillermomolina/protos/issues/1373) remain separate and open. No priority or assignment change.
+The owner explicitly directed that downstream website validation (24 repository and 91 functional cases) be performed by the website repository, and requested integration/closure based on the focused Protos acceptance. No downstream rerun or installed public release acceptance is claimed. Windows/macOS execution and the precise real-provider acquisition/revocation race remain unverified; shared cancellation regressions passed. The backend exceeds the preferred size guideline. Ordinary authorization depends on the documented controlled-namespace conditions, not adversarial topology protection. The owner accepts closure of the bounded fixture implementation; application opt-in [I194 #1375](https://github.com/protoslang/protos/issues/1375) and reinforced acquisition research [PLAT085 #1373](https://github.com/protoslang/protos/issues/1373) remain separate and open. No priority or assignment change.

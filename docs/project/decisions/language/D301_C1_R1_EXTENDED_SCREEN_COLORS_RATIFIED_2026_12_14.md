@@ -1,10 +1,10 @@
 # D301-C1-R1 — Extended Screen colors and bounded rendition
 
-Owner-selected and ratified design, 2026-12-14. This is a durable non-normative decision; the product specification and implementation remain to be delivered. [D301 #1520](https://github.com/guillermomolina/protos/issues/1520). Product research baseline [72c15ee12a68aafcd237cb15abd7de191305567b](https://github.com/guillermomolina/protos/commit/72c15ee12a68aafcd237cb15abd7de191305567b). [Comparative evidence and invariant audit](../../evidence/D301/D301_C1_R1_COMPARATIVE_RESEARCH_AND_INVARIANT_AUDIT_2026_12_14.md).
+Owner-selected and ratified design, 2026-12-14. This is a durable non-normative decision; the product specification and implementation remain to be delivered. [D301 #1520](https://github.com/protoslang/protos/issues/1520). Product research baseline [72c15ee12a68aafcd237cb15abd7de191305567b](https://github.com/guillermomolina/protos/commit/72c15ee12a68aafcd237cb15abd7de191305567b). [Comparative evidence and invariant audit](../../evidence/D301/D301_C1_R1_COMPARATIVE_RESEARCH_AND_INVARIANT_AUDIT_2026_12_14.md).
 
 ## Approval and scope
 
-The owner selected C1 (“apruebo D301-C1, sigue con la investigación”) and then the exact R1 (“apruebo D301-C1-R1.”). [C1 selection and R1 proposal](https://github.com/guillermomolina/protos/issues/1520#issuecomment-7693044069); [R1 approval record](https://github.com/guillermomolina/protos/issues/1520#issuecomment-7693140854). The latter also authorizes this bounded documentation publication. The motivating modern desktop appearance does not reopen I213 or make D301 its prerequisite. D284-B1 remains authority except for the explicitly selected palette and acquisition extensions; D295 is extended by the explicit UI opt-in and planning query.
+The owner selected C1 (“apruebo D301-C1, sigue con la investigación”) and then the exact R1 (“apruebo D301-C1-R1.”). [C1 selection and R1 proposal](https://github.com/protoslang/protos/issues/1520#issuecomment-7693044069); [R1 approval record](https://github.com/protoslang/protos/issues/1520#issuecomment-7693140854). The latter also authorizes this bounded documentation publication. The motivating modern desktop appearance does not reopen I213 or make D301 its prerequisite. D284-B1 remains authority except for the explicitly selected palette and acquisition extensions; D295 is extended by the explicit UI opt-in and planning query.
 
 ## Selected public domain and acquisition
 

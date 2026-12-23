@@ -2,9 +2,9 @@
 
 Date: 2026-10-08
 
-Live issue: https://github.com/guillermomolina/protos/issues/839
+Live issue: https://github.com/protoslang/protos/issues/839
 
-Parent audit: https://github.com/guillermomolina/protos/issues/818
+Parent audit: https://github.com/protoslang/protos/issues/818
 
 ## Why this follow-up exists
 
@@ -181,7 +181,7 @@ original deferral of GraalJS testing, but retains its NumPy acceptance and
 PLAT052/PLAT053 safety/lifecycle invariants.
 
 Live updated issue:
-https://github.com/guillermomolina/protos/issues/839
+https://github.com/protoslang/protos/issues/839
 
 ## Owner clarification — NumPy is optional, library choice is open
 
@@ -256,7 +256,7 @@ EXTERNAL_FIXTURE_PROOF=REQUIRED
 ~~~
 
 Canonical current coordination:
-https://github.com/guillermomolina/protos/issues/839
+https://github.com/protoslang/protos/issues/839
 
 ## I085-A publication and next proof pointer
 

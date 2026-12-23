@@ -2,9 +2,9 @@
 
 **Outcome: CLOSED BY EXPLICIT OWNER SELECTION OF CANDIDATE A — no CodeActions for the two D194 lint diagnostics.**
 
-- Parent: [LM012 / guillermomolina/protos#671](https://github.com/guillermomolina/protos/issues/671).
-- Governing policy: [D194 / #842](https://github.com/guillermomolina/protos/issues/842), [canonical ratification](../../decisions/tooling/D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md).
-- Separate unchanged CLI/CI authority: [D195 / #843](https://github.com/guillermomolina/protos/issues/843), [canonical contract](../../decisions/tooling/D195_SINGLE_SOURCE_LINT_PUBLIC_CLI_CI_CONTRACT.md).
+- Parent: [LM012 / guillermomolina/protos#671](https://github.com/protoslang/protos/issues/671).
+- Governing policy: [D194 / #842](https://github.com/protoslang/protos/issues/842), [canonical ratification](../../decisions/tooling/D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md).
+- Separate unchanged CLI/CI authority: [D195 / #843](https://github.com/protoslang/protos/issues/843), [canonical contract](../../decisions/tooling/D195_SINGLE_SOURCE_LINT_PUBLIC_CLI_CI_CONTRACT.md).
 - Investigation date and owner selection: **2026-10-08**, active conversation. The owner explicitly replied **"aprobada A"** to the presented LM012-E0 recommendation.
 - Product revision inspected in read-only GitHub: [`5b09b5d9bfee66d0df760288e10cc26cb1bd2342`](https://github.com/guillermomolina/protos/commit/5b09b5d9bfee66d0df760288e10cc26cb1bd2342) (`PERF034-D`); its direct parent is [`a326eb537ce2dc4dc20287300f2b6fd677e53e75`](https://github.com/guillermomolina/protos/commit/a326eb537ce2dc4dc20287300f2b6fd677e53e75), the published LM012-C1 CLI revision (`0.3.305-SNAPSHOT`). The moving HEAD is not a proxy for either immutable reference.
 - Source of validation assertions: owner's subsequent active-conversation statement **"el git diff check esta limpio. Todos los tests han pasado en local"**. This is a maintainer-reported local-clean/full-tests-PASS statement, **not** an independently executed verification, not proof of editor/VS Code integration, and not tied to an asserted test-run commit SHA.

@@ -1,7 +1,7 @@
 # DOC027 — Native guest JIT and integrated FFM documentation reconciliation
 
 **Date:** 2026-11-23  
-**Formal owner:** [DOC027 #1157](https://github.com/guillermomolina/protos/issues/1157)  
+**Formal owner:** [DOC027 #1157](https://github.com/protoslang/protos/issues/1157)  
 **PROTOS_REVISION:** `89028494587d4d22309a5c048e37da3518170b18`  
 **Published product commit:** https://github.com/guillermomolina/protos/commit/89028494587d4d22309a5c048e37da3518170b18  
 **Revision-bound evidence:** [DOC027 publication and validation](../../evidence/DOC027/DOC027_NATIVE_JIT_FFM_PUBLICATION_AND_VALIDATION_2026_11_23.md)
@@ -16,7 +16,7 @@ The installed standalone Native executable already integrates the generic `ffi:`
 
 Exact GitHub commit https://github.com/guillermomolina/protos/commit/89028494587d4d22309a5c048e37da3518170b18 changes **14 paths**: **13 Markdown documentation files** across the root README, installation, CLI, Standard Library, interop, provider, example and tutorial guides, plus **one restored README logo asset**.
 
-The image `docs/assets/branding/protos-logo.png` was restored at the referenced path using the original blob `48862ed6638ec851349211b28b25aec4bb45f0a6`. The missing-image regression had been included in [the DOC027 issue comments](https://github.com/guillermomolina/protos/issues/1157#issuecomment-7097702045); this is a source-repository README asset, separate from website work.
+The image `docs/assets/branding/protos-logo.png` was restored at the referenced path using the original blob `48862ed6638ec851349211b28b25aec4bb45f0a6`. The missing-image regression had been included in [the DOC027 issue comments](https://github.com/protoslang/protos/issues/1157#issuecomment-7097702045); this is a source-repository README asset, separate from website work.
 
 No product Java implementation, executable Protos source, normative specification, Maven version, runtime machinery, or website files were changed in this revision.
 

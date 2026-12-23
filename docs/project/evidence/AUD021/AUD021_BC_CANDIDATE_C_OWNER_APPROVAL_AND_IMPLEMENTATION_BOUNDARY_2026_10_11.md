@@ -2,8 +2,8 @@
 
 **Date:** 2026-10-11  
 **Status:** OWNER-APPROVED architectural implementation direction; non-normative, research/decision evidence; implementation not yet validated.  
-**Formal audit owner:** [AUD021/#874](https://github.com/guillermomolina/protos/issues/874).  
-**Implementation owner:** [I094/#875](https://github.com/guillermomolina/protos/issues/875).  
+**Formal audit owner:** [AUD021/#874](https://github.com/protoslang/protos/issues/874).  
+**Implementation owner:** [I094/#875](https://github.com/protoslang/protos/issues/875).  
 **Product revision inspected:** [guillermomolina/protos@b47be4b698ca27b537898abee89dd6f4c8c49fc3](https://github.com/guillermomolina/protos/commit/b47be4b698ca27b537898abee89dd6f4c8c49fc3).  
 **Prepublication docs revision:** [guillermomolina/protos-project-docs@b614a0f6d394d52e24ccca010d4af1fa99593bd8](https://github.com/guillermomolina/protos-project-docs/commit/b614a0f6d394d52e24ccca010d4af1fa99593bd8).  
 **Previous snapshot:** [AUD021-A](https://github.com/guillermomolina/protos-project-docs/blob/b614a0f6d394d52e24ccca010d4af1fa99593bd8/docs/project/evidence/AUD021/AUD021_A_PROTOS_FIRST_PATH_BOUNDARY_RESEARCH_CHECKPOINT_2026_10_11.md).
@@ -90,7 +90,7 @@ The examples do NOT prove a speedup for C or justify a Protos String-to-Path coe
 
 ## 7. Execution boundary and next work
 
-The next slice is **I094-A — IMPLEMENTACIÓN** in **guillermomolina/protos**, one grouped implementation across Path source, minimum runtime carrier/bridge, snapshots/backends and Actor/P paths with tests. [I094/#875](https://github.com/guillermomolina/protos/issues/875) owns the complete agent/human-executor contract. The agent must treat the local repo as at actual HEAD, examine current source/spec and relevant tests before editing, preserve concurrent work and never execute validation/build/tests/Git state changes. The human executes the final focused/static and integrated make test check; only after green modifies pom.xml and CHANGELOG.md exactly once just before publication, with no tests after moving those files. The product commit precedes any future revision-coupled implementation evidence.
+The next slice is **I094-A — IMPLEMENTACIÓN** in **guillermomolina/protos**, one grouped implementation across Path source, minimum runtime carrier/bridge, snapshots/backends and Actor/P paths with tests. [I094/#875](https://github.com/protoslang/protos/issues/875) owns the complete agent/human-executor contract. The agent must treat the local repo as at actual HEAD, examine current source/spec and relevant tests before editing, preserve concurrent work and never execute validation/build/tests/Git state changes. The human executes the final focused/static and integrated make test check; only after green modifies pom.xml and CHANGELOG.md exactly once just before publication, with no tests after moving those files. The product commit precedes any future revision-coupled implementation evidence.
 
 **Validation performed for this document:** external public references and GitHub source/spec inspection only. No source edit, compiler, test, benchmark or project execution was performed; the suspected P transfer alias bug is not claimed as reproduced. This record provides architectural approval provenance and an executable implementation boundary, not I094 completion.
 

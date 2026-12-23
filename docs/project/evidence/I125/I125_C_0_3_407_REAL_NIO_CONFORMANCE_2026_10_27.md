@@ -1,8 +1,8 @@
 # I125-C — real NIO cross-Actor TcpAcceptor conformance (0.3.407)
 
 **Date:** 2026-10-27. **Role:** published implementation evidence, not normative authority.
-**Owning issue:** [I125 #966](https://github.com/guillermomolina/protos/issues/966).
-**Ratified authority:** [D217 #965](https://github.com/guillermomolina/protos/issues/965), specification `0.1.473` at [product `5f95dc086fc9bc853afb712915db47ab28547417`](https://github.com/guillermomolina/protos/commit/5f95dc086fc9bc853afb712915db47ab28547417).
+**Owning issue:** [I125 #966](https://github.com/protoslang/protos/issues/966).
+**Ratified authority:** [D217 #965](https://github.com/protoslang/protos/issues/965), specification `0.1.473` at [product `5f95dc086fc9bc853afb712915db47ab28547417`](https://github.com/guillermomolina/protos/commit/5f95dc086fc9bc853afb712915db47ab28547417).
 **Exact product publication:** [`guillermomolina/protos@ecbcd4c19acf9f2561ed03ff7a15351b175f7407`](https://github.com/guillermomolina/protos/commit/ecbcd4c19acf9f2561ed03ff7a15351b175f7407), **`0.3.407-SNAPSHOT`**.
 **Preceding implementation:** [I125-A `bc3730539d73c94bb0f95cb9b699e4f2de0dde2d`](https://github.com/guillermomolina/protos/commit/bc3730539d73c94bb0f95cb9b699e4f2de0dde2d), [I125-B `da71217a4d4ecaba4b399e905aee119aef9d14fd`](https://github.com/guillermomolina/protos/commit/da71217a4d4ecaba4b399e905aee119aef9d14fd).
 
@@ -39,4 +39,4 @@ These real-backend checks complement, and do not replace, the existing recording
 
 I125-A/B/C together supply the D217 acceptance capability, same-Process spawn-only attenuation, shared listener lifecycle, Worker-local connections and real NIO end-to-end regression evidence. The remaining formal I125 closure step is to reconcile the integrated full-suite acceptance gate against the maintainer's already-completed validation (ask whether `make test`, and where applicable `make check`, were included), post the final evidence comment, and close #966 only when that condition is established.
 
-The distinct [D216 #964](https://github.com/guillermomolina/protos/issues/964) remains open for the exact owner-ratified *continuous* HTTP/1.1 hosting API and lifecycle. Neither I125-C nor its evidence approves or implements such an API. A guest-Protos-first HTTP hosting design is to be selected before any implementation; existing `std:http/Server.serveOne.owning` and D217 `TcpAcceptor` should be composed rather than replaced.
+The distinct [D216 #964](https://github.com/protoslang/protos/issues/964) remains open for the exact owner-ratified *continuous* HTTP/1.1 hosting API and lifecycle. Neither I125-C nor its evidence approves or implements such an API. A guest-Protos-first HTTP hosting design is to be selected before any implementation; existing `std:http/Server.serveOne.owning` and D217 `TcpAcceptor` should be composed rather than replaced.

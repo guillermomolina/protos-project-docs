@@ -1,8 +1,8 @@
 # D199 — Fluent Boolean syntax: falsification evidence (2026-10-13)
 
 **Role:** Historical, non-normative design evidence; no executable implementation or test-run result.
-**Issue:** [D199/#879](https://github.com/guillermomolina/protos/issues/879).
-**Separate follow-up:** [D200/#880 — Io-style Boolean return contract](https://github.com/guillermomolina/protos/issues/880).
+**Issue:** [D199/#879](https://github.com/protoslang/protos/issues/879).
+**Separate follow-up:** [D200/#880 — Io-style Boolean return contract](https://github.com/protoslang/protos/issues/880).
 **Observed product revision:** [55be9274bf90677a2ac243c77450476150b1c8c6](https://github.com/guillermomolina/protos/commit/55be9274bf90677a2ac243c77450476150b1c8c6).
 **Observed project-docs baseline:** [854ce1ee8d04e16f3dfa662bd6ba4d1a598db26c](https://github.com/guillermomolina/protos-project-docs/commit/854ce1ee8d04e16f3dfa662bd6ba4d1a598db26c).
 **Owner's resolution:** «ok creo que lo vamos a cerrar como no aprobado», with an explicit request to create a separate Io-contract design issue. This resolves D199 as **no new syntax approved**, not a decision against Io returns.
@@ -91,7 +91,7 @@ Real observable dependency, not theoretical only:
 
 ## Exact rejection boundary / preserved invariants
 
-The project owner reviewed the concrete adverse examples and selected closure of D199 **without approval**. No grammar, object model, current trailing-Closure syntax, Boolean runtime return, `ifTrueIfFalse`, `caseOf` or `match` change follows. [D050](https://github.com/guillermomolina/protos/issues/208) and [D051](../../decisions/language/D051_CONDITIONAL_SURFACE_BOUNDARY.md) stay ratified and unchanged. New Io return-contract analysis is explicitly segregated into [D200/#880](https://github.com/guillermomolina/protos/issues/880).
+The project owner reviewed the concrete adverse examples and selected closure of D199 **without approval**. No grammar, object model, current trailing-Closure syntax, Boolean runtime return, `ifTrueIfFalse`, `caseOf` or `match` change follows. [D050](https://github.com/protoslang/protos/issues/208) and [D051](../../decisions/language/D051_CONDITIONAL_SURFACE_BOUNDARY.md) stay ratified and unchanged. New Io return-contract analysis is explicitly segregated into [D200/#880](https://github.com/protoslang/protos/issues/880).
 
 ```text
 D199_OWNER_OUTCOME=REJECT_NEW_SUGAR_NOW

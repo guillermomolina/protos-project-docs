@@ -2,7 +2,7 @@
 
 **Current status:** APPROVED architecture, **TIPO=IMPLEMENTACIÓN**.
 **Agent work repository:** `guillermomolina/protos`, **always the current local HEAD**.
-**Decision authority:** [PLAT065-A](../../decisions/platform/PLAT065_SELECTIVE_SEMANTIC_ROOT_TAG_SINGLE_BYTECODE_INTERPRETER.md), [I111/#919](https://github.com/guillermomolina/protos/issues/919).
+**Decision authority:** [PLAT065-A](../../decisions/platform/PLAT065_SELECTIVE_SEMANTIC_ROOT_TAG_SINGLE_BYTECODE_INTERPRETER.md), [I111/#919](https://github.com/protoslang/protos/issues/919).
 **Historical inspected baseline:** `62ca4eb602432f3457c080954b716f8466b76983` (0.3.373-SNAPSHOT) after I108.
 **Explicit role boundary:** Agent reads/edits locally but never runs project programs, builds, tests, mutation scripts or product Git push; human executes these steps, reports results and publishes `guillermomolina/protos`. Owner authorized documentation-agent commit/push **only in `guillermomolina/protos-project-docs`**.
 

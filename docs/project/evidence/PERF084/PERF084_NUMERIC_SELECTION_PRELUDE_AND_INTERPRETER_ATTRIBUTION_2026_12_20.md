@@ -4,7 +4,7 @@ Date: 2026-12-20. This record is historical evidence: one published implementati
 
 ## Exact publication and validation identities
 
-- Owning issue: [PERF084 #1560](https://github.com/guillermomolina/protos/issues/1560).
+- Owning issue: [PERF084 #1560](https://github.com/protoslang/protos/issues/1560).
 - Product publication: [PR #1561](https://github.com/guillermomolina/protos/pull/1561), merged at 2026-12-20 02:56:54 UTC.
 - PROTOS_REVISION: [a3f3ad97d0d463c06ffb46e1deb11d67e4d13049](https://github.com/guillermomolina/protos/commit/a3f3ad97d0d463c06ffb46e1deb11d67e4d13049), version 0.4.304.
 - Base: `ec0254486fd0e532151c0fff67ef6da273a9ae09` (0.4.303-SNAPSHOT).

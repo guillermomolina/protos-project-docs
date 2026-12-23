@@ -1,8 +1,8 @@
 # D261-R2-G2 — GITHUB010 comparative research, owner approval, GITHUB021 invariants
 
 **Date:** 2026-11-23
-**Issue / owner:** [D261 #1158](https://github.com/guillermomolina/protos/issues/1158)
-**Recorded approval:** [D261 issue comment #7105424394](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7105424394)
+**Issue / owner:** [D261 #1158](https://github.com/protoslang/protos/issues/1158)
+**Recorded approval:** [D261 issue comment #7105424394](https://github.com/protoslang/protos/issues/1158#issuecomment-7105424394)
 **Selected, non-normative decision:** [D261-R2-G2](../../decisions/language/D261_R2_G2_GENERAL_JAVA_FFM_ROOT_ACTOR_ARCHITECTURE_SELECTED_2026_11_23.md)
 **PROTOS_REVISION:** [`89028494587d4d22309a5c048e37da3518170b18`](https://github.com/guillermomolina/protos/commit/89028494587d4d22309a5c048e37da3518170b18)
 **PROJECT_RECORD_REVISION:** use the exact publication commit linked in the D261 GitHub issue.

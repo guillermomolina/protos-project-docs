@@ -1,6 +1,6 @@
 # BUG028 — HTTP Host shutdown race repair and closure evidence
 
-- **Work item:** [BUG028 #979](https://github.com/guillermomolina/protos/issues/979), independent correctness/regression repair.
+- **Work item:** [BUG028 #979](https://github.com/protoslang/protos/issues/979), independent correctness/regression repair.
 - **Product repository:** `guillermomolina/protos`.
 - **Published product revision:** [`1c719a50daf66fbd74e7a8b4031cf98636c9e8e9`](https://github.com/guillermomolina/protos/commit/1c719a50daf66fbd74e7a8b4031cf98636c9e8e9).
 - **Implementation version:** `0.3.412-SNAPSHOT`.
@@ -50,8 +50,8 @@ These are reported local PASS results, not an assertion that the evidence-record
 
 ## Coordination and boundaries
 
-- BUG028 is independent of the completed [I126](https://github.com/guillermomolina/protos/commit/4f45348c39f218fd18503ef52a40bd20b71b8cf7) publication and the previously closed duplicate-tracking [BUG027 #971](https://github.com/guillermomolina/protos/issues/971); those historical closures are not rewritten.
-- [I130 #977](https://github.com/guillermomolina/protos/issues/977) previously identified these Host failures as blocking its TLS slice's integrated gate. BUG028's product publication and reported full-suite PASS remove that **independent HTTP defect** as the known obstruction. They do **not** validate or publish I130-A TLS source, settle D220 implementation acceptance, or close I130.
+- BUG028 is independent of the completed [I126](https://github.com/guillermomolina/protos/commit/4f45348c39f218fd18503ef52a40bd20b71b8cf7) publication and the previously closed duplicate-tracking [BUG027 #971](https://github.com/protoslang/protos/issues/971); those historical closures are not rewritten.
+- [I130 #977](https://github.com/protoslang/protos/issues/977) previously identified these Host failures as blocking its TLS slice's integrated gate. BUG028's product publication and reported full-suite PASS remove that **independent HTTP defect** as the known obstruction. They do **not** validate or publish I130-A TLS source, settle D220 implementation acceptance, or close I130.
 - Issue status, ownership, priority, dependencies, and Project projection remain live GitHub coordination state, not authority carried by this project record.
 
 ## Closure identities

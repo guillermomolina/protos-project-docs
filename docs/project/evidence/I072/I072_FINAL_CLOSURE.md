@@ -1,7 +1,7 @@
 # I072 final closure — PLAT040 Candidate F′ implementation
 
 FORMAL_IDENTIFIER=I072
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/719
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/719
 IMPLEMENTATION_REPOSITORY=guillermomolina/protos
 FINAL_PROTOS_REVISION=cf9b39b25dc9a3c4cd1c538749c3a363760ae45b
 FINAL_PROTOS_VERSION=0.3.96-SNAPSHOT

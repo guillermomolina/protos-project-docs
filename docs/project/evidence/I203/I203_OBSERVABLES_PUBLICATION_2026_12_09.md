@@ -4,8 +4,8 @@ Date: 2026-12-09. Historical, non-normative evidence.
 
 ## Publication identity
 
-- Product work: [I203 #1435](https://github.com/guillermomolina/protos/issues/1435).
-- Design: [D288 #1396](https://github.com/guillermomolina/protos/issues/1396), [C1 owner selection](https://github.com/guillermomolina/protos-project-docs/blob/e7665bb98286eb8352a9d92ca52512278ebc8a1b/docs/project/decisions/language/D288_C1_EXPLICIT_OBSERVABLES_SELECTED_2026_12_09.md).
+- Product work: [I203 #1435](https://github.com/protoslang/protos/issues/1435).
+- Design: [D288 #1396](https://github.com/protoslang/protos/issues/1396), [C1 owner selection](https://github.com/guillermomolina/protos-project-docs/blob/e7665bb98286eb8352a9d92ca52512278ebc8a1b/docs/project/decisions/language/D288_C1_EXPLICIT_OBSERVABLES_SELECTED_2026_12_09.md).
 - [PR #1450](https://github.com/guillermomolina/protos/pull/1450), merged into main on 2026-12-09 at 15:23:26 UTC.
 - Exact published product revision: [dbdb0c39d520a867c7404cdffee909933b34ccef](https://github.com/guillermomolina/protos/commit/dbdb0c39d520a867c7404cdffee909933b34ccef).
 - Accepted PR head: `b1b75517834c3b31837460c4e9a389d122c88b62`.

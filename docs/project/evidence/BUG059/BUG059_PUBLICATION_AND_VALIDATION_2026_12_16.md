@@ -2,7 +2,7 @@
 
 ## Publication
 
-- [BUG059 #1548](https://github.com/guillermomolina/protos/issues/1548): closed completed.
+- [BUG059 #1548](https://github.com/protoslang/protos/issues/1548): closed completed.
 - [PR #1549](https://github.com/guillermomolina/protos/pull/1549): merged 2026-12-16 15:45:39 UTC.
 - Baseline: `34c32d5ae282bb260e7133294e4cbf2f2fa8cd76`.
 - Substantive commit: [efc7c6e453a0dfae2fffbd70dde4bea05024fbca](https://github.com/guillermomolina/protos/commit/efc7c6e453a0dfae2fffbd70dde4bea05024fbca).
@@ -34,4 +34,4 @@ Remote evidence independently queried: [prospective CI 49833446752](https://gith
 
 ## Downstream disposition
 
-[TOOL022 #1547](https://github.com/guillermomolina/protos/issues/1547) is no longer blocked by BUG059. Application acceptance and publication remain separate. No claim that ProtosEdit has passed the previously failing cases or that independent performance issues are resolved.
+[TOOL022 #1547](https://github.com/protoslang/protos/issues/1547) is no longer blocked by BUG059. Application acceptance and publication remain separate. No claim that ProtosEdit has passed the previously failing cases or that independent performance issues are resolved.

@@ -1,6 +1,6 @@
 # D223-A1 — normative revision 0.1.480 and closure acceptance (2026-10-29)
 
-**Design Issue:** [D223 #987](https://github.com/guillermomolina/protos/issues/987). **Implementation Issue:** [I132 #990](https://github.com/guillermomolina/protos/issues/990). **Owner-approved exact contract:** [D223 ratification](../../decisions/language/D223_EXPLICIT_RESOLVER_A1_2026_10_29.md).
+**Design Issue:** [D223 #987](https://github.com/protoslang/protos/issues/987). **Implementation Issue:** [I132 #990](https://github.com/protoslang/protos/issues/990). **Owner-approved exact contract:** [D223 ratification](../../decisions/language/D223_EXPLICIT_RESOLVER_A1_2026_10_29.md).
 
 **Normative product revision:** [guillermomolina/protos@aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9](https://github.com/guillermomolina/protos/commit/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9), version `0.3.421-SNAPSHOT`, spec `0.1.480`.
 **Initial implementation evidence:** [I132-A report](../I132/I132_A_0_3_421_RESOLVER_COMPLETION_2026_10_29.md) from [guillermomolina/protos-project-docs@704a9f5b8c1b21510786948a4e89545170f1be56](https://github.com/guillermomolina/protos-project-docs/commit/704a9f5b8c1b21510786948a4e89545170f1be56).
@@ -45,6 +45,6 @@ REQUIRED_DURABLE_PUBLICATION=THIS_RECORD
 CROSS_REFERENCES=EXACT_PRODUCT_SHA_AND_PRIOR_DOCS_SHA
 ```
 
-The published product commit covers 56 paths; its four Resolver guest test sources are explicitly included in the standard Test Tool suite graph as 11 logical cases. On 2026-10-29 Guillermo reported clean `git diff --check`, `make test` and `make check` PASS. These gates are not rerun by the coordinating agent, and no independent live Internet DNS, native executable or cross-OS name-service test is claimed. [TEST010 #991](https://github.com/guillermomolina/protos/issues/991) separately owns a complete repository-wide corpus reachability audit; it does not reopen the verified I132 Resolver corpus membership.
+The published product commit covers 56 paths; its four Resolver guest test sources are explicitly included in the standard Test Tool suite graph as 11 logical cases. On 2026-10-29 Guillermo reported clean `git diff --check`, `make test` and `make check` PASS. These gates are not rerun by the coordinating agent, and no independent live Internet DNS, native executable or cross-OS name-service test is claimed. [TEST010 #991](https://github.com/protoslang/protos/issues/991) separately owns a complete repository-wide corpus reachability audit; it does not reopen the verified I132 Resolver corpus membership.
 
 This record completes the required **non-normative durable ratification** for the now-approved A1 contract at its exact product revision. At issue closure time, re-read this published file at its exact documentation SHA and record the verified `PROTOS_REVISION` + `PROJECT_RECORD_REVISION` pair in both live Issues. No new product commit is required solely to record an already-approved specification qualification.

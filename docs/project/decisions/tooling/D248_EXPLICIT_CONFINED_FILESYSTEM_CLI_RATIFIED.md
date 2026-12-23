@@ -2,11 +2,11 @@
 
 **Status: RATIFIED — owner-approved Candidate B + shell-session future constraint, 2026-11-07.** This record selects a CLI/host authorization contract. It is **not** evidence that the Filesystem grant, recursive writable backend or JVM/Native support has been implemented or tested.
 
-- Decision: [D248/#1074](https://github.com/guillermomolina/protos/issues/1074).
-- Implementation: [I155/#1079](https://github.com/guillermomolina/protos/issues/1079), a native sub-issue of D248; no implementation or validation claimed here.
-- Future independent design gate: [D250/#1080](https://github.com/guillermomolina/protos/issues/1080), **unselected**.
-- Motivation/adoption: [I153/#1068](https://github.com/guillermomolina/protos/issues/1068) and future [INC002/#1004](https://github.com/guillermomolina/protos/issues/1004).
-- Independent ratified peer: [D247/#1073](https://github.com/guillermomolina/protos/issues/1073) (Network and service CLI). Independent **unselected** peer: [D249/#1075](https://github.com/guillermomolina/protos/issues/1075) (Resolver CLI).
+- Decision: [D248/#1074](https://github.com/protoslang/protos/issues/1074).
+- Implementation: [I155/#1079](https://github.com/protoslang/protos/issues/1079), a native sub-issue of D248; no implementation or validation claimed here.
+- Future independent design gate: [D250/#1080](https://github.com/protoslang/protos/issues/1080), **unselected**.
+- Motivation/adoption: [I153/#1068](https://github.com/protoslang/protos/issues/1068) and future [INC002/#1004](https://github.com/protoslang/protos/issues/1004).
+- Independent ratified peer: [D247/#1073](https://github.com/protoslang/protos/issues/1073) (Network and service CLI). Independent **unselected** peer: [D249/#1075](https://github.com/protoslang/protos/issues/1075) (Resolver CLI).
 - Full comparative investigation, GITHUB010 scoring, falsification and GITHUB021 audit: [D248 ratification evidence](../../evidence/D248/D248_B_OWNER_APPROVAL_RESEARCH_AND_INVARIANT_AUDIT_2026_11_07.md).
 - Inspected Protos product revision: [`3791394c46aff8ad7508f64e56cde4594e502a56`](https://github.com/guillermomolina/protos/commit/3791394c46aff8ad7508f64e56cde4594e502a56) (2026-11-07). **Evidence baseline, not a revision implementing D248.**
 
@@ -58,7 +58,7 @@ The owner asked whether a future Protos shell replacing Bash would need repeated
 
 This is compatible with D248-B: the shell can pass its already-held Core `Filesystem` explicitly to in-Process modules/functions. It does not require a new grant for each ordinary `cp` or `ls`-style function call. A future shell may track a command-local working directory as ordinary shell state, without silently creating a mutable `Process`-global CWD.
 
-The separate question of creating **new Protos Processes** and provisionally offering a narrowed child view is **D250**, **OPEN/UNSELECTED**. The design must never amplify beyond the parent/session's effective host authorization and must keep provisioning explicit; **no guest spawning API, automatic inheritance, attenuation constructor or OS subprocess confinement is selected now**. This avoids forcing session/child architecture into the simple D248 application CLI. External OS executables remain governed by unselected [D229/#1008](https://github.com/guillermomolina/protos/issues/1008).
+The separate question of creating **new Protos Processes** and provisionally offering a narrowed child view is **D250**, **OPEN/UNSELECTED**. The design must never amplify beyond the parent/session's effective host authorization and must keep provisioning explicit; **no guest spawning API, automatic inheritance, attenuation constructor or OS subprocess confinement is selected now**. This avoids forcing session/child architecture into the simple D248 application CLI. External OS executables remain governed by unselected [D229/#1008](https://github.com/protoslang/protos/issues/1008).
 
 ## Selected/rejected alternatives
 

@@ -1,6 +1,6 @@
 # D285-B1 — Terminal mouse input: comparative evidence and owner selection
 
-Date: 2026-12-08. Issue: [D285 #1392](https://github.com/guillermomolina/protos/issues/1392).
+Date: 2026-12-08. Issue: [D285 #1392](https://github.com/protoslang/protos/issues/1392).
 Inspected product baseline: [4f340f8d22278587e12f03e24e03367f367e692d](https://github.com/guillermomolina/protos/tree/4f340f8d22278587e12f03e24e03367f367e692d).
 The project owner explicitly stated "Apruebo D285-B1" in the active conversation after presentation of the exact candidate. This records actual owner selection, not a purported owner-authored GitHub comment. No other candidate is selected.
 

@@ -4,8 +4,8 @@ Date: 2026-12-08.
 
 ## Publication identities
 
-- Work: [PERF075 #1407](https://github.com/guillermomolina/protos/issues/1407); follows [PERF052 #1262](https://github.com/guillermomolina/protos/issues/1262).
-- Semantic decision: [D291 #1410](https://github.com/guillermomolina/protos/issues/1410), [owner-selected D291-A record](https://github.com/guillermomolina/protos-project-docs/blob/8ae59ceb8d3c95ce276fd23c8d4c355b923c88c3/docs/project/decisions/language/D291_A_SHA256_ACTUAL_BYTES_SELECTED_2026_12_08.md). That immutable selection record predates normative integration; this evidence records the subsequent publication.
+- Work: [PERF075 #1407](https://github.com/protoslang/protos/issues/1407); follows [PERF052 #1262](https://github.com/protoslang/protos/issues/1262).
+- Semantic decision: [D291 #1410](https://github.com/protoslang/protos/issues/1410), [owner-selected D291-A record](https://github.com/guillermomolina/protos-project-docs/blob/8ae59ceb8d3c95ce276fd23c8d4c355b923c88c3/docs/project/decisions/language/D291_A_SHA256_ACTUAL_BYTES_SELECTED_2026_12_08.md). That immutable selection record predates normative integration; this evidence records the subsequent publication.
 - [PR #1411](https://github.com/guillermomolina/protos/pull/1411), merged into main on 2026-12-08 at 05:59:44 UTC.
 - PROTOS_REVISION: [352b76625d0476bee471baa263ae3a88fc06d4cb](https://github.com/guillermomolina/protos/commit/352b76625d0476bee471baa263ae3a88fc06d4cb).
 - Validated PR head: [f76094d7653173c1c6d8ff2c50832941c06fd1d0](https://github.com/guillermomolina/protos/commit/f76094d7653173c1c6d8ff2c50832941c06fd1d0).

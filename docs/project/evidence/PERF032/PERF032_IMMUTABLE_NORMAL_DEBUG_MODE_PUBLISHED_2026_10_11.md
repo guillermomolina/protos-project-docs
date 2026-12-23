@@ -4,7 +4,7 @@ Date: 2026-10-11
 
 ## Scope, authority and exact revision
 
-This record is durable **non-normative implementation evidence** for [PERF032/#831](https://github.com/guillermomolina/protos/issues/831). It is not a new language specification, a claim of timing speedup, or final closure of the broader primitive-return-literal investigation.
+This record is durable **non-normative implementation evidence** for [PERF032/#831](https://github.com/protoslang/protos/issues/831). It is not a new language specification, a claim of timing speedup, or final closure of the broader primitive-return-literal investigation.
 
 ```text
 WORK_ITEM=PERF032

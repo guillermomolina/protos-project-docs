@@ -3,7 +3,7 @@
 **Evidence date:** 2026-11-23.  
 **Website work item:** [WEB010 / guillermomolina/protos-website#6](https://github.com/guillermomolina/protos-website/issues/6).  
 **Related recurring guard:** [WEB013 / guillermomolina/protos-website#9](https://github.com/guillermomolina/protos-website/issues/9); independently open at the time of this record.  
-**Canonical Protos coordination:** [WEB001 / guillermomolina/protos#278](https://github.com/guillermomolina/protos/issues/278), previously closed website foundation.  
+**Canonical Protos coordination:** [WEB001 / guillermomolina/protos#278](https://github.com/protoslang/protos/issues/278), previously closed website foundation.  
 **Website source commit:** [`b66e47ce05f503680ba13bffe03d18dede3ee2e9`](https://github.com/guillermomolina/protos-website/commit/b66e47ce05f503680ba13bffe03d18dede3ee2e9).  
 **Image publication workflow:** [GitHub Actions run 45172072293](https://github.com/guillermomolina/protos-website/actions/runs/45172072293), completed successfully on 2026-11-23.
 

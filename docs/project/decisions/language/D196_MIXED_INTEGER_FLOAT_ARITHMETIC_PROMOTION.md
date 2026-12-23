@@ -2,8 +2,8 @@
 
 **Decision:** RATIFIED — B1 (operand-first Float promotion)
 **Owner approval:** 2026-10-09, explicit in the active owner conversation: “apruebo D196 ahora” immediately after the exact B1 recommendation and clarification of D197 boundaries.
-**Live decision:** [D196 / guillermomolina/protos#864](https://github.com/guillermomolina/protos/issues/864)
-**Historical amended decision:** [D006 / #164](https://github.com/guillermomolina/protos/issues/164)
+**Live decision:** [D196 / guillermomolina/protos#864](https://github.com/protoslang/protos/issues/864)
+**Historical amended decision:** [D006 / #164](https://github.com/protoslang/protos/issues/164)
 **Normative owner:** `spec/semantics/VALUES_AND_COLLECTIONS.md` in `guillermomolina/protos`
 **Product revision inspected at ratification:** `0db24f00ff2d92d642351d7f7535517fe01a55ce`
 **Project-record parent revision before publication:** `c30926b5b16adacf6ab1233b8a53007f47599124`
@@ -112,7 +112,7 @@ This is a **bounded prospective override** of the D006 mixed-arithmetic rejectio
 
 ## Execution handoff and publication status
 
-**Implementation owner: [I089 / guillermomolina/protos#867](https://github.com/guillermomolina/protos/issues/867).** D196 itself is the ratified **design** and does not own executable patches or test gates. The following implementation work remains under I089 in `guillermomolina/protos`:
+**Implementation owner: [I089 / guillermomolina/protos#867](https://github.com/protoslang/protos/issues/867).** D196 itself is the ratified **design** and does not own executable patches or test gates. The following implementation work remains under I089 in `guillermomolina/protos`:
 
 1. Update the normative mixed-arithmetic table and exact rounding contract in `spec/semantics/VALUES_AND_COLLECTIONS.md` and the global `spec/PROTOS_SPEC_CHANGELOG.md` at the then-current global revision.
 2. Implement the standard mixed operators for both receiver families without bypassing ordinary messages or altering unrelated numeric behavior; add focused regression and guard-path tests.

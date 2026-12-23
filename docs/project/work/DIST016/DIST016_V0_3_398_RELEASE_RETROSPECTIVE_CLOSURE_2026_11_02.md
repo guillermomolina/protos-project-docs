@@ -1,6 +1,6 @@
 # DIST016 — Retrospective closure of the v0.3.398 release-readiness work
 
-**Formal owner:** [DIST016 #951](https://github.com/guillermomolina/protos/issues/951).
+**Formal owner:** [DIST016 #951](https://github.com/protoslang/protos/issues/951).
 **Reconciliation date:** 2026-11-02.
 **Classification:** completion of an old public distribution work item. This record does not create another release, retroactively amend release artifacts, or imply that newer development HEAD was included in the 2026-10-22 release.
 **Public release:** [Protos v0.3.398](https://github.com/guillermomolina/protos/releases/tag/v0.3.398), published 2026-10-22 13:58:16 UTC; GitHub release ID `420792916`, `prerelease=true`, `draft=false`.
@@ -9,9 +9,9 @@
 
 ## Recovered historical acceptance and validation
 
-The live [DIST016 #951 discussion](https://github.com/guillermomolina/protos/issues/951) contains a complete published release transaction, although its Issue state remained open:
+The live [DIST016 #951 discussion](https://github.com/protoslang/protos/issues/951) contains a complete published release transaction, although its Issue state remained open:
 
-1. The separately tracked [DOC011 #952](https://github.com/guillermomolina/protos/issues/952) documentation reconciliation was committed as [`1111ccaf83ced008a273918af94cd11627d44f6d`](https://github.com/guillermomolina/protos/commit/1111ccaf83ced008a273918af94cd11627d44f6d); its own revision-bound documentation/validation record is already published. The maintainer reported final `make test` PASS, 121/121 Markdown links and source-style guard PASS.
+1. The separately tracked [DOC011 #952](https://github.com/protoslang/protos/issues/952) documentation reconciliation was committed as [`1111ccaf83ced008a273918af94cd11627d44f6d`](https://github.com/guillermomolina/protos/commit/1111ccaf83ced008a273918af94cd11627d44f6d); its own revision-bound documentation/validation record is already published. The maintainer reported final `make test` PASS, 121/121 Markdown links and source-style guard PASS.
 2. The bounded CI container Git trust repair was published at [`9c8aef61db617eb38017870648b75ce2eb1d95d2`](https://github.com/guillermomolina/protos/commit/9c8aef61db617eb38017870648b75ce2eb1d95d2). A later explicit owner correction removed any dependency on GitHub Actions as the release-preparation test oracle.
 3. Local-only release-harness preparation fixes were published as [`0c73618170f46aabd4da8bdaf7f2e07d5c253189`](https://github.com/guillermomolina/protos/commit/0c73618170f46aabd4da8bdaf7f2e07d5c253189). The maintainer reported local test-suite success and release-harness focal verification.
 4. The owner selected the precise development baseline and separately authorized publication of the exact `v0.3.398` candidate, as recorded in the Issue history, including the approved manifest hash and artifact identities.
@@ -37,7 +37,7 @@ The old DIST016 final comment explicitly reserved website download/source-lock w
 
 ## Closure scope and provenance
 
-The release already happened on 2026-10-22, and its required immutable GitHub identities and public assets are verified. Closing [DIST016 #951](https://github.com/guillermomolina/protos/issues/951) on 2026-11-02 is **administrative reconciliation**, not a new release, approval, tag, build or validation result. Any future release preparation belongs to the current release owner and current HEAD, not this frozen historical `v0.3.398` item.
+The release already happened on 2026-10-22, and its required immutable GitHub identities and public assets are verified. Closing [DIST016 #951](https://github.com/protoslang/protos/issues/951) on 2026-11-02 is **administrative reconciliation**, not a new release, approval, tag, build or validation result. Any future release preparation belongs to the current release owner and current HEAD, not this frozen historical `v0.3.398` item.
 
 **PUBLIC_RELEASE_TAG=`v0.3.398`**  
 **RELEASE_CANDIDATE_REVISION=`721b6d927f53b1d6c985cfd78a695984e5245b77`**  

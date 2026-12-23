@@ -2,7 +2,7 @@
 
 **Evidence class:** design-source comparison, attempted falsification and owner approval; not an implementation/benchmark acceptance.
 **Approval event:** 2026-10-10 — owner said “ok aprobada la recomendacion” after review of the D197-aware Candidate C and its intended containment of Java `BigInteger`.
-**Live issue:** [PLAT056/#866](https://github.com/guillermomolina/protos/issues/866).
+**Live issue:** [PLAT056/#866](https://github.com/protoslang/protos/issues/866).
 **Canonical platform decision:** [PLAT056 Candidate C](../../decisions/platform/PLAT056_PRIMITIVE_FIRST_NUMERIC_GUEST_OBJECT_ARCHITECTURE.md).
 **Ratified semantic prerequisite:** [D197 N2](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md) and [D197 falsification](../D197/D197_EXACT_NUMERIC_TOWER_FALSIFICATION.md).
 **Source baseline:** `guillermomolina/protos@0db24f00ff2d92d642351d7f7535517fe01a55ce` inspected; `guillermomolina/protos-project-docs@5e0655d696c5323096f3faef4311a6a0b4640404` was the durable D197 baseline before this decision publication.

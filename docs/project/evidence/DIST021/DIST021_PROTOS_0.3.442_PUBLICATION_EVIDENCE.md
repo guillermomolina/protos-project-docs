@@ -1,7 +1,7 @@
 # DIST021 — Protos v0.3.442 JVM + Native prerelease publication
 
 **Outcome:** PUBLICATION VERIFIED / COMPLETE — 2026-11-03  
-**Issue:** [guillermomolina/protos#1044](https://github.com/guillermomolina/protos/issues/1044)  
+**Issue:** [guillermomolina/protos#1044](https://github.com/protoslang/protos/issues/1044)  
 **Public release:** [Protos 0.3.442](https://github.com/guillermomolina/protos/releases/tag/v0.3.442)
 
 This is a revision-bound historical release-execution record. It records the human executor's reported gates and the independent GitHub API checks; it is not a new language decision or a fresh test run.
@@ -84,6 +84,6 @@ GitHub REST inspection after the owner-reported publication established the exac
 - [Immutable release-tag target](https://github.com/guillermomolina/protos/commit/b20271369d00f8937890a4a94048bb1754b688b8)
 - [Selected development baseline](https://github.com/guillermomolina/protos/commit/b708e1ed981b2ba151a00210622b486a22a7a908)
 - [Public release](https://github.com/guillermomolina/protos/releases/tag/v0.3.442)
-- [DIST021 issue and public-verification comment](https://github.com/guillermomolina/protos/issues/1044#issuecomment-6596040278)
+- [DIST021 issue and public-verification comment](https://github.com/protoslang/protos/issues/1044#issuecomment-6596040278)
 
 This record is published in the canonical historical-evidence path `docs/project/evidence/DIST021/`. Its exact project-record commit is established by Git history and must be recorded separately in the final issue closure comment, together with `PROTOS_REVISION` and `CROSS_REFERENCES=PASS`.

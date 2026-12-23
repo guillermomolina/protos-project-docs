@@ -2,10 +2,10 @@
 
 **Evidence role:** GITHUB010 comparative/falsification packet and GITHUB021 invariant review for the bounded D240 architecture selection. This is non-normative decision evidence, **not** implementation or test evidence.
 **Product revision inspected:** [guillermomolina/protos@384966eec789831bdc954f44d3d17e891fd1cb19](https://github.com/guillermomolina/protos/commit/384966eec789831bdc954f44d3d17e891fd1cb19), 2026-11-05, `0.3.446-SNAPSHOT` / specification `0.1.493`.
-**Issue:** [D240 #1057](https://github.com/guillermomolina/protos/issues/1057).
-**Incubator provenance:** [INC004 #1010](https://github.com/guillermomolina/protos/issues/1010), “Module access declarations”.
-**Separate exact-contract design:** [D242 #1060](https://github.com/guillermomolina/protos/issues/1060).
-**First optional additive implementation owner:** [I146 #1061](https://github.com/guillermomolina/protos/issues/1061).
+**Issue:** [D240 #1057](https://github.com/protoslang/protos/issues/1057).
+**Incubator provenance:** [INC004 #1010](https://github.com/protoslang/protos/issues/1010), “Module access declarations”.
+**Separate exact-contract design:** [D242 #1060](https://github.com/protoslang/protos/issues/1060).
+**First optional additive implementation owner:** [I146 #1061](https://github.com/protoslang/protos/issues/1061).
 **Decision record:** [D240 C staged from B](../../decisions/language/D240_PUBLIC_LIBRARY_MODULE_TOPOLOGY_C_INCREMENTAL_B_RATIFIED.md).
 **Verification:** Static source/spec/issue and selected external precedent review only. NO builds, Protos execution, performance measurements, formatter, tests or `git diff --check` were run for this design work.
 
@@ -28,7 +28,7 @@ Representative baselines:
 - [`ACTORS.md`](https://github.com/guillermomolina/protos/blob/384966eec789831bdc954f44d3d17e891fd1cb19/spec/concurrency/ACTORS.md), `8: `Actor.spawn` selects a canonical destination module and its own-slot callable bootstrap binding; a new aggregator does not automatically replace historical entry points.
 - [`ProtosStandardLibraryDocumentationExtractor.java`](https://github.com/guillermomolina/protos/blob/384966eec789831bdc954f44d3d17e891fd1cb19/src/main/java/com/guillermomolina/protos/documentation/ProtosStandardLibraryDocumentationExtractor.java): current API extraction derives `std:` identities and mechanically visible own slots from physical sources, plus runtime-provided member markers.
 - [`CALLABLES.md`](https://github.com/guillermomolina/protos/blob/384966eec789831bdc954f44d3d17e891fd1cb19/spec/semantics/CALLABLES.md): `module.Date(...)` is a method send requiring a Closure; a slot containing a prototype is not implicitly transformed into a method; `Date: module.Date; Date(...)` works by normal invocation of the extracted prototype.
-- [D238 #1047](https://github.com/guillermomolina/protos/issues/1047): C ABI `std:ffi` / explicit authorized `ffi:sqlite3` design, not an already-implemented generic `c:sqlite3` module import.
+- [D238 #1047](https://github.com/protoslang/protos/issues/1047): C ABI `std:ffi` / explicit authorized `ffi:sqlite3` design, not an already-implemented generic `c:sqlite3` module import.
 
 ## 2. Counterexamples intended to break the proposal
 

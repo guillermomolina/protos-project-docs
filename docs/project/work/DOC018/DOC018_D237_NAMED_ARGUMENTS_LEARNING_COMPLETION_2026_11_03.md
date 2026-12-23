@@ -1,10 +1,10 @@
 # DOC018 — D237 named-argument guide, tutorials, and cookbook completion
 
-**Owner:** [DOC018 #1040](https://github.com/guillermomolina/protos/issues/1040). **Date:** 2026-11-03. **Classification:** independently tracked, non-normative documentation and executable learning materials. **Product publication:** [`guillermomolina/protos@2c89adf6062f212c4d9e20f68b919e843a05b523`](https://github.com/guillermomolina/protos/commit/2c89adf6062f212c4d9e20f68b919e843a05b523), parent `c2a2b8ccbf51874b89d3c5a3b714d104c08ee414`.
+**Owner:** [DOC018 #1040](https://github.com/protoslang/protos/issues/1040). **Date:** 2026-11-03. **Classification:** independently tracked, non-normative documentation and executable learning materials. **Product publication:** [`guillermomolina/protos@2c89adf6062f212c4d9e20f68b919e843a05b523`](https://github.com/guillermomolina/protos/commit/2c89adf6062f212c4d9e20f68b919e843a05b523), parent `c2a2b8ccbf51874b89d3c5a3b714d104c08ee414`.
 
 ## Authority and boundary
 
-DOC018 documents the already-ratified [D237 contextual named-argument design](../../decisions/language/D237_NAMED_ARGUMENTS_CONTEXTUAL_MIX_C_R3_RATIFIED.md) and already-shipped [I143 #1039](https://github.com/guillermomolina/protos/issues/1039), rather than changing the language. The published I143 prerequisite supplies the name-aware call implementation and the normative specification `0.1.492`; the product implementation version remains `0.3.440-SNAPSHOT`. DOC018 introduces no runtime/Java/Standard Library changes, no new normative semantics, no specification changes, and no `pom.xml` or `CHANGELOG.md` edits.
+DOC018 documents the already-ratified [D237 contextual named-argument design](../../decisions/language/D237_NAMED_ARGUMENTS_CONTEXTUAL_MIX_C_R3_RATIFIED.md) and already-shipped [I143 #1039](https://github.com/protoslang/protos/issues/1039), rather than changing the language. The published I143 prerequisite supplies the name-aware call implementation and the normative specification `0.1.492`; the product implementation version remains `0.3.440-SNAPSHOT`. DOC018 introduces no runtime/Java/Standard Library changes, no new normative semantics, no specification changes, and no `pom.xml` or `CHANGELOG.md` edits.
 
 **Canonical normative owners:** `spec/PROTOS_GRAMMAR.md` (contextual argument syntax and Array-literal equivalence), `spec/semantics/CALLABLES.md` (MIX-C evaluation, association and standard `Object.call` forwarding), `spec/semantics/ERRORS.md`, and `spec/semantics/VALUES_AND_COLLECTIONS.md` in the published product. The durable D237 design decision remains non-normative; the published product specification is authoritative.
 
@@ -40,7 +40,7 @@ The guide explains the explicit D237 compatibility change from slot creation to 
 
 ## Durable evidence and live closure
 
-See [revision-coupled DOC018 evidence](../../evidence/DOC018/DOC018_D237_NAMED_ARGUMENTS_PUBLICATION_AND_VALIDATION_2026_11_03.md). This maintained work record does not mirror live Issue scheduling, assignee, priority or Project fields. The final [DOC018 #1040](https://github.com/guillermomolina/protos/issues/1040) comment owns closure and identifies the exact project-docs SHA once the durable publication has been completed and reread.
+See [revision-coupled DOC018 evidence](../../evidence/DOC018/DOC018_D237_NAMED_ARGUMENTS_PUBLICATION_AND_VALIDATION_2026_11_03.md). This maintained work record does not mirror live Issue scheduling, assignee, priority or Project fields. The final [DOC018 #1040](https://github.com/protoslang/protos/issues/1040) comment owns closure and identifies the exact project-docs SHA once the durable publication has been completed and reread.
 
 ```text
 WORK_ITEM=DOC018

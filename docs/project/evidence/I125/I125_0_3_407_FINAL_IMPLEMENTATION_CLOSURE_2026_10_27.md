@@ -1,8 +1,8 @@
 # I125 — final D217 TcpAcceptor implementation closure (0.3.407)
 
 **Date:** 2026-10-27. **Role:** exact-revision implementation closure evidence, not normative authority.
-**Owning work:** [I125 #966](https://github.com/guillermomolina/protos/issues/966).
-**Ratified design:** [D217 #965](https://github.com/guillermomolina/protos/issues/965), spec `0.1.473` at [`5f95dc086fc9bc853afb712915db47ab28547417`](https://github.com/guillermomolina/protos/commit/5f95dc086fc9bc853afb712915db47ab28547417).
+**Owning work:** [I125 #966](https://github.com/protoslang/protos/issues/966).
+**Ratified design:** [D217 #965](https://github.com/protoslang/protos/issues/965), spec `0.1.473` at [`5f95dc086fc9bc853afb712915db47ab28547417`](https://github.com/guillermomolina/protos/commit/5f95dc086fc9bc853afb712915db47ab28547417).
 **Final product revision:** [`guillermomolina/protos@ecbcd4c19acf9f2561ed03ff7a15351b175f7407`](https://github.com/guillermomolina/protos/commit/ecbcd4c19acf9f2561ed03ff7a15351b175f7407), version **`0.3.407-SNAPSHOT`**.
 **Source verification:** The GitHub `main` ref resolves to the above exact product SHA at this closure checkpoint. This coordinating agent did not execute local tests.
 
@@ -24,4 +24,4 @@ When explicitly asked whether **both `make test` and `make check`** were include
 
 I125 satisfies its ratified D217 acceptance and formal human integrated-validation gate, with final product SHA and durable cross-repository evidence. Close I125 as **completed**, not deferred.
 
-Continuous HTTP hosting is **not** part of I125. [D216 #964](https://github.com/guillermomolina/protos/issues/964) remains open pending the owner's exact continuous-hosting API/lifecycle approval; closed D215/LIB025/D217 semantics and I125 TCP capabilities are preserved.
+Continuous HTTP hosting is **not** part of I125. [D216 #964](https://github.com/protoslang/protos/issues/964) remains open pending the owner's exact continuous-hosting API/lifecycle approval; closed D215/LIB025/D217 semantics and I125 TCP capabilities are preserved.

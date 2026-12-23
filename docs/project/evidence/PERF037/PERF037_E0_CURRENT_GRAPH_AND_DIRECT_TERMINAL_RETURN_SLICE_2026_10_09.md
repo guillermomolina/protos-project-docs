@@ -1,6 +1,6 @@
 # PERF037-E0 — Current object-slot-read graph and direct terminal return slice (2026-10-09)
 
-**Live owner:** [PERF037 / guillermomolina/protos#851](https://github.com/guillermomolina/protos/issues/851). **Workload:** `primitive-object-slot-read`. **Status:** investigation complete for a bounded next implementation proposal; **PERF037-E NOT YET IMPLEMENTED OR VALIDATED**.
+**Live owner:** [PERF037 / guillermomolina/protos#851](https://github.com/protoslang/protos/issues/851). **Workload:** `primitive-object-slot-read`. **Status:** investigation complete for a bounded next implementation proposal; **PERF037-E NOT YET IMPLEMENTED OR VALIDATED**.
 
 ## Provenance and human-reported gate
 

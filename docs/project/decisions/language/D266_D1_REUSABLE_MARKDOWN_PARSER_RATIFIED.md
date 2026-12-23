@@ -1,7 +1,7 @@
 # D266-D1 — Reusable Protos-first semantic Markdown parser
 
 Ratified design: 2026-11-26.
-Governing [D266 #1194](https://github.com/guillermomolina/protos/issues/1194).
+Governing [D266 #1194](https://github.com/protoslang/protos/issues/1194).
 PROTOS_REVISION: [1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70).
 Website reference: [67d8e311452b98fa997d738cf5852c312e539e01](https://github.com/guillermomolina/protos-website/tree/67d8e311452b98fa997d738cf5852c312e539e01).
 Earlier [research and architecture approval checkpoint](https://github.com/guillermomolina/protos-project-docs/blob/a2093b165c465c396a73711ec042cf77043b386e/docs/project/work/D266/D266_MARKDOWN_RESEARCH_AND_APPROVAL.md).
@@ -111,7 +111,7 @@ Module exports `MarkdownLimitError`, ordinary library prototype with immediate p
 
 ### Execution, security and implementation freedom
 
-Synchronous ordinary Protos call, per-invocation working state, ordinary Actor-local MODULE identity; no new Tasks/Futures, global mutable parser state or authority. Returned data is subject to existing Actor/P transfer rules; no special serialization or transferable guarantee. No network, filesystem, evaluation, code execution, DOM, automatic URL or HTML authority. A syntactically valid javascript: destination or raw HTML is untrusted data, never an authorization. [D267 #1195](https://github.com/guillermomolina/protos/issues/1195) owns structured HTML generation/projection, escaping and safe policy; WEB016 owns catalog, GitHub source authority, link rewriting, caching and website admission. D266 does not require D267 implementation to progress; D267 must consume this representation rather than reparse Markdown. Explicit anchor handling remains with projection.
+Synchronous ordinary Protos call, per-invocation working state, ordinary Actor-local MODULE identity; no new Tasks/Futures, global mutable parser state or authority. Returned data is subject to existing Actor/P transfer rules; no special serialization or transferable guarantee. No network, filesystem, evaluation, code execution, DOM, automatic URL or HTML authority. A syntactically valid javascript: destination or raw HTML is untrusted data, never an authorization. [D267 #1195](https://github.com/protoslang/protos/issues/1195) owns structured HTML generation/projection, escaping and safe policy; WEB016 owns catalog, GitHub source authority, link rewriting, caching and website admission. D266 does not require D267 implementation to progress; D267 must consume this representation rather than reparse Markdown. Explicit anchor handling remains with projection.
 
 Recommended two-phase block recognition and reference collection, then inline parsing using delimiter/bracket stacks; equivalent conforming algorithms permitted. Avoid unbounded host recursion, repeated full-text scans and growing concatenations. Engineering target O(N log(N+1) + V + T) work and O(N + V + T) space for input scalars N, nodes V, logical output text T; preferably linear in input/output. Justify algorithm/collision behavior and measure adversarial growth; not a measured runtime guarantee. Use ordinary Protos collection/text/Encoding operations and distribution packaging. No new production Java, new host helper or FFI parser. If a truly missing capability is exposed, route it through proper owner/decision with verified Truffle/GraalPy precedent before any Java production proposal; do not smuggle it into this implementation.
 

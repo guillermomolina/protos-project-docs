@@ -163,7 +163,7 @@ ProtosBytecodeRootNodeGen$CachedBytecodeNode.continueAt
 That is **not** being smuggled into PERF006 as one more optimization.
 
 It now belongs to
-[PERF008 — Post-C′ Bytecode `continueAt` hotspot characterization](https://github.com/guillermomolina/protos/issues/496),
+[PERF008 — Post-C′ Bytecode `continueAt` hotspot characterization](https://github.com/protoslang/protos/issues/496),
 which starts audit-first. A hot generated frame is not automatically a defect,
 and no cache, runtime change or semantic change is pre-authorized.
 
@@ -187,9 +187,9 @@ architecture.**
 
 ## Evidence and project history
 
-- [PERF006 parent issue](https://github.com/guillermomolina/protos/issues/262)
-- [PERF006-B — C′ production continuation backend cutover](https://github.com/guillermomolina/protos/issues/276)
-- [PERF006-D — reproducible optimizer performance evidence](https://github.com/guillermomolina/protos/issues/487)
+- [PERF006 parent issue](https://github.com/protoslang/protos/issues/262)
+- [PERF006-B — C′ production continuation backend cutover](https://github.com/protoslang/protos/issues/276)
+- [PERF006-D — reproducible optimizer performance evidence](https://github.com/protoslang/protos/issues/487)
 - [PERF006 retained evidence](https://github.com/guillermomolina/protos-project-docs/blob/d1739808ac5ae0f95d46cad98e2629a4e0396b2a/docs/project/evidence/PERF006/README.md)
-- [PERF008 follow-up](https://github.com/guillermomolina/protos/issues/496)
+- [PERF008 follow-up](https://github.com/protoslang/protos/issues/496)
 - [`protos-benchmarks`](https://github.com/guillermomolina/protos-benchmarks)

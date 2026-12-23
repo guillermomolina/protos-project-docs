@@ -4,8 +4,8 @@
 **Owner approval:** 2026-10-16, exact reply **“apruebo B”** following the *revised* design packet. Earlier owner clarifications materially constrain interpretation: a component may consume and produce facts; the lowerer is a consumer but work may consume them earlier, including selection of different physical operations; a pre-lowering analysis stage is a candidate, not automatically a universal optimizer.
 **Product HEAD inspected:** [42c602fc629873436bbc52748acc77391bdb2fc3](https://github.com/guillermomolina/protos/commit/42c602fc629873436bbc52748acc77391bdb2fc3) (0.3.368-SNAPSHOT).
 **Canonical ratification:** [PLAT061 B](../../decisions/platform/PLAT061_COMPOSABLE_COMPILER_FACTS_AND_EMISSION_PLANNING.md).
-**Existing research owner:** [PLAT061/#903](https://github.com/guillermomolina/protos/issues/903).
-**Performance owner:** [PERF042/#871](https://github.com/guillermomolina/protos/issues/871).
+**Existing research owner:** [PLAT061/#903](https://github.com/protoslang/protos/issues/903).
+**Performance owner:** [PERF042/#871](https://github.com/protoslang/protos/issues/871).
 
 ## Question and refinement from original PLAT061
 

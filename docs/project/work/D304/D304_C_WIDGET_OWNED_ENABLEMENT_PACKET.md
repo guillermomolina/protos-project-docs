@@ -1,8 +1,8 @@
 # D304 Part C — Widget-owned enablement for Button and CheckBox (decision packet)
 
 Status: **proposed, awaiting exact owner approval; NOT ratified.** Part of
-[D304 #1552](https://github.com/guillermomolina/protos/issues/1552), raised by
-[LIB035 #1551](https://github.com/guillermomolina/protos/issues/1551). The owner
+[D304 #1552](https://github.com/protoslang/protos/issues/1552), raised by
+[LIB035 #1551](https://github.com/protoslang/protos/issues/1551). The owner
 selected the direction in the active interaction: enablement owned by the widget
 (not by each presenter), first scope Button and CheckBox. This packet fixes the
 exact contract. No normative or product change is made by this document.

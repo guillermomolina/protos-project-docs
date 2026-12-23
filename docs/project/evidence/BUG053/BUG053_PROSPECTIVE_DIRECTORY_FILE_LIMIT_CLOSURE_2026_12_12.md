@@ -2,7 +2,7 @@
 
 ## Publication identity
 
-- Owning issue: [BUG053 #1386](https://github.com/guillermomolina/protos/issues/1386).
+- Owning issue: [BUG053 #1386](https://github.com/protoslang/protos/issues/1386).
 - Integrated PR: [#1483](https://github.com/guillermomolina/protos/pull/1483), squash-merged on 2026-12-12 at 19:14:06 UTC.
 - PROTOS_REVISION: [89d85a86ce81355f3b6098fa2ff00f1470f92f0d](https://github.com/guillermomolina/protos/commit/89d85a86ce81355f3b6098fa2ff00f1470f92f0d), verified on main.
 - Validated PR head: [ebf5fbdbc3f2fe6ce6c1c81e0a20a2ddd001546f](https://github.com/guillermomolina/protos/commit/ebf5fbdbc3f2fe6ce6c1c81e0a20a2ddd001546f).
@@ -10,7 +10,7 @@
 
 ## Defect and implemented correction
 
-The canonical Git-index inventory correctly enforced the [I103 #897](https://github.com/guillermomolina/protos/issues/897) limit of 30 directly contained maintained regular files per directory, but pre-staging local validation could miss new untracked source files. During I195, three new test programs caused a remote count of 33 after a locally successful check. The original occurrence is documented in [I195 closure evidence](https://github.com/guillermomolina/protos-project-docs/blob/138ddd573e15789bcd571c1b98d397f91d42bcad/docs/project/evidence/I195/I195_D281_C_IMPLEMENTATION_AND_CLOSURE_2026_12_07.md).
+The canonical Git-index inventory correctly enforced the [I103 #897](https://github.com/protoslang/protos/issues/897) limit of 30 directly contained maintained regular files per directory, but pre-staging local validation could miss new untracked source files. During I195, three new test programs caused a remote count of 33 after a locally successful check. The original occurrence is documented in [I195 closure evidence](https://github.com/guillermomolina/protos-project-docs/blob/138ddd573e15789bcd571c1b98d397f91d42bcad/docs/project/evidence/I195/I195_D281_C_IMPLEMENTATION_AND_CLOSURE_2026_12_07.md).
 
 The prospective local inventory uses the validated index, applies Git-reported working-tree deletions and type changes, then admits non-ignored untracked regular files without following symlinks. Both inventories share the counting policy and retain the existing limit, direct/nonrecursive counts, exact exemptions, deterministic reports and fail-closed error handling. The guard does not stage files or modify the index.
 

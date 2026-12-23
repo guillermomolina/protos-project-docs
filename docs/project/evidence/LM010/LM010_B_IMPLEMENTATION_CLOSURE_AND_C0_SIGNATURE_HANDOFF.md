@@ -1,6 +1,6 @@
 # LM010-B — published static completion; LM010-C0 exact-call signature-help handoff
 
-**Date:** 2026-10-08. **Issue authority:** [LM010 / guillermomolina/protos#493](https://github.com/guillermomolina/protos/issues/493). **Document role:** revision-specific, non-normative publication evidence and bounded research handoff. Historical investigation [LM010-B0](LM010_B0_COMPLETION_AUTHORITY_AUDIT_AND_B_HANDOFF.md) remains retained, not retroactively altered.
+**Date:** 2026-10-08. **Issue authority:** [LM010 / guillermomolina/protos#493](https://github.com/protoslang/protos/issues/493). **Document role:** revision-specific, non-normative publication evidence and bounded research handoff. Historical investigation [LM010-B0](LM010_B0_COMPLETION_AUTHORITY_AUDIT_AND_B_HANDOFF.md) remains retained, not retroactively altered.
 
 ```text
 PRODUCT_REPOSITORY=guillermomolina/protos
@@ -66,7 +66,7 @@ The research should be based on **read-only remote HEAD and spec**, produce conc
 
 ## Governance and future work
 
-- No independent Issue is justified by a one-step bounded feasibility audit: track under [#493](https://github.com/guillermomolina/protos/issues/493).
+- No independent Issue is justified by a one-step bounded feasibility audit: track under [#493](https://github.com/protoslang/protos/issues/493).
 - Next *implementation* would run in `guillermomolina/protos`, assume current local HEAD and be autonomous from other repos/web. Agent edits; human performs builds/tests and state-changing Git/publication. Version and changelog updated only after tests green and immediately before human commit.
 - LM010-D editor smoke/acceptance and parent closure follow **actual** Hover/Completion/Signature Help functionality. LM010 is not a dependency of LM009.
 - This evidence record is not ratification of a new public signature contract or execution proof.

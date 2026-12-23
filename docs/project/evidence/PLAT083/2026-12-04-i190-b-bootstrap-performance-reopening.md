@@ -4,7 +4,7 @@ Date: 2026-12-04. Owner explicitly authorized reopening PLAT083 and updating I19
 
 ## Provenance and custody
 
-- [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241) and [I190 #1249](https://github.com/guillermomolina/protos/issues/1249).
+- [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241) and [I190 #1249](https://github.com/protoslang/protos/issues/1249).
 - Historical [B ratification](../../decisions/platform/PLAT083_SELF_HOSTED_FRONTEND_RATIFIED_2026_12_03.md), exact decision revision 0da57395aa72aae262e479bac5a27509c15ef3f2. Preserve the historical decision; the owner has reopened only the bootstrap representation/preparation and potential code reuse question. C and C+ are not approved.
 - Remote product main inspected at 194f2e5ac82273d90a6c205fe00d7ccc632c4e63 and remote i190-b at 923ba03232a34e96277a2531426f5a19327b35ea. Measurements below are owner-executed local i190-b, reported 0.4.274-SNAPSHOT, GraalVM CE 25.6.5.1 / Java 25.0.5.1. Exact local HEAD and dirty-tree digest were not supplied; do not attribute measurement identity to the remote commit or assert product publication.
 - Local artifacts (not uploaded to either repository): target/i190-a/suite-profile.jfr, suite-heap-histogram.txt, suite-thread-dump.txt, truffle-executor-bytecode.txt, truffle-compilation-task-bytecode.txt, FrontendCostProbe.java and frontend-cost-probe.jfr. Owner supplied terminal extracts; no agent execution of product tests or benchmarks.

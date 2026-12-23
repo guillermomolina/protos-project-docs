@@ -1,13 +1,13 @@
 # DIST030 — Protos v0.4.286 public JVM + Native prerelease verification (2026-12-09)
 
-Formal owner: [DIST030 #1434](https://github.com/guillermomolina/protos/issues/1434). Public release: [v0.4.286](https://github.com/guillermomolina/protos/releases/tag/v0.4.286). This record documents the verified public release, not live issue state.
+Formal owner: [DIST030 #1434](https://github.com/protoslang/protos/issues/1434). Public release: [v0.4.286](https://github.com/guillermomolina/protos/releases/tag/v0.4.286). This record documents the verified public release, not live issue state.
 
 ## Exact selection and authorization
 
 - Development baseline: [bd90afa10b46581a9755e04bc7cc4dc6c36fede9](https://github.com/guillermomolina/protos/commit/bd90afa10b46581a9755e04bc7cc4dc6c36fede9), 0.4.286-SNAPSHOT.
 - Public release-only candidate: [c1c4786b7db60d68f8aaf1d3488112838311547e](https://github.com/guillermomolina/protos/commit/c1c4786b7db60d68f8aaf1d3488112838311547e).
 - Core specification 0.1.526; JVM_PLUS_NATIVE; GitHub Release ID 475057933; published 2026-12-09T11:07:46Z; prerelease=true; draft=false.
-- The maintainer explicitly approved the [exact baseline and public version](https://github.com/guillermomolina/protos/issues/1434#issuecomment-7548676567), then separately [authorized publication](https://github.com/guillermomolina/protos/issues/1434#issuecomment-7548932083) of the exact candidate and manifest SHA-256 `988a79bf4c20ea7325070e668b2222fbf55c061b2ed7b9b5909838983a962534`.
+- The maintainer explicitly approved the [exact baseline and public version](https://github.com/protoslang/protos/issues/1434#issuecomment-7548676567), then separately [authorized publication](https://github.com/protoslang/protos/issues/1434#issuecomment-7548932083) of the exact candidate and manifest SHA-256 `988a79bf4c20ea7325070e668b2222fbf55c061b2ed7b9b5909838983a962534`.
 - Independent GitHub tag and compare inspection confirms the lightweight public tag points at the authorized candidate. The candidate has exactly one parent, the selected baseline, and its sole change is the root Maven version transition from 0.4.286-SNAPSHOT to 0.4.286. Development main was unchanged during publication.
 
 ## Prerequisites and validation
@@ -42,7 +42,7 @@ Native: Linux x86_64, declared glibc minimum 2.39, observed maximum GLIBC symbol
 - [Native ZIP](https://github.com/guillermomolina/protos/releases/download/v0.4.286/protos-0.4.286-native-linux-x86_64.zip)
 - [Portable JVM ZIP](https://github.com/guillermomolina/protos/releases/download/v0.4.286/protos-0.4.286-posix-jvm.zip)
 - [Release manifest](https://github.com/guillermomolina/protos/releases/download/v0.4.286/RELEASE_MANIFEST.txt)
-- [Live verification checkpoint](https://github.com/guillermomolina/protos/issues/1434#issuecomment-7549029117)
+- [Live verification checkpoint](https://github.com/protoslang/protos/issues/1434#issuecomment-7549029117)
 
 ## Release delta and limitations
 

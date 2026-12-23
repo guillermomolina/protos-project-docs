@@ -4,8 +4,8 @@ Date: 2026-12-08. Historical, non-normative implementation and acceptance eviden
 
 ## Authority and publication
 
-- [D285 #1392](https://github.com/guillermomolina/protos/issues/1392): exact owner selection of B1-R1, recorded in the [selected contract](../../decisions/language/D285_B1_R1_SGR_MOUSE_PAYLOAD_SELECTED_2026_12_08.md) and [approval/invariant-delta and native feasibility evidence](../D285/D285_B1_R1_NATIVE_MOUSE_DEADLINE_AND_OWNER_APPROVAL_2026_12_08.md). Original B1 remains historical; its internal native decoding strategy is superseded.
-- [I198 #1401](https://github.com/guillermomolina/protos/issues/1401), [PR #1421](https://github.com/guillermomolina/protos/pull/1421), merged into main on 2026-12-08 at 07:23:11 UTC.
+- [D285 #1392](https://github.com/protoslang/protos/issues/1392): exact owner selection of B1-R1, recorded in the [selected contract](../../decisions/language/D285_B1_R1_SGR_MOUSE_PAYLOAD_SELECTED_2026_12_08.md) and [approval/invariant-delta and native feasibility evidence](../D285/D285_B1_R1_NATIVE_MOUSE_DEADLINE_AND_OWNER_APPROVAL_2026_12_08.md). Original B1 remains historical; its internal native decoding strategy is superseded.
+- [I198 #1401](https://github.com/protoslang/protos/issues/1401), [PR #1421](https://github.com/guillermomolina/protos/pull/1421), merged into main on 2026-12-08 at 07:23:11 UTC.
 - PROTOS_REVISION: [a3dcef59c70ba7433fbdda4ec884ab90c5a3fe29](https://github.com/guillermomolina/protos/commit/a3dcef59c70ba7433fbdda4ec884ab90c5a3fe29). Final PR head: `669c7f5caab0b06563b6dc75c0e0348bed4cc56c`. Published and final PR head Git trees are identical: `60328734753d5b222e3a9e2bbd045c332f5fd6f7` (GitHub commit metadata); the published revision is on main. The separately tested synthetic merge SHA was not independently established here.
 - The merged delta comprises 20 files, 1,301 insertions and 42 deletions; no production Java or C changes. Development cycle remains 0.4.286-SNAPSHOT; no public release claimed.
 

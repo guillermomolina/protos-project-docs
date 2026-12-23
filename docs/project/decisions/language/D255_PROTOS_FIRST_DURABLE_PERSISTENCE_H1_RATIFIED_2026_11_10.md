@@ -2,8 +2,8 @@
 
 **Status:** OWNER-RATIFIED DESIGN (2026-11-10); **implementation, normative product publication and crash-test acceptance NOT YET DONE**. This is a durable non-normative design record, not an installed Core or Standard Library API.
 
-- Authority: [D255 #1107](https://github.com/guillermomolina/protos/issues/1107), explicitly selected by the owner on **2026-11-10**: **“Apruebo D255-H1”**, after the full H1 decision packet (including the exact protocol, adverse cases, exclusions and escape path).
-- Downstream existing implementation owner: [I153 #1068](https://github.com/guillermomolina/protos/issues/1068), RealWorld. Native GitHub edge: I153 blocked by D255 for *this design checkpoint*; closing D255 does **not** complete I153's implementation/acceptance.
+- Authority: [D255 #1107](https://github.com/protoslang/protos/issues/1107), explicitly selected by the owner on **2026-11-10**: **“Apruebo D255-H1”**, after the full H1 decision packet (including the exact protocol, adverse cases, exclusions and escape path).
+- Downstream existing implementation owner: [I153 #1068](https://github.com/protoslang/protos/issues/1068), RealWorld. Native GitHub edge: I153 blocked by D255 for *this design checkpoint*; closing D255 does **not** complete I153's implementation/acceptance.
 - Fixed inspected baselines: [PROTOS_REVISION=`c9da7ff3e6c95f7a88948e875f61d67007fdeaa5`](https://github.com/guillermomolina/protos/commit/c9da7ff3e6c95f7a88948e875f61d67007fdeaa5); [RealWorld `56b4cb202bfd66a2c24ce327ab6eb89347a2bd3c`](https://github.com/guillermomolina/protos-realworld-example-app/commit/56b4cb202bfd66a2c24ce327ab6eb89347a2bd3c). These are **inspection baselines, not an H1 implementation**.
 - Supporting [GITHUB010/GITHUB021 and approval evidence](../../evidence/D255/D255_H1_GITHUB010_GITHUB021_APPROVAL_AND_COMPARATIVE_EVIDENCE_2026_11_10.md) and [bounded handoff](../../work/D255/D255_H1_IMPLEMENTATION_HANDOFF_2026_11_10.md).
 

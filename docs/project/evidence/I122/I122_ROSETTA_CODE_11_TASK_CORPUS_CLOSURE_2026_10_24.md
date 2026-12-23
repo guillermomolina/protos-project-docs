@@ -1,12 +1,12 @@
 # I122 — Rosetta Code catalog and eleven verified task examples
 
-**Formal work item:** [I122 #956](https://github.com/guillermomolina/protos/issues/956).
+**Formal work item:** [I122 #956](https://github.com/protoslang/protos/issues/956).
 **Exact product commit:** [`662dc3d9c4037fb69574b6231e8f0304275816c9`](https://github.com/guillermomolina/protos/commit/662dc3d9c4037fb69574b6231e8f0304275816c9).
 **Product repository:** `guillermomolina/protos`.
 **Commit subject:** `I122: add Rosetta Code catalog and eleven canonical examples`.
 **Maven version at that commit:** `0.3.399-SNAPSHOT` (read from `pom.xml` at the exact commit).
 **Checkpoint date:** 2026-10-24.
-**Scope accepted by the maintainer:** eleven executable Rosetta Code tasks; the twelfth, Parallel calculations, remains intentionally planned pending [BUG026 #958](https://github.com/guillermomolina/protos/issues/958).
+**Scope accepted by the maintainer:** eleven executable Rosetta Code tasks; the twelfth, Parallel calculations, remains intentionally planned pending [BUG026 #958](https://github.com/protoslang/protos/issues/958).
 **Record authority:** non-normative implementation/verification evidence. The external Rosetta Code wiki was not modified.
 
 ## Product evidence
@@ -49,7 +49,7 @@ The documentation agent checked the exact GitHub product commit and source/test 
 
 ## Intentionally deferred task and issue boundary
 
-The twelfth indexed Rosetta Code task, `Parallel calculations`, is **Planned**, not a completed task, in the shipped `ROSETTA_CODE.md`. Its proposed `primeFactors` worker needs to return an Array over the isolated P boundary. Maintainer-observed failure to transfer such worker results is independently tracked as [BUG026 #958](https://github.com/guillermomolina/protos/issues/958), against `spec/concurrency/PARALLEL_EXECUTION.md` §71.14.
+The twelfth indexed Rosetta Code task, `Parallel calculations`, is **Planned**, not a completed task, in the shipped `ROSETTA_CODE.md`. Its proposed `primeFactors` worker needs to return an Array over the isolated P boundary. Maintainer-observed failure to transfer such worker results is independently tracked as [BUG026 #958](https://github.com/protoslang/protos/issues/958), against `spec/concurrency/PARALLEL_EXECUTION.md` §71.14.
 
 The I122 corpus does not ship a scalar-only workaround, the affected sample, or a test that depends on the broken Array-result transfer. BUG026 remains open and independently actionable. The maintainer explicitly requested closure of I122 for the **eleven shipped examples**, thereby narrowing the initial twelve-task implementation target for this checkpoint; the deferred task can be revisited after BUG026 is resolved under an appropriate future work item.
 

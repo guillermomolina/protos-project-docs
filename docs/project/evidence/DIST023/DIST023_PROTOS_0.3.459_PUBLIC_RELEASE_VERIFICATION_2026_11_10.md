@@ -1,6 +1,6 @@
 # DIST023 — Protos v0.3.459 public release verification (2026-11-10)
 
-**Formal owner:** [DIST023, guillermomolina/protos#1106](https://github.com/guillermomolina/protos/issues/1106)
+**Formal owner:** [DIST023, guillermomolina/protos#1106](https://github.com/protoslang/protos/issues/1106)
 **Public release:** [Protos v0.3.459](https://github.com/guillermomolina/protos/releases/tag/v0.3.459)
 **Evidence state:** Public release identity **verified**; human local validation **reported**; exact-candidate approval and release-script PASS transcripts **not established**. This is not a formal closure claim.
 
@@ -100,7 +100,7 @@ DIST005_RELEASE_PUBLICATION=NOT_REPORTED
 FORMAL_CLOSURE=PENDING
 ```
 
-**Follow-up:** Cross-reference this record from [DIST023 #1106](https://github.com/guillermomolina/protos/issues/1106) and retain `status:review` pending missing authorization and execution provenance. Re-read the record by its exact `protos-project-docs` commit SHA before any eventual closure. Do not rerun the entire product test suite just to fill a missing publication transcript.
+**Follow-up:** Cross-reference this record from [DIST023 #1106](https://github.com/protoslang/protos/issues/1106) and retain `status:review` pending missing authorization and execution provenance. Re-read the record by its exact `protos-project-docs` commit SHA before any eventual closure. Do not rerun the entire product test suite just to fill a missing publication transcript.
 
 ## Evidence sources and policy boundary
 

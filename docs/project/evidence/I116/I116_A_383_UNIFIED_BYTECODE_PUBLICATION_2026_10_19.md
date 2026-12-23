@@ -2,15 +2,15 @@
 
 **Record role:** immutable implementation/publication evidence; product Issues remain the live coordination authority, and `guillermomolina/protos/spec/` remains normative for guest semantics.
 **Date:** 2026-10-19.
-**Owner:** [I116/#935](https://github.com/guillermomolina/protos/issues/935), implementation slice **I116-A**.
+**Owner:** [I116/#935](https://github.com/protoslang/protos/issues/935), implementation slice **I116-A**.
 **Product publication:** [`12d9672df656bc72bb7a41a14843876bc01d20e5`](https://github.com/guillermomolina/protos/commit/12d9672df656bc72bb7a41a14843876bc01d20e5), commit message `I116-A: unify proof-optimized Bytecode DSL lowering and remove NORMAL/DEBUG modes (0.3.383)`.
 **Published version:** `0.3.383-SNAPSHOT`.
 **Comparison:** product `27cb31d20e517d8377e58963ea595e5ec16bfd15..12d9672df656bc72bb7a41a14843876bc01d20e5`: exactly one commit ahead, **143 changed paths** (142 modified, one removed), as returned by GitHub comparison. Includes `pom.xml`, `CHANGELOG.md`, maintained spec/library documents, Java sources/tests, conformance and PE/static guard fixtures.
 
 ## 1. Authority and decision trace
 
-- [PLAT067-B/#933](https://github.com/guillermomolina/protos/issues/933): owner-ratified single proof-optimized semantic Bytecode DSL lowering, independent of debugger attachment. [Immutable platform decision](../PLAT067/PLAT067_B_D208_A_EXPLICIT_OWNER_RATIFICATION_2026_10_19.md) and [canonical decision](../../decisions/platform/PLAT067_UNIFIED_PROOF_OPTIMIZED_BYTECODE_DSL_WITH_LAZY_TOOLING.md).
-- [D208-A/#934](https://github.com/guillermomolina/protos/issues/934): approved removal of public runtime metadata `executionMode`, with no substitute synthetic mode; independent host DAP and `protos.Inspect`. [Canonical language decision](../../decisions/language/D208_RUNTIME_METADATA_WITHOUT_EXECUTION_MODE.md).
+- [PLAT067-B/#933](https://github.com/protoslang/protos/issues/933): owner-ratified single proof-optimized semantic Bytecode DSL lowering, independent of debugger attachment. [Immutable platform decision](../PLAT067/PLAT067_B_D208_A_EXPLICIT_OWNER_RATIFICATION_2026_10_19.md) and [canonical decision](../../decisions/platform/PLAT067_UNIFIED_PROOF_OPTIMIZED_BYTECODE_DSL_WITH_LAZY_TOOLING.md).
+- [D208-A/#934](https://github.com/protoslang/protos/issues/934): approved removal of public runtime metadata `executionMode`, with no substitute synthetic mode; independent host DAP and `protos.Inspect`. [Canonical language decision](../../decisions/language/D208_RUNTIME_METADATA_WITHOUT_EXECUTION_MODE.md).
 - [Implementation handoff](../../work/PLAT067/PLAT067_I116_AGENT_HUMAN_EXECUTOR_HANDOFF.md): historical implementation recipe and human-executor constraints; this record supersedes its *prior READY/not-implemented status*, not its historical design and command evidence.
 - This product commit implements the B+A decisions; it does **not** reopen the decisions or retroactively change the historical validity of I101, PLAT058, PERF032, D205 or I111 records.
 

@@ -2,7 +2,7 @@
 
 **Status:** OWNER APPROVED — final retention disposition (see below).
 **Date:** 2026-11-27.  
-**Issue:** [PLAT080 #1212](https://github.com/guillermomolina/protos/issues/1212), child of [AUD025 #1209](https://github.com/guillermomolina/protos/issues/1209).  
+**Issue:** [PLAT080 #1212](https://github.com/protoslang/protos/issues/1212), child of [AUD025 #1209](https://github.com/protoslang/protos/issues/1209).  
 **Evidence:** [Research and owner approval](../../evidence/PLAT080/PLAT080_D_RESEARCH_AND_OWNER_APPROVAL_2026_11_27.md), published at [14e8cf274b7d64df05e0c1aff203fa77eb0d18f9](https://github.com/guillermomolina/protos-project-docs/commit/14e8cf274b7d64df05e0c1aff203fa77eb0d18f9).  
 **Inspected Protos revision:** [509221a9d28b79e9da9accf721fad2358d81ec49](https://github.com/guillermomolina/protos/tree/509221a9d28b79e9da9accf721fad2358d81ec49).
 

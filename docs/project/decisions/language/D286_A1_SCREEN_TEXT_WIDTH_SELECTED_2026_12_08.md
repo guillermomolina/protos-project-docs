@@ -4,10 +4,10 @@
 
 This durable record is non-normative. Observable Standard Library semantics are established only by the owning specification in guillermomolina/protos.
 
-- [D286 #1393](https://github.com/guillermomolina/protos/issues/1393)
+- [D286 #1393](https://github.com/protoslang/protos/issues/1393)
 - [Comparative research, invariant audit and approval evidence](../../evidence/D286/D286_A1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md)
 - Inspected product revision: [4f340f8d22278587e12f03e24e03367f367e692d](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d).
-- Authority: [D260-B1](../language/D260_B1_INTERACTIVE_TERMINAL_SCREEN_CONTRACT_SELECTED_2026_11_23.md), [PLAT078-A1](../platform/PLAT078_A1_NCURSESW_DIRECT_FFM_R2_RATIFIED_2026_12_07.md), [D157](https://github.com/guillermomolina/protos/issues/618) and [published Screen specification](https://github.com/guillermomolina/protos/blob/4f340f8d22278587e12f03e24e03367f367e692d/spec/io/TERMINAL.md).
+- Authority: [D260-B1](../language/D260_B1_INTERACTIVE_TERMINAL_SCREEN_CONTRACT_SELECTED_2026_11_23.md), [PLAT078-A1](../platform/PLAT078_A1_NCURSESW_DIRECT_FFM_R2_RATIFIED_2026_12_07.md), [D157](https://github.com/protoslang/protos/issues/618) and [published Screen specification](https://github.com/guillermomolina/protos/blob/4f340f8d22278587e12f03e24e03367f367e692d/spec/io/TERMINAL.md).
 - Exact owner approval in the active conversation on 2026-12-08: “Apruebo D286-A1”, following the explicit proposal of the complete contract of `screen.textWidth(text)`. This records conversation provenance, not a purported owner-authored GitHub comment. The owner separately authorized direct publication in guillermomolina/protos-project-docs.
 
 ## Exact selected public contract

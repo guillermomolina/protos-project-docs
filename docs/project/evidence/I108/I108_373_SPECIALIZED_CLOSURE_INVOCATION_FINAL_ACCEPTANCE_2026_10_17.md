@@ -1,6 +1,6 @@
 # I108 — PLAT062-B specialized Closure invocation: final implementation and acceptance (2026-10-17)
 
-**Formal work:** [I108/#909](https://github.com/guillermomolina/protos/issues/909), implementation of owner-ratified [PLAT062-B/#907](https://github.com/guillermomolina/protos/issues/907).
+**Formal work:** [I108/#909](https://github.com/protoslang/protos/issues/909), implementation of owner-ratified [PLAT062-B/#907](https://github.com/protoslang/protos/issues/907).
 **Design authority:** [PLAT062-B decision](../../decisions/platform/PLAT062_SPECIALIZED_CLOSURE_INVOCATION_OPERATION_BOUNDARY.md) and [approval/research evidence](../PLAT062/PLAT062_B_ARCHITECTURE_AND_OWNER_APPROVAL_2026_10_16.md). This record documents implementation, not a new semantic or architectural decision.
 **Exact product revision:** [`62ca4eb602432f3457c080954b716f8466b76983`](https://github.com/guillermomolina/protos/commit/62ca4eb602432f3457c080954b716f8466b76983), published to `guillermomolina/protos` `main`, implementing version **`0.3.373-SNAPSHOT`**. Previous product baseline: [`30b5c617fd135f7cc0759a34bb726fa30238f274`](https://github.com/guillermomolina/protos/commit/30b5c617fd135f7cc0759a34bb726fa30238f274) / `0.3.372-SNAPSHOT`.
 
@@ -59,6 +59,6 @@ These are **maintainer-reported test results**; the documentation agent has not 
 
 The ratified PLAT062-B semantic-operation architecture is implemented for the ordinary Call0, Call1 and CallN/spread families in I108, including the structurally necessary Bytecode DSL continuation escape. No new Protos language semantics, ABI or speculative optimizer were authorized or introduced by this work.
 
-**No measured speedup, reduced allocations, Tier-2 compiled graph reduction, GraalVM JIT stability gain, or Native Image improvement is claimed.** Any quantitative cross-language/runtime performance comparison belongs to [PERF042/#871](https://github.com/guillermomolina/protos/issues/871), not this implementation closure.
+**No measured speedup, reduced allocations, Tier-2 compiled graph reduction, GraalVM JIT stability gain, or Native Image improvement is claimed.** Any quantitative cross-language/runtime performance comparison belongs to [PERF042/#871](https://github.com/protoslang/protos/issues/871), not this implementation closure.
 
-**Closure evidence:** `PROTOS_REVISION=62ca4eb602432f3457c080954b716f8466b76983`; implementation version `0.3.373-SNAPSHOT`; required durable evidence published under genuine owner `I108`. The live completion state remains governed by [I108/#909](https://github.com/guillermomolina/protos/issues/909), not this snapshot.
+**Closure evidence:** `PROTOS_REVISION=62ca4eb602432f3457c080954b716f8466b76983`; implementation version `0.3.373-SNAPSHOT`; required durable evidence published under genuine owner `I108`. The live completion state remains governed by [I108/#909](https://github.com/protoslang/protos/issues/909), not this snapshot.

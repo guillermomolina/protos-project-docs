@@ -6,7 +6,7 @@ This is a non-normative snapshot of the owner's incubation discussion on
 2026-12-07, retained at the owner's explicit request. It is not a selected
 architecture, API, implementation authorization, backend choice, schedule,
 or GITHUB010 decision packet. The live owner is
-[INC001 #994](https://github.com/guillermomolina/protos/issues/994).
+[INC001 #994](https://github.com/protoslang/protos/issues/994).
 
 Product baseline inspected: [Protos main ed35345de97e308a085029d3834eec6c3c82e524](https://github.com/guillermomolina/protos/commit/ed35345de97e308a085029d3834eec6c3c82e524),
 including [TERMINAL.md](https://github.com/guillermomolina/protos/blob/ed35345de97e308a085029d3834eec6c3c82e524/spec/io/TERMINAL.md).
@@ -81,13 +81,13 @@ implementation plan or dependency.
 
 | Work | Scope |
 | --- | --- |
-| [LIB032 #1152](https://github.com/guillermomolina/protos/issues/1152) | Initial Screen, integrated |
-| [LIB034 #1389](https://github.com/guillermomolina/protos/issues/1389) | Physical terminal resize observation |
-| [D283 #1390](https://github.com/guillermomolina/protos/issues/1390) | Extended Unicode grapheme support; basic two-column cells are already specified |
-| [D284 #1391](https://github.com/guillermomolina/protos/issues/1391) | Background colors and reverse video |
-| [D285 #1392](https://github.com/guillermomolina/protos/issues/1392) | Mouse events |
-| [D286 #1393](https://github.com/guillermomolina/protos/issues/1393) | Public terminal visual-width measurement |
-| [D287 #1395](https://github.com/guillermomolina/protos/issues/1395) | Explicit clipboard authority and initial plain-text exchange |
+| [LIB032 #1152](https://github.com/protoslang/protos/issues/1152) | Initial Screen, integrated |
+| [LIB034 #1389](https://github.com/protoslang/protos/issues/1389) | Physical terminal resize observation |
+| [D283 #1390](https://github.com/protoslang/protos/issues/1390) | Extended Unicode grapheme support; basic two-column cells are already specified |
+| [D284 #1391](https://github.com/protoslang/protos/issues/1391) | Background colors and reverse video |
+| [D285 #1392](https://github.com/protoslang/protos/issues/1392) | Mouse events |
+| [D286 #1393](https://github.com/protoslang/protos/issues/1393) | Public terminal visual-width measurement |
+| [D287 #1395](https://github.com/protoslang/protos/issues/1395) | Explicit clipboard authority and initial plain-text exchange |
 
 Clipboard is useful independently of any widget toolkit. D287 investigates
 a minimal explicit authority boundary, distinctions between host desktop,

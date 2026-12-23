@@ -1,6 +1,6 @@
 # TEST011 — Suite-native non-local return oracle integrity: historical false greens and correction
 
-- **Work item:** [TEST011 #1023](https://github.com/guillermomolina/protos/issues/1023).
+- **Work item:** [TEST011 #1023](https://github.com/protoslang/protos/issues/1023).
 - **Evidence date:** 2026-11-02.
 - **Product revision:** [`2e85e8dc0b85548add6962ef6556f24513bc8d05`](https://github.com/guillermomolina/protos/commit/2e85e8dc0b85548add6962ef6556f24513bc8d05), published on `main` with message `TEST011: repair vacuous non-local return conformance assertions`.
 - **Provenance:** GitHub read-back verifies the exact product commit and changed paths; all execution results below come from the maintainer's terminal output in the interactive TEST011 session. The evidence recorder has not rerun the executable or build gates.
@@ -73,4 +73,4 @@ DIFF_CHECK=PASS_HUMAN_REPORTED
 SPEC_OR_RUNTIME_CHANGE=NONE
 ```
 
-Live completion status is controlled by the [GitHub Issue #1023](https://github.com/guillermomolina/protos/issues/1023). This non-normative snapshot must be linked from that Issue after documentation publication with the exact `PROJECT_RECORD_REVISION` for cross-repository verification.
+Live completion status is controlled by the [GitHub Issue #1023](https://github.com/protoslang/protos/issues/1023). This non-normative snapshot must be linked from that Issue after documentation publication with the exact `PROJECT_RECORD_REVISION` for cross-repository verification.

@@ -1,7 +1,7 @@
 # DOC010-A — Published feature documentation coverage audit
 
 Date: 2026-10-08
-Source issue: https://github.com/guillermomolina/protos/issues/848
+Source issue: https://github.com/protoslang/protos/issues/848
 Historical prompt identifier: DOC006-A (collided with closed #524)
 Canonical identifier: DOC010-A
 Decision: owner approved recommendation to reconcile identity first, then implement grouped embedding/application-modules/foreign-provider documentation.

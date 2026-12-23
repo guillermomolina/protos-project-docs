@@ -3,7 +3,7 @@
 **Record type:** immutable, revision-pinned investigation evidence (not acceptance of implementation).
 **Product repository:** `guillermomolina/protos`.
 **Product revision:** `c7004f71cb05621dd5a7f89e46459542bd7d9c87`.
-**Related Issue:** [I103 / #897](https://github.com/guillermomolina/protos/issues/897).
+**Related Issue:** [I103 / #897](https://github.com/protoslang/protos/issues/897).
 **Inventory method:** GitHub Git tree API; recursively enumerate versioned blobs by directory, count only blobs immediately beneath each containing folder, do not accumulate descendants. The counted tree was not truncated. The full layout was audited across `src/`, `tools/`, `dist/`, `protos/` and other repository roots. Actual implementation/strict guard must separately use Git index regular-file modes and current HEAD.
 
 ## First-party directories exceeding 25 directly contained files
@@ -46,4 +46,4 @@ From inspection of the projection script: upstream TOML release `v2.2.0`, pinned
 
 The project owner **accepted the responsibility-first staged approach** on 2026-10-15. This record is investigative evidence of a published source tree, not a product patch. The owner also said local tests passed and `git diff --check` was clean; those statements were not tied to an implemented I103 delta. Neither the documentation agent nor the inventory tool executed tests, builds or code changes. All I103 final checkboxes remain open.
 
-Source: [product at fixed revision](https://github.com/guillermomolina/protos/tree/c7004f71cb05621dd5a7f89e46459542bd7d9c87), [I103 live Issue](https://github.com/guillermomolina/protos/issues/897), [I103 implementation plan](../../work/I103/I103_DIRECTORY_FILE_LIMIT_IMPLEMENTATION_PLAN.md).
+Source: [product at fixed revision](https://github.com/guillermomolina/protos/tree/c7004f71cb05621dd5a7f89e46459542bd7d9c87), [I103 live Issue](https://github.com/protoslang/protos/issues/897), [I103 implementation plan](../../work/I103/I103_DIRECTORY_FILE_LIMIT_IMPLEMENTATION_PLAN.md).

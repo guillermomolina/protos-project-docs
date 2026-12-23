@@ -1,12 +1,12 @@
 # INC003 — Range iteration syntactic sugar: DEFER evidence (2026-10-31)
 
-> **Status: DEFER accepted by project owner, 2026-10-31.** This is a bounded, non-normative Incubator investigation snapshot, not a selected language design, a specification amendment, an implementation authorization, or a ratification record. Live state belongs to [INC003 #1007](https://github.com/guillermomolina/protos/issues/1007).
+> **Status: DEFER accepted by project owner, 2026-10-31.** This is a bounded, non-normative Incubator investigation snapshot, not a selected language design, a specification amendment, an implementation authorization, or a ratification record. Live state belongs to [INC003 #1007](https://github.com/protoslang/protos/issues/1007).
 
 ## Source identity and provenance
 
 - **Product inspection revision:** [`guillermomolina/protos@73bd9fe913421ff493146b546869f9a1f0d2b34e`](https://github.com/guillermomolina/protos/commit/73bd9fe913421ff493146b546869f9a1f0d2b34e) (`main` as read for the investigation, 2026-10-31).
-- **Related approved library decision:** [LIB017 #570](https://github.com/guillermomolina/protos/issues/570), [LIB017_RANGE_API_DECISION.md](../../work/LIB017/LIB017_RANGE_API_DECISION.md), Candidate G-prime: direct, bounded, half-open unit Integer iteration; no first-class Range value or syntax.
-- **Related, independent optimization:** [PERF045 #889](https://github.com/guillermomolina/protos/issues/889) evaluates compiled `each` behavior. INC003 neither duplicates that work nor asserts performance results.
+- **Related approved library decision:** [LIB017 #570](https://github.com/protoslang/protos/issues/570), [LIB017_RANGE_API_DECISION.md](../../work/LIB017/LIB017_RANGE_API_DECISION.md), Candidate G-prime: direct, bounded, half-open unit Integer iteration; no first-class Range value or syntax.
+- **Related, independent optimization:** [PERF045 #889](https://github.com/protoslang/protos/issues/889) evaluates compiled `each` behavior. INC003 neither duplicates that work nor asserts performance results.
 - **Owner instruction:** "Acepto defer" in the active 2026-10-31 INC003 interaction. Approval is limited to **deferring** a new syntax; no candidate syntax, semantics, code, schedule, or priority is approved.
 - **Evidence method:** targeted, read-only inspection of repository specs, implementation, examples, conformance Cases, and relevant issues; comparative reasoning. **No** full source census, grammar prototype, runtime execution, benchmarks, parser tests, or independent reviewer validation were conducted for INC003.
 

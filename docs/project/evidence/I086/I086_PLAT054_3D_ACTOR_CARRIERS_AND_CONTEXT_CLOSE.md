@@ -1,11 +1,11 @@
 # I086 / PLAT054-3D — Embedded Actor carriers and Context close publication
 
-**State:** Slice D PUBLISHED; owning [I086/#840](https://github.com/guillermomolina/protos/issues/840) remains **OPEN**.  
+**State:** Slice D PUBLISHED; owning [I086/#840](https://github.com/protoslang/protos/issues/840) remains **OPEN**.  
 **Date:** 2026-10-08  
 **Product revision (exact):** [`e0bb880584908f65cb78e66896eba334f3d5e13b`](https://github.com/guillermomolina/protos/commit/e0bb880584908f65cb78e66896eba334f3d5e13b)  
 **Product commit subject:** `I086 PLAT054-3D: Actor carriers and Context close for the standard Polyglot embedding`  
 **Product version:** `0.3.289-SNAPSHOT`. **Normative specification:** `0.1.449` unchanged.  
-**Parent design:** [PLAT054/#838](https://github.com/guillermomolina/protos/issues/838). **Independent application-module child:** [I087/#841](https://github.com/guillermomolina/protos/issues/841). **Separate performance owner:** [PERF032/#831](https://github.com/guillermomolina/protos/issues/831).
+**Parent design:** [PLAT054/#838](https://github.com/protoslang/protos/issues/838). **Independent application-module child:** [I087/#841](https://github.com/protoslang/protos/issues/841). **Separate performance owner:** [PERF032/#831](https://github.com/protoslang/protos/issues/831).
 
 ## Published commit and exact ownership
 

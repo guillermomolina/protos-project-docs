@@ -1,8 +1,8 @@
 # D198 — Published normative specification 0.1.457 and ratification closure evidence
 
 **Date:** 2026-10-12
-**Decision:** [D198 #876](https://github.com/guillermomolina/protos/issues/876)
-**Implementation consumer:** [I090 #868](https://github.com/guillermomolina/protos/issues/868)
+**Decision:** [D198 #876](https://github.com/protoslang/protos/issues/876)
+**Implementation consumer:** [I090 #868](https://github.com/protoslang/protos/issues/868)
 **PROTOS_REVISION:** [`7903d43208a8365c6f75d4c886e5babd815754b2`](https://github.com/guillermomolina/protos/commit/7903d43208a8365c6f75d4c886e5babd815754b2)
 **RATIFIED_DECISION_RECORD:** [D198 language ratification at docs commit `4b2cb5950249f3705e2797d911a9158a30ba841e`](https://github.com/guillermomolina/protos-project-docs/blob/4b2cb5950249f3705e2797d911a9158a30ba841e/docs/project/decisions/language/D198_PUBLIC_COMPLEX_CONSTRUCTION_ARITHMETIC_AND_SQRT.md)
 **SPEC_REVISION:** `0.1.457`

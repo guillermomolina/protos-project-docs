@@ -4,8 +4,8 @@ Date: 2026-12-11. Historical, non-normative implementation evidence.
 
 ## Publication identity
 
-- Owning issue: [I207 #1463](https://github.com/guillermomolina/protos/issues/1463), automatically closed as completed by [PR #1474](https://github.com/guillermomolina/protos/pull/1474), merged 2026-12-11 12:26:14 UTC.
-- Selected contract: [D294 #1462](https://github.com/guillermomolina/protos/issues/1462), R3 clause 3; [exact selection and owner approval](../D294/D294_C1_R3_EXACT_CANDIDATE_AND_OWNER_APPROVAL_2026_12_10.md). R4 changes the editing measurement discriminator, not the publication contract.
+- Owning issue: [I207 #1463](https://github.com/protoslang/protos/issues/1463), automatically closed as completed by [PR #1474](https://github.com/guillermomolina/protos/pull/1474), merged 2026-12-11 12:26:14 UTC.
+- Selected contract: [D294 #1462](https://github.com/protoslang/protos/issues/1462), R3 clause 3; [exact selection and owner approval](../D294/D294_C1_R3_EXACT_CANDIDATE_AND_OWNER_APPROVAL_2026_12_10.md). R4 changes the editing measurement discriminator, not the publication contract.
 - PROTOS_REVISION: [dca3f309ede4aa12218aa9fedc7cff05b5bcd7e6](https://github.com/guillermomolina/protos/commit/dca3f309ede4aa12218aa9fedc7cff05b5bcd7e6).
 - Tested PR head: 266f829cff1cdb2ac50172b0fecd1e5e7375714b; base: 39ac84993e81eec7df8391a293b27286ac407c63 (PERF080). Both the tested and published Git trees are df36a1b51189d64ca71b19334af672c565eedd97, independently read from GitHub.
 - Development version remains 0.4.287-SNAPSHOT. Pending implementation and specification changelog fragments are retained under the GITHUB028 release-cycle policy.
@@ -42,6 +42,6 @@ Three JVM omissions were the existing Windows-only reserved names/junctions test
 ## Coordination and residual scope
 
 - I207 is completed; no review gate remains for this implementation.
-- D294 remains design-completed. [I208 #1464](https://github.com/guillermomolina/protos/issues/1464) is independently ready and was open at verification. [TOOL019 #1465](https://github.com/guillermomolina/protos/issues/1465) now has only I208 as an unfinished implementation prerequisite, including its own CLI authority/provisioning and editor acceptance obligations. Do not mark the bundled editor delivered by I207.
-- [INC008 #1267](https://github.com/guillermomolina/protos/issues/1267) remains an exploratory filesystem inventory: bounded reads and scoped safe publication are delivered; generic no-clobber rename, link creation, permissions/ACL APIs, automatic general temporary cleanup, and directory crash durability are not delivered by this work.
+- D294 remains design-completed. [I208 #1464](https://github.com/protoslang/protos/issues/1464) is independently ready and was open at verification. [TOOL019 #1465](https://github.com/protoslang/protos/issues/1465) now has only I208 as an unfinished implementation prerequisite, including its own CLI authority/provisioning and editor acceptance obligations. Do not mark the bundled editor delivered by I207.
+- [INC008 #1267](https://github.com/protoslang/protos/issues/1267) remains an exploratory filesystem inventory: bounded reads and scoped safe publication are delivered; generic no-clobber rename, link creation, permissions/ACL APIs, automatic general temporary cleanup, and directory crash durability are not delivered by this work.
 - GitHub native blocked-by list for TOOL019 was empty when read. Exact prerequisite I208 is textually documented; native dependency mutation is unavailable through the current connector, so reconciliation remains explicitly pending. Historical approved dependencies are not inferred from textual prose.

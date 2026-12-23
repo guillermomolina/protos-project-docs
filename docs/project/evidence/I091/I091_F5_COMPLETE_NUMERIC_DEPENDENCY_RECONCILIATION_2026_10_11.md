@@ -1,7 +1,7 @@
 # I091-F5 — Complete numeric-dependency reconciliation at `ced3746f9664`
 
 **Audit date:** 2026-10-11 (Europe/Madrid).
-**Owning issue:** [I091/#869](https://github.com/guillermomolina/protos/issues/869).
+**Owning issue:** [I091/#869](https://github.com/protoslang/protos/issues/869).
 **Current product:** [`ced3746f9664ec5ceb562461c077bdf0627e5663`](https://github.com/guillermomolina/protos/commit/ced3746f9664ec5ceb562461c077bdf0627e5663), `0.3.331-SNAPSHOT`.
 **Census baseline:** [`76de43651079172d90be5bc6b1f535336ae47cfb`](https://github.com/guillermomolina/protos/commit/76de43651079172d90be5bc6b1f535336ae47cfb); its production source was unchanged from `eba6250f96aa6873829f7011a3a1aee7b6969887` (I089) and the human reported a full `tools/numeric_dependency_census.py` count of 683.
 **Historical baseline fingerprint:** `605cd68c3e75bbc16cab54bbb89770161f2e5f59b21b0c77875e9c01f68f8034`.
@@ -109,7 +109,7 @@ Every survivor is assigned an ownership classification below. Counts are **all m
 3. `ProtosPolyglotValueOperations.convert` **demotes** in-range `BigInteger` to `long`; `index` also assumes a `BigInteger` scalar and rejects anything else. Range checking itself is legitimate; the compulsory intermediate BigInteger is not.
 
 **Decision comparison:**
-- [D188](https://github.com/guillermomolina/protos/issues/819) approves **source-semantically classified, losslessly admitted integral values**, not a mandatory Java `BigInteger` scalar at the external SPI.
+- [D188](https://github.com/protoslang/protos/issues/819) approves **source-semantically classified, losslessly admitted integral values**, not a mandatory Java `BigInteger` scalar at the external SPI.
 - [D197](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md) ratifies **guest-visible signed-64 Integer distinct from guest-visible BigInteger**, Fraction and Complex; Java `java.math.BigInteger` is a **backend helper** and never a guest family definition. D197's complete numeric-tower semantics are **not yet installed** in the current runtime.
 - [PLAT056](../../decisions/platform/PLAT056_PRIMITIVE_FIRST_NUMERIC_GUEST_OBJECT_ARCHITECTURE.md) explicitly requires primitive pay-as-you-grow operation paths and allows Java BigInteger only when materially justified. An *explicit* host boundary permits necessary rich integer representation but does not make *unconditional* small-integer BigInteger allocation necessary.
 - The inline `// D188: the public SPI declares every exact Integer as a host BigInteger` attributes an **implementation choice** to D188; it is **not D188's normative wording**. This comment must not be treated as semantic authority.

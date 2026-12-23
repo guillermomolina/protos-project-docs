@@ -1,7 +1,7 @@
 # I102-A — Published universal B5 ordinary Closure-call ABI: product and validation checkpoint
 
 **Evidence date:** 2026-10-15.
-**Formal owner:** [I102 / guillermomolina/protos#896](https://github.com/guillermomolina/protos/issues/896).
+**Formal owner:** [I102 / guillermomolina/protos#896](https://github.com/protoslang/protos/issues/896).
 **Architectural authority:** [ratified PLAT060-B5](https://github.com/guillermomolina/protos-project-docs/blob/5c63fa39aaec4e088e2a2c5029ef63703aa9c100/docs/project/decisions/platform/PLAT060_B5_UNIVERSAL_ORDINARY_CLOSURE_CALL_ABI.md) and [GITHUB021 approval evidence](https://github.com/guillermomolina/protos-project-docs/blob/5c63fa39aaec4e088e2a2c5029ef63703aa9c100/docs/project/evidence/PLAT060/PLAT060_B5_OWNER_APPROVAL_INVARIANT_RECONCILIATION_2026_10_15.md).
 **Implementation commit / product revision:** [`1f23f43aaf82a95306731180c82823ae046d560e`](https://github.com/guillermomolina/protos/commit/1f23f43aaf82a95306731180c82823ae046d560e), parent `c7004f71cb05621dd5a7f89e46459542bd7d9c87`; commit message `102: universal B5 Closure-call ABI`.
 **Published product version:** `0.3.359-SNAPSHOT` (verified in the product commit's `pom.xml` and `CHANGELOG.md` changes).

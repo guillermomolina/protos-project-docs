@@ -4,7 +4,7 @@
 
 ## Exact publication and provenance
 
-- Product owner: [I115 / protos#931](https://github.com/guillermomolina/protos/issues/931).
+- Product owner: [I115 / protos#931](https://github.com/protoslang/protos/issues/931).
 - Published source and test commit: [`guillermomolina/protos@50a7d3b6924c8a2a87e0488f909d8fa98316dc66`](https://github.com/guillermomolina/protos/commit/50a7d3b6924c8a2a87e0488f909d8fa98316dc66), subject `I115: Require Native guest Tier-2 JIT and initialize the shared test Polyglot context at run time in the Native TLS JUnit image`.
 - Published version: **0.4.155-SNAPSHOT**; the commit changes `pom.xml`, `CHANGELOG.md`, `scripts/native-test.sh`, and `src/test/java/com/guillermomolina/protos/execution/compiler/closures/ProtosPerf006C1OptimizingRuntimeClosureTest.java`.
 - The complete supplied `make test-native` transcript identifies the locally built executable as **0.4.154-SNAPSHOT** on GraalVM Community Java 25, **GraalVM/Truffle 25.5.5.0.3**; it predates the product version bump in the published commit. **No checkout SHA occurs in that transcript.** The maintainer later reports that all local tests pass and `git diff --check` is clean after pushing the named commit. These are distinct provenance statements, not a fabricated exact-revision test run.
@@ -64,9 +64,9 @@ The two selected classes are `ProtosTlsClientIntegrationTest` and `ProtosTlsTrus
 
 ## Scope and issue links
 
-- [UPSTREAM004 / #753](https://github.com/guillermomolina/protos/issues/753) tracks the earlier independently reproducible `FrameWithoutBoxing` case and Oracle's [#14579](https://github.com/oracle/graal/issues/14579). The successful Protos configuration and workloads **do not establish an upstream compiler patch or universal elimination of that failure**.
-- [PLAT045 / #772](https://github.com/guillermomolina/protos/issues/772) is a **historical closed decision** that admitted an interpreter-only Native mode when optimizing Native could not pass. The I115 publication supersedes that *operational probe*; it does not rewrite the original decision's historical facts or claim a separate formal ratification.
-- [BUG013 / #749](https://github.com/guillermomolina/protos/issues/749), [TEST006 / #755](https://github.com/guillermomolina/protos/issues/755), and [TEST007 / #757](https://github.com/guillermomolina/protos/issues/757) preserve their historical investigations and original generated-root coverage requirements. After I115 the current positive probe covers `ProtosBytecodeRootNodeGen` and `ProtosBuiltinCallRootNode`; do **not** mislabel the latter `ProtosSemanticBytecodeRootNodeGen`.
-- This evidence is not a new release/tag/asset publication and does not close the still-open parent [I115 / #931](https://github.com/guillermomolina/protos/issues/931).
+- [UPSTREAM004 / #753](https://github.com/protoslang/protos/issues/753) tracks the earlier independently reproducible `FrameWithoutBoxing` case and Oracle's [#14579](https://github.com/oracle/graal/issues/14579). The successful Protos configuration and workloads **do not establish an upstream compiler patch or universal elimination of that failure**.
+- [PLAT045 / #772](https://github.com/protoslang/protos/issues/772) is a **historical closed decision** that admitted an interpreter-only Native mode when optimizing Native could not pass. The I115 publication supersedes that *operational probe*; it does not rewrite the original decision's historical facts or claim a separate formal ratification.
+- [BUG013 / #749](https://github.com/protoslang/protos/issues/749), [TEST006 / #755](https://github.com/protoslang/protos/issues/755), and [TEST007 / #757](https://github.com/protoslang/protos/issues/757) preserve their historical investigations and original generated-root coverage requirements. After I115 the current positive probe covers `ProtosBytecodeRootNodeGen` and `ProtosBuiltinCallRootNode`; do **not** mislabel the latter `ProtosSemanticBytecodeRootNodeGen`.
+- This evidence is not a new release/tag/asset publication and does not close the still-open parent [I115 / #931](https://github.com/protoslang/protos/issues/931).
 
 **Validation provenance:** terminal output supplied by the maintainer, plus read-only inspection of the published product commit; no tests or Native Image builds were executed while writing this record.

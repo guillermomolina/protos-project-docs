@@ -5,8 +5,8 @@
 **Published product commit:** [`cb027faa4205ada04ffe9f875e5242f19067e5e8`](https://github.com/guillermomolina/protos/commit/cb027faa4205ada04ffe9f875e5242f19067e5e8).
 **Parent:** [`0bceacdfc0127453729f346382152bd9908f3de1`](https://github.com/guillermomolina/protos/commit/0bceacdfc0127453729f346382152bd9908f3de1) (independent BUG022 publication).
 **Verified implementation version:** `0.3.389-SNAPSHOT` in the product `pom.xml`, with matching `CHANGELOG.md` entry.
-**GitHub work:** [LM013 / #861](https://github.com/guillermomolina/protos/issues/861), still OPEN pending real-editor acceptance.
-**Owner-ratified decision:** [D209-C / #936](https://github.com/guillermomolina/protos/issues/936) and [durable decision](../../decisions/tooling/D209_UNBOUND_DOCUMENT_LOCAL_LSP_INTELLIGENCE_AUTHORITY.md).
+**GitHub work:** [LM013 / #861](https://github.com/protoslang/protos/issues/861), still OPEN pending real-editor acceptance.
+**Owner-ratified decision:** [D209-C / #936](https://github.com/protoslang/protos/issues/936) and [durable decision](../../decisions/tooling/D209_UNBOUND_DOCUMENT_LOCAL_LSP_INTELLIGENCE_AUTHORITY.md).
 **Earlier investigation:** [LM013 / D209 source-boundary and approval evidence](LM013_D209_BOUNDARY_AND_RATIFICATION_EVIDENCE.md).
 **Evidence status:** product **source publication independently verified**; local test results and diff-check **reported by the human maintainer**; real VS Code/Native editor acceptance **not yet evidenced**. This record is not an independently observed VS Code run, and does not close LM013.
 

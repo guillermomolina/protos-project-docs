@@ -1,6 +1,6 @@
 # PLAT081 — Buffered byte I/O implementation ownership
 
-- Decision: [PLAT081 / #1213](https://github.com/guillermomolina/protos/issues/1213), phase C of [AUD025 / #1209](https://github.com/guillermomolina/protos/issues/1209).
+- Decision: [PLAT081 / #1213](https://github.com/protoslang/protos/issues/1213), phase C of [AUD025 / #1209](https://github.com/protoslang/protos/issues/1209).
 - Selection: **A — Retain operation-owned buffered byte I/O and source-owned higher-level policy.**
 - Approval: 2026-11-27, project owner explicitly stated "ok apruebo la recomendacion." immediately following the PLAT081-A recommendation, including no migration I and independent investigation of potential defects. This is a report of approval in the active interaction, not a fabricated owner GitHub comment.
 - Product inspection revision: [509221a9d28b79e9da9accf721fad2358d81ec49](https://github.com/guillermomolina/protos/tree/509221a9d28b79e9da9accf721fad2358d81ec49); main re-read at the same revision before publication.

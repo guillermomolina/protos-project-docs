@@ -1,8 +1,8 @@
 # D198 — Complex exceptional arithmetic and division by zero: decision research
 
 **Recorded:** 2026-10-12  
-**Decision issue:** [D198/#876](https://github.com/guillermomolina/protos/issues/876)  
-**Consumer:** [I090/#868](https://github.com/guillermomolina/protos/issues/868) (remaining public Complex only)  
+**Decision issue:** [D198/#876](https://github.com/protoslang/protos/issues/876)  
+**Consumer:** [I090/#868](https://github.com/protoslang/protos/issues/868) (remaining public Complex only)  
 **Status:** RESEARCH / PROPOSAL; **no owner approval of this arithmetic policy**.  
 **Previously owner-approved within D198:** [architecture C](D198_C_ARCHITECTURE_OWNER_SELECTION_2026_10_12.md), [non-finite Float component admission B](D198_B_NONFINITE_FLOAT_COMPONENT_ADMISSION_OWNER_APPROVAL_2026_10_12.md).  
 **Normative authority:** [VALUES_AND_COLLECTIONS.md](https://github.com/guillermomolina/protos/blob/main/spec/semantics/VALUES_AND_COLLECTIONS.md); [ERRORS.md](https://github.com/guillermomolina/protos/blob/main/spec/semantics/ERRORS.md); ordinary Protos call/message semantics and D013 standard operator overrideability.  

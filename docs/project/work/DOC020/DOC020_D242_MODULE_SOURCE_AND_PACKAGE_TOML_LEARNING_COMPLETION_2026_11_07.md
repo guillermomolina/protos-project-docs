@@ -1,10 +1,10 @@
 # DOC020 — D242 MODULE/SOURCE and package.toml learning completion
 
-**Date:** 2026-11-07. **Owner:** [DOC020 #1077](https://github.com/guillermomolina/protos/issues/1077). **Role:** completed non-normative documentation, tutorial and cookbook work. **Exact product publication:** [Protos `3791394c46aff8ad7508f64e56cde4594e502a56`](https://github.com/guillermomolina/protos/commit/3791394c46aff8ad7508f64e56cde4594e502a56).
+**Date:** 2026-11-07. **Owner:** [DOC020 #1077](https://github.com/protoslang/protos/issues/1077). **Role:** completed non-normative documentation, tutorial and cookbook work. **Exact product publication:** [Protos `3791394c46aff8ad7508f64e56cde4594e502a56`](https://github.com/guillermomolina/protos/commit/3791394c46aff8ad7508f64e56cde4594e502a56).
 
 ## Scope and authority
 
-DOC020 teaches the already implemented [D242 #1060](https://github.com/guillermomolina/protos/issues/1060) breaking contract; it neither defines new language semantics nor implements the runtime. [I151 #1066](https://github.com/guillermomolina/protos/issues/1066) separately completed the MODULE/SOURCE runtime and explicit export mechanism at Protos `9088e87d339558af168676a4dd3f31774e016b65`; [I152 #1067](https://github.com/guillermomolina/protos/issues/1067) completed `package.toml` and package ContentIdentity v2 at `8a6366e486d0b58b58cce17ce627734d9cadcc2d`. The authoritative [MODULES specification](https://github.com/guillermomolina/protos/blob/3791394c46aff8ad7508f64e56cde4594e502a56/spec/semantics/MODULES.md) and those implementation owners are unchanged by DOC020.
+DOC020 teaches the already implemented [D242 #1060](https://github.com/protoslang/protos/issues/1060) breaking contract; it neither defines new language semantics nor implements the runtime. [I151 #1066](https://github.com/protoslang/protos/issues/1066) separately completed the MODULE/SOURCE runtime and explicit export mechanism at Protos `9088e87d339558af168676a4dd3f31774e016b65`; [I152 #1067](https://github.com/protoslang/protos/issues/1067) completed `package.toml` and package ContentIdentity v2 at `8a6366e486d0b58b58cce17ce627734d9cadcc2d`. The authoritative [MODULES specification](https://github.com/guillermomolina/protos/blob/3791394c46aff8ad7508f64e56cde4594e502a56/spec/semantics/MODULES.md) and those implementation owners are unchanged by DOC020.
 
 ## Published learning material
 
@@ -19,7 +19,7 @@ GitHub comparison [I152 baseline to DOC020](https://github.com/guillermomolina/p
 
 **Maintainer-run and maintainer-reported:** all 21 new Protos files pass `bin/protos lint`; previously added direct-file/standard-MODULE lessons print their expected results; the three `protos run Main` examples print `package-total=44`, `price=42` and `invoice-total=49`; both selected Maven/JUnit classes pass after correction of a test-only escaped-newline assertion; `git diff --check` and `git diff --cached --check` clean; `make test` and `make check` PASS. The maintainer committed and pushed the exact revision. **Independent verification here** is confined to GitHub commit/compare and source records, not replay of local tests or independent CI certification.
 
-See [DOC020 revision-bound evidence](../../evidence/DOC020/DOC020_D242_MODULE_SOURCE_AND_PACKAGE_TOML_PUBLICATION_VALIDATION_2026_11_07.md). Live closure/status remains in [DOC020 #1077](https://github.com/guillermomolina/protos/issues/1077); broader [INC004 #1010](https://github.com/guillermomolina/protos/issues/1010) stays open for unrelated incubated ideas while its module-export candidate is resolved.
+See [DOC020 revision-bound evidence](../../evidence/DOC020/DOC020_D242_MODULE_SOURCE_AND_PACKAGE_TOML_PUBLICATION_VALIDATION_2026_11_07.md). Live closure/status remains in [DOC020 #1077](https://github.com/protoslang/protos/issues/1077); broader [INC004 #1010](https://github.com/protoslang/protos/issues/1010) stays open for unrelated incubated ideas while its module-export candidate is resolved.
 
 ```text
 WORK_ITEM=DOC020

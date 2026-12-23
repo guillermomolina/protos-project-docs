@@ -1,7 +1,7 @@
 # PLAT060-B5 — Owner-approved published-activation caller-slot clarification
 
 **Evidence date:** 2026-10-15.
-**Authority:** [PLAT060/#895](https://github.com/guillermomolina/protos/issues/895), [I102/#896](https://github.com/guillermomolina/protos/issues/896), and the [canonical B5 decision](../../decisions/platform/PLAT060_B5_UNIVERSAL_ORDINARY_CLOSURE_CALL_ABI.md).
+**Authority:** [PLAT060/#895](https://github.com/protoslang/protos/issues/895), [I102/#896](https://github.com/protoslang/protos/issues/896), and the [canonical B5 decision](../../decisions/platform/PLAT060_B5_UNIVERSAL_ORDINARY_CLOSURE_CALL_ABI.md).
 **Product readback:** `guillermomolina/protos@7a79068642333542c0102f3698ad6196c58406d3` (moving `main` inspected; its tree `017701f191f16f59863b5fb30e03f735c29133cd` matches previously published I102-A `1f23f43aaf82a95306731180c82823ae046d560e`).
 **Approval provenance:** after an explicit presentation of the exact conditional caller-slot interpretation, the project owner replied **“si apruebo”** in this conversation. This is a new, specific architectural clarification—not an inference from green tests, historical approval, or an Issue status change.
 

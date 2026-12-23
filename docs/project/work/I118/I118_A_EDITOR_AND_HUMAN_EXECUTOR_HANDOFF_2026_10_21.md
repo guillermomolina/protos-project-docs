@@ -1,7 +1,7 @@
 # I118 — Single-slice contextual while adoption: Claude editor and human executor
 
 **Date:** 2026-10-21  
-**Issue:** [I118 / #943](https://github.com/guillermomolina/protos/issues/943)  
+**Issue:** [I118 / #943](https://github.com/protoslang/protos/issues/943)  
 **Class:** IMPLEMENTATION, **one unified slice**, **one Claude prompt**, **one product publication**  
 **Product repository:** `guillermomolina/protos`  
 **Published prerequisite:** [I117-B `7a122cdeeed91ca31690e2d39412dadad3518f72`](https://github.com/guillermomolina/protos/commit/7a122cdeeed91ca31690e2d39412dadad3518f72), implementation `0.3.394-SNAPSHOT`, spec `0.1.465`. Local editor HEAD is authoritative.  

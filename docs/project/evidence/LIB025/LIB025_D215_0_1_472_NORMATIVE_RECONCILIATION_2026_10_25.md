@@ -31,13 +31,13 @@ GitHub independently confirms the [normative commit `205420a0`](https://github.c
 
 §7.6 now explicitly forbids another final response after initiating a final-response write, including a failed one, without assuming zero emitted octets. The guard does not change physical commitment in §7.7 or `BYTE_IO.md` §6.2. The §12.2 general duplex-I/O rule retains only the narrow late-framer exception. §§6.2, 6.3, 7.7, 9, 10 and 12.1 remain unchanged.
 
-These normative edits implement an explicit owner decision already adopted by the 0.3.404 runtime. No new public API, error kind, Task machinery, transport privilege or HTTP feature is introduced. The [D215 design issue #961](https://github.com/guillermomolina/protos/issues/961) remains closed; no new design decision is implied.
+These normative edits implement an explicit owner decision already adopted by the 0.3.404 runtime. No new public API, error kind, Task machinery, transport privilege or HTTP feature is introduced. The [D215 design issue #961](https://github.com/protoslang/protos/issues/961) remains closed; no new design decision is implied.
 
 ## Remaining LIB025 close gate
 
 - The maintainer previously reported all local tests passing and a clean `git diff --check` for the 0.3.404 implementation before publication; these claims are recorded in the earlier evidence file.
 - The 0.1.472 correction is a normative-document-only commit. This documentation agent has not run tests or builds, and the user's publication message does not state an exact `make test` invocation.
-- [LIB025 #962](https://github.com/guillermomolina/protos/issues/962) expressly requires one human-executed canonical `make test` integrated gate. **The exact gate remains unconfirmed in the available handoff**, so the issue stays open in Review pending that confirmation. No redundant rerun is requested here.
+- [LIB025 #962](https://github.com/protoslang/protos/issues/962) expressly requires one human-executed canonical `make test` integrated gate. **The exact gate remains unconfirmed in the available handoff**, so the issue stays open in Review pending that confirmation. No redundant rerun is requested here.
 
 ## Source references
 

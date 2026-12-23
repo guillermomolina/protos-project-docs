@@ -4,7 +4,7 @@ Date: 2026-12-04.
 
 ## Publication identity
 
-- Work item: [PERF055 #1278](https://github.com/guillermomolina/protos/issues/1278).
+- Work item: [PERF055 #1278](https://github.com/protoslang/protos/issues/1278).
 - PROTOS_REVISION: [39e4396e91252fdcf21427cd93fc6b5a849bbf2d](https://github.com/guillermomolina/protos/commit/39e4396e91252fdcf21427cd93fc6b5a849bbf2d).
 - Published source version: 0.4.282-SNAPSHOT (not a claim of a distributed release).
 - Commit: PERF: Cache Bytes method selection, extend dispatch regressions, refresh BCI baseline and remove devcontainer tmpfs size limit.
@@ -23,11 +23,11 @@ The original production-host diagnosis is preserved at [WEB016 diagnostic](https
 
 The interactive PERF055 investigation summarized subsequent diagnostics as 2,258 ms Native and 3,179 ms JVM for the real HTTPS exchange, 802/840 ms Native HTTP/HTTPS loopback, 87 ms framing and 62 ms accumulation. These are historical diagnostic observations summarized in the interaction, not newly executed benchmarks or exact-revision production acceptance measurements. The original host and optimized run conditions are not established as identical here; no controlled speedup or universally applicable throughput is asserted.
 
-The separate bytecode diagnostic compared nested and staged copy loops and actual MessageSyntax.copyRange: identical contents for a 512-byte range, with physical instruction counts of 115/112/115. These observations and their limitations are recorded in [the PERF055 work update](https://github.com/guillermomolina/protos/issues/1278#issuecomment-7409834548).
+The separate bytecode diagnostic compared nested and staged copy loops and actual MessageSyntax.copyRange: identical contents for a 512-byte range, with physical instruction counts of 115/112/115. These observations and their limitations are recorded in [the PERF055 work update](https://github.com/protoslang/protos/issues/1278#issuecomment-7409834548).
 
 ## Scope boundary and follow-up
 
-The maintainer judged the PERF055 optimization objective fulfilled and confirmed publication and local validation. The general lowerer, primitive transport and continuation-composition investigation remains independently tracked as [PERF056 #1284](https://github.com/guillermomolina/protos/issues/1284). Its cause and improvements are not claimed by this record.
+The maintainer judged the PERF055 optimization objective fulfilled and confirmed publication and local validation. The general lowerer, primitive transport and continuation-composition investigation remains independently tracked as [PERF056 #1284](https://github.com/protoslang/protos/issues/1284). Its cause and improvements are not claimed by this record.
 
 The original WEB016 production-host exchange/admission within the 5 s deadline has not been reverified on the published optimized runtime in the available evidence. This is retained as a website integration/deployment acceptance gate in [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12), not evidence that production is already ready or deployed. PERF055 completion refers to the accepted runtime optimization; no timeout relaxation, public release, or production cutover is asserted.
 

@@ -2,12 +2,12 @@
 
 **Status: OWNER-RATIFIED DECISION (2026-11-22). Implementation and application acceptance remain outstanding.**
 
-- **Live owner:** [D255 #1107](https://github.com/guillermomolina/protos/issues/1107).
-- **Implementation owner:** [I153 #1068](https://github.com/guillermomolina/protos/issues/1068), in the separate [RealWorld application repository](https://github.com/guillermomolina/protos-realworld-example-app).
+- **Live owner:** [D255 #1107](https://github.com/protoslang/protos/issues/1107).
+- **Implementation owner:** [I153 #1068](https://github.com/protoslang/protos/issues/1068), in the separate [RealWorld application repository](https://github.com/guillermomolina/protos-realworld-example-app).
 - **Explicit approval:** The user was asked, **“¿Apruebas D255-SQL1 con estas decisiones?”**, after a full proposal describing the persistent SQLite architecture, the comparison, the migration and failure boundaries. The user's immediate response on **2026-11-22** was **“si la apruebo”**. This is exact approval of the presented **D255-SQL1** candidate, not generic permission to change unrelated Protos semantics.
 - **Approval comparison and GITHUB021:** [D255-SQL1 evidence](../../evidence/D255/D255_SQL1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_22.md).
 - **Superseded only for RealWorld:** [D255-H1 historical journal ratification](D255_PROTOS_FIRST_DURABLE_PERSISTENCE_H1_RATIFIED_2026_11_10.md). H1's 2026-11-10 owner approval remains an authentic historical event, but does **not** authorize the I153 persistence implementation after the explicit corrected objective and SQL1 selection.
-- **Current Protos product authority:** [`c2bfd9b3fd4d3873a7530d1b0549cc6e4e9936e5`](https://github.com/guillermomolina/protos/commit/c2bfd9b3fd4d3873a7530d1b0549cc6e4e9936e5), global specification revision `0.1.507` ([SQLite owner](https://github.com/guillermomolina/protos/blob/c2bfd9b3fd4d3873a7530d1b0549cc6e4e9936e5/spec/semantics/SQLITE.md)). [D256 #1118](https://github.com/guillermomolina/protos/issues/1118), [LIB030 #1119](https://github.com/guillermomolina/protos/issues/1119) and [LIB031 #1120](https://github.com/guillermomolina/protos/issues/1120) are already completed.
+- **Current Protos product authority:** [`c2bfd9b3fd4d3873a7530d1b0549cc6e4e9936e5`](https://github.com/guillermomolina/protos/commit/c2bfd9b3fd4d3873a7530d1b0549cc6e4e9936e5), global specification revision `0.1.507` ([SQLite owner](https://github.com/guillermomolina/protos/blob/c2bfd9b3fd4d3873a7530d1b0549cc6e4e9936e5/spec/semantics/SQLITE.md)). [D256 #1118](https://github.com/protoslang/protos/issues/1118), [LIB030 #1119](https://github.com/protoslang/protos/issues/1119) and [LIB031 #1120](https://github.com/protoslang/protos/issues/1120) are already completed.
 - **Application inspection baseline:** [RealWorld `56b4cb202bfd66a2c24ce327ab6eb89347a2bd3c`](https://github.com/guillermomolina/protos-realworld-example-app/commit/56b4cb202bfd66a2c24ce327ab6eb89347a2bd3c). This baseline has memory-only application state; it does **not** contain the SQL1 implementation.
 
 ## 1. Selected model and authority boundary
@@ -58,7 +58,7 @@ An in-memory RealWorld deployment has no previously durable data to migrate. His
 
 ## 5. I153 implementation handoff and acceptance
 
-Work belongs to existing [I153 #1068](https://github.com/guillermomolina/protos/issues/1068) and its separate RealWorld repository. Do not allocate new formal issues or split this decision into invented phases without a governance trigger. A coherent application change should integrate storage, auth, domain methods, startup/shutdown, deployment instructions and tests rather than deliver a new Java wrapper.
+Work belongs to existing [I153 #1068](https://github.com/protoslang/protos/issues/1068) and its separate RealWorld repository. Do not allocate new formal issues or split this decision into invented phases without a governance trigger. A coherent application change should integrate storage, auth, domain methods, startup/shutdown, deployment instructions and tests rather than deliver a new Java wrapper.
 
 Acceptance must demonstrate on real authorized SQLite:
 

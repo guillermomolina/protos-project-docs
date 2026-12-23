@@ -1,7 +1,7 @@
 # PERF038-G — Integral fixed-call-cost investigation and single-slice handoff
 
 Date: 2026-10-09
-Issue: https://github.com/guillermomolina/protos/issues/852
+Issue: https://github.com/protoslang/protos/issues/852
 Product HEAD inspected: `89e1b038c2fd510f47ddb991496882548d1bbe44`
 Status: investigation checkpoint; no implementation authorized by this record; one integrated implementation slice proposed.
 

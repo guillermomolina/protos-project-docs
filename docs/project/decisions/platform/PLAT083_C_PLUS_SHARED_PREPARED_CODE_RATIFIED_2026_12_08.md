@@ -6,7 +6,7 @@ Status: explicitly approved and ratified, 2026-12-08, for the C+ ownership refin
 
 The project owner explicitly stated “Apruebo PLAT083-C+” in the active interaction on 2026-12-08, immediately following the recommendation to approve the demonstrated sharing architecture while retaining residual performance investigations and separate merge gates.
 
-- [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241), [I190 #1249](https://github.com/guillermomolina/protos/issues/1249).
+- [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241), [I190 #1249](https://github.com/protoslang/protos/issues/1249).
 - [B ratification](PLAT083_SELF_HOSTED_FRONTEND_RATIFIED_2026_12_03.md), [C selection](../../evidence/PLAT083/2026-12-04-c-owner-selection-and-baseline-custody.md), [C-R1 owner approval](../../evidence/PLAT083/2026-12-05-c-r1-owner-approval-and-reconstruction-contract.md).
 - [PLAT084-C ratification](PLAT084_C_SHARED_EXECUTABLE_OWNERSHIP_RATIFIED_2026_12_07.md) already explicitly superseded mandatory Context-local physical executable ownership in PLAT001 and C-R1 item 4. This C+ approval applies that approved policy to I190 prepared frontend/Core code; it does not reopen other C-R1 requirements.
 - Candidate [e220c9b755d7705a939e88e87cf5dcb901c9e9be](https://github.com/guillermomolina/protos/commit/e220c9b755d7705a939e88e87cf5dcb901c9e9be), published prerequisite [dee986a1ab492a864aef7fa5c55f5e6bf5927b4e](https://github.com/guillermomolina/protos/commit/dee986a1ab492a864aef7fa5c55f5e6bf5927b4e). [Revision-bound evidence](../../evidence/PLAT083/2026-12-08-c-plus-shared-prepared-code-acceptance.md).

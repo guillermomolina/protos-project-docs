@@ -1,6 +1,6 @@
 # DIST019 — Prefix-aware Linux Native installer, version removal and offline SNAPSHOT completion
 
-**Date:** 2026-10-30. **Record role:** revision-pinned, non-normative product-publication and maintainer-validation evidence for [DIST019 #998](https://github.com/guillermomolina/protos/issues/998). This is neither a new public binary release nor a Linux platform certification.
+**Date:** 2026-10-30. **Record role:** revision-pinned, non-normative product-publication and maintainer-validation evidence for [DIST019 #998](https://github.com/protoslang/protos/issues/998). This is neither a new public binary release nor a Linux platform certification.
 
 ## Exact publication identity
 
@@ -68,9 +68,9 @@ These are **human-reported** validation results. The evidence-recording agent ha
 - The default root path and permissions are covered by isolated fixture checks, not by a reported real root-owned installation in `/usr/local`. Do not equate this with privileged-host acceptance or certify arbitrary installations/distributions.
 - The removal logic mitigates untrusted filesystem paths and simulated symlink-swap scenarios; shell/GNU-tool operations cannot guarantee safety against all malicious concurrent writers who already control the managed tree. The documented ownership/path restrictions and fail-closed checks are part of that boundary.
 - The supported Native platform remains that declared by each verified release or local Native artifact. No macOS, musl, AArch64, older glibc, Java/JAR fallback or arbitrary Native builder compatibility is inferred.
-- [DIST018 #981](https://github.com/guillermomolina/protos/issues/981) and [I131 #982](https://github.com/guillermomolina/protos/issues/982) established the earlier version-independent, unprivileged official Native installer; [its revision-bound evidence](../I131/I131_0_3_417_NATIVE_INSTALLER_PUBLICATION_2026_10_28.md) remains historical. DIST019 explicitly extends that earlier scope to selected prefixes, system default and offline SNAPSHOTs; it does not rewrite the earlier acceptance record.
-- [Legacy issue #10](https://github.com/guillermomolina/protos/issues/10) concerns a separately scoped user-local **portable JVM** distribution helper; this Native-only work is not evidence of completion of its distinct portable-archive requirements.
+- [DIST018 #981](https://github.com/protoslang/protos/issues/981) and [I131 #982](https://github.com/protoslang/protos/issues/982) established the earlier version-independent, unprivileged official Native installer; [its revision-bound evidence](../I131/I131_0_3_417_NATIVE_INSTALLER_PUBLICATION_2026_10_28.md) remains historical. DIST019 explicitly extends that earlier scope to selected prefixes, system default and offline SNAPSHOTs; it does not rewrite the earlier acceptance record.
+- [Legacy issue #10](https://github.com/protoslang/protos/issues/10) concerns a separately scoped user-local **portable JVM** distribution helper; this Native-only work is not evidence of completion of its distinct portable-archive requirements.
 
 ## Closure authority
 
-[DIST019 #998](https://github.com/guillermomolina/protos/issues/998) owns the live acceptance/closure state. The Issue closure comment must cite this record, the exact Protos revision and the exact resulting project-documentation commit (`PROJECT_RECORD_REVISION`). This record is a historical evidence artifact, not a substitute for a normative specification, live issue metadata or unpublished validation.
+[DIST019 #998](https://github.com/protoslang/protos/issues/998) owns the live acceptance/closure state. The Issue closure comment must cite this record, the exact Protos revision and the exact resulting project-documentation commit (`PROJECT_RECORD_REVISION`). This record is a historical evidence artifact, not a substitute for a normative specification, live issue metadata or unpublished validation.

@@ -1,8 +1,8 @@
 # I086 / PLAT054-3E2 — Suspendible host-entry Future.value() publication
 
 **Date:** 2026-10-08  
-**Issue:** [I086 / #840](https://github.com/guillermomolina/protos/issues/840)  
-**Design:** [PLAT054 / #838](https://github.com/guillermomolina/protos/issues/838)  
+**Issue:** [I086 / #840](https://github.com/protoslang/protos/issues/840)  
+**Design:** [PLAT054 / #838](https://github.com/protoslang/protos/issues/838)  
 **Exact product commit:** [`guillermomolina/protos@55f06a29bd42f470a3e5c7ce07afa38737f5e76d`](https://github.com/guillermomolina/protos/commit/55f06a29bd42f470a3e5c7ce07afa38737f5e76d)  
 **Preceding normative release:** `3bb1278d91ee5cea98031462be2a5c4dd3c89019` (spec 0.1.450)  
 **Product version at published HEAD:** `0.3.291-SNAPSHOT` (independent intervening `0.3.290-SNAPSHOT` PERF031-F already present)  

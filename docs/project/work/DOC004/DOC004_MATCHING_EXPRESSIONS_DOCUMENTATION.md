@@ -1,6 +1,6 @@
 # DOC004 — Matching expressions programming documentation
 
-GitHub coordination: Issue [#447](https://github.com/guillermomolina/protos/issues/447), labelled `family:DOC`.
+GitHub coordination: Issue [#447](https://github.com/protoslang/protos/issues/447), labelled `family:DOC`.
 
 Status: **CLOSED**
 

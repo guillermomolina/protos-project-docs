@@ -1,9 +1,9 @@
 # I095-D — Published eight-selector Boolean-control inline lowering (0.3.350)
 
 **Evidence date:** 2026-10-13
-**Formal owner:** [I095 / #878](https://github.com/guillermomolina/protos/issues/878)
-**Causal control-graph measurement owner:** [PERF041 / #863](https://github.com/guillermomolina/protos/issues/863)
-**Architectural decision:** [PLAT057 / #881](https://github.com/guillermomolina/protos/issues/881), owner-ratified proof-driven lexical inlining (Candidate B)
+**Formal owner:** [I095 / #878](https://github.com/protoslang/protos/issues/878)
+**Causal control-graph measurement owner:** [PERF041 / #863](https://github.com/protoslang/protos/issues/863)
+**Architectural decision:** [PLAT057 / #881](https://github.com/protoslang/protos/issues/881), owner-ratified proof-driven lexical inlining (Candidate B)
 **Product repository:** `guillermomolina/protos`
 **PROTOS_REVISION:** `045768b9d352bcc18a6132fccf84e46973abb51f` — [published commit](https://github.com/guillermomolina/protos/commit/045768b9d352bcc18a6132fccf84e46973abb51f)
 **PRODUCT_VERSION:** `0.3.350-SNAPSHOT`, independently re-read at the exact product commit in `pom.xml` and `CHANGELOG.md`
@@ -60,7 +60,7 @@ The documentation repository content publication is authorized explicitly by the
 
 At coordination time the existing benchmark repository is at `guillermomolina/protos-benchmarks@1b28b390b61d5a59e9b1573ea30e26306a6dde86`. Its registered workloads include `primitive-return-literal`, `primitive-if-true`, `primitive-if-false`, and PERF039 `primitive-while-zero/once/counted`, but **no measured I095-D result was supplied**.
 
-- [PERF041 / #863](https://github.com/guillermomolina/protos/issues/863) owns exact-revision post-publication `primitive-if-true` / `primitive-if-false` / `primitive-return-literal` compiled graph and CodeSize evidence; it must not use historical older-revision 5193/892/39 node counts as current figures.
+- [PERF041 / #863](https://github.com/protoslang/protos/issues/863) owns exact-revision post-publication `primitive-if-true` / `primitive-if-false` / `primitive-return-literal` compiled graph and CodeSize evidence; it must not use historical older-revision 5193/892/39 node counts as current figures.
 - The current primitive-if workloads use `ifTrue`, so they mainly check retained I095-C performance/topology and regressions on the I095-D revision; **they do not directly isolate the new `ifTrueIfFalse`/`and`/`or`/`not` fast paths**. That is an explicit coverage limit for any claimed eight-selector performance success.
 - Capture final-tier After-TruffleTier graph metrics, exact host/JDK/harness/product revision, applicable CodeSize/compilation stability and comparable steady timings only after workload correctness. Reuse established benchmark policy; no silent sample/warmup changes, no unnecessary JS/Python peer reruns.
 - Do not infer speedup or compiled CallTarget disappearance from source-level bytecode topology or local conformance tests. Failed correctness, unstable compilation or NOT_STABLE timing cannot be described as an accepted performance win.

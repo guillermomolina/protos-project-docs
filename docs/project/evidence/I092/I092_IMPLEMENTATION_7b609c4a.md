@@ -1,7 +1,7 @@
 # I092 — Published compact canonical Boolean implementation (0.3.326-SNAPSHOT)
 
-**Work item:** [I092 / guillermomolina/protos#870](https://github.com/guillermomolina/protos/issues/870).  
-**Causal investigation:** [PERF041 / #863](https://github.com/guillermomolina/protos/issues/863).  
+**Work item:** [I092 / guillermomolina/protos#870](https://github.com/protoslang/protos/issues/870).  
+**Causal investigation:** [PERF041 / #863](https://github.com/protoslang/protos/issues/863).  
 **Exact product revision:** [`7b609c4ad0e146d6f02a7a3d036c6ff938ccad08`](https://github.com/guillermomolina/protos/commit/7b609c4ad0e146d6f02a7a3d036c6ff938ccad08).  
 **Implementation version:** `0.3.326-SNAPSHOT`.  
 **Status:** Product implementation published and functional validation reported PASS by human executor; post-implementation graph comparison **PENDING**.

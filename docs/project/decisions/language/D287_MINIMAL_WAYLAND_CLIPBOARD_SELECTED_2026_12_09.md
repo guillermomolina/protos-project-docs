@@ -4,8 +4,8 @@ Date: 2026-12-09. Non-normative owner-selection and research record.
 
 ## Authority and provenance
 
-- Decision: [D287 #1395](https://github.com/guillermomolina/protos/issues/1395).
-- Implementation follow-up: [I205 #1452](https://github.com/guillermomolina/protos/issues/1452).
+- Decision: [D287 #1395](https://github.com/protoslang/protos/issues/1395).
+- Implementation follow-up: [I205 #1452](https://github.com/protoslang/protos/issues/1452).
 - Research reference baseline: [1657516761332b97ad87fe8c9486daa511c7293f](https://github.com/guillermomolina/protos/tree/1657516761332b97ad87fe8c9486daa511c7293f). Product main observed at coordination: [dbdb0c39d520a867c7404cdffee909933b34ccef](https://github.com/guillermomolina/protos/tree/dbdb0c39d520a867c7404cdffee909933b34ccef). These are inspection references, not proof that local binaries were built from either exact revision.
 - Explicit owner approval in the active interaction: “ok apruebo”, immediately following the four-operation KISS proposal. The owner expressly rejected an auxiliary process/service and requests one I issue including normative reconciliation, implementation, tests, documentation, tutorials and examples. Bounded direct publication of this record was explicitly authorized.
 - DECISION_APPROVAL_PROVENANCE=PASS for that exact presented architecture. This is a selection record, not normative text, completed implementation or final ratification. Whole-document normative reconciliation and exact residual operation contracts remain pending; do not infer approval of additional substantive choices.

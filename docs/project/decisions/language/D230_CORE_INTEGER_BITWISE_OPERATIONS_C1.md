@@ -1,10 +1,10 @@
 # D230 — Core Integer bitwise operations: approved C1
 
-**Formal decision:** D230 / [issue #1011](https://github.com/guillermomolina/protos/issues/1011).
+**Formal decision:** D230 / [issue #1011](https://github.com/protoslang/protos/issues/1011).
 **Owner approval:** 2026-11-01 in the active design conversation, exact response **“Apruebo C1.”** This refers to the fully presented D230-C1 proposal containing six specifically spelled named Integer messages, mathematically unbounded two's-complement behavior, strict Integer operands, and explicit deferral of width-bearing operations and new grammar.
 **Selected:** C1 — standard Core `Integer` message protocol, with finite-width policy outside Core.
 **Inspected Protos product revision:** [`73bd9fe913421ff493146b546869f9a1f0d2b34e`](https://github.com/guillermomolina/protos/commit/73bd9fe913421ff493146b546869f9a1f0d2b34e) (read-only investigation). Product specification, runtime, benchmarks and tests are **not** changed by this record; this record is non-normative.
-**Related:** [INC004 #1010](https://github.com/guillermomolina/protos/issues/1010); [D156 #616](https://github.com/guillermomolina/protos/issues/616); [I052 #628](https://github.com/guillermomolina/protos/issues/628); [AUD009-E3 #649](https://github.com/guillermomolina/protos/issues/649).
+**Related:** [INC004 #1010](https://github.com/protoslang/protos/issues/1010); [D156 #616](https://github.com/protoslang/protos/issues/616); [I052 #628](https://github.com/protoslang/protos/issues/628); [AUD009-E3 #649](https://github.com/protoslang/protos/issues/649).
 **Research evidence:** [D230 comparative research and falsification](../../evidence/D230/D230_C1_COMPARATIVE_RESEARCH_2026_11_01.md).
 
 ## Ratified minimal Core surface

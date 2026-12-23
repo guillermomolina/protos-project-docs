@@ -1,7 +1,7 @@
 # I126 — Optional continuous HTTP/1.1 Host: completion evidence (0.3.409)
 
 - **Recorded:** 2026-10-28.
-- **Implementation issue:** [guillermomolina/protos#967](https://github.com/guillermomolina/protos/issues/967).
+- **Implementation issue:** [guillermomolina/protos#967](https://github.com/protoslang/protos/issues/967).
 - **Exact published Protos revision:** [`4f45348c39f218fd18503ef52a40bd20b71b8cf7`](https://github.com/guillermomolina/protos/commit/4f45348c39f218fd18503ef52a40bd20b71b8cf7).
 - **Product version at that revision:** `0.3.409-SNAPSHOT` (commit title: `0.3.409`).
 - **Normative owner:** `spec/io/HTTP.md` §15, approved D216 specification 0.1.474; this implementation additionally carries specification 0.1.475 editorial cross-reference updates in `NETWORK.md`, `ERRORS.md` and the spec changelog.

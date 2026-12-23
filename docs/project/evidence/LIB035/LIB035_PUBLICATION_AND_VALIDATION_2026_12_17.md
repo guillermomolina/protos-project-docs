@@ -6,7 +6,7 @@ This record completes the [pull request validation checkpoint](LIB035_PR_VALIDAT
 
 ## Publication identity
 
-- [LIB035 #1551](https://github.com/guillermomolina/protos/issues/1551); decision [D304 #1552](https://github.com/guillermomolina/protos/issues/1552) (closed).
+- [LIB035 #1551](https://github.com/protoslang/protos/issues/1551); decision [D304 #1552](https://github.com/protoslang/protos/issues/1552) (closed).
 - [PR #1553](https://github.com/guillermomolina/protos/pull/1553), merged 2026-12-17 17:26:16 UTC.
 - PROTOS_REVISION: `dc881e95338279f186119f1c5d4f6ae5b853416c`, an ancestor of current main.
 - Implementation `0.4.301-SNAPSHOT`; specification `0.1.533`. LIB035 appears in the consolidated product changelog at that revision.
@@ -37,6 +37,6 @@ The public contract is in `spec/ui/WIDGETS.md`. No production Java change. Ratif
 
 ## Closure boundaries
 
-LIB035 is closed with this record. TOOL022 ([#1547](https://github.com/guillermomolina/protos/issues/1547)) owns application adoption and stays independent. No further review is required for this bounded publication.
+LIB035 is closed with this record. TOOL022 ([#1547](https://github.com/protoslang/protos/issues/1547)) owns application adoption and stays independent. No further review is required for this bounded publication.
 
 Reference: [product changelog](https://github.com/guillermomolina/protos/blob/dc881e95338279f186119f1c5d4f6ae5b853416c/CHANGELOG.md).

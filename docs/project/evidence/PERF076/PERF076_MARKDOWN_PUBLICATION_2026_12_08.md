@@ -4,7 +4,7 @@ Publication evidence, 2026-12-08. Non-normative; live coordination remains in th
 
 ## Published implementation
 
-- Issue: [PERF076 #1412](https://github.com/guillermomolina/protos/issues/1412).
+- Issue: [PERF076 #1412](https://github.com/protoslang/protos/issues/1412).
 - Product PR: [#1417](https://github.com/guillermomolina/protos/pull/1417), merged into main on 2026-12-08 at 06:58:57 UTC.
 - PROTOS_REVISION: [a89b91f949b9712993f9babf95b9418302be489e](https://github.com/guillermomolina/protos/commit/a89b91f949b9712993f9babf95b9418302be489e).
 - Validated PR head: 8629047160e37d86f17869b17abfcf84302a677b.

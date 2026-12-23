@@ -334,8 +334,8 @@ That audit may choose mechanically necessary internal representations and decomp
 ## Post-ratification amendment — lexical declaration navigation for same-document F12 (2026-11-18)
 
 **Effective status:** **RATIFIED — original Candidate B′ exact-origin proof retained as the strict tier, plus the explicitly approved lexical-navigation tier below.**
-**Decision issue:** [D110 #435](https://github.com/guillermomolina/protos/issues/435); this is an approved additive amendment to that *existing* decision, not a new D-family identifier and not a retroactive claim about its September approval.
-**Owning implementation:** [I168 #1135](https://github.com/guillermomolina/protos/issues/1135), [`guillermomolina/protos@01c8566e6481501b051ee67d475e1d67accadb4a`](https://github.com/guillermomolina/protos/commit/01c8566e6481501b051ee67d475e1d67accadb4a), `0.4.170-SNAPSHOT`.
+**Decision issue:** [D110 #435](https://github.com/protoslang/protos/issues/435); this is an approved additive amendment to that *existing* decision, not a new D-family identifier and not a retroactive claim about its September approval.
+**Owning implementation:** [I168 #1135](https://github.com/protoslang/protos/issues/1135), [`guillermomolina/protos@01c8566e6481501b051ee67d475e1d67accadb4a`](https://github.com/guillermomolina/protos/commit/01c8566e6481501b051ee67d475e1d67accadb4a), `0.4.170-SNAPSHOT`.
 **Explicit owner approval:** on 2026-11-18, after the coordinating agent explicitly identified the unresolved difference between *AST lexical-declaration navigation* and the ratified *complete exact dynamic binding proof* and said I168 should remain open until the exact D110/D258 policy reconciliation, the owner replied: **“pues apruebo, documenta y cierra”**. This approves the **specific two-tier F12 policy already implemented and tested**, not arbitrary name matching, runtime-assisted guessing, project inference, or any later unrelated extension.
 
 ### Approved effective contract (this addendum governs on conflict)

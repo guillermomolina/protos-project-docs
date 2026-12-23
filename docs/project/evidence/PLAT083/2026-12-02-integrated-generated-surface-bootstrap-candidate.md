@@ -1,6 +1,6 @@
 # PLAT083 — Integrated generated Surface AST bootstrap candidate
 
-Date: 2026-12-02. Proposed architecture for feasibility validation; not selected, normative, or ratified. Product revision [90daaf45391ab6104561d5f2dc4c57b212fec688](https://github.com/guillermomolina/protos/commit/90daaf45391ab6104561d5f2dc4c57b212fec688). [Operational issue #1241](https://github.com/guillermomolina/protos/issues/1241). Companion evidence: [inventory and GraalPy](2026-12-02-bootstrap-inventory-and-graalpy-precedents.md), [process-free execution](2026-12-02-process-free-frontend-execution.md). Owner requested a complete conditional proposal rather than serial research checkpoints and authorized direct documentation publication for this investigation.
+Date: 2026-12-02. Proposed architecture for feasibility validation; not selected, normative, or ratified. Product revision [90daaf45391ab6104561d5f2dc4c57b212fec688](https://github.com/guillermomolina/protos/commit/90daaf45391ab6104561d5f2dc4c57b212fec688). [Operational issue #1241](https://github.com/protoslang/protos/issues/1241). Companion evidence: [inventory and GraalPy](2026-12-02-bootstrap-inventory-and-graalpy-precedents.md), [process-free execution](2026-12-02-process-free-frontend-execution.md). Owner requested a complete conditional proposal rather than serial research checkpoints and authorized direct documentation publication for this investigation.
 
 ## Proposed complete architecture (PLAT083 candidate, not an approved decision)
 

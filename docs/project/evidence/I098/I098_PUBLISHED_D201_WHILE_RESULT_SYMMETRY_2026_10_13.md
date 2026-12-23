@@ -1,8 +1,8 @@
 # I098 — D201 published Closure loop result semantics (0.3.346)
 
 **Recorded:** 2026-10-13.
-**Owner:** [I098/#886](https://github.com/guillermomolina/protos/issues/886).
-**Governing ratification:** [D201/#882](https://github.com/guillermomolina/protos/issues/882), approved Candidate D; [durable decision](../../decisions/language/D201_CLOSURE_WHILE_RESULT_SYMMETRY.md) and [comparative/falsification evidence](../D201/D201_LOOP_RESULT_SYMMETRY_EVIDENCE_2026_10_13.md).
+**Owner:** [I098/#886](https://github.com/protoslang/protos/issues/886).
+**Governing ratification:** [D201/#882](https://github.com/protoslang/protos/issues/882), approved Candidate D; [durable decision](../../decisions/language/D201_CLOSURE_WHILE_RESULT_SYMMETRY.md) and [comparative/falsification evidence](../D201/D201_LOOP_RESULT_SYMMETRY_EVIDENCE_2026_10_13.md).
 **PROTOS_REVISION:** [`d7e4d4baedf984c3ee316df8bf73cac3c057eae9`](https://github.com/guillermomolina/protos/commit/d7e4d4baedf984c3ee316df8bf73cac3c057eae9).
 **Published implementation version:** `0.3.346-SNAPSHOT` from `pom.xml` and `CHANGELOG.md`.
 **Published specification revision:** `0.1.459` from `spec/PROTOS_SPEC_CHANGELOG.md`.

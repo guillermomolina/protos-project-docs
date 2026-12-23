@@ -1,6 +1,6 @@
 # I115-C — fully autonomous agent handoff
 
-**TIPO = IMPLEMENTACIÓN** · **REPOSITORY TO EDIT:** `guillermomolina/protos` · **ISSUE:** [I115/#931](https://github.com/guillermomolina/protos/issues/931) · **PLAN:** [PLAT066 wave 2](../PLAT066/PLAT066_WAVE2_FIVE_POINT_CONVERGENCE_2026_10_19.md).
+**TIPO = IMPLEMENTACIÓN** · **REPOSITORY TO EDIT:** `guillermomolina/protos` · **ISSUE:** [I115/#931](https://github.com/protoslang/protos/issues/931) · **PLAN:** [PLAT066 wave 2](../PLAT066/PLAT066_WAVE2_FIVE_POINT_CONVERGENCE_2026_10_19.md).
 
 Implement **I115-C (points 1–3 together)**: dynamic ordinary `call` PIC selection by invalidation; stable definition/plan/Context executable facts; and certified ReturnHome eligibility. **Assume a single execution mode**. Never block on mode removal or reintroduce profile guards. **Assume the local product repository is already at current HEAD. Everything needed is available in local source, tests, specs and the EXTERNAL FACTS INCLUDED BELOW. DO NOT look at another repository, browse GitHub, browse the web, or ask for files from outside the local repository.** References below are for provenance, **not fetching instructions**.
 

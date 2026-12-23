@@ -4,7 +4,7 @@ Date: 2026-11-27. Status: published and validated; final Issue review.
 
 ## Publication identity
 
-- Owning work item: [TOOL015 #1216](https://github.com/guillermomolina/protos/issues/1216), standalone tooling work.
+- Owning work item: [TOOL015 #1216](https://github.com/protoslang/protos/issues/1216), standalone tooling work.
 - Implementation: [c8e136778c02b8a362271c1698ee388aaa9bcc7d](https://github.com/guillermomolina/protos/commit/c8e136778c02b8a362271c1698ee388aaa9bcc7d).
 - Intermediate cache correction: [8b9df4c61081d3d96dc6397e27d4d133600e5045](https://github.com/guillermomolina/protos/commit/8b9df4c61081d3d96dc6397e27d4d133600e5045), historical publication before verifier reconciliation.
 - PROTOS_REVISION: [509221a9d28b79e9da9accf721fad2358d81ec49](https://github.com/guillermomolina/protos/commit/509221a9d28b79e9da9accf721fad2358d81ec49), final accepted CI candidate, containing cache and toolchain-contract corrections.

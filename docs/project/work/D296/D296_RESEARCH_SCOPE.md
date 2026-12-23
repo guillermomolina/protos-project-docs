@@ -1,6 +1,6 @@
 # D296 — General standalone filesystem publication assurance
 
-Issue: [D296 #1487](https://github.com/guillermomolina/protos/issues/1487).
+Issue: [D296 #1487](https://github.com/protoslang/protos/issues/1487).
 **Unresolved research scope**, not a selected decision or implementation
 authorization. Established by the approved
 [D294-C1-R5/R5-R1 amendment](../../decisions/tooling/D294_C1_R5_R1_STANDALONE_EDITOR_DISTRIBUTION_SELECTED_2026_12_12.md).
@@ -9,7 +9,7 @@ Product research baseline:
 
 ## Observed need and constraints
 
-I207 [#1463](https://github.com/guillermomolina/protos/issues/1463) is completed.
+I207 [#1463](https://github.com/protoslang/protos/issues/1463) is completed.
 FILESYSTEM section 20.5 requires the actual reinforced provider with an
 explicit immutable ordinary-access-profile assurance bound to that exact
 Filesystem grant; Entropy is separate. Ordinary CLI reinforced selection

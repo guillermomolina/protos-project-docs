@@ -4,8 +4,8 @@ Date: 2026-11-27.
 
 ## Exact identities
 
-- Product work: [I183 #1203](https://github.com/guillermomolina/protos/issues/1203).
-- Governing closed decision: [D266 #1194](https://github.com/guillermomolina/protos/issues/1194), [D266-D1 ratified record at 5deb4cdafc02a7be549ce86d98acbacb1d3b6f43](https://github.com/guillermomolina/protos-project-docs/blob/5deb4cdafc02a7be549ce86d98acbacb1d3b6f43/docs/project/decisions/language/D266_D1_REUSABLE_MARKDOWN_PARSER_RATIFIED.md).
+- Product work: [I183 #1203](https://github.com/protoslang/protos/issues/1203).
+- Governing closed decision: [D266 #1194](https://github.com/protoslang/protos/issues/1194), [D266-D1 ratified record at 5deb4cdafc02a7be549ce86d98acbacb1d3b6f43](https://github.com/guillermomolina/protos-project-docs/blob/5deb4cdafc02a7be549ce86d98acbacb1d3b6f43/docs/project/decisions/language/D266_D1_REUSABLE_MARKDOWN_PARSER_RATIFIED.md).
 - PROTOS_REVISION: [8acc5b07841f815b076143e52d03005a5e1aec32](https://github.com/guillermomolina/protos/commit/8acc5b07841f815b076143e52d03005a5e1aec32).
 - Implementation version: 0.4.250-SNAPSHOT, confirmed in the [changelog](https://github.com/guillermomolina/protos/blob/8acc5b07841f815b076143e52d03005a5e1aec32/CHANGELOG.md).
 - Publication: `I183: Add CommonMark and GFM Markdown parser with conformance tests`.
@@ -37,7 +37,7 @@ The maintainer explicitly reported after publishing: clean git diff check and al
 | Adversarial growth measurements | Not established; published benchmark README explicitly states no performance measurements executed for this candidate |
 | Explicit packaged JVM/Native parity | No separate parity report or exact command output available in this update |
 
-No missing acceptance evidence is represented as PASS. The implementation is published and local validation reported green. I183's explicit external-corpus, growth-measurement and packaged parity acceptance remains subject to evidence reconciliation before formal closure. D266 remains ratified and closed. [TOOL015 #1216](https://github.com/guillermomolina/protos/issues/1216) is the independent test-selection follow-up, not a Markdown implementation blocker.
+No missing acceptance evidence is represented as PASS. The implementation is published and local validation reported green. I183's explicit external-corpus, growth-measurement and packaged parity acceptance remains subject to evidence reconciliation before formal closure. D266 remains ratified and closed. [TOOL015 #1216](https://github.com/protoslang/protos/issues/1216) is the independent test-selection follow-up, not a Markdown implementation blocker.
 
 ## Scope of this record
 

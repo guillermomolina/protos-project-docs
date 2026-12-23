@@ -3,10 +3,10 @@
 **Decision state:** OWNER-APPROVED / DURABLY RECORDED (2026-11-10). **Normative specification integration and implementation: PENDING.** This design record is non-normative: current `spec/` remains the source of Protos language semantics until an independently published normative revision incorporates the decision.
 
 - Owner decision: explicit **"Apruebo D229-B1"**, followed by **"Prepara la ratificación normativa ... dejando exactas las reglas de compromiso, custodia y limpieza"** (2026-11-10).
-- Formal issue: [D229 #1008](https://github.com/guillermomolina/protos/issues/1008).
+- Formal issue: [D229 #1008](https://github.com/protoslang/protos/issues/1008).
 - Inspected product baseline: [`guillermomolina/protos@c9da7ff3e6c95f7a88948e875f61d67007fdeaa5`](https://github.com/guillermomolina/protos/commit/c9da7ff3e6c95f7a88948e875f61d67007fdeaa5) — **inspection identity only, not a D229 normative or implementation commit**.
-- Prior scope split: [INC002 evidence](../../evidence/INC002/INC002_EXTERNAL_PROCESS_AND_COMMAND_LIBRARY_SPLIT_2026_10_31.md), [INC002 #1004](https://github.com/guillermomolina/protos/issues/1004), [LIB027 #1009](https://github.com/guillermomolina/protos/issues/1009).
-- Related independent unselected decision: [D250 #1080](https://github.com/guillermomolina/protos/issues/1080), session-scoped grant and attenuation for **new Protos Processes**. D229 concerns **external operating-system children**; D250 is neither selected nor implicitly resolved.
+- Prior scope split: [INC002 evidence](../../evidence/INC002/INC002_EXTERNAL_PROCESS_AND_COMMAND_LIBRARY_SPLIT_2026_10_31.md), [INC002 #1004](https://github.com/protoslang/protos/issues/1004), [LIB027 #1009](https://github.com/protoslang/protos/issues/1009).
+- Related independent unselected decision: [D250 #1080](https://github.com/protoslang/protos/issues/1080), session-scoped grant and attenuation for **new Protos Processes**. D229 concerns **external operating-system children**; D250 is neither selected nor implicitly resolved.
 - Governing procedures: `AGENTS.md`, `AGENTS.work/DESIGN.md` (GITHUB010/GITHUB021), `AGENTS.work/REFERENCE.md`, `AGENTS.work/COORDINATION.md` (GITHUB015/GITHUB020), `spec/AGENTS.md`.
 - **Publication revision:** the exact commit containing this record is the `PROJECT_RECORD_REVISION`; it is not known within the source text before publication. Issue closure must use the actual returned commit SHA and re-read this exact file.
 
@@ -66,7 +66,7 @@ No implicit UTF-8 transcoding, stdout/stderr merging, whole-output buffering, un
 
 Linux/POSIX, macOS/BSD and Windows may implement creation, observation and termination differently. No POSIX signal/group/PTY/session/foreground-background-job semantics or Windows Job Object API is exported as portable Core. Java 25 `ProcessBuilder`/`ProcessHandle` is one possible implementation substrate, **not** semantic authority or sandbox proof. Host I/O completion workers never run ordinary guest Protos code; result publication occurs in the legitimate owning Actor domain. No child supervisors, native pipes or heavy synchronization are required for a Process without a granted/used capability (pay-as-you-grow).
 
-Deferred: shell grammar/quoting, command-string `run`, glob, pipeline library, general pipes, raw native signals, PID enumeration, force-kill, process trees/groups, PTY/TTY, interactive jobs, daemon detach, cross-Process child authority transfer, distributed execution or OS sandbox promise. [LIB027 #1009](https://github.com/guillermomolina/protos/issues/1009) remains blocked until a separately verified implementation exists.
+Deferred: shell grammar/quoting, command-string `run`, glob, pipeline library, general pipes, raw native signals, PID enumeration, force-kill, process trees/groups, PTY/TTY, interactive jobs, daemon detach, cross-Process child authority transfer, distributed execution or OS sandbox promise. [LIB027 #1009](https://github.com/protoslang/protos/issues/1009) remains blocked until a separately verified implementation exists.
 
 ## GITHUB010 / GITHUB021 evidence and falsification
 

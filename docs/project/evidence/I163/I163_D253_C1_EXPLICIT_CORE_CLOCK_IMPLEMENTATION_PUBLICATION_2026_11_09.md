@@ -1,14 +1,14 @@
 # I163 — D253-C1 explicit Core Clock implementation and publication evidence
 
 **Date:** 2026-11-09  
-**Formal work item:** [I163 #1102](https://github.com/guillermomolina/protos/issues/1102)  
-**Native design parent:** [D253 #1101](https://github.com/guillermomolina/protos/issues/1101), verified via GitHub `/parent` and `/sub_issues` on 2026-11-09.  
+**Formal work item:** [I163 #1102](https://github.com/protoslang/protos/issues/1102)  
+**Native design parent:** [D253 #1101](https://github.com/protoslang/protos/issues/1101), verified via GitHub `/parent` and `/sub_issues` on 2026-11-09.  
 **Owner-approved design:** [D253-C1 ratification](../../decisions/language/D253_EXPLICIT_CORE_WALL_CLOCK_NANOSECONDS_C1_RATIFIED_2026_11_09.md) and [approval/research audit](../D253/D253_C1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_09.md).  
 **PROTOS_REVISION:** `d0251c3d8ca0d9393b57ddf860e3ab9b7965ca18`  
 **Implementation version:** `0.3.459-SNAPSHOT`  
 **Global specification revision:** `0.1.501`  
 **Published product commit:** https://github.com/guillermomolina/protos/commit/d0251c3d8ca0d9393b57ddf860e3ab9b7965ca18  
-**Downstream:** [I153 / RealWorld #1068](https://github.com/guillermomolina/protos/issues/1068); native GitHub `blocked_by` relationship to I163 verified on 2026-11-09.
+**Downstream:** [I153 / RealWorld #1068](https://github.com/protoslang/protos/issues/1068); native GitHub `blocked_by` relationship to I163 verified on 2026-11-09.
 
 This is revision-bound **implementation evidence**, not a new design approval, independently executed test report, physical clock accuracy certification, deployed RealWorld authentication result or verification of Native executable parity. The prior ratification is a historical design snapshot from before the product implementation; its then-pending implementation and native-parent statements describe that earlier checkpoint, not the present GitHub/product state.
 

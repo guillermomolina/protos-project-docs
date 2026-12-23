@@ -4,7 +4,7 @@ Date: 2026-12-02. Investigation snapshot, not normative, not a selected or ratif
 
 ## Scope and provenance
 
-- Operational owner: [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241).
+- Operational owner: [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241).
 - Product main tree observed: [90daaf45391ab6104561d5f2dc4c57b212fec688](https://github.com/guillermomolina/protos/commit/90daaf45391ab6104561d5f2dc4c57b212fec688), I189 publication, 0.4.264-SNAPSHOT. See [I189 acceptance](../I189/2026-12-02-publication-and-parser-acceptance.md). The published source package is not yet the production frontend.
 - Owner requested continuation of the investigation and explicitly authorized direct publication of this bounded documentation evidence. This does not select an architecture or authorize product edits.
 - Preserve the existing canonicalizer, binding analysis, lowering and single Truffle Bytecode DSL backend. One authoritative Protos-written lexer/parser, no Java source-parser fallback, no generic serialization framework, no JSON AST transport, no MiniCore or full compiler rewrite. Investigate a generated Java Surface AST seed as a candidate, not an approved solution.

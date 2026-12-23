@@ -3,7 +3,7 @@
 ## Task identity, authority and complete scope
 
 **Task:** IMPLEMENTATION (documentation plus executable Protos tutorial/example), **not investigation**.
-**Issue:** [DOC014 #1020](https://github.com/guillermomolina/protos/issues/1020).
+**Issue:** [DOC014 #1020](https://github.com/protoslang/protos/issues/1020).
 **Only product editing, testing and publication repository:** `guillermomolina/protos`. The paired [editing-agent prompt](DOC014_AGENT_ONE_SLICE_PROMPT.md) fully specifies all changes. The agent must assume the local checkout is already on its intended HEAD and requires no other repo, online research, Truffle implementation examples, or external decision. All required external precedent is embedded in that prompt.
 
 **Proven published dependency:** I137 [`c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5`](https://github.com/guillermomolina/protos/commit/c405bb1d2ff582deb94cb003d98b2f01a5bbb3e5), version `0.3.431-SNAPSHOT`, spec `0.1.486`. This is the verified already-shipped language contract, **not** a forced local checkout or new revision to reserve. D233/I137 are closed. The new work is exclusively to **teach** the already implemented syntax.
@@ -132,4 +132,4 @@ Report back to the coordinating assistant:
 - APL notice in both new files; accurate README/guide links; no changes to Core or numerical semantics.
 - Any error, source/line mismatch or deliberately skipped check.
 
-After verified push, the assistant (not the editor) records exact product SHA and human test provenance in `guillermomolina/protos-project-docs:docs/project/evidence/DOC014/`, updates [DOC014 #1020](https://github.com/guillermomolina/protos/issues/1020) and closes it **only when** all GITHUB020 publication/closure evidence gates pass. D233 #1016, I137 #1017 and DOC013 #1003 remain closed.
+After verified push, the assistant (not the editor) records exact product SHA and human test provenance in `guillermomolina/protos-project-docs:docs/project/evidence/DOC014/`, updates [DOC014 #1020](https://github.com/protoslang/protos/issues/1020) and closes it **only when** all GITHUB020 publication/closure evidence gates pass. D233 #1016, I137 #1017 and DOC013 #1003 remain closed.

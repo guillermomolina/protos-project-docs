@@ -1,9 +1,9 @@
 # I164 — Explicit standalone CLI Resolver authority: implementation publication and validation (2026-11-19)
 
 **Role:** revision-bound implementation evidence; not a new decision or a DNS protocol change.  
-**Implementation owner:** [I164 / protos#1109](https://github.com/guillermomolina/protos/issues/1109).  
-**Approved decision:** [D249-A1 / protos#1075](https://github.com/guillermomolina/protos/issues/1075); [ratified decision](../../decisions/tooling/D249_EXPLICIT_RESOLVER_CLI_RATIFIED.md).  
-**Original Resolver authority:** [D223-A1 / protos#987](https://github.com/guillermomolina/protos/issues/987); `spec/io/NETWORK.md` §14 and `spec/io/PROCESS_IO.md`.  
+**Implementation owner:** [I164 / protos#1109](https://github.com/protoslang/protos/issues/1109).  
+**Approved decision:** [D249-A1 / protos#1075](https://github.com/protoslang/protos/issues/1075); [ratified decision](../../decisions/tooling/D249_EXPLICIT_RESOLVER_CLI_RATIFIED.md).  
+**Original Resolver authority:** [D223-A1 / protos#987](https://github.com/protoslang/protos/issues/987); `spec/io/NETWORK.md` §14 and `spec/io/PROCESS_IO.md`.  
 **Exact published product revision:** [`guillermomolina/protos@5f40e736d8942465083ee844a3a5356d1dc831b1`](https://github.com/guillermomolina/protos/commit/5f40e736d8942465083ee844a3a5356d1dc831b1).  
 **Commit subject:** `I164: Add explicit Resolver CLI authority across application entry modes`.  
 **Recorded product version:** `0.4.177-SNAPSHOT` (matching `pom.xml` and `CHANGELOG.md` in the published commit).  

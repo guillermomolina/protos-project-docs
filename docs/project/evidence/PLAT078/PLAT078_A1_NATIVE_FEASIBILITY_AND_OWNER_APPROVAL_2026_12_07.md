@@ -1,6 +1,6 @@
 # PLAT078-A1 — Native feasibility, comparative decision and owner approval
 
-Date: 2026-12-07. [Decision record](../../decisions/platform/PLAT078_A1_NCURSESW_DIRECT_FFM_R2_RATIFIED_2026_12_07.md). [PLAT078 #1155](https://github.com/guillermomolina/protos/issues/1155), [D260 #1154](https://github.com/guillermomolina/protos/issues/1154), [LIB032 #1152](https://github.com/guillermomolina/protos/issues/1152).
+Date: 2026-12-07. [Decision record](../../decisions/platform/PLAT078_A1_NCURSESW_DIRECT_FFM_R2_RATIFIED_2026_12_07.md). [PLAT078 #1155](https://github.com/protoslang/protos/issues/1155), [D260 #1154](https://github.com/protoslang/protos/issues/1154), [LIB032 #1152](https://github.com/protoslang/protos/issues/1152).
 
 Product source baseline: [52c37d8a8bff0ec602657579ee1e5b43498148e3](https://github.com/guillermomolina/protos/commit/52c37d8a8bff0ec602657579ee1e5b43498148e3). Inspected AGENTS.md, AGENTS.work/DESIGN.md, AGENTS.work/REFERENCE.md, spec/AGENTS.md, protos/AGENTS.md, spec/semantics/FFI.md, protos/lib/ffi/module.protos, protos/lib/sqlite/abi.protos, providers/ffm/src/main/java/com/guillermomolina/protos/ffm/FfmBinding.java, src/main/java/com/guillermomolina/protos/execution/facilities/ProtosUnicodeGraphemeSegmentation.java; D260-B1 and D261/I174 records. The private Unicode segmentation helper is not a public grapheme API. The entire normative dependency closure was not independently reread for this bounded publication.
 

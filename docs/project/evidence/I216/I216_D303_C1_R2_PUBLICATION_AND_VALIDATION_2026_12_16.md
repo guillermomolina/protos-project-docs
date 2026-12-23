@@ -4,7 +4,7 @@ Date: 2026-12-16. Historical, non-normative implementation evidence.
 
 ## Publication identity
 
-- [I216 #1540](https://github.com/guillermomolina/protos/issues/1540); [D303 #1538](https://github.com/guillermomolina/protos/issues/1538).
+- [I216 #1540](https://github.com/protoslang/protos/issues/1540); [D303 #1538](https://github.com/protoslang/protos/issues/1538).
 - [Original ratification](https://github.com/guillermomolina/protos-project-docs/blob/2e877b2ca1c1c08aff6c7e8dd29dc0d946b225fd/docs/project/decisions/language/D303_C1_R2_REUSABLE_TERMINAL_EDITING_AND_FILE_CHOOSER_RATIFIED_2026_12_16.md).
 - [PR #1542](https://github.com/guillermomolina/protos/pull/1542), merged 2026-12-16 11:45:37 UTC.
 - PROTOS_REVISION: `34c32d5ae282bb260e7133294e4cbf2f2fa8cd76`.

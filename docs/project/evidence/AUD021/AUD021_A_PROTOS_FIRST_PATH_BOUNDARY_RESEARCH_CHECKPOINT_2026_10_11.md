@@ -1,7 +1,7 @@
 # AUD021-A — Protos-first Path / Filesystem: ownership audit checkpoint and owner-selected research hypothesis
 
 **Date:** 2026-10-11  
-**Formal owner:** [AUD021 / guillermomolina/protos#874](https://github.com/guillermomolina/protos/issues/874)  
+**Formal owner:** [AUD021 / guillermomolina/protos#874](https://github.com/protoslang/protos/issues/874)  
 **Type:** non-normative, immutable investigation evidence / owner-direction checkpoint  
 **Product revision inspected:** [guillermomolina/protos@b47be4b698ca27b537898abee89dd6f4c8c49fc3](https://github.com/guillermomolina/protos/commit/b47be4b698ca27b537898abee89dd6f4c8c49fc3)  
 **Documentation baseline before this record:** [guillermomolina/protos-project-docs@a610f43930f7c1d7e2491ca3f9edc6455326c8db](https://github.com/guillermomolina/protos-project-docs/commit/a610f43930f7c1d7e2491ca3f9edc6455326c8db)  
@@ -25,7 +25,7 @@ At the product SHA above:
 
 ## 2. Normative baseline and non-negotiable invariants
 
-Relevant current owners: [`spec/io/FILESYSTEM.md`](https://github.com/guillermomolina/protos/blob/b47be4b698ca27b537898abee89dd6f4c8c49fc3/spec/io/FILESYSTEM.md) §§18,20,20.1–20.4; `spec/io/IO_CORE.md`, `BYTE_IO.md`, `PROCESS_IO.md`; `spec/semantics/OBJECT_MODEL.md`, `VALUES_AND_COLLECTIONS.md` §21; `spec/concurrency/ACTORS.md`, `PARALLEL_EXECUTION.md`; ratified [D169/#640](https://github.com/guillermomolina/protos/issues/640), [D170/#641](https://github.com/guillermomolina/protos/issues/641), [PLAT051/#813](https://github.com/guillermomolina/protos/issues/813). Follow `AGENTS.md`, `AGENTS.work/AUDIT.md`, `DESIGN.md` GITHUB010, `COORDINATION.md`, `REFERENCE.md` and path-scoped agent instructions at future actual HEAD.
+Relevant current owners: [`spec/io/FILESYSTEM.md`](https://github.com/guillermomolina/protos/blob/b47be4b698ca27b537898abee89dd6f4c8c49fc3/spec/io/FILESYSTEM.md) §§18,20,20.1–20.4; `spec/io/IO_CORE.md`, `BYTE_IO.md`, `PROCESS_IO.md`; `spec/semantics/OBJECT_MODEL.md`, `VALUES_AND_COLLECTIONS.md` §21; `spec/concurrency/ACTORS.md`, `PARALLEL_EXECUTION.md`; ratified [D169/#640](https://github.com/protoslang/protos/issues/640), [D170/#641](https://github.com/protoslang/protos/issues/641), [PLAT051/#813](https://github.com/protoslang/protos/issues/813). Follow `AGENTS.md`, `AGENTS.work/AUDIT.md`, `DESIGN.md` GITHUB010, `COORDINATION.md`, `REFERENCE.md` and path-scoped agent instructions at future actual HEAD.
 
 - Path is **authority-free**, distinct from String and host `java.nio.file.Path`; Filesystem is explicitly provisioned authority; File is an already acquired resource. No ambient authority, upward/rooted path, implicit String coercion or file-URL conversion.
 - `Path.relative()` is the empty component sequence; `child(name)` appends one semantic String other than empty, dot or dot-dot. A component containing slash, backslash, colon, drive spelling or other host syntax remains **one semantic component**, not guest pathname syntax; a backend unable to represent it exactly must fail rather than split or normalize it.

@@ -1,7 +1,7 @@
 # D292-C1-R1 — Exact owner approval and scoped invariant/delta review
 
 Date: 2026-12-09.
-Issue: [D292 #1428](https://github.com/guillermomolina/protos/issues/1428).
+Issue: [D292 #1428](https://github.com/protoslang/protos/issues/1428).
 PROTOS_REVISION (investigated baseline):
 `f706f6b9725f87493138831e60461f1d77c61202`.
 Presented proposal revision: `2af2ec2006049f70fb304c644502ef90f3aafbcf`.

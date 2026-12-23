@@ -3,8 +3,8 @@
 **Record role:** non-normative, owner-directed scope-closure record. This is not a claim that every initial audit criterion was exhaustively verified, that Native TCP-with-Network was exercised, or that performance/Native Image costs were measured.
 
 - **Owner instruction (2026-10-14):** further Native Image measurements are not necessary or proportionate to the problems currently being addressed. Explicit direction to **close both existing I093 and AUD020 issues**, with no additional Native Image measurement campaign.
-- **I093 implementation owner:** [guillermomolina/protos#873](https://github.com/guillermomolina/protos/issues/873). Close as **completed within the owner-accepted final scope**.
-- **AUD020 independent audit:** [guillermomolina/protos#872](https://github.com/guillermomolina/protos/issues/872). Close as **not planned for further investigation**: superseded by the implemented I093 boundary, the source review and this explicit stop decision. Do not imply its originally proposed exhaustive audit protocol ran to completion.
+- **I093 implementation owner:** [guillermomolina/protos#873](https://github.com/protoslang/protos/issues/873). Close as **completed within the owner-accepted final scope**.
+- **AUD020 independent audit:** [guillermomolina/protos#872](https://github.com/protoslang/protos/issues/872). Close as **not planned for further investigation**: superseded by the implemented I093 boundary, the source review and this explicit stop decision. Do not imply its originally proposed exhaustive audit protocol ran to completion.
 - **PROTOS_REVISION:** `8c1a54c9bfff2b09deb693eab8ad8fa11b18f0ff` ([published product commit](https://github.com/guillermomolina/protos/commit/8c1a54c9bfff2b09deb693eab8ad8fa11b18f0ff)).
 - **Implementation version:** `0.3.356-SNAPSHOT`.
 - **Product changes in final outcome:** I093-A (Protos-source IP protocol and private codec), B1 (descriptor-only connect), B2 (descriptor-only listen/accept), and C1 (Actor termination queued-resource discard custody). The final accepted product state is the published C1 revision above.

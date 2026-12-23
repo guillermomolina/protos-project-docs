@@ -1,7 +1,7 @@
 # D233 — Ratified B1: fixed bitwise operator sugar
 
 **Decision:** D233-B1. **Owner approval:** 2026-11-01, exact response: “Apruebo este contrato.”
-**Issue:** https://github.com/guillermomolina/protos/issues/1016
+**Issue:** https://github.com/protoslang/protos/issues/1016
 **Product baseline:** guillermomolina/protos@fba47c40c4b79b6e580df1c1f78a3fcecbd067e2; product 0.3.429-SNAPSHOT; spec 0.1.484.
 **Status:** design approved; normative product specification and implementation not yet published.
 

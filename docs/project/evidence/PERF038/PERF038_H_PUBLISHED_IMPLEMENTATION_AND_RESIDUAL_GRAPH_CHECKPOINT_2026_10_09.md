@@ -1,7 +1,7 @@
 # PERF038-H — Published implementation and residual compiled-graph checkpoint
 
 Date: 2026-10-09
-Live issue: [guillermomolina/protos#852](https://github.com/guillermomolina/protos/issues/852)
+Live issue: [guillermomolina/protos#852](https://github.com/protoslang/protos/issues/852)
 Published product commit: [`0db24f00ff2d92d642351d7f7535517fe01a55ce`](https://github.com/guillermomolina/protos/commit/0db24f00ff2d92d642351d7f7535517fe01a55ce)
 Product version: `0.3.324-SNAPSHOT`
 Status: implementation committed and pushed, maintainer-reported tests green; structural optimization remains open.
@@ -54,4 +54,4 @@ Consequently the harness correctly records `protos=None`, `node_comparison=SKIPP
 - Adopt a **fail-closed compiled-graph acceptance gate** for trivial relevant call shapes: in an admitted, stable Tier-2 After-TruffleTier graph, forbid surviving `Invoke` and `If/Switch` nodes when those properties are the chosen acceptance requirements. Such a gate is a **proposed follow-up**, not asserted to be implemented or passed by this commit. Keep separate `f() { 1 }` C0 and `identity(1)` M1 cases.
 - Validate local capture identity/harness SHA and clean producer state before a final published A/B claim; no repeated behavioral suite is required merely to analyze retained graph evidence. Do not treat structurally smaller graphs alone as proven latency improvements.
 
-Related durable investigation: [PERF038-G integral call cost](PERF038_G_INTEGRAL_CALL_COST_2026_10_09.md). Live progress and final closure remain governed by [issue #852](https://github.com/guillermomolina/protos/issues/852).
+Related durable investigation: [PERF038-G integral call cost](PERF038_G_INTEGRAL_CALL_COST_2026_10_09.md). Live progress and final closure remain governed by [issue #852](https://github.com/protoslang/protos/issues/852).

@@ -4,7 +4,7 @@ Status: **SLICE A PUBLISHED — I086 REMAINS OPEN**
 
 Publication date: 2026-10-08. Product revision: [`3814eca12200f9ed2a6607f0002ef65cce71599e`](https://github.com/guillermomolina/protos/commit/3814eca12200f9ed2a6607f0002ef65cce71599e), commit subject `I086 PLAT054-3A: standard Polyglot embedding with lazy per-Context Process`.
 
-Owning implementation: [I086 / guillermomolina/protos#840](https://github.com/guillermomolina/protos/issues/840). Ratified governing platform decision: [PLAT054 / #838](https://github.com/guillermomolina/protos/issues/838); language specification revision `0.1.449`, normative publication `ab1f2196e6736d4df01e83f685a3fc8aa3f606ac`. Performance consumer: [PERF032 / #831](https://github.com/guillermomolina/protos/issues/831).
+Owning implementation: [I086 / guillermomolina/protos#840](https://github.com/protoslang/protos/issues/840). Ratified governing platform decision: [PLAT054 / #838](https://github.com/protoslang/protos/issues/838); language specification revision `0.1.449`, normative publication `ab1f2196e6736d4df01e83f685a3fc8aa3f606ac`. Performance consumer: [PERF032 / #831](https://github.com/protoslang/protos/issues/831).
 
 ## Publication inspection and scope
 

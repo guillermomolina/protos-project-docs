@@ -1,7 +1,7 @@
 # D198 — Exceptional Float component admission: comparative research (2026-10-12)
 
 **Lifecycle:** INVESTIGATION ONLY — **NO OWNER APPROVAL** of non-finite Complex components, arithmetic exceptions, numerical accuracy, or final public API.  
-**Decision:** [D198/#876](https://github.com/guillermomolina/protos/issues/876).  
+**Decision:** [D198/#876](https://github.com/protoslang/protos/issues/876).  
 **Already approved separately:** [Candidate C architecture](D198_C_ARCHITECTURE_OWNER_SELECTION_2026_10_12.md) (Protos-first with minimal host kernel); D197 numeric invariants remain ratified.  
 **Scope of this packet:** whether a semantic Complex may retain Float NaN, +Infinity, or -Infinity in a real or imaginary component. **Non-goal:** selecting the complete complex division/sqrt numerical result table.
 

@@ -1,6 +1,6 @@
 # I115-F / 0.3.387 — published root-local read: four-graph measurement and verification boundary
 
-**Date:** 2026-10-20. **Owner:** [I115/#931](https://github.com/guillermomolina/protos/issues/931).
+**Date:** 2026-10-20. **Owner:** [I115/#931](https://github.com/protoslang/protos/issues/931).
 **Kind:** maintainer-supplied implementation, local validation and four uploaded BGV/log snapshots; this is **not an independently verified product release record** until the new product commit is readable by SHA.
 
 ## Product identity and scope

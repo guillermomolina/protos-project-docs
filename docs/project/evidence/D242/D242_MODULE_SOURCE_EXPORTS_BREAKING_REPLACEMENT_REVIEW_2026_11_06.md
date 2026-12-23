@@ -3,7 +3,7 @@
 **Evidence class:** GITHUB010 comparative design + GITHUB021 bounded invariant/delta audit; **no executable implementation or test evidence**.
 **Owner decision date:** 2026-11-06, explicit approval in active design discussion followed by explicit instruction to remove legacy implementations and **not** perform a progressive migration.
 **Product revision inspected:** [guillermomolina/protos@380548e10cec893581ee25ebf00da9c5c6bd7399](https://github.com/guillermomolina/protos/commit/380548e10cec893581ee25ebf00da9c5c6bd7399).
-**Governing issue:** [D242 #1060](https://github.com/guillermomolina/protos/issues/1060); prior design [D240 #1057](https://github.com/guillermomolina/protos/issues/1057); implementation [I151 #1066](https://github.com/guillermomolina/protos/issues/1066) and [I152 #1067](https://github.com/guillermomolina/protos/issues/1067).
+**Governing issue:** [D242 #1060](https://github.com/protoslang/protos/issues/1060); prior design [D240 #1057](https://github.com/protoslang/protos/issues/1057); implementation [I151 #1066](https://github.com/protoslang/protos/issues/1066) and [I152 #1067](https://github.com/protoslang/protos/issues/1067).
 **Ratified decision:** [D242_MODULE_SOURCE_PUBLIC_EXPORTS_AND_PACKAGE_MANIFEST_RATIFIED.md](../../decisions/language/D242_MODULE_SOURCE_PUBLIC_EXPORTS_AND_PACKAGE_MANIFEST_RATIFIED.md).
 
 ## 1. Grounded baseline, not an implementation claim

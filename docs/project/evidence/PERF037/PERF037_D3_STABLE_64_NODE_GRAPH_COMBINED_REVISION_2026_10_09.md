@@ -1,6 +1,6 @@
 # PERF037-D3 — Stable 64-node graph on combined PERF037-D + PERF038-F product revision (2026-10-09)
 
-**Work item:** [`guillermomolina/protos#851`](https://github.com/guillermomolina/protos/issues/851). **Status:** OPEN; structural parity to GraalJS is not achieved.
+**Work item:** [`guillermomolina/protos#851`](https://github.com/protoslang/protos/issues/851). **Status:** OPEN; structural parity to GraalJS is not achieved.
 
 ## Exact measurement identity
 

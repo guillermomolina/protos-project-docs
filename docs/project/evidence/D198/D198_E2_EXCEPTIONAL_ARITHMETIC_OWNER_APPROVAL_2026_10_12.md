@@ -1,9 +1,9 @@
 # D198 — Owner approval of E2: Complex exceptional arithmetic signaling envelope
 
 **Date:** 2026-10-12  
-**Decision:** [D198/#876](https://github.com/guillermomolina/protos/issues/876) — **OPEN**, not fully ratified.  
-**Implementation consumer:** [I090/#868](https://github.com/guillermomolina/protos/issues/868) — remaining public Complex functionality **BLOCKED on D198**.  
-**Governing model:** [D197/#865](https://github.com/guillermomolina/protos/issues/865) — closed/ratified.  
+**Decision:** [D198/#876](https://github.com/protoslang/protos/issues/876) — **OPEN**, not fully ratified.  
+**Implementation consumer:** [I090/#868](https://github.com/protoslang/protos/issues/868) — remaining public Complex functionality **BLOCKED on D198**.  
+**Governing model:** [D197/#865](https://github.com/protoslang/protos/issues/865) — closed/ratified.  
 **Preceding D198 bounded approvals:** [C, Protos-first minimal host kernel](D198_C_ARCHITECTURE_OWNER_SELECTION_2026_10_12.md) and [B, all genuine Float components including NaN and infinities](D198_B_NONFINITE_FLOAT_COMPONENT_ADMISSION_OWNER_APPROVAL_2026_10_12.md).  
 **Proposal evaluated:** [six-system E1/E2/E3 comparative investigation](D198_COMPLEX_EXCEPTIONAL_ARITHMETIC_AND_ZERO_DIVISION_RESEARCH_2026_10_12.md) (published at [`e36a1f1f3aff4a043d86a8a78f06f6eb8555ca11`](https://github.com/guillermomolina/protos-project-docs/commit/e36a1f1f3aff4a043d86a8a78f06f6eb8555ca11)).
 
@@ -61,7 +61,7 @@ There is no hidden contradiction or retroactive supersession of D197, C or B. E2
 
 ## Publication and execution evidence
 
-Materially inspected and governing: `guillermomolina/protos/AGENTS.md`, `AGENTS.work/DESIGN.md`, `AGENTS.work/REFERENCE.md`, `AGENTS.work/COORDINATION.md`, the exact rules in `spec/semantics/VALUES_AND_COLLECTIONS.md`, `spec/semantics/ERRORS.md`, `spec/semantics/CALLABLES.md`, internal `ProtosComplexNumericSupport.java`, `ProtosStandardComplexProtocol.java`, the ratified D197 durable record, D198 comparative E2 study, [D198 #876](https://github.com/guillermomolina/protos/issues/876), [I090 #868](https://github.com/guillermomolina/protos/issues/868), and docs-repository `AGENTS.md`. No extra source code was changed or executed.
+Materially inspected and governing: `guillermomolina/protos/AGENTS.md`, `AGENTS.work/DESIGN.md`, `AGENTS.work/REFERENCE.md`, `AGENTS.work/COORDINATION.md`, the exact rules in `spec/semantics/VALUES_AND_COLLECTIONS.md`, `spec/semantics/ERRORS.md`, `spec/semantics/CALLABLES.md`, internal `ProtosComplexNumericSupport.java`, `ProtosStandardComplexProtocol.java`, the ratified D197 durable record, D198 comparative E2 study, [D198 #876](https://github.com/protoslang/protos/issues/876), [I090 #868](https://github.com/protoslang/protos/issues/868), and docs-repository `AGENTS.md`. No extra source code was changed or executed.
 
 The user reported `git diff --check` clean and **all local tests PASS**; **repository/HEAD, test names, run logs and commit revision were not supplied with that report**, so they may not be used as claimed proof of an E2 implementation or published commit. The assistant performed GitHub coordination and bounded docs direct publication under explicit task-specific owner authorization. No local Git/validation commands or product tests executed by agent.
 

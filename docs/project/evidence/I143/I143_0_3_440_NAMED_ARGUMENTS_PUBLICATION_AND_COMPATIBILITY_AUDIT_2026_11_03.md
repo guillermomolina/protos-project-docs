@@ -1,6 +1,6 @@
 # I143 — Named arguments implementation, publication and compatibility audit (0.3.440)
 
-**Date:** 2026-11-03. **Formal implementation owner:** [I143 #1039](https://github.com/guillermomolina/protos/issues/1039). **Design authority:** ratified [D237 #1038](https://github.com/guillermomolina/protos/issues/1038) contextual syntax, MIX-C and R3, in the [immutable D237 decision record](../../decisions/language/D237_NAMED_ARGUMENTS_CONTEXTUAL_MIX_C_R3_RATIFIED.md) published at `guillermomolina/protos-project-docs@4adb907c067edf3fc7f5579b514740f49119b20b`. This record is **non-normative, revision-bound evidence**; the normative grammar and semantics are in the published Protos `spec/` files.
+**Date:** 2026-11-03. **Formal implementation owner:** [I143 #1039](https://github.com/protoslang/protos/issues/1039). **Design authority:** ratified [D237 #1038](https://github.com/protoslang/protos/issues/1038) contextual syntax, MIX-C and R3, in the [immutable D237 decision record](../../decisions/language/D237_NAMED_ARGUMENTS_CONTEXTUAL_MIX_C_R3_RATIFIED.md) published at `guillermomolina/protos-project-docs@4adb907c067edf3fc7f5579b514740f49119b20b`. This record is **non-normative, revision-bound evidence**; the normative grammar and semantics are in the published Protos `spec/` files.
 
 ## Verified product publication
 
@@ -46,7 +46,7 @@ This is evidence that the scanner found **no migration candidates** in the 909 a
 
 ## Completion/coordination boundary
 
-This I143 record is the required version-pinned implementation publication evidence and does not supersede D237's ratified decision. Live acceptance, closure and Project status remain in [I143 #1039](https://github.com/guillermomolina/protos/issues/1039); D237's design lifecycle remains owned by [D237 #1038](https://github.com/guillermomolina/protos/issues/1038). Any unverified Project routing or post-publication coordination state must be reported rather than silently assumed.
+This I143 record is the required version-pinned implementation publication evidence and does not supersede D237's ratified decision. Live acceptance, closure and Project status remain in [I143 #1039](https://github.com/protoslang/protos/issues/1039); D237's design lifecycle remains owned by [D237 #1038](https://github.com/protoslang/protos/issues/1038). Any unverified Project routing or post-publication coordination state must be reported rather than silently assumed.
 
 ```text
 WORK_ITEM=I143

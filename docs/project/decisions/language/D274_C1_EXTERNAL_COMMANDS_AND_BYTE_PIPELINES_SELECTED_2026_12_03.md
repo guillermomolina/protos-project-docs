@@ -2,9 +2,9 @@
 
 **Historical state:** OWNER-SELECTED (2026-12-03). Superseded for current design status by [the ratified D274-C1 contract](D274_C1_EXTERNAL_COMMANDS_AND_BYTE_PIPELINES_RATIFIED_2026_12_03.md); the remainder preserves the selection-stage record. This non-normative record is not an executable or normative publication.
 
-- [D274 #1265](https://github.com/guillermomolina/protos/issues/1265) — independent design gate.
-- [LIB027 #1009](https://github.com/guillermomolina/protos/issues/1009) — existing consuming implementation; remains blocked pending ratification and normative prerequisites. Native blocked-by edge verified by GET of issue 1009 dependencies/blocked_by.
-- [INC002 #1004](https://github.com/guillermomolina/protos/issues/1004) — motivation, not a parent relationship.
+- [D274 #1265](https://github.com/protoslang/protos/issues/1265) — independent design gate.
+- [LIB027 #1009](https://github.com/protoslang/protos/issues/1009) — existing consuming implementation; remains blocked pending ratification and normative prerequisites. Native blocked-by edge verified by GET of issue 1009 dependencies/blocked_by.
+- [INC002 #1004](https://github.com/protoslang/protos/issues/1004) — motivation, not a parent relationship.
 - PROTOS_REVISION (inspection only): [6c4f3070b1f5ff17867de276f534bf032d51a221](https://github.com/guillermomolina/protos/commit/6c4f3070b1f5ff17867de276f534bf032d51a221), specification 0.1.524.
 - [D229-B1 ratified decision](D229_B1_EXTERNAL_OS_EXECUTION_CAPABILITY_RATIFIED.md); [I166 publication evidence](../../evidence/I166/I166_EXTERNAL_OS_EXECUTION_IMPLEMENTATION_CLOSURE_2026_11_22.md).
 - [Comparative research, invariant and approval evidence](../../evidence/D274/D274_C1_RESEARCH_AND_OWNER_APPROVAL_2026_12_03.md).

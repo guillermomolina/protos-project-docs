@@ -4,12 +4,12 @@ Date: 2026-12-09
 
 ## Identity and authority
 
-- Owning issue: [BUG054 #1445](https://github.com/guillermomolina/protos/issues/1445).
+- Owning issue: [BUG054 #1445](https://github.com/protoslang/protos/issues/1445).
 - Product base: [7274b193df2deb0bbcc450b36ad0518e6b6c99e8](https://github.com/guillermomolina/protos/commit/7274b193df2deb0bbcc450b36ad0518e6b6c99e8).
 - Product publication: [PR #1446](https://github.com/guillermomolina/protos/pull/1446), merged at [1657516761332b97ad87fe8c9486daa511c7293f](https://github.com/guillermomolina/protos/commit/1657516761332b97ad87fe8c9486daa511c7293f) at 13:23:38 UTC.
 - Tested PR head: 5e3c4aebcc2bfa203cd481ac1028cbc7bf57275c; tested and integrated Git tree: d540fa7a78ba879e39efc7d6517eec5963f6bb66.
 - Development cycle: 0.4.287-SNAPSHOT. GraalVM CE / Truffle 25.6.5.1, Linux x86_64.
-- Historical related work: [PERF049 #1230](https://github.com/guillermomolina/protos/issues/1230), [PR #1319](https://github.com/guillermomolina/protos/pull/1319), [9f8adc779bacb54c474d53595b427020ec7b77dd](https://github.com/guillermomolina/protos/commit/9f8adc779bacb54c474d53595b427020ec7b77dd); [BUG044 #1225](https://github.com/guillermomolina/protos/issues/1225) had previously admitted one typed call route.
+- Historical related work: [PERF049 #1230](https://github.com/protoslang/protos/issues/1230), [PR #1319](https://github.com/guillermomolina/protos/pull/1319), [9f8adc779bacb54c474d53595b427020ec7b77dd](https://github.com/guillermomolina/protos/commit/9f8adc779bacb54c474d53595b427020ec7b77dd); [BUG044 #1225](https://github.com/protoslang/protos/issues/1225) had previously admitted one typed call route.
 
 This is non-normative defect evidence. No new language behavior or architecture is approved. The governing callable, execution/control and task contracts remain unchanged.
 

@@ -2,8 +2,8 @@
 
 **Record role:** historical implementation, validation and graph-investigation evidence; neither a normative language-specification edit nor a new platform ratification.  
 **Date:** 2026-10-19.  
-**Implementation issue:** [I115 #931](https://github.com/guillermomolina/protos/issues/931).  
-**Research owner:** [PLAT066-C #930](https://github.com/guillermomolina/protos/issues/930), under [PLAT066 #924](https://github.com/guillermomolina/protos/issues/924); broader [PERF042 #871](https://github.com/guillermomolina/protos/issues/871).  
+**Implementation issue:** [I115 #931](https://github.com/protoslang/protos/issues/931).  
+**Research owner:** [PLAT066-C #930](https://github.com/protoslang/protos/issues/930), under [PLAT066 #924](https://github.com/protoslang/protos/issues/924); broader [PERF042 #871](https://github.com/protoslang/protos/issues/871).  
 **Product repository:** `guillermomolina/protos` (exact spelling, two `mo`).  
 **PROTOS_REVISION:** [`e2200088d42d0d8be90626a79b373ddad64978f5`](https://github.com/guillermomolina/protos/commit/e2200088d42d0d8be90626a79b373ddad64978f5) on `main`, `0.3.385-SNAPSHOT`.  
 **Implementation change commit:** [`4f43b696f06921800fbc60bdd464ad47fd0d8e1f`](https://github.com/guillermomolina/protos/commit/4f43b696f06921800fbc60bdd464ad47fd0d8e1f) (seven source/test paths).  
@@ -42,7 +42,7 @@ The immediately preceding I115-C/D experimental checkpoint was reported and anal
 
 For a *separately isolated, deliberately non-normative D013/D207 experiment*, the maintainer generated a Tier-1 BGV with `PERF042_RUN_CAPTURE=READY`, `PERF042_RUN_COMPILED_TIER=1`, one BGV and two root groups. Previous side-by-side BGV analysis reported **645 vs 645 After TruffleTier**, **55 vs 55 inclusive `InvokeClosureOneTail` ancestry**, and no class-distribution reduction after replacing ordinary Closure `call` selection with intrinsic Closure invocation. This is not a proof that all conceivable D013 changes can never help, but it supplies **no evidence to justify changing D013 for this workload**. The experimental code and D207-specific regression remain only on the preserved branch [`experiment/i115-cd-d207`](https://github.com/guillermomolina/protos/tree/experiment/i115-cd-d207), anchored at [`61006b57c9434e4a4a904ee971ae77c846c68497`](https://github.com/guillermomolina/protos/commit/61006b57c9434e4a4a904ee971ae77c846c68497). That branch is **not** merged into `main`; D013/#171 remains ratified; D207/#932 is an unresolved independent design investigation. The two graph files are not published here as binary attachments.
 
-The implementation **I115-C/D is complete and accepted**, but the **PLAT066-C physical-equivalence/convergence objective is not complete**. Reopen/resume the research activity under the *already open* [PLAT066-C #930](https://github.com/guillermomolina/protos/issues/930), with [PLAT066 #924](https://github.com/guillermomolina/protos/issues/924) and [PERF042 #871](https://github.com/guillermomolina/protos/issues/871) still open. Do not open another implementation issue solely because residual nodes exist; research first.
+The implementation **I115-C/D is complete and accepted**, but the **PLAT066-C physical-equivalence/convergence objective is not complete**. Reopen/resume the research activity under the *already open* [PLAT066-C #930](https://github.com/protoslang/protos/issues/930), with [PLAT066 #924](https://github.com/protoslang/protos/issues/924) and [PERF042 #871](https://github.com/protoslang/protos/issues/871) still open. Do not open another implementation issue solely because residual nodes exist; research first.
 
 ## Research handoff — PLAT066-C
 

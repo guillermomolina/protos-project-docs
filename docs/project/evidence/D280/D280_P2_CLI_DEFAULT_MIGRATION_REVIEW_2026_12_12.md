@@ -1,6 +1,6 @@
 # D280-P2 — Filesystem CLI default and migration review
 
-Date: 2026-12-12. **PROPOSAL — NOT RATIFIED.** This is non-normative evidence for [D280 #1374](https://github.com/guillermomolina/protos/issues/1374) and [I194 #1375](https://github.com/guillermomolina/protos/issues/1375), not implementation authorization.
+Date: 2026-12-12. **PROPOSAL — NOT RATIFIED.** This is non-normative evidence for [D280 #1374](https://github.com/protoslang/protos/issues/1374) and [I194 #1375](https://github.com/protoslang/protos/issues/1375), not implementation authorization.
 
 ## Scope and evidence baseline
 
@@ -14,7 +14,7 @@ Revision-bound product references:
 - [PROCESS_IO.md §§22, embedding grant/base](https://github.com/guillermomolina/protos/blob/dca3f309ede4aa12218aa9fedc7cff05b5bcd7e6/spec/io/PROCESS_IO.md#L62-L74).
 - [D280-P1 ratification](../../decisions/language/D280_P1_PORTABLE_FILESYSTEM_AUTHORITY_RATIFIED_2026_12_07.md) and [P1 comparative evidence](D280_P1_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md).
 - [D248-B original CLI contract](../../decisions/tooling/D248_EXPLICIT_CONFINED_FILESYSTEM_CLI_RATIFIED.md).
-- [I193 publication and acceptance](../I193/I193_PORTABLE_FIXTURE_PUBLICATION_2026_12_07.md); [I207 publication](https://github.com/guillermomolina/protos/issues/1463).
+- [I193 publication and acceptance](../I193/I193_PORTABLE_FIXTURE_PUBLICATION_2026_12_07.md); [I207 publication](https://github.com/protoslang/protos/issues/1463).
 
 ## Exact proposed contract — P2
 

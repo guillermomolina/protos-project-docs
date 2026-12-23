@@ -1,9 +1,9 @@
 # PLAT054-3E1 — Exact owner approval of host suspension and capability grants
 
 Date: **2026-10-08**  
-Design: [PLAT054 / #838](https://github.com/guillermomolina/protos/issues/838)  
-Implementation: [I086 / #840](https://github.com/guillermomolina/protos/issues/840)  
-Adjacent independent child: [I087 / #841](https://github.com/guillermomolina/protos/issues/841)  
+Design: [PLAT054 / #838](https://github.com/protoslang/protos/issues/838)  
+Implementation: [I086 / #840](https://github.com/protoslang/protos/issues/840)  
+Adjacent independent child: [I087 / #841](https://github.com/protoslang/protos/issues/841)  
 Status: **OWNER-APPROVED; DURABLE DECISION PUBLISHED HERE; NORMATIVE PRODUCT PUBLICATION PENDING**.
 
 ## Provenance and exact scope

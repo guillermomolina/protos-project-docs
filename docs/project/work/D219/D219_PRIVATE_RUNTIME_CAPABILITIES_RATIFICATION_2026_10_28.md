@@ -2,7 +2,7 @@
 
 **Status:** RATIFIED — Option B (bounded local reuse; defer generic infrastructure)  
 **Owner approval:** Guillermo Adrián Molina explicitly approved the D219 research recommendation on 2026-10-28 in the active project-owner interaction: “ok apruebo la recomendación”.  
-**Owning live issue:** [D219 #973](https://github.com/guillermomolina/protos/issues/973).  
+**Owning live issue:** [D219 #973](https://github.com/protoslang/protos/issues/973).  
 **Exact product baseline:** [`guillermomolina/protos@4f45348c39f218fd18503ef52a40bd20b71b8cf7`](https://github.com/guillermomolina/protos/commit/4f45348c39f218fd18503ef52a40bd20b71b8cf7), `0.3.409-SNAPSHOT`.  
 **Previous completion evidence:** [I126 HTTP Host / D121 completion](https://github.com/guillermomolina/protos-project-docs/blob/0a28d8e6404d5078b64ebce60d0a0c4fc46bf543/docs/project/evidence/I126/I126_HTTP_HOST_0_3_409_COMPLETION_2026_10_28.md).  
 **Authority:** This is non-normative architecture/decision rationale. The canonical observable contracts remain in `spec/`; no normative amendment, runtime change, implementation validation, or new public API is asserted by this ratification.
@@ -47,7 +47,7 @@ Other facilities inspected to test actual reuse: `ProtosSealedFamilyFacility` al
 - **Isolation and reachability:** facility modules `std:http/Server`, `std:http/Host`, and `std:http/internal/HostWorker` are installed lazily per Actor-local module instance. The temporary `_httpAsyncFacility` module slot is removed after lexical capture; this is ordinary source-level privacy, **not** a promise that deliberately exported bound closures are universally revocable. Do not enlarge the exposure or introduce shared mutable Context/Actor state.
 - **Pay-as-you-grow:** no HTTP import must mean no facility initialization; no invalid-admission Task; one service Task per admitted server/host service, not per HTTP body read. The selected local removal does not add background work or per-program infrastructure.
 
-Normative owners reviewed: `spec/io/HTTP.md` §§1, 2, 6, 8–10, 15; `spec/concurrency/FUTURES_AND_TASKS.md` §§23–24, 26, 28, 24G; `spec/concurrency/ACTORS.md` including D121 §24A; `spec/semantics/CALLABLES.md`, `OBJECT_MODEL.md`, `MODULES.md`, `ERRORS.md`, `VALUES_AND_COLLECTIONS.md`; and `spec/io/IO_CORE.md`, `BYTE_IO.md`, `NETWORK.md`. D215, [D216 #964](https://github.com/guillermomolina/protos/issues/964), D217, and [I126 #967](https://github.com/guillermomolina/protos/issues/967) are invariants, not re-opened work.
+Normative owners reviewed: `spec/io/HTTP.md` §§1, 2, 6, 8–10, 15; `spec/concurrency/FUTURES_AND_TASKS.md` §§23–24, 26, 28, 24G; `spec/concurrency/ACTORS.md` including D121 §24A; `spec/semantics/CALLABLES.md`, `OBJECT_MODEL.md`, `MODULES.md`, `ERRORS.md`, `VALUES_AND_COLLECTIONS.md`; and `spec/io/IO_CORE.md`, `BYTE_IO.md`, `NETWORK.md`. D215, [D216 #964](https://github.com/protoslang/protos/issues/964), D217, and [I126 #967](https://github.com/protoslang/protos/issues/967) are invariants, not re-opened work.
 
 ## Comparative research, alternatives, and cost of delay
 

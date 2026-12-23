@@ -1,8 +1,8 @@
 # D198 — Owner selection of Candidate C architecture (2026-10-12)
 
-**Formal design issue:** [D198/#876](https://github.com/guillermomolina/protos/issues/876)  
-**Consuming implementation:** [I090/#868](https://github.com/guillermomolina/protos/issues/868)  
-**Previously ratified semantics:** [D197/#865](https://github.com/guillermomolina/protos/issues/865)  
+**Formal design issue:** [D198/#876](https://github.com/protoslang/protos/issues/876)  
+**Consuming implementation:** [I090/#868](https://github.com/protoslang/protos/issues/868)  
+**Previously ratified semantics:** [D197/#865](https://github.com/protoslang/protos/issues/865)  
 **Historic product baseline for I090-C1:** [`c75dea75b8db045eb6833aeab1d5b8710eaa0556`](https://github.com/guillermomolina/protos/commit/c75dea75b8db045eb6833aeab1d5b8710eaa0556)  
 **Status:** Candidate C **SELECTED FOR ARCHITECTURE ONLY**; D198 remains **OPEN**; no full public Complex semantic contract is ratified.
 

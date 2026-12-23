@@ -1,6 +1,6 @@
 # I123 continuation — A1 versus temporary packing: editing agent and human-executor handoff
 
-**Date:** 2026-10-24. **Work type:** IMPLEMENTATION, diagnostic/test-only, **not** PLAT068 ratification. **Repository:** `guillermomolina/protos`, human executor's checkout already at its actual HEAD. **Owning issue:** [I123 #960](https://github.com/guillermomolina/protos/issues/960). No new formal identifier or Issue: this is a bounded follow-on slice of existing I123. [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959) remains open.
+**Date:** 2026-10-24. **Work type:** IMPLEMENTATION, diagnostic/test-only, **not** PLAT068 ratification. **Repository:** `guillermomolina/protos`, human executor's checkout already at its actual HEAD. **Owning issue:** [I123 #960](https://github.com/protoslang/protos/issues/960). No new formal identifier or Issue: this is a bounded follow-on slice of existing I123. [PLAT068 #959](https://github.com/protoslang/protos/issues/959) remains open.
 
 **Exact owner approval:** investigate/measure A1 versus temporary T in NORMAL runtime context, retain R1 and D214-F1, defer R2/native/GPU. Approval is of diagnostic investigation **only**, not a production backend implementation.
 

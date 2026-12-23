@@ -1,9 +1,9 @@
 # D270-D — Explicit TCP transport abort and custody
 
 Date: 2026-11-26. Owner-selected recommendation, pending final ratification and normative publication. Non-normative.
-- [D270 #1201](https://github.com/guillermomolina/protos/issues/1201)
-- [I184 #1204](https://github.com/guillermomolina/protos/issues/1204), independent blocked implementation.
-- [D269 #1197](https://github.com/guillermomolina/protos/issues/1197), independent timing design; [F2 selection](D269_F2_EXPLICIT_MONOTONIC_TIMING_AND_DEADLINE_OBSERVATION_SELECTED_2026_11_26.md).
+- [D270 #1201](https://github.com/protoslang/protos/issues/1201)
+- [I184 #1204](https://github.com/protoslang/protos/issues/1204), independent blocked implementation.
+- [D269 #1197](https://github.com/protoslang/protos/issues/1197), independent timing design; [F2 selection](D269_F2_EXPLICIT_MONOTONIC_TIMING_AND_DEADLINE_OBSERVATION_SELECTED_2026_11_26.md).
 - [WEB016 #12](https://github.com/guillermomolina/protos-website/issues/12).
 - [Comparative research, invariant and approval evidence](../../evidence/D270/D270_D_GITHUB010_GITHUB021_OWNER_APPROVAL_2026_11_26.md).
 - Issue-declared investigation baseline [1afc4ceeb](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70); moving-main inspection not certified against that exact revision.

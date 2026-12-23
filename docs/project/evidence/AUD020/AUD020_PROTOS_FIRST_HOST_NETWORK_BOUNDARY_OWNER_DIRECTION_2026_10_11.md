@@ -1,8 +1,8 @@
 # AUD020 — Protos-first networking boundary: source-backed finding and owner-approved direction (2026-10-11)
 
 **Record role:** immutable investigation/approval-context evidence; **not** a normative specification, full GITHUB010 ratification packet or executable validation.
-**Audit issue:** [AUD020/#872](https://github.com/guillermomolina/protos/issues/872).
-**Implementation owner:** [I093/#873](https://github.com/guillermomolina/protos/issues/873).
+**Audit issue:** [AUD020/#872](https://github.com/protoslang/protos/issues/872).
+**Implementation owner:** [I093/#873](https://github.com/protoslang/protos/issues/873).
 **Product source revision inspected:** `PROTOS_REVISION=1c414e08fefc2378b828bba7be7d263ea32e10ce`.
 **Project documentation baseline inspected:** `e205109f105451e2d54b8be69496a77666353b90`.
 **Execution:** read-only review of GitHub sources; **NO BUILD / TEST / BENCHMARK / product source mutation** in this audit/publication.
@@ -57,11 +57,11 @@ The current NIO problem is **indirect coupling**: guest numeric prototype propag
 
 ## C. Existing normative/decision invariants and amendment classification
 
-- [D048](https://github.com/guillermomolina/protos/issues/206) and `spec/io/NETWORK.md` require ordinary frozen address/endpoint data, shared canonical immediate parent, exact slot shape, callback-free recognition, structural equality/hash, transfer across Actors/P without Network authority; this is an observable contract, **KEEP**.
-- [D172](https://github.com/guillermomolina/protos/issues/644) puts public IP families in `std:network` while retaining canonical private runtime substrate. **Recommended AMEND narrowly, if needed:** retire the *assumption* that a private substrate must implement init/equality/hash in Java. Preserve minimal trusted introspection, Process-shared prototypes, transfer and publication identity. Do not amend public family placement.
-- [D173](https://github.com/guillermomolina/protos/issues/645) explicit Network opt-in, no ambient Process/Actor/P network grant, no thin speculative TCP facade. **KEEP_AS_APPROVED**, including host resource custody. No D173 amendment ratified or needed.
-- [D197](https://github.com/guillermomolina/protos/issues/865) and [PLAT056](https://github.com/guillermomolina/protos/issues/866) control numeric guest semantics/carriers independently. Neither is a reason to force Java NIO to consume guest integer prototypes.
-- [I090](https://github.com/guillermomolina/protos/issues/868) and [I091](https://github.com/guillermomolina/protos/issues/869) are independent; **no `blocked by I093` edge** inferred.
+- [D048](https://github.com/protoslang/protos/issues/206) and `spec/io/NETWORK.md` require ordinary frozen address/endpoint data, shared canonical immediate parent, exact slot shape, callback-free recognition, structural equality/hash, transfer across Actors/P without Network authority; this is an observable contract, **KEEP**.
+- [D172](https://github.com/protoslang/protos/issues/644) puts public IP families in `std:network` while retaining canonical private runtime substrate. **Recommended AMEND narrowly, if needed:** retire the *assumption* that a private substrate must implement init/equality/hash in Java. Preserve minimal trusted introspection, Process-shared prototypes, transfer and publication identity. Do not amend public family placement.
+- [D173](https://github.com/protoslang/protos/issues/645) explicit Network opt-in, no ambient Process/Actor/P network grant, no thin speculative TCP facade. **KEEP_AS_APPROVED**, including host resource custody. No D173 amendment ratified or needed.
+- [D197](https://github.com/protoslang/protos/issues/865) and [PLAT056](https://github.com/protoslang/protos/issues/866) control numeric guest semantics/carriers independently. Neither is a reason to force Java NIO to consume guest integer prototypes.
+- [I090](https://github.com/protoslang/protos/issues/868) and [I091](https://github.com/protoslang/protos/issues/869) are independent; **no `blocked by I093` edge** inferred.
 
 **GITHUB021 boundary:** The owner's approval covers the presented Protos-first architecture **with existing observable guarantees preserved**. Any discovered incompatibility with a literal ratified clause, new public protocol, changed identity/hash/recognition semantics, changed scope/cancellation/authority, or new runtime institution requires a full explicit delta, owner approval and durable ratification before implementation of that change. This record is **not** that future ratification and does not rewrite D172's historical text.
 
@@ -81,7 +81,7 @@ These are **qualitative source-based assessments**, not a fabricated numerical 1
 
 **Inbound (host -> guest):** Java copies `InetSocketAddress.getAddress().getAddress()` octets plus bounded port into immutable descriptor; host poller never invokes Protos guest logic. Existing Future/Io transition commits and Actor-owned completion materialize the canonical Protos address and endpoint, using the correct destination domain's integer normalization and shared family identity. Failure/cancellation must clean up physical channels and not publish a late resource.
 
-**Recommended grouped slices under [I093/#873](https://github.com/guillermomolina/protos/issues/873):**
+**Recommended grouped slices under [I093/#873](https://github.com/protoslang/protos/issues/873):**
 
 1. **A**: source-backed IP protocol + bidirectional exact octet conversion; preserve existing canonical shared publication and trusted recognition; focused tests and an independently green integration seam.
 2. **B**: descriptor-only host backend + Flow contracts + deferred safe guest materialization; retain NIO scope, poller, custody and Future/cancel gates as one coherent integration slice.
@@ -107,7 +107,7 @@ AUD020_ARCHITECTURAL_DIRECTION=OWNER_APPROVED_2026_10_11
 AUD020_EXHAUSTIVE_AUDIT_COMPLETE=NO
 D172_RECOMMENDATION=AMEND_ONLY_IF_CONTRACT_REQUIRES
 D173_RECOMMENDATION=KEEP_AS_APPROVED
-I093_CREATED=https://github.com/guillermomolina/protos/issues/873
+I093_CREATED=https://github.com/protoslang/protos/issues/873
 I090_DEPENDENCY_ON_I093=NONE
 I091_DEPENDENCY_ON_I093=NONE
 SOURCE_BASELINE=1c414e08fefc2378b828bba7be7d263ea32e10ce

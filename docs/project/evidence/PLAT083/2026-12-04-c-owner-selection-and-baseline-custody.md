@@ -4,7 +4,7 @@ Date: 2026-12-04. This is the durable record of explicit owner selection of the 
 
 ## Authority and scope
 
-- [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241); [I190 #1249](https://github.com/guillermomolina/protos/issues/1249).
+- [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241); [I190 #1249](https://github.com/protoslang/protos/issues/1249).
 - Preserve the historical [2026-12-03 B ratification](../../decisions/platform/PLAT083_SELF_HOSTED_FRONTEND_RATIFIED_2026_12_03.md), revision 0da57395aa72aae262e479bac5a27509c15ef3f2, except the explicitly reopened bootstrap representation and preparation choices. [Reopening and diagnostic evidence](2026-12-04-i190-b-bootstrap-performance-reopening.md), revision 73c86433c234af54cf22671afa8ff2b017edbdbf.
 - After the comparative investigation and five-point proposal, the owner explicitly stated "ok pues aprobamos C entonces" on 2026-12-04 and authorized this bounded documentation commit/push and Issue coordination. C is selected, not merely a candidate for another owner choice. The proposal explicitly distinguished selection from final ratification and implementation readiness. Do not request approval of the same five points again; return only for a new substantive delta if necessary.
 

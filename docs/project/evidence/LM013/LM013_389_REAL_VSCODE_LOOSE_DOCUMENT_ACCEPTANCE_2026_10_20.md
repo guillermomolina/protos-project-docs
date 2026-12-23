@@ -1,7 +1,7 @@
 # LM013 / 0.3.389 — Real VS Code loose-file Native LSP acceptance checkpoint
 
 **Recorded:** 2026-10-20.
-**Formal owner:** [LM013 / #861](https://github.com/guillermomolina/protos/issues/861).
+**Formal owner:** [LM013 / #861](https://github.com/protoslang/protos/issues/861).
 **Ratified contract:** [D209-C](../../decisions/tooling/D209_UNBOUND_DOCUMENT_LOCAL_LSP_INTELLIGENCE_AUTHORITY.md).
 **Product source publication:** [`cb027faa4205ada04ffe9f875e5242f19067e5e8`](https://github.com/guillermomolina/protos/commit/cb027faa4205ada04ffe9f875e5242f19067e5e8), `0.3.389-SNAPSHOT`.
 **Earlier publication evidence:** [LM013 product audit](LM013_389_DOCUMENT_LOCAL_LSP_PRODUCT_PUBLICATION_2026_10_20.md).

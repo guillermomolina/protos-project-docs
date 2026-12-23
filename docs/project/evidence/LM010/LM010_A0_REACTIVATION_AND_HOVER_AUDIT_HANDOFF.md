@@ -2,7 +2,7 @@
 
 Evidence date: **2026-10-08**
 
-Owning work item: [LM010 / guillermomolina/protos#493](https://github.com/guillermomolina/protos/issues/493)
+Owning work item: [LM010 / guillermomolina/protos#493](https://github.com/protoslang/protos/issues/493)
 
 Nature: snapshot-like **coordination and investigation handoff**, not design ratification, product implementation, or validation evidence.
 
@@ -36,10 +36,10 @@ The first focus is the smallest trustworthy hover capability; later LM010 comple
 
 ## Existing authorities to re-check at current HEAD
 
-- [LM010 #493](https://github.com/guillermomolina/protos/issues/493) explicitly defers hover/completion/signature help and forbids invented nominal types, runtime-derived guesses, and duplicated TypeScript semantics.
-- [PLAT024 #342](https://github.com/guillermomolina/protos/issues/342) supplies the thin standard-LSP process/hosting boundary for source analysis without executing guest code.
-- [D124 #491](https://github.com/guillermomolina/protos/issues/491), informed by D110, governs exact statically provable references/definition identity and limits unsound name-based fallbacks.
-- [LM009-H #489](https://github.com/guillermomolina/protos/issues/489) records bounded same-snapshot identity proof and fail-closed references acceptance.
+- [LM010 #493](https://github.com/protoslang/protos/issues/493) explicitly defers hover/completion/signature help and forbids invented nominal types, runtime-derived guesses, and duplicated TypeScript semantics.
+- [PLAT024 #342](https://github.com/protoslang/protos/issues/342) supplies the thin standard-LSP process/hosting boundary for source analysis without executing guest code.
+- [D124 #491](https://github.com/protoslang/protos/issues/491), informed by D110, governs exact statically provable references/definition identity and limits unsound name-based fallbacks.
+- [LM009-H #489](https://github.com/protoslang/protos/issues/489) records bounded same-snapshot identity proof and fail-closed references acceptance.
 - `src/main/java/com/guillermomolina/protos/lsp/ProtosLanguageServer.java` currently documents LM010 as deferred; definition, references and formatting providers already exist.
 - `src/main/java/com/guillermomolina/protos/lsp/ProtosTextDocumentService.java` reuses immutable editor document snapshots, definition/references static analysis, canonical source authority and UTF-16 position conversion.
 - `src/main/java/com/guillermomolina/protos/analysis/ProtosStaticAnalysisSession.java` is the static-session implementation surface to examine.

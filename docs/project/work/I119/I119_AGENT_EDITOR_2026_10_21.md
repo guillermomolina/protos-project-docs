@@ -2,7 +2,7 @@
 
 **Date:** 2026-10-21  
 **Product:** `guillermomolina/protos`, current local **HEAD** (do not fetch/checkout/rebase).  
-**Issue:** [I119/#945](https://github.com/guillermomolina/protos/issues/945).  
+**Issue:** [I119/#945](https://github.com/protoslang/protos/issues/945).  
 **Decision:** [D211 ratified A+B+C](../../decisions/language/D211_CONTEXTUAL_IF_BUNDLE.md).  
 **Execution class:** IMPLEMENTATION. Agent edits source files only; no tests/builds/commands that validate, no state-changing Git commands, no product commits or pushes.  
 **Operator:** Human executor separately runs diagnostics/tests and publishes after complete A+B+C patch. **No intermediate partial-A or partial-B/C product commit.**

@@ -1,6 +1,6 @@
 # I138 — Contextual non-local return sugar: publication and validation evidence (0.3.432)
 
-**Date:** 2026-11-01. **Implementation owner:** [I138 #1021](https://github.com/guillermomolina/protos/issues/1021). **Design authority:** [D234 #1018](https://github.com/guillermomolina/protos/issues/1018), owner-ratified D234-B2-S1, exact [durable decision](../../decisions/language/D234_RETURN_CONTEXTUAL_SUGAR_B2_S1.md) and [GITHUB021/research evidence](../D234/D234_B2_S1_RESEARCH_GITHUB021_APPROVAL_2026_11_01.md) published at docs revision `5d7f688d6554452fdf5432a59f069792daee66f4`.
+**Date:** 2026-11-01. **Implementation owner:** [I138 #1021](https://github.com/protoslang/protos/issues/1021). **Design authority:** [D234 #1018](https://github.com/protoslang/protos/issues/1018), owner-ratified D234-B2-S1, exact [durable decision](../../decisions/language/D234_RETURN_CONTEXTUAL_SUGAR_B2_S1.md) and [GITHUB021/research evidence](../D234/D234_B2_S1_RESEARCH_GITHUB021_APPROVAL_2026_11_01.md) published at docs revision `5d7f688d6554452fdf5432a59f069792daee66f4`.
 
 **Evidence distinction:** independently inspected GitHub publication and source artifacts, plus **human-maintainer-reported** local validation results. GitHub source inspection does not execute product tests or validate the maintainer's local working tree. No new language decision was made here.
 
@@ -44,4 +44,4 @@ The user additionally reported **focused tests PASS** after the agent's implemen
 | `make check` | Maintainer report | PASS (human reported) |
 | Native test separately | No result supplied | NOT CLAIMED |
 
-**GITHUB020 closure boundary:** The source and required integrated-gate reports are present and attributed; the coordinating assistant may close I138 following exact durable-publication verification and live-Issue postcondition review. This record does **not** complete [DOC015 #1025](https://github.com/guillermomolina/protos/issues/1025) or affect independent [TEST011 #1023](https://github.com/guillermomolina/protos/issues/1023) / [BUG032 #1024](https://github.com/guillermomolina/protos/issues/1024).
+**GITHUB020 closure boundary:** The source and required integrated-gate reports are present and attributed; the coordinating assistant may close I138 following exact durable-publication verification and live-Issue postcondition review. This record does **not** complete [DOC015 #1025](https://github.com/protoslang/protos/issues/1025) or affect independent [TEST011 #1023](https://github.com/protoslang/protos/issues/1023) / [BUG032 #1024](https://github.com/protoslang/protos/issues/1024).

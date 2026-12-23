@@ -2,8 +2,8 @@
 
 Date: 2026-11-26
 
-- Owning issue: [GITHUB026 #1176](https://github.com/guillermomolina/protos/issues/1176).
-- Related: [BUG041 #1183](https://github.com/guillermomolina/protos/issues/1183), [D264 #1180](https://github.com/guillermomolina/protos/issues/1180), [I178 #1185](https://github.com/guillermomolina/protos/issues/1185).
+- Owning issue: [GITHUB026 #1176](https://github.com/protoslang/protos/issues/1176).
+- Related: [BUG041 #1183](https://github.com/protoslang/protos/issues/1183), [D264 #1180](https://github.com/protoslang/protos/issues/1180), [I178 #1185](https://github.com/protoslang/protos/issues/1185).
 - PROTOS_REVISION: [234f3a41175be71409839000e99c21add4ffe786](https://github.com/guillermomolina/protos/commit/234f3a41175be71409839000e99c21add4ffe786), 0.4.226-SNAPSHOT.
 - [PR #1182](https://github.com/guillermomolina/protos/pull/1182) merged by fast-forward publication to main; verified merged at 08:34:09 UTC. The final PR delta contains eight CI, tooling, documentation and metadata paths and no Java source or test delta relative to main.
 

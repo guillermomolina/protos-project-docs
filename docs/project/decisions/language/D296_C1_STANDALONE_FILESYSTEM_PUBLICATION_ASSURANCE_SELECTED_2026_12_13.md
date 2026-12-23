@@ -2,7 +2,7 @@
 
 **Owner-selected: 2026-12-13.** Non-normative decision record; final bounded design consistency review passes. Durable ratification is established only by accepted publication of this record and the required live coordination verification. No current product change or implementation authorization for unverified production Java is claimed.
 
-- [D296 #1487](https://github.com/guillermomolina/protos/issues/1487), [I207 #1463](https://github.com/guillermomolina/protos/issues/1463), [TOOL019 #1465](https://github.com/guillermomolina/protos/issues/1465).
+- [D296 #1487](https://github.com/protoslang/protos/issues/1487), [I207 #1463](https://github.com/protoslang/protos/issues/1463), [TOOL019 #1465](https://github.com/protoslang/protos/issues/1465).
 - [Research scope](../../work/D296/D296_RESEARCH_SCOPE.md).
 - [D280-P2 portable default](D280_P2_PORTABLE_FILESYSTEM_DEFAULT_RATIFIED_2026_12_12.md) and [D294-C1-R5/R5-R1 independent editor distribution](../tooling/D294_C1_R5_R1_STANDALONE_EDITOR_DISTRIBUTION_SELECTED_2026_12_12.md).
 - Product research baseline: [506a12257ce8afa541cfd869ef08dd9080b3a2a2](https://github.com/guillermomolina/protos/commit/506a12257ce8afa541cfd869ef08dd9080b3a2a2). Concluding review: [8516a4c508730336caf23ace2ef52a5a73dd11af](https://github.com/guillermomolina/protos/commit/8516a4c508730336caf23ace2ef52a5a73dd11af). The comparison reports one intervening commit and no change to the affected product/specification surfaces; current governance was re-read.

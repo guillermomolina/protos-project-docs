@@ -2,7 +2,7 @@
 
 Date: 2026-12-05
 
-- [BUG049 #1296](https://github.com/guillermomolina/protos/issues/1296).
+- [BUG049 #1296](https://github.com/protoslang/protos/issues/1296).
 - [Implementation commit `0c2130467b100a8d7543d6602e0a2ceb3d7fa920`](https://github.com/guillermomolina/protos/commit/0c2130467b100a8d7543d6602e0a2ceb3d7fa920).
 - [PR #1295](https://github.com/guillermomolina/protos/pull/1295), accepted into main as [`c647f157a158aaa7a18efff6b305d35e1e5184cc`](https://github.com/guillermomolina/protos/commit/c647f157a158aaa7a18efff6b305d35e1e5184cc) at 06:29:00 UTC.
 - Maven `0.4.286-SNAPSHOT`, pending changelog fragment `changelog/pending/BUG049.md`.

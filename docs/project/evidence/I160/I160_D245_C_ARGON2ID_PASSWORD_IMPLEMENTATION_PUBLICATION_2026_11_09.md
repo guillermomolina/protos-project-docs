@@ -1,7 +1,7 @@
 # I160 — D245-C Protos-first Argon2id password implementation and publication
 
 **Date:** 2026-11-09  
-**Issue:** [I160 #1093](https://github.com/guillermomolina/protos/issues/1093), implementing owner-ratified [D245-C #1071](https://github.com/guillermomolina/protos/issues/1071).  
+**Issue:** [I160 #1093](https://github.com/protoslang/protos/issues/1093), implementing owner-ratified [D245-C #1071](https://github.com/protoslang/protos/issues/1071).  
 **PROTOS_REVISION:** `9c92dbc0cfdfbfe5cb2751339ea27297c8c22bcd`  
 **Implementation version:** `0.3.458-SNAPSHOT`.  
 **Published product commit:** https://github.com/guillermomolina/protos/commit/9c92dbc0cfdfbfe5cb2751339ea27297c8c22bcd

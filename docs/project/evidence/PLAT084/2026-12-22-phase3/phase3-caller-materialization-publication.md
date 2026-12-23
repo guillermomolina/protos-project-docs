@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-22
 
-**Disposition:** integrated into `main` through [PR #1579](https://github.com/guillermomolina/protos/pull/1579). Bounded Phase 3 continuation; it does not close PLAT084 ([#1366](https://github.com/guillermomolina/protos/issues/1366)). This record is evidence, not approval. It follows the [Phase 3 publication record](phase3-publication-and-desktop-profile.md), which it does not rewrite.
+**Disposition:** integrated into `main` through [PR #1579](https://github.com/guillermomolina/protos/pull/1579). Bounded Phase 3 continuation; it does not close PLAT084 ([#1366](https://github.com/protoslang/protos/issues/1366)). This record is evidence, not approval. It follows the [Phase 3 publication record](phase3-publication-and-desktop-profile.md), which it does not rewrite.
 
 ## 1. Identity
 

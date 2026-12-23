@@ -1,6 +1,6 @@
 # CLI011 — Interactive REPL Tab completion (0.3.427)
 
-**Date:** 2026-10-31. **Role:** immutable, non-normative implementation-publication and acceptance evidence for [CLI011 #988](https://github.com/guillermomolina/protos/issues/988), implementing the [ratified D227-A1 revised decision](../../decisions/tooling/D227_REPL_TAB_COMPLETION_CANDIDATE_AUTHORITY_AND_LIVE_SESSION_VISIBILITY.md) ([D227 #999](https://github.com/guillermomolina/protos/issues/999)).
+**Date:** 2026-10-31. **Role:** immutable, non-normative implementation-publication and acceptance evidence for [CLI011 #988](https://github.com/protoslang/protos/issues/988), implementing the [ratified D227-A1 revised decision](../../decisions/tooling/D227_REPL_TAB_COMPLETION_CANDIDATE_AUTHORITY_AND_LIVE_SESSION_VISIBILITY.md) ([D227 #999](https://github.com/protoslang/protos/issues/999)).
 
 ## Exact product publication
 
@@ -67,4 +67,4 @@ PROJECT_RECORD_ROLE=IMPLEMENTATION_ACCEPTANCE_SNAPSHOT
 NORMATIVE_SPEC_CHANGE=NO
 ```
 
-The closing [CLI011 Issue](https://github.com/guillermomolina/protos/issues/988) is the live coordination authority. Its closure comment must record the exact **project-docs publication commit SHA** in addition to the Protos commit above; this evidence file must not embed its own unknown future commit SHA or represent a moving `main` as revision-bound evidence.
+The closing [CLI011 Issue](https://github.com/protoslang/protos/issues/988) is the live coordination authority. Its closure comment must record the exact **project-docs publication commit SHA** in addition to the Protos commit above; this evidence file must not embed its own unknown future commit SHA or represent a moving `main` as revision-bound evidence.

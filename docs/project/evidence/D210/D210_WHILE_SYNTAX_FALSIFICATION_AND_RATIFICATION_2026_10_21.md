@@ -1,13 +1,13 @@
 # D210 — Closure loop protocol and contextual while: research, falsification, owner-approved invariants
 
 **Evidence role:** durable, non-normative GITHUB010/GITHUB021 research and ratification support, 2026-10-21.
-**Decision:** [D210 / #941](https://github.com/guillermomolina/protos/issues/941).
+**Decision:** [D210 / #941](https://github.com/protoslang/protos/issues/941).
 **Observed Protos main:** [a48ef2e4ca1619e13e1156405f6cdf77ea15604f](https://github.com/guillermomolina/protos/commit/a48ef2e4ca1619e13e1156405f6cdf77ea15604f), read-only. The eventual implementation checkout/commit is separate.
 **Companion non-normative decision:** [D210_CLOSURE_WHILE_SELECTOR_AND_CONTEXTUAL_SYNTAX.md](../../decisions/language/D210_CLOSURE_WHILE_SELECTOR_AND_CONTEXTUAL_SYNTAX.md).
 
 ## Approval provenance, chronology, limits
 
-Q1 — The owner explicitly approved Candidate C: remove standard `Object.while` and preserve standard `whileTrue` with last-body-value / zero-`null` policy ([owner checkpoint](https://github.com/guillermomolina/protos/issues/941#issuecomment-6311255405)). Q2 — The owner expressly refused editor snippets in place of real syntax and explicitly accepted the collision: "asume que while deja de ser un metodo ordinario (aunque no prohibido), si alguien pone un while y lo rompe todo es su problema" ([approved invariant](https://github.com/guillermomolina/protos/issues/941#issuecomment-6311488302), [detailed source-boundary contract](https://github.com/guillermomolina/protos/issues/941#issuecomment-6311582929)). A following "ok vamos allá" authorizes progression of the already selected design toward ratification, not unrelated features. Previous ratified D201 is retained as historical truth, not silently edited.
+Q1 — The owner explicitly approved Candidate C: remove standard `Object.while` and preserve standard `whileTrue` with last-body-value / zero-`null` policy ([owner checkpoint](https://github.com/protoslang/protos/issues/941#issuecomment-6311255405)). Q2 — The owner expressly refused editor snippets in place of real syntax and explicitly accepted the collision: "asume que while deja de ser un metodo ordinario (aunque no prohibido), si alguien pone un while y lo rompe todo es su problema" ([approved invariant](https://github.com/protoslang/protos/issues/941#issuecomment-6311488302), [detailed source-boundary contract](https://github.com/protoslang/protos/issues/941#issuecomment-6311582929)). A following "ok vamos allá" authorizes progression of the already selected design toward ratification, not unrelated features. Previous ratified D201 is retained as historical truth, not silently edited.
 
 This evidence does not claim new D210 product tests executed or any tested implementation. The owner separately reports local tests passing and a clean `git diff --check`; without a published D210 implementation revision those reports are **not** evidence that the prospective new syntax already works.
 

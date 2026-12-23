@@ -1,6 +1,6 @@
 # DOC006 — Try Protos and Getting Started guide
 
-GitHub coordination: Issue [#524](https://github.com/guillermomolina/protos/issues/524), labelled `family:DOC`.
+GitHub coordination: Issue [#524](https://github.com/protoslang/protos/issues/524), labelled `family:DOC`.
 
 Status: **CLOSED**
 

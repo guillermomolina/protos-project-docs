@@ -4,8 +4,8 @@ Date: 2026-12-01.
 
 ## Publication identity
 
-- Implementation owner: [I179 #1198](https://github.com/guillermomolina/protos/issues/1198).
-- Design owner: [D267 #1195](https://github.com/guillermomolina/protos/issues/1195).
+- Implementation owner: [I179 #1198](https://github.com/protoslang/protos/issues/1198).
+- Design owner: [D267 #1195](https://github.com/protoslang/protos/issues/1195).
 - PROTOS_REVISION: [6ab5e5626779674d4598fc644297993b9630162e](https://github.com/guillermomolina/protos/commit/6ab5e5626779674d4598fc644297993b9630162e), verified on product main; parent 257ba17193a27f256466de1a661eac88c1f7adc5.
 - Implementation version: [0.4.260-SNAPSHOT](https://github.com/guillermomolina/protos/blob/6ab5e5626779674d4598fc644297993b9630162e/pom.xml); [implementation changelog](https://github.com/guillermomolina/protos/blob/6ab5e5626779674d4598fc644297993b9630162e/CHANGELOG.md).
 - Normative revision: [0.1.521, 2026-12-01](https://github.com/guillermomolina/protos/blob/6ab5e5626779674d4598fc644297993b9630162e/spec/PROTOS_SPEC_CHANGELOG.md); [HTML normative owner](https://github.com/guillermomolina/protos/blob/6ab5e5626779674d4598fc644297993b9630162e/spec/semantics/HTML.md), [language specification index](https://github.com/guillermomolina/protos/blob/6ab5e5626779674d4598fc644297993b9630162e/spec/PROTOS_LANGUAGE_SPEC.md) and [Error registry](https://github.com/guillermomolina/protos/blob/6ab5e5626779674d4598fc644297993b9630162e/spec/semantics/ERRORS.md).
@@ -43,6 +43,6 @@ The coordinator verified the exact published revision and changed paths through 
 
 ## Remaining independent work
 
-[TOOL016 #1237](https://github.com/guillermomolina/protos/issues/1237) owns automatic owner-derived progress labels. The HTML scope already selects the correct tests, but I179 intentionally retains the current data-text-test display group. This is not a remaining I179 semantic or execution blocker. No changes to TOOL016's scope/status are implied. General default-expression Map lowering and consumer-side Markdown projection are outside I179.
+[TOOL016 #1237](https://github.com/protoslang/protos/issues/1237) owns automatic owner-derived progress labels. The HTML scope already selects the correct tests, but I179 intentionally retains the current data-text-test display group. This is not a remaining I179 semantic or execution blocker. No changes to TOOL016's scope/status are implied. General default-expression Map lowering and consumer-side Markdown projection are outside I179.
 
 This record preserves the exact joint publication and the maintainer's validation report; it does not claim that the historical comparative investigation was repeated in full. Normative publication is complete for D267-C1-R1. B013 remains closed.

@@ -1,7 +1,7 @@
 # AUD024 — Revision-bound source findings, external precedents and implementation routing (2026-11-23)
 
 **Source revision:** [`guillermomolina/protos@89028494587d4d22309a5c048e37da3518170b18`](https://github.com/guillermomolina/protos/commit/89028494587d4d22309a5c048e37da3518170b18).
-**Audit owner:** [AUD024 / #1159](https://github.com/guillermomolina/protos/issues/1159); formerly PERF047 (identifier consumed).
+**Audit owner:** [AUD024 / #1159](https://github.com/protoslang/protos/issues/1159); formerly PERF047 (identifier consumed).
 **Canonical work report:** [AUD024 representation audit](../../work/AUD024/AUD024_RUNTIME_VALUE_REPRESENTATION_CORRECTNESS_AUDIT_2026_11_23.md).
 **Research method:** read-only, source-backed Java/Protos/spec comparisons. No product changes, tests, builds, benchmarks or native runs performed.
 
@@ -22,7 +22,7 @@
 | Object and lexical authority | [`ProtosObjectValue.java`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/src/main/java/com/guillermomolina/protos/runtime/ProtosObjectValue.java), [`ProtosExecutionContextValue.java`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/src/main/java/com/guillermomolina/protos/runtime/values/ProtosExecutionContextValue.java) | DynamicObject/Shape; exactly one lexical authority for Context, frame-backed where appropriate | KEEP PLAT036; ordinary arbitrary slots are heterogeneous |
 | Byte production/ownership | [`ProtosStandardEncodingProtocol.java`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/src/main/java/com/guillermomolina/protos/execution/protocols/io/ProtosStandardEncodingProtocol.java), [`ProtosByteIoFlow.java`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/src/main/java/com/guillermomolina/protos/runtime/io/ProtosByteIoFlow.java), [`ProtosFileFlowResourceCalls.java`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/src/main/java/com/guillermomolina/protos/runtime/io/ProtosFileFlowResourceCalls.java), [`ProtosEntropyFlow.java`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/src/main/java/com/guillermomolina/protos/runtime/io/entropy/ProtosEntropyFlow.java) | Native `byte[]` often reconstructed via `Bytes.indexedAdd`; host callback arrays cloned for ownership | Preserve clones, read/snapshot independence, cancellation, byte order |
 | Graph transfer | [`ProtosActorValueTransfer.java`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/src/main/java/com/guillermomolina/protos/runtime/ProtosActorValueTransfer.java) | Bytes payload copied per octet along with parent/slots/graph alias memoization | A byte block copy must not bypass cycle, alias, prototype or freeze/closed transfer rules |
-| SQLite byte boundary | [`Borrowed.protos`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/protos/lib/sqlite/internal/Borrowed.protos), [`abi.protos`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/protos/lib/sqlite/abi.protos) | `library.copy` produces copied byte view; Protos `while` rebuilds Bytes; BLOB input uses Latin1 private transport under D188 | Separate FFM design gate [D261 / #1158](https://github.com/guillermomolina/protos/issues/1158); do **not** silently add new public FFI selectors |
+| SQLite byte boundary | [`Borrowed.protos`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/protos/lib/sqlite/internal/Borrowed.protos), [`abi.protos`](https://github.com/guillermomolina/protos/blob/89028494587d4d22309a5c048e37da3518170b18/protos/lib/sqlite/abi.protos) | `library.copy` produces copied byte view; Protos `while` rebuilds Bytes; BLOB input uses Latin1 private transport under D188 | Separate FFM design gate [D261 / #1158](https://github.com/protoslang/protos/issues/1158); do **not** silently add new public FFI selectors |
 
 ## Verified external mechanisms and limits
 
@@ -44,9 +44,9 @@
 
 | Work item | Outcome | Live coordination |
 |---|---|---|
-| [AUD024 #1159](https://github.com/guillermomolina/protos/issues/1159) | Audit recorded; owner's review/disposition pending; product unchanged | Issue remains open |
-| [I171 #1160](https://github.com/guillermomolina/protos/issues/1160) | `byte[]` for Bytes and consistent guest/Java boundaries | Ready for implementation |
-| [I172 #1161](https://github.com/guillermomolina/protos/issues/1161) | Vector `long[]`/`double[]`, Matrix `long[]` and fallback, full correctness tests | Blocked on exact expanded platform approval |
-| [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959) | Owner checkpoint for any architectural extension beyond R2-Float | Existing decision owner; no new PLAT identifier created |
+| [AUD024 #1159](https://github.com/protoslang/protos/issues/1159) | Audit recorded; owner's review/disposition pending; product unchanged | Issue remains open |
+| [I171 #1160](https://github.com/protoslang/protos/issues/1160) | `byte[]` for Bytes and consistent guest/Java boundaries | Ready for implementation |
+| [I172 #1161](https://github.com/protoslang/protos/issues/1161) | Vector `long[]`/`double[]`, Matrix `long[]` and fallback, full correctness tests | Blocked on exact expanded platform approval |
+| [PLAT068 #959](https://github.com/protoslang/protos/issues/959) | Owner checkpoint for any architectural extension beyond R2-Float | Existing decision owner; no new PLAT identifier created |
 
 **Validation evidence:** `PRODUCT_TESTS=NOT_RUN`; `PRODUCT_BUILDS=NOT_RUN`; `PRODUCT_DIFF=NO_CHANGES`; `BENCHMARK_GATE=NOT_APPLICABLE`. Source comparisons are observations, not conformance execution. This is a dated, immutable source snapshot, not current rolling truth.

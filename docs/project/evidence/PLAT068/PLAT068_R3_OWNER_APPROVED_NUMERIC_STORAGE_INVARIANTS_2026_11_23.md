@@ -1,6 +1,6 @@
 # PLAT068-R3 — Approved private numeric storage alignment for Vector and Matrix
 
-**Decision owner:** [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959). **Date:** 2026-11-23. **Source baseline:** [Protos `89028494587d4d22309a5c048e37da3518170b18`](https://github.com/guillermomolina/protos/commit/89028494587d4d22309a5c048e37da3518170b18). **Audited evidence:** [AUD024](../../work/AUD024/AUD024_RUNTIME_VALUE_REPRESENTATION_CORRECTNESS_AUDIT_2026_11_23.md), [exact source trace](../AUD024/AUD024_RUNTIME_REPRESENTATION_SOURCE_TRACE_2026_11_23.md). **Implementation owner:** [I172 #1161](https://github.com/guillermomolina/protos/issues/1161).
+**Decision owner:** [PLAT068 #959](https://github.com/protoslang/protos/issues/959). **Date:** 2026-11-23. **Source baseline:** [Protos `89028494587d4d22309a5c048e37da3518170b18`](https://github.com/guillermomolina/protos/commit/89028494587d4d22309a5c048e37da3518170b18). **Audited evidence:** [AUD024](../../work/AUD024/AUD024_RUNTIME_VALUE_REPRESENTATION_CORRECTNESS_AUDIT_2026_11_23.md), [exact source trace](../AUD024/AUD024_RUNTIME_REPRESENTATION_SOURCE_TRACE_2026_11_23.md). **Implementation owner:** [I172 #1161](https://github.com/protoslang/protos/issues/1161).
 
 ## Explicit owner selection and limits
 
@@ -9,7 +9,7 @@ The project owner first expressly directed an architectural-correctness review, 
 - Array: retain `long[]`, `double[]`, `boolean[]`, `Object[]` already implemented.
 - Vector: add `long[]`, `double[]` and retain `Object[]` fallback.
 - Matrix: add `long[]`, preserve existing lazy persistent Float `double[]` and generic `Object[]`.
-- `Bytes` `byte[]` is **not** PLAT068 scope: [I171 #1160](https://github.com/guillermomolina/protos/issues/1160).
+- `Bytes` `byte[]` is **not** PLAT068 scope: [I171 #1160](https://github.com/protoslang/protos/issues/1160).
 - No numeric family coercion, no public dtype or new selectors, no change of message semantics, no performance benchmark as acceptance gate.
 
 **Owner's exact response:** «ok actualiza PLAT068». This is an approval to amend the existing decision with the above **bounded physical storage model**, not approval of another solution, public API, numerical kernel, SIMD/GPU, or a claim that implementation passed tests. Historical PLAT068-R2 Float approval (2026-10-25) and post-I124 SIMD deferral C remain in force. No additional Ixxx/Dxxx/PLATxxx is necessary.
@@ -83,7 +83,7 @@ Counterexamples/stress cases: inhomogeneous Number mixture, transition after mut
 ## Exact outcome, responsibilities and deferrals
 
 - `PLAT068_R3_PRIVATE_NUMERIC_STORAGE=OWNER_SELECTED_AND_DURABLY_RATIFIED`.
-- `I172=READY_FOR_CORRECTNESS_IMPLEMENTATION`; independent from [I171 #1160](https://github.com/guillermomolina/protos/issues/1160), which may be implemented in the same editing slice.
+- `I172=READY_FOR_CORRECTNESS_IMPLEMENTATION`; independent from [I171 #1160](https://github.com/protoslang/protos/issues/1160), which may be implemented in the same editing slice.
 - `ARRAY_STORAGE=KEEP`; `VECTOR_STORAGE=LONG_DOUBLE_OBJECT`; `MATRIX_STORAGE=LONG_DOUBLE_OBJECT`; `BYTES=SEPARATE_I171`.
 - `SIMD_GPU_BLAS_CPU_MATRIX_ISA=UNSELECTED`; `NEW_PUBLIC_API=NONE`; `PRODUCT_EDITS=NONE`; `TESTS=NOT_RUN`; `BENCHMARKS=NOT_REQUIRED`.
 - PLAT068 Issue stays **OPEN/READY** for its independent *hardware/backend* questions, not for any unresolved I172 storage choice. Any new observable semantics require separately approved Dxxx; this record does not amend the normative specification.

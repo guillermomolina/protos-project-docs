@@ -4,7 +4,7 @@ Publication evidence, 2026-12-06. Non-normative; live coordination remains in th
 
 ## Published implementation
 
-- Issue: [PERF063 #1318](https://github.com/guillermomolina/protos/issues/1318).
+- Issue: [PERF063 #1318](https://github.com/protoslang/protos/issues/1318).
 - Product PR: [#1325](https://github.com/guillermomolina/protos/pull/1325), merged 2026-12-06 07:06:08 UTC.
 - PROTOS_REVISION: [233a9148a9f4535f2f353342dbb7d3dcc4585df3](https://github.com/guillermomolina/protos/commit/233a9148a9f4535f2f353342dbb7d3dcc4585df3).
 - Validated PR head: 4e3ad2d2c97a71c34705f0bc0a6c8bf42967f0ae.
@@ -33,7 +33,7 @@ The post-merge CI #2600 was queued at the time of evidence collection; no comple
 
 ## Historical consumer observation
 
-Source: [maintainer's PERF063 local-candidate evidence](https://github.com/guillermomolina/protos/issues/1318#issuecomment-7450462540). The measurement is not a benchmark of the final published merge revision.
+Source: [maintainer's PERF063 local-candidate evidence](https://github.com/protoslang/protos/issues/1318#issuecomment-7450462540). The measurement is not a benchmark of the final published merge revision.
 
 The maintainer overlaid a local Markdown-only candidate (HEAD 9f8adc779bacb54c474d53595b427020ec7b77dd, archive SHA-256 94c471c5fa2447434a0be7425768a52cd4fb237f3422b90482b0fea98cb6d4be) on diagnostic Native runtime 379c6fa63685c39a5954cfbd577bfda3b4df8e75, with website fixture revision 907e5b8329cc0fa3048b02acb49ad3e73935b4c2. The same 598-document catalog and 113032-byte editorial changelog were used.
 
@@ -53,4 +53,4 @@ These are single observations on a shared host, not controlled statistical measu
 
 ## Disposition
 
-PERF063 is independently complete as integrated Markdown optimization work. Preserve the earlier PERF062 Markdown evidence and keep the broader [PERF062 investigation #1313](https://github.com/guillermomolina/protos/issues/1313) independent. No semantic decision, additional runtime infrastructure or repeat benchmark is implied.
+PERF063 is independently complete as integrated Markdown optimization work. Preserve the earlier PERF062 Markdown evidence and keep the broader [PERF062 investigation #1313](https://github.com/protoslang/protos/issues/1313) independent. No semantic decision, additional runtime infrastructure or repeat benchmark is implied.

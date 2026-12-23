@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-24
 **Status:** EXHAUSTIVE DESIGN RESEARCH; **P3-S NOT APPROVED**. This is not normative language authority or authorization for Java production edits.
-**Owner:** [D261 #1158](https://github.com/guillermomolina/protos/issues/1158).
+**Owner:** [D261 #1158](https://github.com/protoslang/protos/issues/1158).
 **Protos revision audited:** [`8c3be22391db29bd4ff1abd102884d07d3b2a50e`](https://github.com/guillermomolina/protos/commit/8c3be22391db29bd4ff1abd102884d07d3b2a50e).
 **Approved constraints:** [G2 RootActor-only general native FFM](../../decisions/language/D261_R2_G2_GENERAL_JAVA_FFM_ROOT_ACTOR_ARCHITECTURE_SELECTED_2026_11_23.md), [P2 ordinary values vs native regions](../../decisions/language/D261_R2_P2_PROTOS_VALUE_AND_NATIVE_REGION_INTERFACE_SELECTED_2026_11_24.md), [P3-C1 separate layout/prototype](../../decisions/language/D261_R2_P3_C1_SEPARATE_ABI_LAYOUT_AND_PROTOS_PROTOTYPE_SELECTED_2026_11_24.md), [P3-M3 owned/borrowed memory and trusted extent](../../decisions/language/D261_R2_P3_M3_BOUNDED_NATIVE_MEMORY_AND_TRUSTED_POINTER_ASSERTION_SELECTED_2026_11_24.md).
 **Normative authority:** only `guillermomolina/protos/spec/`, and only after explicit owner selection.

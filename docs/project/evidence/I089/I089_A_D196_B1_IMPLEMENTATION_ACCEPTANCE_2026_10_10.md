@@ -1,8 +1,8 @@
 # I089-A — D196 B1 operand-first mixed Integer/Float implementation acceptance
 
 **Date:** 2026-10-10.  
-**Issue:** [I089/#867](https://github.com/guillermomolina/protos/issues/867).  
-**Design authority:** [D196/#864](https://github.com/guillermomolina/protos/issues/864), owner-approved B1; [ratified decision](../../decisions/language/D196_MIXED_INTEGER_FLOAT_ARITHMETIC_PROMOTION.md).  
+**Issue:** [I089/#867](https://github.com/protoslang/protos/issues/867).  
+**Design authority:** [D196/#864](https://github.com/protoslang/protos/issues/864), owner-approved B1; [ratified decision](../../decisions/language/D196_MIXED_INTEGER_FLOAT_ARITHMETIC_PROMOTION.md).  
 **PROTOS_REVISION:** `eba6250f96aa6873829f7011a3a1aee7b6969887` ([product commit](https://github.com/guillermomolina/protos/commit/eba6250f96aa6873829f7011a3a1aee7b6969887)).  
 **Implementation version:** `0.3.325-SNAPSHOT`.  
 **Normative specification revision:** `0.1.452` (`spec/PROTOS_SPEC_CHANGELOG.md`).
@@ -43,6 +43,6 @@ Tests were run by the human, not replayed by this evidence author. As required b
 
 ## Boundary and coordinated successors
 
-**I089 implementation and normative publication are complete at the pinned product SHA.** This does not implement [I090/#868](https://github.com/guillermomolina/protos/issues/868) (D197 visible BigInteger/Fraction/Complex, exact-division semantics) or [I091/#869](https://github.com/guillermomolina/protos/issues/869) (PLAT056 Candidate C physical numeric carriers/Java BigInteger containment). I091's next independent I091-A work is a classified dependency census and Candidate C feasibility gate. I090 remains blocked on unresolved public `Integer.recognizes` / exact-integral-domain API semantics and I091 feasibility; no approval is inferred from these passing tests.
+**I089 implementation and normative publication are complete at the pinned product SHA.** This does not implement [I090/#868](https://github.com/protoslang/protos/issues/868) (D197 visible BigInteger/Fraction/Complex, exact-division semantics) or [I091/#869](https://github.com/protoslang/protos/issues/869) (PLAT056 Candidate C physical numeric carriers/Java BigInteger containment). I091's next independent I091-A work is a classified dependency census and Candidate C feasibility gate. I090 remains blocked on unresolved public `Integer.recognizes` / exact-integral-domain API semantics and I091 feasibility; no approval is inferred from these passing tests.
 
 This is product acceptance evidence, not a new semantic/design decision. The immutable product SHA above is the authority for the implementation; this evidence file's exact publication commit is the accompanying PROJECT_RECORD_REVISION, to be recorded after successful repository write.

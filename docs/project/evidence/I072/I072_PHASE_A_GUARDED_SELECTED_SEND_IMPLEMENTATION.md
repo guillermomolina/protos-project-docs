@@ -2,7 +2,7 @@
 
 FORMAL_IDENTIFIER=I072
 PHASE=Phase A — guarded selected-send substrate
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/719
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/719
 IMPLEMENTATION_REPOSITORY=guillermomolina/protos
 BASE_PROTOS_REVISION=2d8f04a8a01ff8639e98e03fba9a176170d54936
 PROTOS_REVISION=db7171058ecf1cd3867c28dc24f954df704004e3

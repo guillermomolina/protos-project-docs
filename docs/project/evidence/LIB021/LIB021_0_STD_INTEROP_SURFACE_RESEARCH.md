@@ -329,7 +329,7 @@ LIB021-0 found that this surface changes/newly defines observable public Standar
 Therefore implementation remains blocked on D193.
 
 ```text
-D193_ISSUE=https://github.com/guillermomolina/protos/issues/836
+D193_ISSUE=https://github.com/protoslang/protos/issues/836
 D193_STATUS=PROPOSED
 RECOMMENDED_CANDIDATE=A_MINUS_MINIMAL_OPERATION_ONLY_ESCAPE_HATCH
 OWNER_APPROVAL_REQUIRED=YES

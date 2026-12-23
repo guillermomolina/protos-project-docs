@@ -2,7 +2,7 @@
 
 Date: 2026-11-26
 
-Live coordination: [BUG043 #1189](https://github.com/guillermomolina/protos/issues/1189). Downstream dependency: [GITHUB026 phase 2 #1176](https://github.com/guillermomolina/protos/issues/1176); [I178 #1185](https://github.com/guillermomolina/protos/issues/1185) remains accepted.
+Live coordination: [BUG043 #1189](https://github.com/protoslang/protos/issues/1189). Downstream dependency: [GITHUB026 phase 2 #1176](https://github.com/protoslang/protos/issues/1176); [I178 #1185](https://github.com/protoslang/protos/issues/1185) remains accepted.
 
 ## Exact product publication
 

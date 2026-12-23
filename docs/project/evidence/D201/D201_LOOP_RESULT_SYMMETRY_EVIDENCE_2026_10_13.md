@@ -1,6 +1,6 @@
 # D201 — Comparative research, matrix and adversarial falsification (2026-10-13)
 
-**Formal decision:** [D201/#882](https://github.com/guillermomolina/protos/issues/882).
+**Formal decision:** [D201/#882](https://github.com/protoslang/protos/issues/882).
 **Selected:** Candidate **D** only, following explicit owner approval *after* a stronger falsification pass.
 **Decision:** [D201 ratification](../../decisions/language/D201_CLOSURE_WHILE_RESULT_SYMMETRY.md).
 **Research baseline:** `guillermomolina/protos@8f7e5ea5b7ad75f8052adf7ce51945539348b4a1`. Prior investigation also observed `57a43b6d94697f9a6256e36c7a775dfa4a1218d7`; current implementers must use actual HEAD.

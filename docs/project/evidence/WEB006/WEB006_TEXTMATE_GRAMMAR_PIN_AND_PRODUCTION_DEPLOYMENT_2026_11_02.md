@@ -2,7 +2,7 @@
 
 **Classification:** historical, non-normative cross-repository publication and deployment evidence.
 **Work owner:** [WEB006 / guillermomolina/protos-website#2](https://github.com/guillermomolina/protos-website/issues/2).
-**Authority:** [D175 / guillermomolina/protos#523](https://github.com/guillermomolina/protos/issues/523), ratified Candidate A.
+**Authority:** [D175 / guillermomolina/protos#523](https://github.com/protoslang/protos/issues/523), ratified Candidate A.
 **Extension regression:** [BUG002 / guillermomolina/protos-vscode-extension#4](https://github.com/guillermomolina/protos-vscode-extension/issues/4), completed.
 
 ## Exact published identities

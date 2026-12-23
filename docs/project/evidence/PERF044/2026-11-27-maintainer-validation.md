@@ -2,7 +2,7 @@
 
 Date: 2026-11-27
 
-Owning issue: [PERF044 / #883](https://github.com/guillermomolina/protos/issues/883).
+Owning issue: [PERF044 / #883](https://github.com/protoslang/protos/issues/883).
 
 ## Published implementation
 

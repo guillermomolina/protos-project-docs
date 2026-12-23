@@ -2,18 +2,18 @@
 
 ## Next slice — I116-B (test-only DAP TCP acceptance; implementation)
 
-**Current autonomous agent + human executor handoff:** [I116-B real DAP optimized-code acceptance](../I116/I116_B_AGENT_HUMAN_EXECUTOR_HANDOFF.md). This **supersedes the old pending/optional I116-B handoff** and is now the active bounded remaining work inside [I116/#935](https://github.com/guillermomolina/protos/issues/935). I116-A remains immutable and published at `12d9672df656bc72bb7a41a14843876bc01d20e5`. No new issue or new design approval is required. Agent edits local product tests only; the human runs all builds/tests and publishes product changes.
+**Current autonomous agent + human executor handoff:** [I116-B real DAP optimized-code acceptance](../I116/I116_B_AGENT_HUMAN_EXECUTOR_HANDOFF.md). This **supersedes the old pending/optional I116-B handoff** and is now the active bounded remaining work inside [I116/#935](https://github.com/protoslang/protos/issues/935). I116-A remains immutable and published at `12d9672df656bc72bb7a41a14843876bc01d20e5`. No new issue or new design approval is required. Agent edits local product tests only; the human runs all builds/tests and publishes product changes.
 
 ## Current publication status — I116-A published (2026-10-19)
 
 **Product commit:** [`12d9672df656bc72bb7a41a14843876bc01d20e5`](https://github.com/guillermomolina/protos/commit/12d9672df656bc72bb7a41a14843876bc01d20e5) (`0.3.383-SNAPSHOT`). The human maintainer reports clean `git diff --check` and all local tests PASS. See [immutable I116-A publication evidence](../../evidence/I116/I116_A_383_UNIFIED_BYTECODE_PUBLICATION_2026_10_19.md). The historical implementation/approval/recipe sections below are **already executed** and are preserved only as the original handoff, not as current instructions to re-edit the product.
 
-**Current coordination:** I116-A is published; [I116/#935](https://github.com/guillermomolina/protos/issues/935) remains open for explicit review of optional I116-B scope, rather than falsely asserting I116-B's separate debugger/network/native acceptance is complete. PLAT067-B and D208-A decisions remain ratified and closed. No product writes or tests were performed by the coordinating agent.
+**Current coordination:** I116-A is published; [I116/#935](https://github.com/protoslang/protos/issues/935) remains open for explicit review of optional I116-B scope, rather than falsely asserting I116-B's separate debugger/network/native acceptance is complete. PLAT067-B and D208-A decisions remain ratified and closed. No product writes or tests were performed by the coordinating agent.
 
 ---
 
 **Type:** self-contained, product-implementation handoff, **READY FOR HUMAN-EXECUTOR IMPLEMENTATION** after explicit owner ratification on 2026-10-19: [PLAT067-B](../../decisions/platform/PLAT067_UNIFIED_PROOF_OPTIMIZED_BYTECODE_DSL_WITH_LAZY_TOOLING.md) and [D208-A](../../decisions/language/D208_RUNTIME_METADATA_WITHOUT_EXECUTION_MODE.md). [Approval evidence](../../evidence/PLAT067/PLAT067_B_D208_A_EXPLICIT_OWNER_RATIFICATION_2026_10_19.md).
-**Implementation issue:** [I116/#935](https://github.com/guillermomolina/protos/issues/935).
+**Implementation issue:** [I116/#935](https://github.com/protoslang/protos/issues/935).
 **Product repo:** `guillermomolina/protos` (with two “mo”). The agent may edit but may not execute tests/builds/version/publication. **Project docs repo** `guillermomolina/protos-project-docs` (with two “mo”) is authorized for agent commit/push on this task only; that does not authorize product repo publication.
 **Research baseline:** product `27cb31d20e517d8377e58963ea595e5ec16bfd15`; use **actual local HEAD** when coding, not the research SHA. The full evidence and actual per-file changes are [here](../../evidence/PLAT067/PLAT067_ONE_STREAM_RESEARCH_2026_10_19.md).
 

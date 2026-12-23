@@ -1,7 +1,7 @@
 # D271-D1 — Exact parser/source model candidate and owner approval
 
 Date: 2026-12-02. Evidence, not a normative specification or a ratification record.
-Live authority: [D271 #1238](https://github.com/guillermomolina/protos/issues/1238); implementation consumer [I189 #1236](https://github.com/guillermomolina/protos/issues/1236). Research baseline [6ab5e5626779674d4598fc644297993b9630162e](https://github.com/guillermomolina/protos/tree/6ab5e5626779674d4598fc644297993b9630162e). Prior [research checkpoint](https://github.com/guillermomolina/protos/issues/1238#issuecomment-7322106944) at 473d7b59f395bb19becedbd633eda7e12f60616e; the intervening product commits did not change the production Java parser or normative grammar. Lexer authority [PLAT079-C1](../../decisions/platform/PLAT079_C1_LOSSLESS_PROTOS_NATIVE_LEXER_RATIFIED_2026_11_27.md), [I185 publication evidence](../I185/2026-12-01-publication-and-lexer-conformance.md), exact I185 product commit [257ba17193a27f256466de1a661eac88c1f7adc5](https://github.com/guillermomolina/protos/commit/257ba17193a27f256466de1a661eac88c1f7adc5).
+Live authority: [D271 #1238](https://github.com/protoslang/protos/issues/1238); implementation consumer [I189 #1236](https://github.com/protoslang/protos/issues/1236). Research baseline [6ab5e5626779674d4598fc644297993b9630162e](https://github.com/guillermomolina/protos/tree/6ab5e5626779674d4598fc644297993b9630162e). Prior [research checkpoint](https://github.com/protoslang/protos/issues/1238#issuecomment-7322106944) at 473d7b59f395bb19becedbd633eda7e12f60616e; the intervening product commits did not change the production Java parser or normative grammar. Lexer authority [PLAT079-C1](../../decisions/platform/PLAT079_C1_LOSSLESS_PROTOS_NATIVE_LEXER_RATIFIED_2026_11_27.md), [I185 publication evidence](../I185/2026-12-01-publication-and-lexer-conformance.md), exact I185 product commit [257ba17193a27f256466de1a661eac88c1f7adc5](https://github.com/guillermomolina/protos/commit/257ba17193a27f256466de1a661eac88c1f7adc5).
 
 ## Approval and limits of evidence
 
@@ -11,7 +11,7 @@ Approval provenance is established; do not manufacture a GitHub owner-authored a
 
 ## Exact selected candidate (owner accepted, ratification pending)
 
-An ordinary first-party package MODULE Parser in protos/packages/source/Parser, exported by the existing protos-source package. Ordinary pinned dep:source/Parser (or self:Parser). Preserve Lexer and Highlight exports. No std: API, Core types, prelude additions, Java production changes, new host authority, parser generator, incremental system, canonicalizer, compiler, lowering, or production frontend cutover. [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241) is separate; its current allocation is not the historical PLAT083 name of I189.
+An ordinary first-party package MODULE Parser in protos/packages/source/Parser, exported by the existing protos-source package. Ordinary pinned dep:source/Parser (or self:Parser). Preserve Lexer and Highlight exports. No std: API, Core types, prelude additions, Java production changes, new host authority, parser generator, incremental system, canonicalizer, compiler, lowering, or production frontend cutover. [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241) is separate; its current allocation is not the historical PLAT083 name of I189.
 
 ```protos
 Parser.parse(source, retainSource: false, maxScalars: 262144,

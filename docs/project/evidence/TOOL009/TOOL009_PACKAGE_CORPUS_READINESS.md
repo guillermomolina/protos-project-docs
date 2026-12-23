@@ -2,7 +2,7 @@
 
 ## Investigation identity
 
-- Issue: [TOOL009 / #692](https://github.com/guillermomolina/protos/issues/692)
+- Issue: [TOOL009 / #692](https://github.com/protoslang/protos/issues/692)
 - Investigated Protos revision: `6e7d89194925ba9fa2cd9c5c45aefa72d9939621`
 - Result: `TOOL009_PACKAGE_CORPUS = NOT_ESTABLISHED`
 - New architectural decision required: `NO`

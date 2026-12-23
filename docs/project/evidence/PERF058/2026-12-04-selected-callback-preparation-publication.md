@@ -4,7 +4,7 @@ Date: 2026-12-04.
 
 ## Publication
 
-- Work item: [PERF058 #1287](https://github.com/guillermomolina/protos/issues/1287).
+- Work item: [PERF058 #1287](https://github.com/protoslang/protos/issues/1287).
 - PROTOS_REVISION: [907e5b8329cc0fa3048b02acb49ad3e73935b4c2](https://github.com/guillermomolina/protos/commit/907e5b8329cc0fa3048b02acb49ad3e73935b4c2).
 - Source version: 0.4.284-SNAPSHOT; no distributed release asserted.
 - Commit: PERF058: Prepare selected callback execution plans during compilation.
@@ -34,4 +34,4 @@ First-execution median changes: Boolean -8.0%, custom -28.4%. Estimated post-exe
 
 ## Disposition and remaining scope
 
-Maintainer accepted final validation and published the selected-callback slice after discussing the memory tradeoff. Close the published work without a review holding state; the original broader goal is not fully achieved. Direct/indirect canonical AST and binding analysis retention, supported DSL replay, cross-Context reconstruction and code-only metadata separation remain unchanged. Preserve these as deferred follow-up requirements coordinated with [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241) and [I190 #1249](https://github.com/guillermomolina/protos/issues/1249), rather than duplicating their serialization infrastructure. Existing decision and technical ratification gates remain in force; this record neither approves a new architecture nor declares broader runtime AST elimination complete. Reassess independently schedulable general runtime work after the code representation gate; retain the memory tradeoff as an explicit acceptance input.
+Maintainer accepted final validation and published the selected-callback slice after discussing the memory tradeoff. Close the published work without a review holding state; the original broader goal is not fully achieved. Direct/indirect canonical AST and binding analysis retention, supported DSL replay, cross-Context reconstruction and code-only metadata separation remain unchanged. Preserve these as deferred follow-up requirements coordinated with [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241) and [I190 #1249](https://github.com/protoslang/protos/issues/1249), rather than duplicating their serialization infrastructure. Existing decision and technical ratification gates remain in force; this record neither approves a new architecture nor declares broader runtime AST elimination complete. Reassess independently schedulable general runtime work after the code representation gate; retain the memory tradeoff as an explicit acceptance input.

@@ -1,8 +1,8 @@
 # D239 — C1 owner approval, comparative evidence, invariant audit and I145 handoff
 
 **Date:** 2026-11-05.
-**Decision owner:** [D239 #1055](https://github.com/guillermomolina/protos/issues/1055).
-**Implementation owner:** [I145 #1056](https://github.com/guillermomolina/protos/issues/1056), single maximal Protos-first slice I145-A.
+**Decision owner:** [D239 #1055](https://github.com/protoslang/protos/issues/1055).
+**Implementation owner:** [I145 #1056](https://github.com/protoslang/protos/issues/1056), single maximal Protos-first slice I145-A.
 **Durable decision:** [D239 — Ordinary construct hook C1](../../decisions/language/D239_ORDINARY_CONSTRUCT_HOOK_C1_RATIFIED.md).
 **Product inspection revision:** [protos@5fc18249ea425d99fcfcfe387be950678b7ac5c5](https://github.com/guillermomolina/protos/commit/5fc18249ea425d99fcfcfe387be950678b7ac5c5). The exact revision is an inspection baseline only; no D239 product source or normative patch exists in it.
 **Publication category:** Non-normative research/owner approval evidence. Human-executed product validation and publication **NOT RUN/NOT CLAIMED**.

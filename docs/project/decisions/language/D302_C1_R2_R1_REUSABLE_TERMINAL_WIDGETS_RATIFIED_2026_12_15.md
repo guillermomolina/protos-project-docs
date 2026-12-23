@@ -1,17 +1,17 @@
 # D302-C1-R2-R1 — Reusable terminal selection widgets, file dialogs and desktop appearance
 
-Owner-selected design, 2026-12-15. Durable non-normative decision record. Product specification and implementation are not yet delivered. [D302 #1530](https://github.com/guillermomolina/protos/issues/1530). Product research revision [1713ca1038cce5ae70138b6ab81d333f66cfc816](https://github.com/guillermomolina/protos/commit/1713ca1038cce5ae70138b6ab81d333f66cfc816); application research revision [3803423c5538478323d44de260aad0c8b6619354](https://github.com/guillermomolina/protos-tools/commit/3803423c5538478323d44de260aad0c8b6619354).
+Owner-selected design, 2026-12-15. Durable non-normative decision record. Product specification and implementation are not yet delivered. [D302 #1530](https://github.com/protoslang/protos/issues/1530). Product research revision [1713ca1038cce5ae70138b6ab81d333f66cfc816](https://github.com/guillermomolina/protos/commit/1713ca1038cce5ae70138b6ab81d333f66cfc816); application research revision [3803423c5538478323d44de260aad0c8b6619354](https://github.com/guillermomolina/protos-tools/commit/3803423c5538478323d44de260aad0c8b6619354).
 
 ## Approval provenance and precedence
 
 The owner approved the revised visual direction, then the enlarged reusable-widget investigation, then the exact candidate ("si aprobadoD302-C1-R2"), then the narrow correction ("aprobada la corrección"). These are agent-recorded statements from the active interaction, not owner-authored GitHub comments.
 
 - [Visual approval evidence](../../evidence/D302/D302_C1_LOOK_AND_FEEL_APPROVAL_2026_12_15.md) at [f0543512a0681fae6fffad7ab705adf26180f028](https://github.com/guillermomolina/protos-project-docs/commit/f0543512a0681fae6fffad7ab705adf26180f028).
-- [R1 contract and research](https://github.com/guillermomolina/protos/issues/1530#issuecomment-7724038032).
-- [Expanded scope](https://github.com/guillermomolina/protos/issues/1530#issuecomment-7724106414).
-- [Exact R2 contract and research](https://github.com/guillermomolina/protos/issues/1530#issuecomment-7724261561).
-- [R2 approval, invariant check and correction](https://github.com/guillermomolina/protos/issues/1530#issuecomment-7724397407).
-- [Correction approval](https://github.com/guillermomolina/protos/issues/1530#issuecomment-7724471230).
+- [R1 contract and research](https://github.com/protoslang/protos/issues/1530#issuecomment-7724038032).
+- [Expanded scope](https://github.com/protoslang/protos/issues/1530#issuecomment-7724106414).
+- [Exact R2 contract and research](https://github.com/protoslang/protos/issues/1530#issuecomment-7724261561).
+- [R2 approval, invariant check and correction](https://github.com/protoslang/protos/issues/1530#issuecomment-7724397407).
+- [Correction approval](https://github.com/protoslang/protos/issues/1530#issuecomment-7724471230).
 
 The selected contract is R1 sections 1–3, as explicitly superseded by R2 sections 3–6, together with the R2-R1 correction below. Retain the comparative rationale and deferred scope in R2 sections 1–2 and 7–8. The snapshots below preserve selected passages without depending on later edits to issue comments. Historical wording such as “proposed” is retained for fidelity; the approval above selects those exact clauses subject to the stated precedence. The final correction governs every FileChooser Name size check. No other change is selected. D302 is an additive library follow-up, not a reopening of previous completed implementation work.
 

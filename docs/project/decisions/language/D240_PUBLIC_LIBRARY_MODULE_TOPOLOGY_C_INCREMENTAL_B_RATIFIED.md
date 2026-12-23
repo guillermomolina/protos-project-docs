@@ -1,13 +1,13 @@
 # D240 — Explicit logical library interfaces, C staged incrementally from B
 
 **Status:** OWNER-APPROVED ARCHITECTURAL DIRECTION, durably recorded 2026-11-05; **no new Core or Standard Library semantics have been implemented by this record**.
-**Governing issue:** [D240 #1057](https://github.com/guillermomolina/protos/issues/1057).
+**Governing issue:** [D240 #1057](https://github.com/protoslang/protos/issues/1057).
 **Exact product baseline reviewed:** [`guillermomolina/protos@384966eec789831bdc954f44d3d17e891fd1cb19`](https://github.com/guillermomolina/protos/commit/384966eec789831bdc954f44d3d17e891fd1cb19), 2026-11-05, `0.3.446-SNAPSHOT`, specification revision `0.1.493`; D239-C1/I145-A already incorporated.
 **Selection provenance:** After the exhaustive D240 topology and INC004 export investigation, the maintainer rejected ambiguity between libraries, prototypes, modules and files. The agent then presented an adversarial GITHUB010 comparison concluding: **“adopt C, built incrementally over B”**, with explicit limitations on mandatory whole-library imports, hidden/private exports, foreign authority, live bindings and changing prototype parents. On 2026-11-05 the maintainer answered **“ok apruebo esta recomendación”** and requested coordinated issues and durable project evidence. This is approval of the **disclosed bounded architecture**; not implicit approval of unexamined exact export syntax/semantics, breaking migrations or implementation.
 **Supporting evidence:** [D240 falsification and GITHUB010/GITHUB021 comparison](../../evidence/D240/D240_ADVERSARIAL_MODULE_LIBRARY_EXPORT_REVIEW_2026_11_05.md).
-**Related Incubator:** [INC004 #1010](https://github.com/guillermomolina/protos/issues/1010), “Module access declarations”.
-**Separate unresolved decision:** [D242 #1060](https://github.com/guillermomolina/protos/issues/1060), exact named module-export and public-route semantics, unselected.
-**First implementation owner:** [I146 #1061](https://github.com/guillermomolina/protos/issues/1061), opt-in additive `std:datetime` aggregator only.
+**Related Incubator:** [INC004 #1010](https://github.com/protoslang/protos/issues/1010), “Module access declarations”.
+**Separate unresolved decision:** [D242 #1060](https://github.com/protoslang/protos/issues/1060), exact named module-export and public-route semantics, unselected.
+**First implementation owner:** [I146 #1061](https://github.com/protoslang/protos/issues/1061), opt-in additive `std:datetime` aggregator only.
 **Authority:** Durable non-normative decision record. Observable language/stdlib behavior remains owned by the exact `guillermomolina/protos/spec/` content until separately approved and published implementation/specification changes. GitHub Issues remain live coordination.
 
 ## 1. Why the decision changed

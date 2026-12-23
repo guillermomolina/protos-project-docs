@@ -1,7 +1,7 @@
 # PLAT077 — Candidate A research, GITHUB021 consistency and owner approval (2026-11-22)
 
 **Kind:** Durable, non-normative design/evidence record; AI-assisted drafting. **State:** Exact design selected and ratified; product implementation not yet produced.
-**Decision:** [PLAT077 #1146](https://github.com/guillermomolina/protos/issues/1146); [canonical approved architecture](../../decisions/platform/PLAT077_GENERIC_NATIVE_IMAGE_FFM_PROVIDER_A_RATIFIED_2026_11_22.md). **Executable implementation:** [I170 #1148](https://github.com/guillermomolina/protos/issues/1148).
+**Decision:** [PLAT077 #1146](https://github.com/protoslang/protos/issues/1146); [canonical approved architecture](../../decisions/platform/PLAT077_GENERIC_NATIVE_IMAGE_FFM_PROVIDER_A_RATIFIED_2026_11_22.md). **Executable implementation:** [I170 #1148](https://github.com/protoslang/protos/issues/1148).
 **Exact inspected product revision:** [`guillermomolina/protos@1fa0c41728792596a1e4862f75298a2532b56bb1`](https://github.com/guillermomolina/protos/commit/1fa0c41728792596a1e4862f75298a2532b56bb1).
 **Approval provenance:** Project owner, 2026-11-22 conversation, following a presented 5-candidate/12-criterion GITHUB010 comparison and explicit recommendation A: **"ok apruebo la sugerencia"**. The request authorized this documentation's commit/push. The owner's separate statements **"el git diff check esta limpio"** and **"todos los tests pasan en local"** were not accompanied by a run log or a new I170 product diff; preserve only as **owner-reported pre-implementation baseline**, not FFM-in-Native validation.
 

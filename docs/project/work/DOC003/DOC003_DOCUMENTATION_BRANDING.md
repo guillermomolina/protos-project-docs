@@ -1,6 +1,6 @@
 # DOC003 — Documentation branding and approved logo integration
 
-GitHub coordination: Issue [#290](https://github.com/guillermomolina/protos/issues/290), labelled `family:DOC`.
+GitHub coordination: Issue [#290](https://github.com/protoslang/protos/issues/290), labelled `family:DOC`.
 
 Status: **CLOSED**
 

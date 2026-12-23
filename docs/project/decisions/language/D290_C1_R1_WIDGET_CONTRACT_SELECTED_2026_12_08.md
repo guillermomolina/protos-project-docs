@@ -4,7 +4,7 @@
 I201 merged; final Project verification remains pending.**
 
 This is a non-normative selection record, owned by
-[D290 #1399](https://github.com/guillermomolina/protos/issues/1399).
+[D290 #1399](https://github.com/protoslang/protos/issues/1399).
 The project owner explicitly stated “apruebo D290-C1-R1.” after the exact
 residual contract was presented, and separately authorized Issue updates and
 commit/push of this bounded project-documentation change.
@@ -69,12 +69,12 @@ See [final normative review and design ratification evidence](../../evidence/D29
 D283-B1 and LIB034 are integrated and compatible with the selected contract.
 No repeat owner approval is required unless an actual new decision emerges.
 
-[D286-A1 #1393](https://github.com/guillermomolina/protos/issues/1393) /
-[I199 #1402](https://github.com/guillermomolina/protos/issues/1402) remains the
+[D286-A1 #1393](https://github.com/protoslang/protos/issues/1393) /
+[I199 #1402](https://github.com/protoslang/protos/issues/1402) remains the
 sole identified first-TUI foundation dependency. The implementation and
 normative specification must be published together in one independent I-family
 follow-up; keep implementation blocked until that prerequisite is published
-and required coordination gates are satisfied. [I201 #1413](https://github.com/guillermomolina/protos/issues/1413)
+and required coordination gates are satisfied. [I201 #1413](https://github.com/protoslang/protos/issues/1413)
 now owns that follow-up; its unique identifier, blocked status, family and
 independent top-level placement were reread. The exact native blocked-by
 I199 edge is still pending (the read returned an empty list). INC001 retains

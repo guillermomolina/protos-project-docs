@@ -2,9 +2,9 @@
 
 - **Record type:** investigation evidence / OPEN. **Not** an approved architecture, an implementation completion, a benchmark result, or a production performance claim.
 - **Date:** 2026-10-24.
-- **Live owner:** [PLAT068 #959](https://github.com/guillermomolina/protos/issues/959), `family:PLAT`, status ready; no candidate ratified.
-- **Normative owner:** [D214 #955](https://github.com/guillermomolina/protos/issues/955); specification at [Protos `798797a72ff3d292b52870da59f595c8607ca2d7`](https://github.com/guillermomolina/protos/commit/798797a72ff3d292b52870da59f595c8607ca2d7) / spec `0.1.470`, `spec/semantics/VALUES_AND_COLLECTIONS.md`, D214-S1. [Durable D214 decision](../../decisions/language/D214_VECTOR_MATRIX.md).
-- **Inspected moving-main observation (not a reproducible runtime):** [Protos `2174e88694d7b1c11b3c7132f827f09dc004c398`](https://github.com/guillermomolina/protos/commit/2174e88694d7b1c11b3c7132f827f09dc004c398); `ProtosVectorValue.java` not yet available at that GitHub revision; [LIB024 #957](https://github.com/guillermomolina/protos/issues/957) remains a separate implementation owner. Do not infer the maintainer's newer local worktree state.
+- **Live owner:** [PLAT068 #959](https://github.com/protoslang/protos/issues/959), `family:PLAT`, status ready; no candidate ratified.
+- **Normative owner:** [D214 #955](https://github.com/protoslang/protos/issues/955); specification at [Protos `798797a72ff3d292b52870da59f595c8607ca2d7`](https://github.com/guillermomolina/protos/commit/798797a72ff3d292b52870da59f595c8607ca2d7) / spec `0.1.470`, `spec/semantics/VALUES_AND_COLLECTIONS.md`, D214-S1. [Durable D214 decision](../../decisions/language/D214_VECTOR_MATRIX.md).
+- **Inspected moving-main observation (not a reproducible runtime):** [Protos `2174e88694d7b1c11b3c7132f827f09dc004c398`](https://github.com/guillermomolina/protos/commit/2174e88694d7b1c11b3c7132f827f09dc004c398); `ProtosVectorValue.java` not yet available at that GitHub revision; [LIB024 #957](https://github.com/protoslang/protos/issues/957) remains a separate implementation owner. Do not infer the maintainer's newer local worktree state.
 - **Evidence method:** source/spec/docs examination and external primary-source review only. **No** compilation, Protos run, measurement, CPU disassembly, JVM IR capture, GPU execution, numerical conformance run, or environment capability probing was performed. The assessment is falsifiable and deliberately provisional.
 
 ## Immutable D214-S1 limits (all remain in force)

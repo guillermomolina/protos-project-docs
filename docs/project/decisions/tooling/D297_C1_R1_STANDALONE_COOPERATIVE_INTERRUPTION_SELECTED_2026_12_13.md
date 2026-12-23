@@ -1,6 +1,6 @@
 # D297-C1-R1 — Standalone cooperative interruption
 
-Owner selection: 2026-12-13. Issue: [D297 #1488](https://github.com/guillermomolina/protos/issues/1488).
+Owner selection: 2026-12-13. Issue: [D297 #1488](https://github.com/protoslang/protos/issues/1488).
 
 **Owner-selected exact contract.** This is the durable non-normative decision
 record, not a delivered feature, product specification, implementation acceptance
@@ -12,7 +12,7 @@ or claim that all formal coordination gates have already passed.
 - Product main at publication preparation: [65a7fcc7dd31defb4fc3b313390c55080b484107](https://github.com/guillermomolina/protos/commit/65a7fcc7dd31defb4fc3b313390c55080b484107).
 - Project-record main before this publication: [414b283757ea67fdf2e20d0f5fda85411b96758f](https://github.com/guillermomolina/protos-project-docs/commit/414b283757ea67fdf2e20d0f5fda85411b96758f).
 - [Original D297 research scope](../../work/D297/D297_RESEARCH_SCOPE.md); [D294 R5/R5-R1 selected amendment](D294_C1_R5_R1_STANDALONE_EDITOR_DISTRIBUTION_SELECTED_2026_12_12.md).
-- Exact owner statement in the active design interaction: `Apruebo D297-C1-R1`. [Agent record and readback](https://github.com/guillermomolina/protos/issues/1488#issuecomment-7666181113) records that statement, not an owner-authored GitHub comment. DECISION_APPROVAL_PROVENANCE=PASS.
+- Exact owner statement in the active design interaction: `Apruebo D297-C1-R1`. [Agent record and readback](https://github.com/protoslang/protos/issues/1488#issuecomment-7666181113) records that statement, not an owner-authored GitHub comment. DECISION_APPROVAL_PROVENANCE=PASS.
 - The owner expressly authorized bounded direct commit/push of project-docs and
   Issue coordination for this task, including the exception to the root human
   execution restriction. This is not a standing exception for other work.
@@ -263,7 +263,7 @@ mode and alternate-screen restoration on JVM and rebuilt Native. Exhaustive
 focal tests, final make check-all, remote gate and version discipline apply.
 No implementation/build/test evidence is claimed.
 
-[TOOL019 #1465](https://github.com/guillermomolina/protos/issues/1465) remains
+[TOOL019 #1465](https://github.com/protoslang/protos/issues/1465) remains
 blocked on actual general delivery, including D296. Retain its identity and
 register the native direct delivery blocker when allocated. The blocked-by
 GET before publication returned #1462 (closed), #1487 and #1488 (open).

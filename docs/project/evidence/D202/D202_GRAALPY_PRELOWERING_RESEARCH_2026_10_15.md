@@ -1,9 +1,9 @@
 # D202 — GraalPy-style Closure entry: source evidence, falsification and decision comparison
 
-**Role:** durable non-normative research/evidence for [D202/#898](https://github.com/guillermomolina/protos/issues/898). **Approved policy:** 2026-10-15, see [D202 ratification](../../decisions/language/D202_NORMAL_FIRST_CLOSURE_ENTRY_SPECIALIZATION.md). **Implementation:** [I104/#899](https://github.com/guillermomolina/protos/issues/899), NOT YET VERIFIED.  
+**Role:** durable non-normative research/evidence for [D202/#898](https://github.com/protoslang/protos/issues/898). **Approved policy:** 2026-10-15, see [D202 ratification](../../decisions/language/D202_NORMAL_FIRST_CLOSURE_ENTRY_SPECIALIZATION.md). **Implementation:** [I104/#899](https://github.com/protoslang/protos/issues/899), NOT YET VERIFIED.  
 **Product revision actually inspected:** [`5948ee7ce70d5a70636c921e31566483c4809323`](https://github.com/guillermomolina/protos/commit/5948ee7ce70d5a70636c921e31566483c4809323).  
 **GraalPy revision inspected:** [`a099d006438942d54c1856c2cce7b6c2839b0c85`](https://github.com/oracle/graalpython/commit/a099d006438942d54c1856c2cce7b6c2839b0c85).  
-**Related approved architecture:** [PLAT058-D/#891](https://github.com/guillermomolina/protos/issues/891) and [PLAT060-B5/#895](https://github.com/guillermomolina/protos/issues/895).  
+**Related approved architecture:** [PLAT058-D/#891](https://github.com/protoslang/protos/issues/891) and [PLAT060-B5/#895](https://github.com/protoslang/protos/issues/895).  
 **Evidence status:** source review; **no** agent-run builds, tests, Java programs, Git publication in product or benchmark measurements. Quoted pre-Graal oracle counts come from the motivating Issue, **not** a new qualified final-Tier-2 comparison.
 
 ## The actual answer to “before the lowerer”

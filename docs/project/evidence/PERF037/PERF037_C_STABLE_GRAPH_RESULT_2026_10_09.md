@@ -2,7 +2,7 @@
 
 **Role:** revision-linked, non-normative benchmark checkpoint after the published PERF037-C optimization. This is **not** a durable publication of raw BGV files, and it is **not** end-to-end runtime speedup evidence.
 
-- **Owning Issue:** [PERF037 / guillermomolina/protos#851](https://github.com/guillermomolina/protos/issues/851).
+- **Owning Issue:** [PERF037 / guillermomolina/protos#851](https://github.com/protoslang/protos/issues/851).
 - **Published PERF037-C product revision intended for this capture:** [`d88ed6b83e977a1bf02f425825a015e9e577ec3e`](https://github.com/guillermomolina/protos/commit/d88ed6b83e977a1bf02f425825a015e9e577ec3e).
 - **Existing implementation checkpoint:** [PERF037-C published source and tests](PERF037_C_PUBLISHED_IMPLEMENTATION_CHECKPOINT_2026_10_09.md).
 - **Measurement instrument:** `guillermomolina/protos-benchmarks/truffle/measure_graphs.py`, `reference` stage, workload `primitive-object-slot-read`, `GRAPH_LANGUAGE=protos`, Truffle `After TruffleTier` graph selection. Benchmarks `main` is independently verified at `175e5b2c4bf740164cdef1f02b40e2165b61afcd` as of coordination; **this is not a claim that the local capture metadata identified this exact harness HEAD**.

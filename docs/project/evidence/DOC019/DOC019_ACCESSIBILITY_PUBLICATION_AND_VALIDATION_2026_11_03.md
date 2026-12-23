@@ -1,6 +1,6 @@
 # DOC019 — Accessibility documentation: publication and validation evidence
 
-**Date:** 2026-11-03. **Formal owner:** [DOC019 #1045](https://github.com/guillermomolina/protos/issues/1045). **Evidence kind:** revision-bound product publication and attributed maintainer validation, not a normative language/design decision.
+**Date:** 2026-11-03. **Formal owner:** [DOC019 #1045](https://github.com/protoslang/protos/issues/1045). **Evidence kind:** revision-bound product publication and attributed maintainer validation, not a normative language/design decision.
 
 ## Immutable product publication
 
@@ -31,7 +31,7 @@ No independent replay of the maintainer's tests or an accessibility conformance 
 ## Durable and live cross-references
 
 - [DOC019 maintained work record](../../work/DOC019/DOC019_ACCESSIBILITY_DOCUMENTATION_COMPLETION_2026_11_03.md).
-- [DOC019 live Issue](https://github.com/guillermomolina/protos/issues/1045).
+- [DOC019 live Issue](https://github.com/protoslang/protos/issues/1045).
 - [Exact product publication](https://github.com/guillermomolina/protos/commit/250b89bf2faf3e580980a67c2d69aa94d10e4df3).
 
 The eventual Issue closure comment identifies the separately published, exact `PROJECT_RECORD_REVISION` and `PROTOS_REVISION` to make the cross-repository closure revision-bound.

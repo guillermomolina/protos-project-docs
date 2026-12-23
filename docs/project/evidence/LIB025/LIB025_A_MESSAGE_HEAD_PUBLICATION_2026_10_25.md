@@ -1,6 +1,6 @@
 # LIB025-A — Internal HTTP/1.1 message-head codec published in Protos 0.3.403
 
-Date: 2026-10-25. Non-normative, revision-bound implementation evidence for [LIB025 #962](https://github.com/guillermomolina/protos/issues/962). This is **slice A only**; it is not closure of LIB025 or publication of the public HTTP server. Normative authority is the previously published [D215 specification at `9dc4e508`](https://github.com/guillermomolina/protos/commit/9dc4e50875252508e2afecf91541fb50f756d450), particularly `spec/io/HTTP.md` (specification 0.1.471).
+Date: 2026-10-25. Non-normative, revision-bound implementation evidence for [LIB025 #962](https://github.com/protoslang/protos/issues/962). This is **slice A only**; it is not closure of LIB025 or publication of the public HTTP server. Normative authority is the previously published [D215 specification at `9dc4e508`](https://github.com/guillermomolina/protos/commit/9dc4e50875252508e2afecf91541fb50f756d450), particularly `spec/io/HTTP.md` (specification 0.1.471).
 
 ## Exact product identity
 
@@ -31,7 +31,7 @@ The exact [published commit](https://github.com/guillermomolina/protos/commit/a6
 
 ## Non-delivery and continuation
 
-No public `protos/lib/http/Server.protos`, request-body `ByteReadable`, chunked transfer framer, streamed response, one-service-Task lifecycle, owning-close handling or end-to-end Duplex conformance exists as a consequence of this commit. Those are the remaining B/C acceptance requirements of [LIB025 #962](https://github.com/guillermomolina/protos/issues/962); **the issue stays OPEN**.
+No public `protos/lib/http/Server.protos`, request-body `ByteReadable`, chunked transfer framer, streamed response, one-service-Task lifecycle, owning-close handling or end-to-end Duplex conformance exists as a consequence of this commit. Those are the remaining B/C acceptance requirements of [LIB025 #962](https://github.com/protoslang/protos/issues/962); **the issue stays OPEN**.
 
 The next bounded edit-only slice is B1, a private Protos request-body framer (NONE, CONTENT_LENGTH and CHUNKED; fragment-safe, exact consumption, strict chunk and trailer validation, independent limits) with one registered guest suite. B2/C subsequently connect Byte I/O, laziness, error provenance, response streaming, session retirement and structured Task ownership, preserving D215 rather than weakening it. No new formal issue is allocated for the micro-slices.
 

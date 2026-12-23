@@ -1,6 +1,6 @@
 # D302-C1 — Owner-approved look and feel; remaining contract gates
 
-Date: 2026-12-15 (Europe/Madrid). Non-normative, revision-bound approval evidence. Owning work item: [D302 #1530](https://github.com/guillermomolina/protos/issues/1530).
+Date: 2026-12-15 (Europe/Madrid). Non-normative, revision-bound approval evidence. Owning work item: [D302 #1530](https://github.com/protoslang/protos/issues/1530).
 
 ## Approval provenance and scope
 
@@ -10,9 +10,9 @@ This is agent-recorded provenance of the owner's actual statement, not an owner-
 
 Prior investigation and corrections:
 
-- [GITHUB010 comparative investigation and proposed D302-C1 direction](https://github.com/guillermomolina/protos/issues/1530#issuecomment-7723591352).
-- [Owner correction: shared bottom row and visibly separate file-list widget](https://github.com/guillermomolina/protos/issues/1530#issuecomment-7723775581).
-- [Owner correction: group window controls at upper right](https://github.com/guillermomolina/protos/issues/1530#issuecomment-7723845004).
+- [GITHUB010 comparative investigation and proposed D302-C1 direction](https://github.com/protoslang/protos/issues/1530#issuecomment-7723591352).
+- [Owner correction: shared bottom row and visibly separate file-list widget](https://github.com/protoslang/protos/issues/1530#issuecomment-7723775581).
+- [Owner correction: group window controls at upper right](https://github.com/protoslang/protos/issues/1530#issuecomment-7723845004).
 
 Research baselines (unchanged product main at this checkpoint):
 

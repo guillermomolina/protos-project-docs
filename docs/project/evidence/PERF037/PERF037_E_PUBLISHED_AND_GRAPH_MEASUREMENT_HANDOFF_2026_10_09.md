@@ -1,6 +1,6 @@
 # PERF037-E — Published guarded member reads and terminal returns; graph-measurement handoff (2026-10-09)
 
-**Live work item:** [guillermomolina/protos#851](https://github.com/guillermomolina/protos/issues/851) — **OPEN**, no graph-parity claim.
+**Live work item:** [guillermomolina/protos#851](https://github.com/protoslang/protos/issues/851) — **OPEN**, no graph-parity claim.
 
 ## Published product and validation provenance
 

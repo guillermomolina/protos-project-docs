@@ -1,7 +1,7 @@
 # I101-C — Published cross-family acceptance and final I101 closure
 
 **Evidence date:** 2026-10-16
-**Formal work:** [I101 / #892](https://github.com/guillermomolina/protos/issues/892) — final implementation acceptance of [PLAT058-D / #891](https://github.com/guillermomolina/protos/issues/891).
+**Formal work:** [I101 / #892](https://github.com/protoslang/protos/issues/892) — final implementation acceptance of [PLAT058-D / #891](https://github.com/protoslang/protos/issues/891).
 **PROTOS_REVISION:** `42c602fc629873436bbc52748acc77391bdb2fc3`
 **Published product:** [`42c602fc629873436bbc52748acc77391bdb2fc3`](https://github.com/guillermomolina/protos/commit/42c602fc629873436bbc52748acc77391bdb2fc3) on `main`.
 **Product version:** `0.3.368-SNAPSHOT` in the published `pom.xml` and `CHANGELOG.md`.
@@ -56,7 +56,7 @@ The final full-suite case count was not supplied and is not inferred. `pom.xml` 
 
 **Closure boundary:** I101's owner-approved PLAT058-D proof-backed physical lowering and cross-family acceptance is complete as a bounded implementation. It is **not** a claim of stable Tier-1/Tier-2 Graal graphs, measured speedup, GraalJS/GraalPy parity, a new canonical optimizer architecture, Native Image proof, or wholesale elimination of dynamic fallback. Those are separate questions/work items.
 
-Historical A/B/C1 evidence documents the open parent *at those earlier publication dates*; those immutable reports are not rewritten retroactively. The owning [I101 issue #892](https://github.com/guillermomolina/protos/issues/892) is the authoritative live closure/status record.
+Historical A/B/C1 evidence documents the open parent *at those earlier publication dates*; those immutable reports are not rewritten retroactively. The owning [I101 issue #892](https://github.com/protoslang/protos/issues/892) is the authoritative live closure/status record.
 
 ## Revision-pinned references
 

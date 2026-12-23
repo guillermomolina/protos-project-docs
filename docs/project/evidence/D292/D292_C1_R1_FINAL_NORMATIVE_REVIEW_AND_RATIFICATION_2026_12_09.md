@@ -1,6 +1,6 @@
 # D292-C1-R1 — Final normative review and design ratification
 
-Date: 2026-12-09. Decision: [D292 #1428](https://github.com/guillermomolina/protos/issues/1428).
+Date: 2026-12-09. Decision: [D292 #1428](https://github.com/protoslang/protos/issues/1428).
 
 ## Authority and exact baseline
 

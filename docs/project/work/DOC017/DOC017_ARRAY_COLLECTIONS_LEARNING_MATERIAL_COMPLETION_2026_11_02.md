@@ -1,9 +1,9 @@
 # DOC017 — D213 Array Standard Library tutorials and cookbook completion
 
-**Owning work:** [DOC017 #1036](https://github.com/guillermomolina/protos/issues/1036) in `guillermomolina/protos`.
+**Owning work:** [DOC017 #1036](https://github.com/protoslang/protos/issues/1036) in `guillermomolina/protos`.
 **Product publication:** [`08a3f4538b538f00649829b3200f19cba808ebfc`](https://github.com/guillermomolina/protos/commit/08a3f4538b538f00649829b3200f19cba808ebfc) in `guillermomolina/protos`, verified through the GitHub commit and all four newly published Protos source files.
 **Date:** 2026-11-02.
-**Classification:** completed independently tracked `DOCxxx` learning material, following [LIB023 #953](https://github.com/guillermomolina/protos/issues/953) (completed) and [D213 #949](https://github.com/guillermomolina/protos/issues/949) (ratified); not an additional Array API, implementation slice, design approval or specification revision.
+**Classification:** completed independently tracked `DOCxxx` learning material, following [LIB023 #953](https://github.com/protoslang/protos/issues/953) (completed) and [D213 #949](https://github.com/protoslang/protos/issues/949) (ratified); not an additional Array API, implementation slice, design approval or specification revision.
 **Implementation and normative baseline:** the parent Array API was already published at [`91c40a94f4fc12844c0757f131abe436d56314a5`](https://github.com/guillermomolina/protos/commit/91c40a94f4fc12844c0757f131abe436d56314a5), Protos `0.3.438-SNAPSHOT`, normative revision `0.1.491`. DOC017 itself changes no executable library/runtime source, Maven version, root implementation changelog or normative specification.
 
 ## Exact published learning-material delta
@@ -51,7 +51,7 @@ These are explicitly **human-reported execution and validation results**. The pu
 - DOC017's tutorials, cookbook examples and navigation are published as a single coherent seven-path learning-material change.
 - The existing [LIB023-B/C completion record](../../evidence/LIB023/LIB023_BC_438_ARRAY_COLLECTION_COMPLETION_2026_11_02.md) records the prior Array API implementation; DOC017 consumes it and makes the approved operations easier to learn rather than extending implementation scope.
 - A separate documentation-only publication here does not advance `pom.xml`, `CHANGELOG.md`, `spec/PROTOS_SPEC_CHANGELOG.md` or create a tagged release. The normative API owner remains `guillermomolina/protos/spec/semantics/VALUES_AND_COLLECTIONS.md`.
-- Live status and closure belong to [DOC017 #1036](https://github.com/guillermomolina/protos/issues/1036); this record is durable, revision-coupled completion evidence, not a replacement for that Issue.
+- Live status and closure belong to [DOC017 #1036](https://github.com/protoslang/protos/issues/1036); this record is durable, revision-coupled completion evidence, not a replacement for that Issue.
 
 **PROTOS_REVISION=`08a3f4538b538f00649829b3200f19cba808ebfc`**
 

@@ -1,6 +1,6 @@
 # LM012-F — real VS Code diagnostics acceptance checkpoint
 
-**Date:** 2026-10-09. **Owner:** [LM012 / guillermomolina/protos#671](https://github.com/guillermomolina/protos/issues/671). **Role:** historical, non-normative human-observed editor evidence and acceptance gate ledger. **Final LM012 acceptance assessment (2026-10-09):** REAL EDITOR ACCEPTANCE PASS and core CLI contract covered by implemented tests with maintainer-reported local suite PASS. The earlier additional requirement for direct `protos lint` smoke tests on both extracted release archives is recognized as **separate distribution validation, not an LM012 closure prerequisite**. The release-archive smoke tests were not performed here and no PASS is claimed for them. LM012 is eligible for closure after publication and GitHub reconciliation.
+**Date:** 2026-10-09. **Owner:** [LM012 / guillermomolina/protos#671](https://github.com/protoslang/protos/issues/671). **Role:** historical, non-normative human-observed editor evidence and acceptance gate ledger. **Final LM012 acceptance assessment (2026-10-09):** REAL EDITOR ACCEPTANCE PASS and core CLI contract covered by implemented tests with maintainer-reported local suite PASS. The earlier additional requirement for direct `protos lint` smoke tests on both extracted release archives is recognized as **separate distribution validation, not an LM012 closure prerequisite**. The release-archive smoke tests were not performed here and no PASS is claimed for them. LM012 is eligible for closure after publication and GitHub reconciliation.
 
 ## Authority and immutable revisions
 
@@ -40,10 +40,10 @@ Next, after appending a standalone `)` as line 7, the maintainer supplied a seco
 
 Original chronological live coordination and screenshots-as-user-observations are described in these GitHub updates:
 
-- [LM012-F0 acceptance gap inventory](https://github.com/guillermomolina/protos/issues/671#issuecomment-6073457303)
-- [Real VS Code two-rule Problems-panel observation](https://github.com/guillermomolina/protos/issues/671#issuecomment-6073547020)
-- [Maintainer-confirmed unsaved-buffer warning clearing](https://github.com/guillermomolina/protos/issues/671#issuecomment-6073566953)
-- [Observed parser error and location](https://github.com/guillermomolina/protos/issues/671#issuecomment-6073583971)
+- [LM012-F0 acceptance gap inventory](https://github.com/protoslang/protos/issues/671#issuecomment-6073457303)
+- [Real VS Code two-rule Problems-panel observation](https://github.com/protoslang/protos/issues/671#issuecomment-6073547020)
+- [Maintainer-confirmed unsaved-buffer warning clearing](https://github.com/protoslang/protos/issues/671#issuecomment-6073566953)
+- [Observed parser error and location](https://github.com/protoslang/protos/issues/671#issuecomment-6073583971)
 
 ## Maintainer validation report
 

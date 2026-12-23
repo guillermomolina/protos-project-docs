@@ -4,9 +4,9 @@ Status: **RATIFIED PLATFORM ARCHITECTURE — NORMATIVE SPECIFICATION 0.1.451 PUB
 
 Selected: **Candidate A — one lazily initialized Protos Process per embedding Polyglot Context, standard Truffle scope and executable interop, ordinary Protos module semantics**.
 
-Decision issue: https://github.com/guillermomolina/protos/issues/838
-Performance parent: https://github.com/guillermomolina/protos/issues/831
-Callable prerequisite: PERF033 / https://github.com/guillermomolina/protos/issues/832
+Decision issue: https://github.com/protoslang/protos/issues/838
+Performance parent: https://github.com/protoslang/protos/issues/831
+Callable prerequisite: PERF033 / https://github.com/protoslang/protos/issues/832
 Previous evidence: [PLAT054-0](../../evidence/PLAT054/PLAT054_0_STANDARD_POLYGLOT_BINDINGS_HARNESS_RECONCILIATION.md)
 Owner approval and comparative evidence: [PLAT054-1](../../evidence/PLAT054/PLAT054_1_OWNER_APPROVAL_NORMATIVE_RECONCILIATION.md)
 Normative publication evidence: [PLAT054-2](../../evidence/PLAT054/PLAT054_2_NORMATIVE_PUBLICATION.md)
@@ -97,7 +97,7 @@ Strongest argument against A: standard host-initiated entry exposes a subtle new
 
 The approved contract is now normatively published as `spec/0.1.449` at [`guillermomolina/protos@ab1f2196e6736d4df01e83f685a3fc8aa3f606ac`](https://github.com/guillermomolina/protos/commit/ab1f2196e6736d4df01e83f685a3fc8aa3f606ac). Its four changed paths are `MODULES.md`, `PROCESS_IO.md`, `ACTORS.md` and the specification changelog. The owner reported all local tests passed and `git diff --check` clean; no raw test logs were independently inspected. The normative contract is now the primary authority for the next Java implementation. [Exact evidence and remaining obligations](../../evidence/PLAT054/PLAT054_2_NORMATIVE_PUBLICATION.md).
 
-This release **does not** mean `Context.eval + getBindings` is yet supported by the product runtime, or that benchmark graph/latency parity has been measured. PLAT054-3 is implementation under [I086 / #840](https://github.com/guillermomolina/protos/issues/840) in `guillermomolina/protos`, not benchmark modification.
+This release **does not** mean `Context.eval + getBindings` is yet supported by the product runtime, or that benchmark graph/latency parity has been measured. PLAT054-3 is implementation under [I086 / #840](https://github.com/protoslang/protos/issues/840) in `guillermomolina/protos`, not benchmark modification.
 
 ## PLAT054-3E1 — Owner-approved host suspension and capability-grant reconciliation (2026-10-08)
 
@@ -167,9 +167,9 @@ Verified product publication [`guillermomolina/protos@6dab6ecc08c9a2102a388e0090
 
 PLAT054 is **ratified and technically complete**, with its owner-approved Candidate A and later HOST-FUT, Filesystem and Network decisions published in normative specification **0.1.451**. The final embedding implementation is [`guillermomolina/protos@6dab6ecc08c9a2102a388e00908c710a15cf2a4c`](https://github.com/guillermomolina/protos/commit/6dab6ecc08c9a2102a388e00908c710a15cf2a4c), version `0.3.298-SNAPSHOT`; B011 and B012 are both **CLOSED**.
 
-Downstream [I086/#840](https://github.com/guillermomolina/protos/issues/840) is **closed/completed**. The maintainer reported successful full local tests, `make -C build/native test`, `make dist-validate` and clean Git checks on that exact product revision. The portable validation includes the standard Polyglot Java-JAR embedding smoke; Native coverage includes the Native CLI and does **not** prove Native-hosted Java embedding. See [I086-FINAL accepted evidence (immutable docs revision `df5d18dc658c81dfb6284e3879839bf6cde36cb0`)](https://github.com/guillermomolina/protos-project-docs/blob/df5d18dc658c81dfb6284e3879839bf6cde36cb0/docs/project/evidence/I086/I086_FINAL_STANDARD_POLYGLOT_EMBEDDING_ACCEPTANCE_2026_10_08.md). These validation results are maintainer-reported, not tests rerun by the coordinator.
+Downstream [I086/#840](https://github.com/protoslang/protos/issues/840) is **closed/completed**. The maintainer reported successful full local tests, `make -C build/native test`, `make dist-validate` and clean Git checks on that exact product revision. The portable validation includes the standard Polyglot Java-JAR embedding smoke; Native coverage includes the Native CLI and does **not** prove Native-hosted Java embedding. See [I086-FINAL accepted evidence (immutable docs revision `df5d18dc658c81dfb6284e3879839bf6cde36cb0`)](https://github.com/guillermomolina/protos-project-docs/blob/df5d18dc658c81dfb6284e3879839bf6cde36cb0/docs/project/evidence/I086/I086_FINAL_STANDARD_POLYGLOT_EMBEDDING_ACCEPTANCE_2026_10_08.md). These validation results are maintainer-reported, not tests rerun by the coordinator.
 
-The native GitHub parent of [PLAT054/#838](https://github.com/guillermomolina/protos/issues/838) has now been verified through the GitHub parent/sub-issue API as [PERF032/#831](https://github.com/guillermomolina/protos/issues/831). The previously noted **GITHUB015 native-parent structural gap is resolved**. No remaining architectural, normative, implementation or required-validation gap blocks PLAT054 closure. The final GITHUB020 Issue comment and GitHub close transition are tracked in #838 itself; the Project dashboard is an automation-owned projection, not independently certified here.
+The native GitHub parent of [PLAT054/#838](https://github.com/protoslang/protos/issues/838) has now been verified through the GitHub parent/sub-issue API as [PERF032/#831](https://github.com/protoslang/protos/issues/831). The previously noted **GITHUB015 native-parent structural gap is resolved**. No remaining architectural, normative, implementation or required-validation gap blocks PLAT054 closure. The final GITHUB020 Issue comment and GitHub close transition are tracked in #838 itself; the Project dashboard is an automation-owned projection, not independently certified here.
 
 PERF032/#831 remains independent performance-causality work, and I087/#841 remains independent host application-module work. PLAT054 completion does **not** claim GraalJS/GraalPy performance parity, application-module completion or Native-hosted Java embedding.
 

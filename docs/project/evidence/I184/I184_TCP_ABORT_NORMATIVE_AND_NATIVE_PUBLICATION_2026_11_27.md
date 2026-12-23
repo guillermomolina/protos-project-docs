@@ -2,8 +2,8 @@
 
 Date: 2026-11-27. Non-normative publication evidence.
 
-- [I184 #1204](https://github.com/guillermomolina/protos/issues/1204)
-- [D270 #1201](https://github.com/guillermomolina/protos/issues/1201)
+- [I184 #1204](https://github.com/protoslang/protos/issues/1204)
+- [D270 #1201](https://github.com/protoslang/protos/issues/1201)
 - [D270-D and D270-D1-B selected decision](../../decisions/language/D270_D_EXPLICIT_TCP_TRANSPORT_ABORT_SELECTED_2026_11_26.md)
 - [D1-B explicit approval and pinned Truffle precedents](../D270/D270_D1_B_TRUFFLE_PRECEDENTS_AND_OWNER_APPROVAL_2026_11_26.md)
 

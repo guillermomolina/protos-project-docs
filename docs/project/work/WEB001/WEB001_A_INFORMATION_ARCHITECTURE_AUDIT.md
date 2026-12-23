@@ -1,8 +1,8 @@
 # WEB001-A — Public information architecture and source-authority audit
 
 GitHub coordination: Issue
-[#280](https://github.com/guillermomolina/protos/issues/280), child of
-WEB001 / [#278](https://github.com/guillermomolina/protos/issues/278).
+[#280](https://github.com/protoslang/protos/issues/280), child of
+WEB001 / [#278](https://github.com/protoslang/protos/issues/278).
 
 Status: **RATIFIED — OPTION B SELECTED**
 

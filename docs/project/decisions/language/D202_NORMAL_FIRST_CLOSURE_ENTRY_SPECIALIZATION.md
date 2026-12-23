@@ -1,8 +1,8 @@
 # D202 — NORMAL-first pre-lowering Closure-entry specialization (ratified)
 
 **Status:** **RATIFIED — exact owner approval, 2026-10-15.**  
-**Live design authority:** [D202/#898](https://github.com/guillermomolina/protos/issues/898).  
-**Implementation ownership:** [I104/#899](https://github.com/guillermomolina/protos/issues/899), **READY / not implemented by this publication**.  
+**Live design authority:** [D202/#898](https://github.com/protoslang/protos/issues/898).  
+**Implementation ownership:** [I104/#899](https://github.com/protoslang/protos/issues/899), **READY / not implemented by this publication**.  
 **Research and comparative evidence:** [D202 GraalPy pre-lowering investigation](../../evidence/D202/D202_GRAALPY_PRELOWERING_RESEARCH_2026_10_15.md).  
 **Exact Protos implementation revision audited:** [`5948ee7ce70d5a70636c921e31566483c4809323`](https://github.com/guillermomolina/protos/commit/5948ee7ce70d5a70636c921e31566483c4809323).  
 **Authority:** this is a *non-normative architecture/decision record*, not a replacement for normative `spec/` text; product and specification files are unchanged by this decision publication.
@@ -95,6 +95,6 @@ This section is a **subsequent owner-directed I104 acceptance-scope clarificatio
 
 - The owner published I104 A/B/C at Protos commit [`2263d4f66294817524052b9782ffee1562848a50`](https://github.com/guillermomolina/protos/commit/2263d4f66294817524052b9782ffee1562848a50) (`0.3.365-SNAPSHOT`), reported full `make test` PASS, focused tests 48/0/0/0, `git diff --check` clean, and `make check-local-range-index-pe` PASS with zero PE-reachable index risks.
 - The owner then clarified explicitly: **“no hace falta medir, esta issue no era por performance, era por compliance”**. Thus the originally suggested I104-D Tier-2/GraalPy benchmark is **not a closure gate for I104**. No Tier-2 speedup or performance equivalence has been measured or claimed. This supersedes the earlier I104 implementation-acceptance expectation **only regarding required performance measurement**; semantic, ABI, source, error and Context obligations are unchanged.
-- The authoritative non-normative closure record is [I104 compliance evidence](../../work/I104/I104_NORMAL_CLOSURE_ENTRY_COMPLIANCE_CLOSURE_2026_10_15.md); GitHub [I104/#899](https://github.com/guillermomolina/protos/issues/899) remains the live status authority.
+- The authoritative non-normative closure record is [I104 compliance evidence](../../work/I104/I104_NORMAL_CLOSURE_ENTRY_COMPLIANCE_CLOSURE_2026_10_15.md); GitHub [I104/#899](https://github.com/protoslang/protos/issues/899) remains the live status authority.
 
 **Provenance:** original D202 approval and investigation above remain preserved as historical decisions; this dated addendum documents the owner's later and narrower acceptance instruction.

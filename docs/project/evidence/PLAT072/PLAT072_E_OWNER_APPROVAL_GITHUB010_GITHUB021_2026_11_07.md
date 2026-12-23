@@ -10,7 +10,7 @@ product revision as an implementation.
 
 ## 1. Approved candidate and scope of approval
 
-[PLAT072/#1082](https://github.com/guillermomolina/protos/issues/1082)
+[PLAT072/#1082](https://github.com/protoslang/protos/issues/1082)
 was created by the root-provisioning race found in I155/#1079. The project
 owner's next-turn reply to the **exact conditional recommendation E** was:
 **"ok apruebo la recomendación."** Candidate E was:
@@ -65,7 +65,7 @@ The published `main` baseline inspected was `398e6cb7478b0d7735ffcb6787d43c723cc
 
 The I155 **uncommitted** patch was not accessible in the published `main`
 revision and was **not** audited as if committed. The exact reported defect is
-recorded in [PLAT072/#1082](https://github.com/guillermomolina/protos/issues/1082):
+recorded in [PLAT072/#1082](https://github.com/protoslang/protos/issues/1082):
 `/proc/self/mountinfo` is sampled separately from the pinned root, with
 another pathname acquisition and later `fileKey` confirmation. An ordinary
 ancestor swap-and-restore can pair one pinned root with another root's mount

@@ -2,9 +2,9 @@
 
 ## Authority and outcome
 
-**Decision owner approval:** On 2026-11-10, after receiving the recommendation to choose D207-A and close [D207 #932](https://github.com/guillermomolina/protos/issues/932), the owner replied **“si apruebo”**. This explicitly approves **Candidate A: keep D013 unchanged**; it is not a generic instruction to adopt an unreviewed alternative.
+**Decision owner approval:** On 2026-11-10, after receiving the recommendation to choose D207-A and close [D207 #932](https://github.com/protoslang/protos/issues/932), the owner replied **“si apruebo”**. This explicitly approves **Candidate A: keep D013 unchanged**; it is not a generic instruction to adopt an unreviewed alternative.
 
-**Disposition:** NO observable semantic change, NO normative `spec/` delta, NO runtime or Standard Library modification, NO implementation issue, and no new benchmark/test. [D013 — Ordinary-slot polymorphic invocation (#171)](https://github.com/guillermomolina/protos/issues/171) remains the existing ratified authority. This record is a non-normative decision history, not a replacement for Protos specifications.
+**Disposition:** NO observable semantic change, NO normative `spec/` delta, NO runtime or Standard Library modification, NO implementation issue, and no new benchmark/test. [D013 — Ordinary-slot polymorphic invocation (#171)](https://github.com/protoslang/protos/issues/171) remains the existing ratified authority. This record is a non-normative decision history, not a replacement for Protos specifications.
 
 ## Retained semantic invariants
 
@@ -18,7 +18,7 @@
 - [D207 experimental branch commit `61006b57c9434e4a4a904ee971ae77c846c68497`](https://github.com/guillermomolina/protos/commit/61006b57c9434e4a4a904ee971ae77c846c68497) temporarily bypassed Closure `call` overrides for parenthesized calls, retaining explicit `f.call(...)` lookup; **never merged**, and not authorized as a new language contract.
 - Its owner-reported isolated TOP_LEVEL Tier-1 `After TruffleTier` comparison was **645 nodes with D013 vs 645 nodes with intrinsic direct calls**, with **55 vs 55 inclusive `InvokeClosureOneTail` ancestry nodes**. There was **no demonstrated graph reduction** in that exact workload. These are graph nodes, **not timing or throughput**; one negative test does not prove that D013 has zero cost for every possible workload.
 - [I115-C/D `e2200088d42d0d8be90626a79b373ddad64978f5`](https://github.com/guillermomolina/protos/commit/e2200088d42d0d8be90626a79b373ddad64978f5) kept D013 and was validated with maintainer-reported `make test` PASS. [Existing exact-revision evidence](../../evidence/I115/I115_CD_385_FINAL_PUBLICATION_AND_PLAT066_C_RESEARCH_HANDOFF_2026_10_19.md).
-- Independent [PERF042 #871](https://github.com/guillermomolina/protos/issues/871) and [PLAT066-C #930](https://github.com/guillermomolina/protos/issues/930) identify expensive lowerer/admission/fallback/continuation paths in historical captures that do not establish a need to remove polymorphic `call`. Work in [I115 #931](https://github.com/guillermomolina/protos/issues/931) remains independent, and experimental semantic divergence within its branch is **not** normative D013 replacement.
+- Independent [PERF042 #871](https://github.com/protoslang/protos/issues/871) and [PLAT066-C #930](https://github.com/protoslang/protos/issues/930) identify expensive lowerer/admission/fallback/continuation paths in historical captures that do not establish a need to remove polymorphic `call`. Work in [I115 #931](https://github.com/protoslang/protos/issues/931) remains independent, and experimental semantic divergence within its branch is **not** normative D013 replacement.
 
 ## GITHUB021 no-change reconciliation
 
@@ -39,4 +39,4 @@ The original D207 issue specified a broad GITHUB010 research packet (multiple la
 
 **Strongest counterargument:** dynamic late `call` lookup and invalidation can impose a real cost on particular hot paths, and this experiment cannot exclude benefit for other workloads. The current evidence does not justify replacing a valuable general rule with an exceptional Closure invocation kind. Continue investigating implementation-level costs under the existing PERF/PLAT/I115 owners where warranted; no blanket performance equivalence or future speedup is asserted.
 
-**Decision closure:** [D207 #932](https://github.com/guillermomolina/protos/issues/932) to be closed as **completed** (Candidate A, no change). [D013 #171](https://github.com/guillermomolina/protos/issues/171) remains closed and ratified.
+**Decision closure:** [D207 #932](https://github.com/protoslang/protos/issues/932) to be closed as **completed** (Candidate A, no change). [D013 #171](https://github.com/protoslang/protos/issues/171) remains closed and ratified.

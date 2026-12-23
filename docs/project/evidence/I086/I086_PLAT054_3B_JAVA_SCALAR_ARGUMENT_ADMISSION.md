@@ -4,9 +4,9 @@
 **Date:** 2026-10-08  
 **Product commit:** [`9d8fddc93594f4d73f0077a3aebe5cab8f7d8b22`](https://github.com/guillermomolina/protos/commit/9d8fddc93594f4d73f0077a3aebe5cab8f7d8b22)  
 **Commit subject:** `I086 PLAT054-3B: admit exact Java Integer and String arguments in Value.execute`  
-**Implementation issue:** [I086/#840](https://github.com/guillermomolina/protos/issues/840)  
-**Approved decision:** [PLAT054/#838](https://github.com/guillermomolina/protos/issues/838)  
-**Performance consumer:** [PERF032/#831](https://github.com/guillermomolina/protos/issues/831)  
+**Implementation issue:** [I086/#840](https://github.com/protoslang/protos/issues/840)  
+**Approved decision:** [PLAT054/#838](https://github.com/protoslang/protos/issues/838)  
+**Performance consumer:** [PERF032/#831](https://github.com/protoslang/protos/issues/831)  
 **Spec revision:** `0.1.449` (unchanged)  
 **Product version:** `0.3.284-SNAPSHOT`.
 

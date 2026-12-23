@@ -1,8 +1,8 @@
 # DIST018 — approved version-agnostic Linux Native installer investigation (2026-10-28)
 
 Status: owner-approved implementation direction; **investigation evidence only**
-Owning Issue: [DIST018 / guillermomolina/protos#981](https://github.com/guillermomolina/protos/issues/981)
-Implementation handoff: [I131 / guillermomolina/protos#982](https://github.com/guillermomolina/protos/issues/982)
+Owning Issue: [DIST018 / guillermomolina/protos#981](https://github.com/protoslang/protos/issues/981)
+Implementation handoff: [I131 / guillermomolina/protos#982](https://github.com/protoslang/protos/issues/982)
 
 ## Exact observation identities
 
@@ -77,6 +77,6 @@ No Protos language specification, implementation source, repository release, or 
 
 ## Next work
 
-[I131 / #982](https://github.com/guillermomolina/protos/issues/982) is one bounded **IMPLEMENTATION** work item in `guillermomolina/protos`, covering installer, focused tests and directly necessary first-run documentation. Its agent edits the current human-maintained checkout at HEAD; the human executor runs build/test/validation and Protos content publication. No duplicate administrative I-slices are required solely because the patch touches multiple related files.
+[I131 / #982](https://github.com/protoslang/protos/issues/982) is one bounded **IMPLEMENTATION** work item in `guillermomolina/protos`, covering installer, focused tests and directly necessary first-run documentation. Its agent edits the current human-maintained checkout at HEAD; the human executor runs build/test/validation and Protos content publication. No duplicate administrative I-slices are required solely because the patch touches multiple related files.
 
 The issue remains open until the exact implemented/published delta and its applicable human-run checks have been verified. This evidence record does not close DIST018 or I131.

@@ -1,6 +1,6 @@
 # I132-A — Protos-first Resolver and explicit name resolution (0.3.421)
 
-**Date:** 2026-10-29. **Role:** immutable, non-normative implementation/publication evidence for [I132 #990](https://github.com/guillermomolina/protos/issues/990), consuming the owner-selected D223-A1 design in [D223 #987](https://github.com/guillermomolina/protos/issues/987). Live Issue state and normative semantics remain in `guillermomolina/protos`.
+**Date:** 2026-10-29. **Role:** immutable, non-normative implementation/publication evidence for [I132 #990](https://github.com/protoslang/protos/issues/990), consuming the owner-selected D223-A1 design in [D223 #987](https://github.com/protoslang/protos/issues/987). Live Issue state and normative semantics remain in `guillermomolina/protos`.
 
 **Exact product revision:** [guillermomolina/protos@aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9](https://github.com/guillermomolina/protos/commit/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9).
 **Published commit subject:** `I132-A: implement Protos-first D223-A1 Resolver and explicit name resolution (0.3.421)`.
@@ -16,7 +16,7 @@ The 56-path product commit contains 8 specification paths, 4 Standard Library/Co
 - An authorized `lookupAddresses` produces a standard operation Future with fresh, frozen, canonical, deduplicated `IpAddress` results. At most 64 distinct addresses and 256 raw answers are admitted. `ResolutionError.kind` has exactly `noAddress`, `unavailable`, `denied` and `limit`; invalid arguments, closed use and cancellation retain their respective Future/error contracts.
 - Each Resolver has its own bounded `InetAddress` backend (at most four lazy workers and 64 queued requests), lifecycle and actor-targeted result publication. A Resolver grant binds to one Process and is retired at Process termination, failed bootstrap or provisioning-host closure. Backend workers never execute Protos guest code.
 - An `IpAddress` returned by lookup is transferable ordinary data; the live Resolver capability is not transferable to another Actor or P. Existing numeric `Network.connectTcp(IpEndpoint)`, TLS reference hostname and HTTP `Host` remain distinct. The [example](https://github.com/guillermomolina/protos/blob/aa2a8e1c8a51ae8cb5b14bf69ee3a607ce279ce9/protos/examples/io/hostname-resolution.protos) illustrates explicit composition and requires two independent host grants.
-- The explicit D122 Test Tool suite graph now registers `protos/tests/library/network/resolvers/{surface,admission,results,lifecycle}.protos` through the corpus and suite-planning sources. The published changelog records 11 Resolver logical cases under the normal `make test` Protos phase. This work does **not** purport to audit all other historical corpus paths; that separate inventory is [TEST010 #991](https://github.com/guillermomolina/protos/issues/991).
+- The explicit D122 Test Tool suite graph now registers `protos/tests/library/network/resolvers/{surface,admission,results,lifecycle}.protos` through the corpus and suite-planning sources. The published changelog records 11 Resolver logical cases under the normal `make test` Protos phase. This work does **not** purport to audit all other historical corpus paths; that separate inventory is [TEST010 #991](https://github.com/protoslang/protos/issues/991).
 
 ## Validation evidence and provenance
 
@@ -39,7 +39,7 @@ These are **human-reported gates**, not commands rerun by the documenting agent.
 
 ## D223 decision consistency: closure still gated
 
-The original D223-A1 owner approval, recorded in [D223 #987](https://github.com/guillermomolina/protos/issues/987) on 2026-10-29, selected independent Resolver authority and included this isolation invariant: `Backend and caches must not cross resolver-authority/Context domains observably.`
+The original D223-A1 owner approval, recorded in [D223 #987](https://github.com/protoslang/protos/issues/987) on 2026-10-29, selected independent Resolver authority and included this isolation invariant: `Backend and caches must not cross resolver-authority/Context domains observably.`
 
 The published `NETWORK.md` §14.9 narrows the cache guarantee to **Protos-managed** mutable cache/result state, explicitly excluding caches inside the host-authorized OS/JVM name service. This is a real observable qualification with the `InetAddress` adapter: a JVM-wide cache can influence multiple Resolver grants. The published specification changelog characterizes the qualification as owner-approved, but the available D223 approval record does not establish **separate explicit owner approval of that exact change**. Neither a passing test suite nor the product commit alone supplies that design provenance.
 

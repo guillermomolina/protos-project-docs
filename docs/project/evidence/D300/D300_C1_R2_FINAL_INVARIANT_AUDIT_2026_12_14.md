@@ -4,9 +4,9 @@ Date: 2026-12-14 (Europe/Madrid). Non-normative evidence for [selected D300-C1-R
 
 ## Approval and immutable baselines
 
-- [C1](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681094219) / [owner selection](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681177106); horizontal and vertical tabs required.
-- [R1](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681281477) / [owner selection](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681364913).
-- [R2](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7681406548) / [owner selection](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7686401791).
+- [C1](https://github.com/protoslang/protos/issues/1511#issuecomment-7681094219) / [owner selection](https://github.com/protoslang/protos/issues/1511#issuecomment-7681177106); horizontal and vertical tabs required.
+- [R1](https://github.com/protoslang/protos/issues/1511#issuecomment-7681281477) / [owner selection](https://github.com/protoslang/protos/issues/1511#issuecomment-7681364913).
+- [R2](https://github.com/protoslang/protos/issues/1511#issuecomment-7681406548) / [owner selection](https://github.com/protoslang/protos/issues/1511#issuecomment-7686401791).
 - Product 3e1625d67dbcdb026cc7032ab7e7833b794ff080; application fe89f1612145f3472bedcb905f43e0e56ca2ee6c; project-record baseline 3cc6c418811524e2f0f156ba223fed5ff3aa3c55. All three heads rechecked before publication; no changes relative to research.
 - TOOL019 #1465 is completed, application PR #2 integrated, not reopened. Existing I197–I211 capabilities remain independent baseline evidence, not D300 acceptance.
 

@@ -4,7 +4,7 @@ Date: 2026-12-05.
 
 ## Publication and custody
 
-- Work item: [PERF061 #1294](https://github.com/guillermomolina/protos/issues/1294).
+- Work item: [PERF061 #1294](https://github.com/protoslang/protos/issues/1294).
 - [Merged PR #1298](https://github.com/guillermomolina/protos/pull/1298), merged at 07:37:18 UTC.
 - PROTOS_REVISION: [6ed554617458cd80acb09b743aa42d5a2b4631ea](https://github.com/guillermomolina/protos/commit/6ed554617458cd80acb09b743aa42d5a2b4631ea).
 - Final PR head: 2594de2b0a36a528e0a06a7cc54080a872be9270; merge first parent/base: 2abb86aae25e41b03cfc82102f40f85c07a7b5cf.
@@ -35,7 +35,7 @@ Maintainer-executed local Scanner test on the main-based candidate before public
 
 Generated serializer replay PASS for the principal group and all four independent selected-callback groups. The latter each contain one root, with respectively 9/6/6/6 distinct local indices and 43/34/24/24 instructions, zero roots outside the observed graph.
 
-Historical diagnostic on rebased i190-b 29a246ed8 used a different, 428-line Scanner source (main Scanner was 281 lines at investigation). It reported 5888 physical roots, 68338 locals, 472213 instructions, 5805 roots outside the observed graph, and overflow at unsigned-short local ID 65536 during serializer traversal. See [PLAT083 root graph evidence](https://github.com/guillermomolina/protos/issues/1241#issuecomment-7431829706). These counts are not an identical-input BEFORE/AFTER comparison; do not claim a measured reduction percentage, runtime speedup, or proof of arbitrary dead code. The graph follows explicit observed root/plan/cell references; local indices are not exact serialized local-allocation event counts. Serializer callbacks use placeholder bytes, not a reconstructible artifact.
+Historical diagnostic on rebased i190-b 29a246ed8 used a different, 428-line Scanner source (main Scanner was 281 lines at investigation). It reported 5888 physical roots, 68338 locals, 472213 instructions, 5805 roots outside the observed graph, and overflow at unsigned-short local ID 65536 during serializer traversal. See [PLAT083 root graph evidence](https://github.com/protoslang/protos/issues/1241#issuecomment-7431829706). These counts are not an identical-input BEFORE/AFTER comparison; do not claim a measured reduction percentage, runtime speedup, or proof of arbitrary dead code. The graph follows explicit observed root/plan/cell references; local indices are not exact serialized local-allocation event counts. Serializer callbacks use placeholder bytes, not a reconstructible artifact.
 
 ## Acceptance
 
@@ -45,4 +45,4 @@ Historical diagnostic on rebased i190-b 29a246ed8 used a different, 428-line Sca
 
 ## Disposition
 
-PERF061 is integrated and the leaf issue was automatically closed by the merged PR. Retain closure for the independently published general compiler fix. [PLAT083 #1241](https://github.com/guillermomolina/protos/issues/1241) and [I190 #1249](https://github.com/guillermomolina/protos/issues/1249) remain open: integrate the fix into i190-b and repeat the real Scanner and inventory traversal on that exact source revision; full bootstrap artifact reconstruction and deserialization remain separate gates. The historical i190-b overflow is not yet independently revalidated on that branch. No new decision or release asserted.
+PERF061 is integrated and the leaf issue was automatically closed by the merged PR. Retain closure for the independently published general compiler fix. [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241) and [I190 #1249](https://github.com/protoslang/protos/issues/1249) remain open: integrate the fix into i190-b and repeat the real Scanner and inventory traversal on that exact source revision; full bootstrap artifact reconstruction and deserialization remain separate gates. The historical i190-b overflow is not yet independently revalidated on that branch. No new decision or release asserted.

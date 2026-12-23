@@ -5,9 +5,9 @@
 ## Revision identity and primary sources
 
 - **Protos source inspection baseline:** [`guillermomolina/protos@73bd9fe913421ff493146b546869f9a1f0d2b34e`](https://github.com/guillermomolina/protos/commit/73bd9fe913421ff493146b546869f9a1f0d2b34e) (`main` at the read-only review on 2026-10-31).
-- **Owning incubator:** [INC002 — Protos as an interactive Unix shell and Bash alternative, #1004](https://github.com/guillermomolina/protos/issues/1004).
-- **New design investigation:** [D229 — External OS process execution capability and lifecycle contract, #1008](https://github.com/guillermomolina/protos/issues/1008).
-- **New library work item:** [LIB027 — Protos-first external commands and byte-pipeline composition, #1009](https://github.com/guillermomolina/protos/issues/1009).
+- **Owning incubator:** [INC002 — Protos as an interactive Unix shell and Bash alternative, #1004](https://github.com/protoslang/protos/issues/1004).
+- **New design investigation:** [D229 — External OS process execution capability and lifecycle contract, #1008](https://github.com/protoslang/protos/issues/1008).
+- **New library work item:** [LIB027 — Protos-first external commands and byte-pipeline composition, #1009](https://github.com/protoslang/protos/issues/1009).
 - **Owner instruction:** create separate issues for steps **1** (external-execution capability contract) and **2** (Protos-first command/pipeline library), and retain steps **3** (shell syntactic sugar) and **4** (shell/Protos grammar/template integration) in INC002 **until 1 and 2 are resolved**. This instruction authorizes issue allocation and coordination, not a particular implementation or architecture.
 - **Applicable process rules:** [`AGENTS.md`](https://github.com/guillermomolina/protos/blob/73bd9fe913421ff493146b546869f9a1f0d2b34e/AGENTS.md), [`AGENTS.work/DESIGN.md`](https://github.com/guillermomolina/protos/blob/73bd9fe913421ff493146b546869f9a1f0d2b34e/AGENTS.work/DESIGN.md), [`AGENTS.work/LIBRARY.md`](https://github.com/guillermomolina/protos/blob/73bd9fe913421ff493146b546869f9a1f0d2b34e/AGENTS.work/LIBRARY.md), [`AGENTS.work/INCUBATOR.md`](https://github.com/guillermomolina/protos/blob/73bd9fe913421ff493146b546869f9a1f0d2b34e/AGENTS.work/INCUBATOR.md), and [`AGENTS.work/COORDINATION.md`](https://github.com/guillermomolina/protos/blob/73bd9fe913421ff493146b546869f9a1f0d2b34e/AGENTS.work/COORDINATION.md).
 
@@ -25,10 +25,10 @@ This is a **document/source inspection and coordination record**, not a proof fr
 
 | Step | Formal owner | Scope | Recorded coordination state | Gate |
 | --- | --- | --- | --- | --- |
-| 1 | [D229 #1008](https://github.com/guillermomolina/protos/issues/1008) | Compare and select explicit external-OS-execution authority and child lifecycle/streams contract | `family:D`, `status:inbox`, open, unapproved | Exact design packet, owner selection and required durable ratification; **then** independent authorized capability implementation |
-| 2 | [LIB027 #1009](https://github.com/guillermomolina/protos/issues/1009) | Optional Protos-first commands and streaming byte pipeline composition | `family:LIB`, `status:blocked`, open | Approved D229 semantics, working verified execution backend, resolution of any additional observable library contract |
-| 3 | [INC002 #1004](https://github.com/guillermomolina/protos/issues/1004) | Explore `ls -l`-simple command and pipeline desugaring into ordinary Protos calls | Incubator only; no syntax chosen | Return after steps 1 and 2 |
-| 4 | [INC002 #1004](https://github.com/guillermomolina/protos/issues/1004) | Compare explicit parser modes versus embedded Protos blocks/template-style grammar integration | Incubator only; no parser mode or delimiter chosen | Return after steps 1 and 2 |
+| 1 | [D229 #1008](https://github.com/protoslang/protos/issues/1008) | Compare and select explicit external-OS-execution authority and child lifecycle/streams contract | `family:D`, `status:inbox`, open, unapproved | Exact design packet, owner selection and required durable ratification; **then** independent authorized capability implementation |
+| 2 | [LIB027 #1009](https://github.com/protoslang/protos/issues/1009) | Optional Protos-first commands and streaming byte pipeline composition | `family:LIB`, `status:blocked`, open | Approved D229 semantics, working verified execution backend, resolution of any additional observable library contract |
+| 3 | [INC002 #1004](https://github.com/protoslang/protos/issues/1004) | Explore `ls -l`-simple command and pipeline desugaring into ordinary Protos calls | Incubator only; no syntax chosen | Return after steps 1 and 2 |
+| 4 | [INC002 #1004](https://github.com/protoslang/protos/issues/1004) | Compare explicit parser modes versus embedded Protos blocks/template-style grammar integration | Incubator only; no parser mode or delimiter chosen | Return after steps 1 and 2 |
 
 A thin syntax layer and template-like delimiters are **not competing backend execution mechanisms**: one determines lowering to ordinary Protos library calls; the other determines the language/grammar boundary. Neither is an approved change.
 

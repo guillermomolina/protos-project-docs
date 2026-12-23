@@ -4,7 +4,7 @@ Date: 2026-12-05
 
 ## Publication identity
 
-- Owning issue: [PERF060 #1291](https://github.com/guillermomolina/protos/issues/1291).
+- Owning issue: [PERF060 #1291](https://github.com/protoslang/protos/issues/1291).
 - Integrated [PR #1297](https://github.com/guillermomolina/protos/pull/1297) at 07:07:31 UTC.
 - Product revision: [2abb86aae25e41b03cfc82102f40f85c07a7b5cf](https://github.com/guillermomolina/protos/commit/2abb86aae25e41b03cfc82102f40f85c07a7b5cf).
 - PR head: 97383a9729949ab6e5ae05c5de6d4f2a30799b77; base: c647f157a158aaa7a18efff6b305d35e1e5184cc.

@@ -1,7 +1,7 @@
 # D270-D — Comparative research and owner approval evidence
 
 2026-11-26. Non-normative selection evidence, not final ratification.
-[D270 #1201](https://github.com/guillermomolina/protos/issues/1201), [I184 #1204](https://github.com/guillermomolina/protos/issues/1204).
+[D270 #1201](https://github.com/protoslang/protos/issues/1201), [I184 #1204](https://github.com/protoslang/protos/issues/1204).
 Intake baseline PROTOS_REVISION=1afc4ceeb4b6df9878fb2d2f168235277f8e7e70 (issue-declared; main reads were not pinned to this revision).
 Owner's active-interaction response to the presented D270-D recommendation: “ok aprubeo la recomendación.” The same message authorizes direct bounded publication to this repository. Approval does not cover unpresented boundary decisions.
 

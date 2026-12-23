@@ -4,7 +4,7 @@
 
 The owner explicitly selected **A** in the ongoing D254 conversation: “ok elijo A para [D254 … #1103] (que es sin cambios)” and authorized live GitHub issue coordination and commit/push of durable documentation in `guillermomolina/protos-project-docs`.
 
-The selected option is the exact A candidate already published in [D254 #1103](https://github.com/guillermomolina/protos/issues/1103): retain mandatory `InvalidReturn` for escaped and foreign-Task homes, without changed semantics. This record documents that approval, not a claim that the originally requested exhaustive GITHUB010 comparative study or 12-dimensional scoring was performed in this action.
+The selected option is the exact A candidate already published in [D254 #1103](https://github.com/protoslang/protos/issues/1103): retain mandatory `InvalidReturn` for escaped and foreign-Task homes, without changed semantics. This record documents that approval, not a claim that the originally requested exhaustive GITHUB010 comparative study or 12-dimensional scoring was performed in this action.
 
 ## Evidence inspected
 
@@ -34,7 +34,7 @@ The selected option is the exact A candidate already published in [D254 #1103](h
 
 ## Implementation boundary and validation
 
-[I115 #931](https://github.com/guillermomolina/protos/issues/931) must separately restore the already specified behavior if its implementation diverges. D254-A does not certify its regression status. No builds, tests, runtime validation, or performance measurements were executed for this documentary decision. Closing D254 signifies **owner-settled no-change design**, not an implementation test pass.
+[I115 #931](https://github.com/protoslang/protos/issues/931) must separately restore the already specified behavior if its implementation diverges. D254-A does not certify its regression status. No builds, tests, runtime validation, or performance measurements were executed for this documentary decision. Closing D254 signifies **owner-settled no-change design**, not an implementation test pass.
 
 ## Prior-art distinction retained, not adopted
 

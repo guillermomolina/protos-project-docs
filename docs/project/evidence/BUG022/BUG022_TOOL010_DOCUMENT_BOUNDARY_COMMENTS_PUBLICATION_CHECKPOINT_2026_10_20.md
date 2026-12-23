@@ -3,7 +3,7 @@
 Date: 2026-10-20
 
 This revision-pinned, non-normative evidence record concerns
-[BUG022 / guillermomolina/protos#860](https://github.com/guillermomolina/protos/issues/860).
+[BUG022 / guillermomolina/protos#860](https://github.com/protoslang/protos/issues/860).
 The Issue is the live closure/status authority; this record does not redefine D183
 formatting policy, PLAT050 tooling architecture, or Protos semantics.
 

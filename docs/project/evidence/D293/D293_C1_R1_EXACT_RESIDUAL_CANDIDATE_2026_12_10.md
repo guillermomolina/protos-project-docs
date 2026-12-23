@@ -1,6 +1,6 @@
 ## D293-C1-R1 — Exact residual candidate for owner selection (2026-12-10)
 
-**Proposal, not ratification.** Direction C1 was expressly approved in the active conversation and recorded in [the direction checkpoint](https://github.com/guillermomolina/protos/issues/1440#issuecomment-7582801790). Exact selection is requested only for the following numbered clauses. Product baseline [d41399fc898b8c35c39624a5f9ebcbbd580784b6](https://github.com/guillermomolina/protos/commit/d41399fc898b8c35c39624a5f9ebcbbd580784b6).
+**Proposal, not ratification.** Direction C1 was expressly approved in the active conversation and recorded in [the direction checkpoint](https://github.com/protoslang/protos/issues/1440#issuecomment-7582801790). Exact selection is requested only for the following numbered clauses. Product baseline [d41399fc898b8c35c39624a5f9ebcbbd580784b6](https://github.com/guillermomolina/protos/commit/d41399fc898b8c35c39624a5f9ebcbbd580784b6).
 
 ### 1. Common widgets and compatibility
 

@@ -1,14 +1,14 @@
 # D220 — Portable TLS: comparative evidence and approved initial scope (2026-10-28)
 
 **Kind:** non-normative D220 research / owner-scope checkpoint; **NOT an exact public-API ratification**.
-**Issue:** https://github.com/guillermomolina/protos/issues/975
+**Issue:** https://github.com/protoslang/protos/issues/975
 **Product source baseline:** [guillermomolina/protos@7f3113ad5c29a15584053c6440640bff6911e60a](https://github.com/guillermomolina/protos/commit/7f3113ad5c29a15584053c6440640bff6911e60a).
 **Documentation source baseline before this evidence:** guillermomolina/protos-project-docs@7377dbb53b68c5220d1cf477d28a9d7e0afdf774.
 **Execution:** GitHub/repository-source and primary-publication research only; no local commands, builds, tests, product source edits or normative specification publication. No native/JVM proof-of-concept has been executed.
 
 ## 1. Precisely approved and not approved (GITHUB021)
 
-**Earlier owner approval (active discussion, 2026-10-28):** “ok apruebo este esquema”, already documented on [D220 comment #6463516876](https://github.com/guillermomolina/protos/issues/975#issuecomment-6463516876).
+**Earlier owner approval (active discussion, 2026-10-28):** “ok apruebo este esquema”, already documented on [D220 comment #6463516876](https://github.com/protoslang/protos/issues/975#issuecomment-6463516876).
 
 Approved architectural invariants:
 1. Protos defines portable TLS public behavior, authentication and trust semantics; PLAT/JSSE defaults do not define them.

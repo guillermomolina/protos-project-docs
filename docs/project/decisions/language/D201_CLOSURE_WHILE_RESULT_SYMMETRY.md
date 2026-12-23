@@ -1,9 +1,9 @@
 # D201 — Closure loop result symmetry: `whileTrue` / `while`
 
 **Status:** RATIFIED — owner explicitly approved Candidate D on 2026-10-13 following a second adversarial falsification.
-**Live authority:** [D201/#882](https://github.com/guillermomolina/protos/issues/882).
+**Live authority:** [D201/#882](https://github.com/protoslang/protos/issues/882).
 **Evidence:** [Comparative survey, GITHUB010 matrix, and falsification](../../evidence/D201/D201_LOOP_RESULT_SYMMETRY_EVIDENCE_2026_10_13.md).
-**Related independent decision:** [D200/#880](https://github.com/guillermomolina/protos/issues/880), additive Boolean `if`/`else` ratified; its implementation I097 is independent.
+**Related independent decision:** [D200/#880](https://github.com/protoslang/protos/issues/880), additive Boolean `if`/`else` ratified; its implementation I097 is independent.
 **Observed product HEAD at publication research:** [8f7e5ea5b7ad75f8052adf7ce51945539348b4a1](https://github.com/guillermomolina/protos/commit/8f7e5ea5b7ad75f8052adf7ce51945539348b4a1). This is provenance, NOT a required implementation checkout.
 **Authority boundary:** this is non-normative ratification history. Normative changes belong exclusively to `guillermomolina/protos/spec/`; product implementation and tests have not occurred under D201.
 

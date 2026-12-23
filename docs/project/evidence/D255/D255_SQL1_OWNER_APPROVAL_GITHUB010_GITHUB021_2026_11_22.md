@@ -1,9 +1,9 @@
 # D255-SQL1 — Exact owner approval, comparative evidence and GITHUB021 reconciliation
 
 **Date:** 2026-11-22  
-**Live decision:** [D255 #1107](https://github.com/guillermomolina/protos/issues/1107)  
+**Live decision:** [D255 #1107](https://github.com/protoslang/protos/issues/1107)  
 **Ratified record:** [D255-SQL1](../../decisions/language/D255_SQL1_REALWORLD_SQLITE_SINGLE_AUTHORITY_RATIFIED_2026_11_22.md)  
-**Implementation target:** [I153 #1068](https://github.com/guillermomolina/protos/issues/1068) / [RealWorld application](https://github.com/guillermomolina/protos-realworld-example-app)
+**Implementation target:** [I153 #1068](https://github.com/protoslang/protos/issues/1068) / [RealWorld application](https://github.com/guillermomolina/protos-realworld-example-app)
 
 ## 1. Exact approval and revisions
 
@@ -129,4 +129,4 @@ SQLite primary-source constraints were verified against [SQLite transactions](ht
 `SQL1_APPLICATION_TESTS_EXECUTED=NO`  
 `REQUIRED_DURABLE_PUBLICATION=REQUIRES_PUBLISHED_REVISION_RECHECK`
 
-When this evidence and the canonical decision are published, pin their exact `PROJECT_RECORD_REVISION` to [D255 #1107](https://github.com/guillermomolina/protos/issues/1107) and re-read both records before closing D255 `completed`. I153 remains separately open. A direct GitHub documentation publication creates its own revision; the source file cannot self-certify its future commit hash.
+When this evidence and the canonical decision are published, pin their exact `PROJECT_RECORD_REVISION` to [D255 #1107](https://github.com/protoslang/protos/issues/1107) and re-read both records before closing D255 `completed`. I153 remains separately open. A direct GitHub documentation publication creates its own revision; the source file cannot self-certify its future commit hash.

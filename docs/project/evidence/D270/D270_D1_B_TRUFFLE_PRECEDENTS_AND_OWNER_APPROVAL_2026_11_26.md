@@ -1,8 +1,8 @@
 # D270-D1-B — Exact cutover refinement, Truffle precedents and owner approval
 
 Date: 2026-11-26. Non-normative decision evidence, not implementation or completed ratification.
-- [D270 #1201](https://github.com/guillermomolina/protos/issues/1201)
-- [I184 #1204](https://github.com/guillermomolina/protos/issues/1204)
+- [D270 #1201](https://github.com/protoslang/protos/issues/1201)
+- [I184 #1204](https://github.com/protoslang/protos/issues/1204)
 - [Selected D270-D contract](../../decisions/language/D270_D_EXPLICIT_TCP_TRANSPORT_ABORT_SELECTED_2026_11_26.md)
 - [Earlier comparative evidence](D270_D_GITHUB010_GITHUB021_OWNER_APPROVAL_2026_11_26.md)
 - [Pinned backend review](D270_D_REVISION_BOUND_TCP_BACKEND_AND_NORMATIVE_BOUNDARY_REVIEW_2026_11_26.md)

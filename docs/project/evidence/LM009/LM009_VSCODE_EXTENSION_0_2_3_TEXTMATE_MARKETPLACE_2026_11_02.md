@@ -8,9 +8,9 @@
 
 | Field | Evidence |
 | --- | --- |
-| Protos audit work | [AUD022 / guillermomolina/protos#1035](https://github.com/guillermomolina/protos/issues/1035) |
-| Editor maturity/distribution work | [LM009 / #288](https://github.com/guillermomolina/protos/issues/288), [LM009-I / #474](https://github.com/guillermomolina/protos/issues/474) |
-| Shared TextMate authority | [D175 / #523](https://github.com/guillermomolina/protos/issues/523) |
+| Protos audit work | [AUD022 / guillermomolina/protos#1035](https://github.com/protoslang/protos/issues/1035) |
+| Editor maturity/distribution work | [LM009 / #288](https://github.com/protoslang/protos/issues/288), [LM009-I / #474](https://github.com/protoslang/protos/issues/474) |
+| Shared TextMate authority | [D175 / #523](https://github.com/protoslang/protos/issues/523) |
 | Extension fix | [BUG002 / guillermomolina/protos-vscode-extension#4](https://github.com/guillermomolina/protos-vscode-extension/issues/4), closed completed |
 | Extension repository | `guillermomolina/protos-vscode-extension` |
 | Published extension source revision | [`82ceb83872b3ef25362b4b817352b088d21cee59`](https://github.com/guillermomolina/protos-vscode-extension/commit/82ceb83872b3ef25362b4b817352b088d21cee59) |
@@ -28,7 +28,7 @@ The GitHub `main` reference for the extension was checked to point to the exact 
 - Reconciled `.vscodeignore` and packaging validation so `*.vsix.sha256` files are excluded from VSIX payloads.
 - Deliberately **retained** broad non-normative TextMate symbolic-operator highlighting. A colored invalid run is not a parser acceptance claim. No second parser or source-semantic authority was introduced.
 
-The website must continue to consume the shared grammar from an **exact extension commit**, as required by [D175](https://github.com/guillermomolina/protos/issues/523). This record does not assert that the website pin has been updated.
+The website must continue to consume the shared grammar from an **exact extension commit**, as required by [D175](https://github.com/protoslang/protos/issues/523). This record does not assert that the website pin has been updated.
 
 ## Reported validation and limitations
 

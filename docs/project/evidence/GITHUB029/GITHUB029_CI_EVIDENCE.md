@@ -2,7 +2,7 @@
 
 ## Publication and validation
 
-- Issue: [#1305](https://github.com/guillermomolina/protos/issues/1305).
+- Issue: [#1305](https://github.com/protoslang/protos/issues/1305).
 - Integrated PR: [#1307](https://github.com/guillermomolina/protos/pull/1307), merged 2026-12-05 at 09:21:31 UTC.
 - PROTOS_REVISION: `3c90223c1e7bd138cc1f4c6bd688d841dd4246e5`.
 - PR head: `1a3612d2f011457d8cdbb004e52e7d4f9652ddbf`; validated merge candidate: `dac068bf4304fbaa40a464ed7912844ded147da7` (revision-bound aggregate artifact).

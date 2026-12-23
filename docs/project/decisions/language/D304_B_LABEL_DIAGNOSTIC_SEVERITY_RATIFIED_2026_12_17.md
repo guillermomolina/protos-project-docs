@@ -2,8 +2,8 @@
 
 Owner-selected and ratified design, 2026-12-17. Durable non-normative decision record. The normative reconciliation and implementation remain to be delivered in Protos under LIB035; this document does not itself change the specifications.
 
-- Owning decision: [D304 #1552](https://github.com/guillermomolina/protos/issues/1552) (Part B; Parts A and C ratified separately).
-- Triggering work: [LIB035 #1551](https://github.com/guillermomolina/protos/issues/1551).
+- Owning decision: [D304 #1552](https://github.com/protoslang/protos/issues/1552) (Part B; Parts A and C ratified separately).
+- Triggering work: [LIB035 #1551](https://github.com/protoslang/protos/issues/1551).
 - Exact selection target: [Part B packet at e02cee6c](https://github.com/guillermomolina/protos-project-docs/blob/e02cee6cf2b6f46e74f5f70dfa79b7b5114657d8/docs/project/work/D304/D304_B_LABEL_DIAGNOSTIC_SEVERITY_PACKET.md), section 6, candidate B1.
 
 ## Approval and precedence

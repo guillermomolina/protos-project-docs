@@ -1,6 +1,6 @@
 # LIB025 — Final closure of the Protos HTTP/1.1 single-request server (0.3.404)
 
-Date: 2026-10-25. Durable non-normative closure evidence for [LIB025 #962](https://github.com/guillermomolina/protos/issues/962), following the published 0.3.404 server and D215 specification 0.1.472 error-precedence reconciliation. The user/project owner has explicitly confirmed that **both `make test` and `make check` passed**. No commands or tests are run by this documentation agent.
+Date: 2026-10-25. Durable non-normative closure evidence for [LIB025 #962](https://github.com/protoslang/protos/issues/962), following the published 0.3.404 server and D215 specification 0.1.472 error-precedence reconciliation. The user/project owner has explicitly confirmed that **both `make test` and `make check` passed**. No commands or tests are run by this documentation agent.
 
 ## Revision-bound closure identity
 
@@ -40,7 +40,7 @@ No runtime changes were needed in the normative correction; the 0.3.404 implemen
 
 The maintainer reported after the 0.3.404 product publication that all local tests passed and `git diff --check` was clean. In a later explicit response to the exact acceptance-gate question, the maintainer confirmed **yes, both `make test` and `make check` had passed**. This is the project's authorized human-executor summary of the integrated gate; no full console transcript, per-test log, independent agent test execution or second post-version-bump run is claimed.
 
-Therefore the original [LIB025 #962](https://github.com/guillermomolina/protos/issues/962) full public-server acceptance, normative error-precedence reconciliation, revision-pinned evidence and integrated human validation are complete. Formal closure as `completed` is now justified; future HTTP client, TLS, listening-server composition and multi-request hosting are outside this Issue rather than hidden unfinished slices.
+Therefore the original [LIB025 #962](https://github.com/protoslang/protos/issues/962) full public-server acceptance, normative error-precedence reconciliation, revision-pinned evidence and integrated human validation are complete. Formal closure as `completed` is now justified; future HTTP client, TLS, listening-server composition and multi-request hosting are outside this Issue rather than hidden unfinished slices.
 
 ## Historical evidence retained
 

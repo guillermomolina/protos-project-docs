@@ -1,9 +1,9 @@
 # D279 — C2-R2: Strict observation for confined live read-only Filesystem grants
 
-**Status: owner-selected and durably ratified design, 2026-12-07.** Normative reconciliation and implementation remain pending together in [I193 #1372](https://github.com/guillermomolina/protos/issues/1372). [BUG052 #1370](https://github.com/guillermomolina/protos/issues/1370) is diagnostic provenance, not the implementation owner. This record is non-normative; the owning specification is `spec/io/FILESYSTEM.md`.
+**Status: owner-selected and durably ratified design, 2026-12-07.** Normative reconciliation and implementation remain pending together in [I193 #1372](https://github.com/protoslang/protos/issues/1372). [BUG052 #1370](https://github.com/protoslang/protos/issues/1370) is diagnostic provenance, not the implementation owner. This record is non-normative; the owning specification is `spec/io/FILESYSTEM.md`.
 > **Current disposition (2026-12-07):** [D280-P1](D280_P1_PORTABLE_FILESYSTEM_AUTHORITY_RATIFIED_2026_12_07.md) explicitly supersedes the mandatory reinforced native fixture acquisition, descendant-mount exclusion and per-Case Landlock/worker requirements for ordinary external-project fixtures. This record remains the original D279 approval evidence; its other guarantees are preserved as reconciled in D280. Normative reconciliation and implementation remain pending in I193. Do not implement the superseded reinforced fixture route from the historical text below.
 
-- Decision: [D279 #1371](https://github.com/guillermomolina/protos/issues/1371).
+- Decision: [D279 #1371](https://github.com/protoslang/protos/issues/1371).
 - Approval provenance: after the initial C2-R1 evaluation and further investigation of native root custody, the project owner expressly stated **"apruebo D279-C2-R2"** on 2026-12-07 and authorized Issue updates and direct publication in this repository. Approval is of the exact refined semantic contract, not a concrete Java patch.
 - [Research, counterexamples, reproduction, and invariant review](../../evidence/D279/D279_C2_R2_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md).
 - Product research baseline: [52c37d8a8bff0ec602657579ee1e5b43498148e3](https://github.com/guillermomolina/protos/commit/52c37d8a8bff0ec602657579ee1e5b43498148e3). No implementation or validation of C2-R2 is attributed to that revision.

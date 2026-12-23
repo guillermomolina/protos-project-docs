@@ -2,7 +2,7 @@
 
 Date: 2026-11-28.
 
-This is non-normative downstream consumer-product evidence, following the historical DIST014 / [Protos #810](https://github.com/guillermomolina/protos/issues/810) workflow. It does not reopen DIST014 or allocate a new formal work identifier. Related completed work: [DIST027 #1219](https://github.com/guillermomolina/protos/issues/1219), [DIST028 #1226](https://github.com/guillermomolina/protos/issues/1226), and [extension REL002 #7](https://github.com/guillermomolina/protos-vscode-extension/issues/7).
+This is non-normative downstream consumer-product evidence, following the historical DIST014 / [Protos #810](https://github.com/protoslang/protos/issues/810) workflow. It does not reopen DIST014 or allocate a new formal work identifier. Related completed work: [DIST027 #1219](https://github.com/protoslang/protos/issues/1219), [DIST028 #1226](https://github.com/protoslang/protos/issues/1226), and [extension REL002 #7](https://github.com/guillermomolina/protos-vscode-extension/issues/7).
 
 ## Verified published coordinates
 

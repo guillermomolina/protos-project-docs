@@ -4,7 +4,7 @@ Date: 2026-12-12. Historical, non-normative implementation evidence.
 
 ## Publication identity
 
-- Owning issue: [I208 #1464](https://github.com/guillermomolina/protos/issues/1464), closed as completed on merge of [PR #1482](https://github.com/guillermomolina/protos/pull/1482) at 19:31:07 UTC.
+- Owning issue: [I208 #1464](https://github.com/protoslang/protos/issues/1464), closed as completed on merge of [PR #1482](https://github.com/guillermomolina/protos/pull/1482) at 19:31:07 UTC.
 - Published revision: [506a12257ce8afa541cfd869ef08dd9080b3a2a2](https://github.com/guillermomolina/protos/commit/506a12257ce8afa541cfd869ef08dd9080b3a2a2); PR head: `a339a3f360cf54766fc04d4690b138fe273fd16e`.
 - Selected scope: D294-C1-R3 clauses 1–2 and R4. D294's later application-specific reconsideration does not reopen these library contracts.
 - Development version: 0.4.287-SNAPSHOT; implementation and specification pending fragments retain the release-cycle policy.
@@ -57,6 +57,6 @@ Earlier Native samples for the corresponding ASCII first draw and middle revisio
 ## Coordination
 
 - I208 is completed, without an outstanding review gate.
-- [I209 #1471](https://github.com/guillermomolina/protos/issues/1471): the sole unfinished I208 implementation prerequisite is satisfied, including R4. D295 remains approved; I209 can be released without changing its selected contract.
-- [TOOL019 #1465](https://github.com/guillermomolina/protos/issues/1465): I207 and I208 library prerequisites are complete. Remains blocked by the open application-specific [D294 #1462](https://github.com/guillermomolina/protos/issues/1462) reconsideration; no bundled command, alternative launch path or application scope has been approved here.
+- [I209 #1471](https://github.com/protoslang/protos/issues/1471): the sole unfinished I208 implementation prerequisite is satisfied, including R4. D295 remains approved; I209 can be released without changing its selected contract.
+- [TOOL019 #1465](https://github.com/protoslang/protos/issues/1465): I207 and I208 library prerequisites are complete. Remains blocked by the open application-specific [D294 #1462](https://github.com/protoslang/protos/issues/1462) reconsideration; no bundled command, alternative launch path or application scope has been approved here.
 - Native dependency and Project-field mutation are not exposed by the available connector; this evidence does not claim their verification or mutation. Live issue state remains authoritative.

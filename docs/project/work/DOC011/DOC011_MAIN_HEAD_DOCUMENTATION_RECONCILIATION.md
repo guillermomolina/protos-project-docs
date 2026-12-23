@@ -1,8 +1,8 @@
 # DOC011 — Main-HEAD learning-material reconciliation publication
 
 Date: 2026-10-22  
-Live issue: https://github.com/guillermomolina/protos/issues/952  
-Release parent: https://github.com/guillermomolina/protos/issues/951
+Live issue: https://github.com/protoslang/protos/issues/952  
+Release parent: https://github.com/protoslang/protos/issues/951
 
 ## Exact product publication
 

@@ -1,7 +1,7 @@
 # D259 — Explicit trusted native FFM library authorization (B2+A)
 
 **Decision status:** OWNER-APPROVED, RATIFIED DESIGN SELECTION (2026-11-21); **NOT** a claim that the Protos normative specification, CLI, provider implementation, or tests for D259 have been published.
-**Canonical live issue:** [D259 #1139](https://github.com/guillermomolina/protos/issues/1139).
+**Canonical live issue:** [D259 #1139](https://github.com/protoslang/protos/issues/1139).
 **Owner approval provenance:** The owner first selected candidate B (reusable generic trusted-in-process FFM provider), then approved the B2 host-configuration direction; expressly clarified that permitting a native library means accepting **all risks** of executing it in process; after a comparison of the remaining A/B/C configuration alternatives, explicitly replied **“si apruebo A”** to option A — an explicit `alias=native-target` mapping. These are separate, cumulative approvals, not approval of automatic naming or blanket unrestricted libraries.
 **Inspected Protos baseline:** [`2df251847ead94012f8d5a87c2b81d2d981882c7`](https://github.com/guillermomolina/protos/commit/2df251847ead94012f8d5a87c2b81d2d981882c7) on `main` (2026-11-21). The baseline still has the SQLite-specific FFM provider policy and **does not implement D259**.
 **Revision-bound evidence and handoff:** [D259 approval, source, and handoff audit](../../evidence/D259/D259_B2_A_OWNER_APPROVAL_SOURCE_AND_HANDOFF_2026_11_21.md).

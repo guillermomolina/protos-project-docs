@@ -1,7 +1,7 @@
 # PERF042-B — Published fused definition-keyed direct Closure Call0/Call1
 
 Date: 2026-10-11
-Formal owner: [PERF042/#871](https://github.com/guillermomolina/protos/issues/871)
+Formal owner: [PERF042/#871](https://github.com/protoslang/protos/issues/871)
 Classification: **published implementation checkpoint with maintainer-reported human validation; not compiled-graph or performance closure**
 Product commit: [`1c414e08fefc2378b828bba7be7d263ea32e10ce`](https://github.com/guillermomolina/protos/commit/1c414e08fefc2378b828bba7be7d263ea32e10ce)
 Product parent: `ced3746f9664ec5ceb562461c077bdf0627e5663`
@@ -66,13 +66,13 @@ The bounded PERF042-B source change is published with maintainer-reported green 
 
 Next, perform one revision-pinned post-publication measurement in `guillermomolina/protos-benchmarks` for exact product commit `1c414e08fefc2378b828bba7be7d263ea32e10ce` and a clean, identified harness revision, preserving the existing comparable runner policy. Require canonical `primitive-closure-call` correctness and workload equivalence first. Establish an admitted stable **standalone final-tier Tier-2** graph, or an independently actionable verified compiler-admission blocker. Retain root/tier/inlining/deopt details, exact nodes/invokes/`FrameState`/`IfNode` counts and an appropriate A/B timing comparison with pinned versions and same-policy GraalJS/GraalPy.
 
-Report what graph edges and physical costs actually survive rather than asserting that the identity PIC accounts for all 4,533 historical nodes. Publish evidence to `protos-benchmarks`, then the durable causal/conclusion record here, and update [PERF042/#871](https://github.com/guillermomolina/protos/issues/871). Close the parent issue only if its complete original acceptance criteria are met.
+Report what graph edges and physical costs actually survive rather than asserting that the identity PIC accounts for all 4,533 historical nodes. Publish evidence to `protos-benchmarks`, then the durable causal/conclusion record here, and update [PERF042/#871](https://github.com/protoslang/protos/issues/871). Close the parent issue only if its complete original acceptance criteria are met.
 
 ## 6. Sources read for this checkpoint
 
 - Exact [product commit](https://github.com/guillermomolina/protos/commit/1c414e08fefc2378b828bba7be7d263ea32e10ce), parent, changed-path list and published `pom.xml`/`CHANGELOG.md`;
 - exact-revision `ProtosSemanticBytecodeRootNode.java` and `ProtosPerf042DefinitionKeyedDirectCallTest.java`;
-- [live PERF042/#871](https://github.com/guillermomolina/protos/issues/871);
+- [live PERF042/#871](https://github.com/protoslang/protos/issues/871);
 - [A3 retained trace and implementation authorization](PERF042_A3_RETAINED_COMPILATION_TRACE_READBACK_AND_IMPLEMENTATION_HANDOFF_2026_10_10.md).
 
 Documentation changes here are historical implementation evidence, **not** a new normative design approval or independent benchmark result.

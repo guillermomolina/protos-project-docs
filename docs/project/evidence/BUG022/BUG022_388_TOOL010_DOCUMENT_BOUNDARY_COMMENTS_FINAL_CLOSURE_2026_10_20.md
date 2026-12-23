@@ -3,7 +3,7 @@
 Date: 2026-10-20
 
 Non-normative durable closure evidence for
-[BUG022 / guillermomolina/protos#860](https://github.com/guillermomolina/protos/issues/860).
+[BUG022 / guillermomolina/protos#860](https://github.com/protoslang/protos/issues/860).
 The product source, the ratified D183 formatting contract, and PLAT050's
 single bundled Protos formatting authority remain unchanged by this record.
 

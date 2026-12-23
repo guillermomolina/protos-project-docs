@@ -6,7 +6,7 @@
 
 **Previously approved safeguards remain operative:** C1 ordinary object/identity/slots, D214 frozen → bounds → Number check, exact dimensions and row-major values, typed read/snapshot reification, fresh outputs and Actor/P transfer, D214-F1 strict scalar reductions, Hermitian `dot` / bilinear `matvec`/`matmul`, and no global or external host machinery. The old R2-Float Matrix representation and the separately approved SIMD deferral C are **unchanged**. Only the earlier *exclusion* of Vector R2 and Integer `long[]` is superseded by this later owner choice; the dated 2026-10-25 text below remains preserved as historical ratification.
 
-**Implementation coordination:** [I172 #1161](https://github.com/guillermomolina/protos/issues/1161) is now **READY** to implement exactly this semantics-preserving private representation, independently of but potentially in the same edit slice as [I171 #1160](https://github.com/guillermomolina/protos/issues/1160). [AUD024 #1159](https://github.com/guillermomolina/protos/issues/1159) is owner-approved and closed. No product code or tests have been run in this platform update; correctness tests, not benchmarks, are the implementation acceptance gate.
+**Implementation coordination:** [I172 #1161](https://github.com/protoslang/protos/issues/1161) is now **READY** to implement exactly this semantics-preserving private representation, independently of but potentially in the same edit slice as [I171 #1160](https://github.com/protoslang/protos/issues/1160). [AUD024 #1159](https://github.com/protoslang/protos/issues/1159) is owner-approved and closed. No product code or tests have been run in this platform update; correctness tests, not benchmarks, are the implementation acceptance gate.
 
 **Still open:** CPU SIMD/matrix ISA, native acceleration, BLAS/GPU and numeric-result-changing alternatives. **PLAT068 Issue remains OPEN/READY** for those independent questions. This amendment doesn't close the broader PLAT068 workstream.
 
@@ -14,7 +14,7 @@
 
 # PLAT068 — R2-Float adaptive Matrix storage (owner-ratified partial platform decision)
 
-**Selected component:** PLAT068 R2-Float, 2026-10-25. **Parent platform issue:** [PLAT068/#959](https://github.com/guillermomolina/protos/issues/959), which remains OPEN for SIMD, CPU matrix ISA, native-library and GPU admission. **Implementing issue:** [I124/#963](https://github.com/guillermomolina/protos/issues/963), published at [Protos `c9843f0f` / 0.3.402](https://github.com/guillermomolina/protos/commit/c9843f0f82dbec6d0c626f35ec22f8f496ffe110). **Prior diagnostic:** [I123/#960](https://github.com/guillermomolina/protos/issues/960), separately open.
+**Selected component:** PLAT068 R2-Float, 2026-10-25. **Parent platform issue:** [PLAT068/#959](https://github.com/protoslang/protos/issues/959), which remains OPEN for SIMD, CPU matrix ISA, native-library and GPU admission. **Implementing issue:** [I124/#963](https://github.com/protoslang/protos/issues/963), published at [Protos `c9843f0f` / 0.3.402](https://github.com/guillermomolina/protos/commit/c9843f0f82dbec6d0c626f35ec22f8f496ffe110). **Prior diagnostic:** [I123/#960](https://github.com/protoslang/protos/issues/960), separately open.
 
 **Approval provenance:** after the comparison with the current FastR representation and strict canonical Protos Float semantics, the project owner expressly responded **“ok apruebo la decision”** on 2026-10-25 to the R2-Float recommendation. This is an exact, bounded approval of the private Matrix representation and Float-matmul admission below. It does not approve GPU, SIMD, native BLAS, public casts, Vector storage conversion, a changed numerical contract, or measured speedups.
 
@@ -80,7 +80,7 @@ The earlier PLAT068 research compares A/R1, transient T, CPU SIMD, native and GP
 
 ## Delivery and measurable acceptance
 
-- [I124/#963](https://github.com/guillermomolina/protos/issues/963) owns the published R2-Float Java implementation and tests. The human-published product commit also includes the previously staged I123 diagnostics; [I123/#960](https://github.com/guillermomolina/protos/issues/960) retains independent diagnostic ownership and closure gates.
+- [I124/#963](https://github.com/protoslang/protos/issues/963) owns the published R2-Float Java implementation and tests. The human-published product commit also includes the previously staged I123 diagnostics; [I123/#960](https://github.com/protoslang/protos/issues/960) retains independent diagnostic ownership and closure gates.
 - Human executes targeted static checks/tests and the final impacted full-suite gate. `pom.xml`/`CHANGELOG.md` changes, if required, follow only green tests and precede human commit/push; no tests afterward.
 - Use byte-exact Float witnesses (including first-product signed zero, FMA difference, non-associativity, NaN/Infinity/subnormal), heterogeneous transitions, error precedence, copying, freeze and Actor/P tests.
 - Do **not** claim a guest speedup, SIMD emission or Native Image parity until measured against the exact product commit. I123 retains distinct diagnostic responsibility.

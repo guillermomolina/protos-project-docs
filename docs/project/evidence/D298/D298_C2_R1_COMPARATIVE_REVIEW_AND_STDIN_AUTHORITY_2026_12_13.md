@@ -2,10 +2,10 @@
 
 Date: 2026-12-13. **C2 owner-selected; new R1 decision pending.** Non-normative investigation, not implementation authorization.
 
-- [D298 #1499](https://github.com/guillermomolina/protos/issues/1499), [BUG057 #1496](https://github.com/guillermomolina/protos/issues/1496).
-- [Exact C2 owner approval](https://github.com/guillermomolina/protos/issues/1499#issuecomment-7667704183) and [previous evidence](https://github.com/guillermomolina/protos-project-docs/blob/9eab54a2dc2bf895b99d2aee9f0b4dc22771424d/docs/project/evidence/D298/D298_C2_OWNER_SELECTION_AND_SOURCE_AUDIT_2026_12_13.md).
+- [D298 #1499](https://github.com/protoslang/protos/issues/1499), [BUG057 #1496](https://github.com/protoslang/protos/issues/1496).
+- [Exact C2 owner approval](https://github.com/protoslang/protos/issues/1499#issuecomment-7667704183) and [previous evidence](https://github.com/guillermomolina/protos-project-docs/blob/9eab54a2dc2bf895b99d2aee9f0b4dc22771424d/docs/project/evidence/D298/D298_C2_OWNER_SELECTION_AND_SOURCE_AUDIT_2026_12_13.md).
 - Product baseline: [441dacd3e1d1ce7a7708d6c1d7c16ab049aa22e5](https://github.com/guillermomolina/protos/commit/441dacd3e1d1ce7a7708d6c1d7c16ab049aa22e5). Read-only compare against main returned identical (0 ahead, 0 behind).
-- Standard embedding discrepancy independently allocated as [D299 #1501](https://github.com/guillermomolina/protos/issues/1501); exact post-create search returned one D299. D299 does not block the REPL contract or BUG057 repair within that contract. No candidate for D299 is selected.
+- Standard embedding discrepancy independently allocated as [D299 #1501](https://github.com/protoslang/protos/issues/1501); exact post-create search returned one D299. D299 does not block the REPL contract or BUG057 repair within that contract. No candidate for D299 is selected.
 
 ## 1. Normative and source findings
 

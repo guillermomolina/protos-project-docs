@@ -2,7 +2,7 @@
 
 ## Published product evidence
 
-- Owning issue: [DOC028 / #1170](https://github.com/guillermomolina/protos/issues/1170).
+- Owning issue: [DOC028 / #1170](https://github.com/protoslang/protos/issues/1170).
 - Exact Protos revision: [510a2c71e9c62cc3c147dea447c70d26e18d9d36](https://github.com/guillermomolina/protos/commit/510a2c71e9c62cc3c147dea447c70d26e18d9d36).
 - Commit subject: `DOC028: Integrate official Reddit and X channels into README and announcement workflow`.
 - Verified through the published main commit and its file delta.
@@ -35,6 +35,6 @@ GitHub Releases remains the release authority. [GitHub Discussions — Announcem
 
 The website and companion README edits were not part of the published Protos commit. Remote inspection found neither official link in the website Community page or Starlight configuration, or in the README files of protos-website, protos-benchmarks, protos-vscode-extension, protos-realworld-example-app and protos-devcontainer.
 
-These independently publishable deliverables are transferred to [I175 / #1171](https://github.com/guillermomolina/protos/issues/1171). DOC028 evidence covers the main Protos repository and announcement procedure only; it is not evidence of website deployment or companion repository completion.
+These independently publishable deliverables are transferred to [I175 / #1171](https://github.com/protoslang/protos/issues/1171). DOC028 evidence covers the main Protos repository and announcement procedure only; it is not evidence of website deployment or companion repository completion.
 
 This record preserves the publication evidence and scope boundary, not live issue or scheduling state.

@@ -2,7 +2,7 @@
 
 FORMAL_IDENTIFIER=I072
 PHASE=Phase B — compact ordinary-call ABI
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/719
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/719
 IMPLEMENTATION_REPOSITORY=guillermomolina/protos
 BASE_PROTOS_REVISION=db7171058ecf1cd3867c28dc24f954df704004e3
 PROTOS_REVISION=795c1ea75236e028a42bbfb91f8c26f8d12c73e4

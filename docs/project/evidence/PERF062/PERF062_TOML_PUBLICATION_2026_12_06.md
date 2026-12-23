@@ -1,6 +1,6 @@
 # PERF062 — TOML optimization publication and acceptance
 
-Date: 2026-12-06. Non-normative evidence for the TOML implementation slice of [PERF062 #1313](https://github.com/guillermomolina/protos/issues/1313), not closure of the cross-library investigation.
+Date: 2026-12-06. Non-normative evidence for the TOML implementation slice of [PERF062 #1313](https://github.com/protoslang/protos/issues/1313), not closure of the cross-library investigation.
 
 ## Revision and publication
 

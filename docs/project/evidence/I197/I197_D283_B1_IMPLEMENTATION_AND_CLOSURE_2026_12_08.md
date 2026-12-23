@@ -4,7 +4,7 @@ Date: 2026-12-08. Non-normative revision-coupled acceptance evidence.
 
 ## Publication and authority
 
-- Implementation: [I197 #1400](https://github.com/guillermomolina/protos/issues/1400); owning decision: [D283 #1390](https://github.com/guillermomolina/protos/issues/1390).
+- Implementation: [I197 #1400](https://github.com/protoslang/protos/issues/1400); owning decision: [D283 #1390](https://github.com/protoslang/protos/issues/1390).
 - Exact owner approval: [selected D283-B1](../../decisions/language/D283_B1_MODERN_HANGUL_TERMINAL_GRAPHEME_ADMISSION_SELECTED_2026_12_08.md) and [comparative research and approval](../D283/D283_B1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md), previously published at project-record revision `ea866c47345eda53b75ffec61f025d60030e6298`.
 - PROTOS_REVISION: [fe734dcfccf33d24d9782f9163dab65be399a61d](https://github.com/guillermomolina/protos/commit/fe734dcfccf33d24d9782f9163dab65be399a61d), integrated into main by [PR #1404](https://github.com/guillermomolina/protos/pull/1404) at 2026-12-08 04:19:37 UTC. PR candidate: `7873e97d37cb29c83e870956c39a12ab2b11a5b3`; baseline: `4f340f8d22278587e12f03e24e03367f367e692d`.
 - Normative owner: [TERMINAL.md, section 5](https://github.com/guillermomolina/protos/blob/fe734dcfccf33d24d9782f9163dab65be399a61d/spec/io/TERMINAL.md). The same commit reconciles the [guide](https://github.com/guillermomolina/protos/blob/fe734dcfccf33d24d9782f9163dab65be399a61d/docs/guide/library/terminal.md), product I197 and specification D283 pending fragments.

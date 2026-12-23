@@ -1,7 +1,7 @@
 # PERF042-A3 — Complete direct Closure Call1 causal investigation and retained-evidence gate
 
 Date: 2026-10-10
-Formal owner: [PERF042 / #871](https://github.com/guillermomolina/protos/issues/871)
+Formal owner: [PERF042 / #871](https://github.com/protoslang/protos/issues/871)
 Type: **INVESTIGATION**; no product implementation, no new semantic/architecture approval.
 Status: **A3 source/comparison investigation concluded; exact Tier-2 compiler cause and incoming IR control/data edges BLOCKED on compressed retained artifacts; PERF042 OPEN.**
 

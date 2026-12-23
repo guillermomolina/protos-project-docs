@@ -1,10 +1,10 @@
 # DOC024-S1 — Protos-first SQLite learning-path completion
 
 **Date:** 2026-11-11  
-**Formal work:** [DOC024 #1116](https://github.com/guillermomolina/protos/issues/1116)  
-**Design origin:** [D238 #1047](https://github.com/guillermomolina/protos/issues/1047), approved B1-SQL-R1  
-**Implemented prerequisites:** [I144 #1050](https://github.com/guillermomolina/protos/issues/1050), [LIB028 #1051](https://github.com/guillermomolina/protos/issues/1051), [LIB029 #1052](https://github.com/guillermomolina/protos/issues/1052)  
-**Prior education:** [DOC022 #1112](https://github.com/guillermomolina/protos/issues/1112), [DOC023 #1114](https://github.com/guillermomolina/protos/issues/1114)  
+**Formal work:** [DOC024 #1116](https://github.com/protoslang/protos/issues/1116)  
+**Design origin:** [D238 #1047](https://github.com/protoslang/protos/issues/1047), approved B1-SQL-R1  
+**Implemented prerequisites:** [I144 #1050](https://github.com/protoslang/protos/issues/1050), [LIB028 #1051](https://github.com/protoslang/protos/issues/1051), [LIB029 #1052](https://github.com/protoslang/protos/issues/1052)  
+**Prior education:** [DOC022 #1112](https://github.com/protoslang/protos/issues/1112), [DOC023 #1114](https://github.com/protoslang/protos/issues/1114)  
 **PROTOS_REVISION:** `7ae162258f67553a9bbfc02bb859d3ae328c0c0d`  
 **Product commit:** https://github.com/guillermomolina/protos/commit/7ae162258f67553a9bbfc02bb859d3ae328c0c0d  
 **Implementation baseline:** `0.3.462-SNAPSHOT` (no new implementation-version bump or public release)  

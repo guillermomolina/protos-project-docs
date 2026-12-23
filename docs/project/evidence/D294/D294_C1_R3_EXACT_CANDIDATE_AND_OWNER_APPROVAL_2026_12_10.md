@@ -2,25 +2,25 @@
 
 Date: 2026-12-10
 Product revision: `4617718b1758aa02b80eb490252598a1702bf9d5`
-Issue: [D294 #1462](https://github.com/guillermomolina/protos/issues/1462)
+Issue: [D294 #1462](https://github.com/protoslang/protos/issues/1462)
 
 ## Approval chain
 
-- **D294-C1**: owner stated `apruebo D294-C1`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7585321379).
-- **D294-P2**: owner stated `apruebo D294-C1-P2`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7585538670).
-- **D294-P2-R1**: owner stated `apruebo, D294-C1-P2-R1`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586023015).
-- **D294-P2-R2**: owner stated `ok acepto D294-C1-P2-R2`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586242457).
-- **D294-C1-R3**: owner stated `apruebo D294-C1-R3`; [agent-recorded provenance](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586609084).
+- **D294-C1**: owner stated `apruebo D294-C1`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7585321379).
+- **D294-P2**: owner stated `apruebo D294-C1-P2`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7585538670).
+- **D294-P2-R1**: owner stated `apruebo, D294-C1-P2-R1`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7586023015).
+- **D294-P2-R2**: owner stated `ok acepto D294-C1-P2-R2`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7586242457).
+- **D294-C1-R3**: owner stated `apruebo D294-C1-R3`; [agent-recorded provenance](https://github.com/protoslang/protos/issues/1462#issuecomment-7586609084).
 
 Direct publication of this bounded project-documentation record was
 explicitly authorized by the owner after exact R3 approval.
 
 ## Research and preserved historical evidence
 
-- [C1/P2 research](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7585449090)
-- [R1 access and publication policy](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7585751762)
-- [KISS and R2 feasibility review](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586179642)
-- [R3 consolidated exact candidate](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586379230)
+- [C1/P2 research](https://github.com/protoslang/protos/issues/1462#issuecomment-7585449090)
+- [R1 access and publication policy](https://github.com/protoslang/protos/issues/1462#issuecomment-7585751762)
+- [KISS and R2 feasibility review](https://github.com/protoslang/protos/issues/1462#issuecomment-7586179642)
+- [R3 consolidated exact candidate](https://github.com/protoslang/protos/issues/1462#issuecomment-7586379230)
 
 The linked research records preserve alternatives, constraints, failure
 counterexamples, prior art and scoped confidence. They are not implementation
@@ -32,7 +32,7 @@ is evidenced above. No broader owner authorization is inferred.
 
 ## D294-C1-R3 — Consolidated residual contract proposed for owner selection (2026-12-10)
 
-**Proposal, not ratification.** Product baseline [4617718b1758aa02b80eb490252598a1702bf9d5](https://github.com/guillermomolina/protos/commit/4617718b1758aa02b80eb490252598a1702bf9d5). Explicit C1/P2/R1/R2 and KISS approvals retained in this Issue, latest [R2 checkpoint](https://github.com/guillermomolina/protos/issues/1462#issuecomment-7586242457). The following selects residual observable details, not a Java implementation. Earlier selected guarantees prevail; no silent supersession.
+**Proposal, not ratification.** Product baseline [4617718b1758aa02b80eb490252598a1702bf9d5](https://github.com/guillermomolina/protos/commit/4617718b1758aa02b80eb490252598a1702bf9d5). Explicit C1/P2/R1/R2 and KISS approvals retained in this Issue, latest [R2 checkpoint](https://github.com/protoslang/protos/issues/1462#issuecomment-7586242457). The following selects residual observable details, not a Java implementation. Earlier selected guarantees prevail; no silent supersession.
 
 ### 1. Pure reusable editing
 New inert ordinary modules std:text/graphemes (only boundaries(text), a fresh frozen Array of ascending scalar boundary Integers including 0 and text.size(), empty [0], Unicode 17 default extended clusters, invalid non-String ordinary Error) and std:ui/editor (only Editor prototype). Extract one common segmentation implementation from Screen; pinned generated guest property tables following the existing source Unicode data precedent. No Core changes, no normalization, no independent segmentation algorithm, no public property database. Screen admission/width unchanged.

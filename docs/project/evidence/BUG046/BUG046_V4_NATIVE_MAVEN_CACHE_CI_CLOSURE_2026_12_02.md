@@ -4,7 +4,7 @@ Date: 2026-12-02.
 
 ## Revision-bound publication
 
-- Owning issue: [BUG046 #1244](https://github.com/guillermomolina/protos/issues/1244).
+- Owning issue: [BUG046 #1244](https://github.com/protoslang/protos/issues/1244).
 - PROTOS_REVISION: [4af16e2461e92d2448e1da92c1af9b0cdef141d0](https://github.com/guillermomolina/protos/commit/4af16e2461e92d2448e1da92c1af9b0cdef141d0) (0.4.266-SNAPSHOT).
 - First repair: [819e1da7cbceb4db1057156d3fbd12d9dacc4b6c](https://github.com/guillermomolina/protos/commit/819e1da7cbceb4db1057156d3fbd12d9dacc4b6c) (0.4.265-SNAPSHOT).
 - Earlier immutable [publication/local-validation checkpoint](https://github.com/guillermomolina/protos-project-docs/blob/3dc25efeb413a2aee299c9650a2010eded77f562/docs/project/evidence/BUG046/BUG046_MAVEN_CACHE_PUBLICATION_AND_LOCAL_VALIDATION_2026_12_02.md).
@@ -101,6 +101,6 @@ The explicit BUG046 acceptance is met, including the formerly outstanding
 remote evidence. The first v3 record remains historical; its remote-pending
 conclusion is superseded by this checkpoint. No additional issue allocation,
 runtime/release change, or performance claim is required. Related TOOL015
-[#1216](https://github.com/guillermomolina/protos/issues/1216) and GITHUB026
-[#1176](https://github.com/guillermomolina/protos/issues/1176) retain independent lifecycle and
+[#1216](https://github.com/protoslang/protos/issues/1216) and GITHUB026
+[#1176](https://github.com/protoslang/protos/issues/1176) retain independent lifecycle and
 acceptance.

@@ -1,7 +1,7 @@
 # I163 — JVM and rebuilt Native Clock executable acceptance
 
 **Date:** 2026-11-09  
-**Formal implementation:** [I163 #1102](https://github.com/guillermomolina/protos/issues/1102), under [D253 #1101](https://github.com/guillermomolina/protos/issues/1101)  
+**Formal implementation:** [I163 #1102](https://github.com/protoslang/protos/issues/1102), under [D253 #1101](https://github.com/protoslang/protos/issues/1101)  
 **Owner-approved contract:** D253-C1  
 **PROTOS_REVISION:** `d0251c3d8ca0d9393b57ddf860e3ab9b7965ca18` ([published product commit](https://github.com/guillermomolina/protos/commit/d0251c3d8ca0d9393b57ddf860e3ab9b7965ca18))  
 **Implementation version:** `0.3.459-SNAPSHOT`; **normative specification revision:** `0.1.501`  
@@ -35,7 +35,7 @@ The source, normative contract, tests, docs, independent host/Process authority 
 
 The Native binary's own `--version` text is `Protos development`, and this record makes no stronger version-identification assertion for that binary; the build transcript does show it is the newly generated `target/native/protos` in the `0.3.459-SNAPSHOT` Maven build.
 
-The downstream [I153 RealWorld #1068](https://github.com/guillermomolina/protos/issues/1068) is a separate application undertaking and remains open until its own completion evidence is available. It may now proceed using the published Protos-first `Instant(clock.epochNanoseconds())` and existing JWT APIs. The native `blocked_by` edge is a project coordination relation, not evidence that I153 itself is complete.
+The downstream [I153 RealWorld #1068](https://github.com/protoslang/protos/issues/1068) is a separate application undertaking and remains open until its own completion evidence is available. It may now proceed using the published Protos-first `Instant(clock.epochNanoseconds())` and existing JWT APIs. The native `blocked_by` edge is a project coordination relation, not evidence that I153 itself is complete.
 
 ```text
 FORMAL_IDENTIFIER=I163

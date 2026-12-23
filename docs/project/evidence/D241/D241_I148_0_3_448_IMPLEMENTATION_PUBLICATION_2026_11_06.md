@@ -1,7 +1,7 @@
 # D241-B — I148 Filesystem/Network implementation publication (0.3.448)
 
 **Date:** 2026-11-06. **Role:** immutable implementation/publication evidence (non-normative).
-**Implementation issue:** [I148 #1063](https://github.com/guillermomolina/protos/issues/1063). **Design:** [D241 #1058](https://github.com/guillermomolina/protos/issues/1058), [ratified D241-B](../../decisions/language/D241_SELECTIVE_NAMED_ARGUMENT_MIGRATION_B_RATIFIED.md).
+**Implementation issue:** [I148 #1063](https://github.com/protoslang/protos/issues/1063). **Design:** [D241 #1058](https://github.com/protoslang/protos/issues/1058), [ratified D241-B](../../decisions/language/D241_SELECTIVE_NAMED_ARGUMENT_MIGRATION_B_RATIFIED.md).
 **Exact published product revision:** [`07406c7e4e51c627035256c0cba3c4bd2b7f433f`](https://github.com/guillermomolina/protos/commit/07406c7e4e51c627035256c0cba3c4bd2b7f433f) (0.3.448-SNAPSHOT).
 **Parent published baseline:** [`380548e10cec893581ee25ebf00da9c5c6bd7399`](https://github.com/guillermomolina/protos/commit/380548e10cec893581ee25ebf00da9c5c6bd7399) (0.3.447). GitHub compare reports one commit ahead, none behind, and 42 changed paths.
 

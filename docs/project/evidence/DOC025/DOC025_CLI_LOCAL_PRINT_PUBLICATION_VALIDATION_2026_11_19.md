@@ -1,7 +1,7 @@
 # DOC025 — Revision-bound publication and validation evidence
 
 **Date:** 2026-11-19  
-**Owning issue:** [DOC025 #1123](https://github.com/guillermomolina/protos/issues/1123)  
+**Owning issue:** [DOC025 #1123](https://github.com/protoslang/protos/issues/1123)  
 **PROTOS_REVISION:** `e834a05a25844e006c77c3be06fa53474a5142a2`  
 **Exact published commit:** https://github.com/guillermomolina/protos/commit/e834a05a25844e006c77c3be06fa53474a5142a2  
 **Maintained DOC025 record:** [Work completion and acceptance boundary](../../work/DOC025/DOC025_CLI_LOCAL_PRINT_AND_EXPLICIT_OUTPUT_COMPLETION_2026_11_19.md)

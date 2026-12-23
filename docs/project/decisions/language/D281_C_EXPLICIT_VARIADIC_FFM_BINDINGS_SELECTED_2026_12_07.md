@@ -2,12 +2,12 @@
 
 Date: 2026-12-07. **OWNER-SELECTED; design complete. Implementation verification belongs to I195.** Non-normative decision record. Normative publication belongs to the product implementation, not this repository.
 
-- Owner: [D281 #1377](https://github.com/guillermomolina/protos/issues/1377).
-- Approval: the owner stated verbatim **“apruebo D281-C”** after the exact candidate was presented and requested durable evidence and a separate implementation Issue. [Approval coordination record](https://github.com/guillermomolina/protos/issues/1377#issuecomment-7483647259).
-- Generic implementation: [I195 #1380](https://github.com/guillermomolina/protos/issues/1380).
+- Owner: [D281 #1377](https://github.com/protoslang/protos/issues/1377).
+- Approval: the owner stated verbatim **“apruebo D281-C”** after the exact candidate was presented and requested durable evidence and a separate implementation Issue. [Approval coordination record](https://github.com/protoslang/protos/issues/1377#issuecomment-7483647259).
+- Generic implementation: [I195 #1380](https://github.com/protoslang/protos/issues/1380).
 - [Comparative evidence and remaining verification](../../evidence/D281/D281_C_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md).
 - Inspected product revision: [52c37d8a8bff0ec602657579ee1e5b43498148e3](https://github.com/guillermomolina/protos/commit/52c37d8a8bff0ec602657579ee1e5b43498148e3); main at coordination: [c5e7099f5038fe4c38521899debaa4413f94cd43](https://github.com/guillermomolina/protos/commit/c5e7099f5038fe4c38521899debaa4413f94cd43). The intervening I193 publication does not change the FFI/provider/ABI metadata surfaces inspected here.
-- Parent provenance: [LIB032 #1152](https://github.com/guillermomolina/protos/issues/1152). D281 is not a blocker of the initial LIB032/D260 delivery; later terminal resize work is separate.
+- Parent provenance: [LIB032 #1152](https://github.com/protoslang/protos/issues/1152). D281 is not a blocker of the initial LIB032/D260 delivery; later terminal resize work is separate.
 
 ## 1. Selected public contract
 

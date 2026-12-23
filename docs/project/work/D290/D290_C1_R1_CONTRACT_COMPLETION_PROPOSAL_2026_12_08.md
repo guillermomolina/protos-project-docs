@@ -1,7 +1,7 @@
 # D290-C1-R1 — Exact initial widget contract completion proposal
 
 **Pending owner approval; not normative, not implementation authorization.**
-[D290 #1399](https://github.com/guillermomolina/protos/issues/1399) owns this
+[D290 #1399](https://github.com/protoslang/protos/issues/1399) owns this
 work. The owner selected the bounded C1 architecture on 2026-12-08.
 [Selected C1 proposal](../../decisions/language/D290_C1_MINIMAL_WIDGET_LIBRARY_SELECTED_2026_12_08.md)
 and [approval evidence](../../evidence/D290/D290_C1_COMPARATIVE_RESEARCH_AND_OWNER_APPROVAL_2026_12_08.md)
@@ -12,7 +12,7 @@ Product revision rechecked:
 [4f340f8d22278587e12f03e24e03367f367e692d](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d).
 Prior project-record revision:
 [5b3776972069a709179e71808e3ee5cf8f638454](https://github.com/guillermomolina/protos-project-docs/commit/5b3776972069a709179e71808e3ee5cf8f638454).
-[I199 #1402](https://github.com/guillermomolina/protos/issues/1402) remains open
+[I199 #1402](https://github.com/protoslang/protos/issues/1402) remains open
 and ready; its D286-A1 Screen measurement contract is selected but not published
 in the inspected product.
 

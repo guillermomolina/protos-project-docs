@@ -1,6 +1,6 @@
 # BUG035 — final owner-directed closure after green regression gates
 
-**Date:** 2026-11-07. **Live issue:** [BUG035 #1081](https://github.com/guillermomolina/protos/issues/1081). **Consumer application:** [I153 #1068](https://github.com/guillermomolina/protos/issues/1068).
+**Date:** 2026-11-07. **Live issue:** [BUG035 #1081](https://github.com/protoslang/protos/issues/1081). **Consumer application:** [I153 #1068](https://github.com/protoslang/protos/issues/1068).
 
 ## Exact product publication and validation
 
@@ -16,7 +16,7 @@ After the initial [BUG035 publication evidence snapshot](BUG035_CANONICAL_BYTES_
 
 The original publication snapshot is retained unchanged to preserve its historical provenance, but **its claim that a RealWorld two-Worker smoke is a prerequisite to closing BUG035 is superseded by this owner instruction**. Its `BUG035_ISSUE_CLOSURE=PENDING_REALWORLD_ACCEPTANCE` marker is a historical pre-closure assessment, not the final status.
 
-This bounded BUG035 repair has direct tests of the affected Actor/Group standard Bytes transfer and the full Protos suite. The separate RealWorld two-Worker HTTP loopback check is still unreported and stays an application-level check within [I153 #1068](https://github.com/guillermomolina/protos/issues/1068), **not a reason to hold or reopen BUG035**. Do not claim the RealWorld application smoke, HTTP endpoints or official RealWorld Hurl tests passed.
+This bounded BUG035 repair has direct tests of the affected Actor/Group standard Bytes transfer and the full Protos suite. The separate RealWorld two-Worker HTTP loopback check is still unreported and stays an application-level check within [I153 #1068](https://github.com/protoslang/protos/issues/1068), **not a reason to hold or reopen BUG035**. Do not claim the RealWorld application smoke, HTTP endpoints or official RealWorld Hurl tests passed.
 
 The current authoritative completed state is the live BUG035 GitHub issue. This record documents the owner's closure direction and the basis for that state, not a new semantic decision.
 

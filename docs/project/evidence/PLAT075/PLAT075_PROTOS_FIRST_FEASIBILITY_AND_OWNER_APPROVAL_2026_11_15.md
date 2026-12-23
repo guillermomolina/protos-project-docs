@@ -1,6 +1,6 @@
 # PLAT075 — Feasibility and owner-approval evidence (2026-11-15)
 
-**Decision:** [PLAT075 #1124](https://github.com/guillermomolina/protos/issues/1124).
+**Decision:** [PLAT075 #1124](https://github.com/protoslang/protos/issues/1124).
 **Public source baseline, not implemented revision:** [`5b5580ff49e2e3a379c8eb0a63d2906d98a43800`](https://github.com/guillermomolina/protos/commit/5b5580ff49e2e3a379c8eb0a63d2906d98a43800).
 **Provenance:** project-owner-provided local Maven console output and implementation descriptions in the 2026-11-15 interaction. Not independently run, not published GitHub CI, and no product implementation commit is inferred.
 

@@ -1,7 +1,7 @@
 # PERF042-A1 — Source and retained-graph investigation; bounded A2 handoff
 
 Date: 2026-10-10
-Live issue: https://github.com/guillermomolina/protos/issues/871
+Live issue: https://github.com/protoslang/protos/issues/871
 Owner: PERF042 (independent of PERF038/#852)
 Type: **INVESTIGATION**. No implementation, no product change, no benchmark execution, and no design approval.
 Status: **Investigation checkpoint, not PERF042 closure**.
@@ -120,8 +120,8 @@ Source/graph confidence and risk follow the A1 audit:
 
 ## Source references
 
-- https://github.com/guillermomolina/protos/issues/871
-- https://github.com/guillermomolina/protos/issues/852
+- https://github.com/protoslang/protos/issues/871
+- https://github.com/protoslang/protos/issues/852
 - https://github.com/guillermomolina/protos-project-docs/blob/9548c2f94e0e7e0308522c1b747960441c7d0051/docs/project/evidence/PERF038/PERF038_H_PUBLISHED_IMPLEMENTATION_AND_RESIDUAL_GRAPH_CHECKPOINT_2026_10_09.md
 - https://github.com/oracle/graaljs/blob/58f1795f7d12d12260d0c0423811e846c7632649/graal-js/src/com.oracle.truffle.js/src/com/oracle/truffle/js/nodes/function/JSFunctionCallNode.java
 - https://github.com/oracle/graalpython/blob/89a3b1f7fc0c0fa87eeeb26be22f68ad7c3d39c3/graalpython/com.oracle.graal.python/src/com/oracle/graal/python/nodes/call/CallDispatchers.java

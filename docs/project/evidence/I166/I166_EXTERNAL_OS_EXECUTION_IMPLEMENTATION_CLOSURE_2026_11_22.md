@@ -1,8 +1,8 @@
 # I166 — External OS execution implementation publication and closure evidence (2026-11-22)
 
 **Record type:** Revision-bound implementation/validation evidence. Non-normative: observable semantics are owned by the published Protos specification, not this record.
-**Issue:** [I166 #1111](https://github.com/guillermomolina/protos/issues/1111).
-**Design authority:** [D229-B1 ratified decision](../../decisions/language/D229_B1_EXTERNAL_OS_EXECUTION_CAPABILITY_RATIFIED.md); [D229 #1008](https://github.com/guillermomolina/protos/issues/1008).
+**Issue:** [I166 #1111](https://github.com/protoslang/protos/issues/1111).
+**Design authority:** [D229-B1 ratified decision](../../decisions/language/D229_B1_EXTERNAL_OS_EXECUTION_CAPABILITY_RATIFIED.md); [D229 #1008](https://github.com/protoslang/protos/issues/1008).
 
 ## Verified product publication
 
@@ -36,7 +36,7 @@ On the maintainer's publication and all-local-tests PASS attestation, I166's acc
 
 Uncertain launch/reap keeps a custody obligation rather than fabricating a no-child failure; an unrecoverable supervision or stream-release failure is not guaranteed to complete in bounded time. Context-close refusal/reclamation and external embedding limits are documented in the published [authority guide](https://github.com/guillermomolina/protos/blob/1fa0c41728792596a1e4862f75298a2532b56bb1/docs/guide/11-process-io-filesystems-and-authority.md) and [embedding guide](https://github.com/guillermomolina/protos/blob/1fa0c41728792596a1e4862f75298a2532b56bb1/docs/guide/embedding/java.md). Do not state those mechanisms are infallible.
 
-**Downstream:** [LIB027 #1009](https://github.com/guillermomolina/protos/issues/1009) has its I166 *implementation prerequisite* satisfied by this publication. LIB027's pipeline/composition public contract, failure precedence and related observable API decisions are not approved by D229 and remain its separate design gate; no LIB027 library implementation is included or implicitly authorized.
+**Downstream:** [LIB027 #1009](https://github.com/protoslang/protos/issues/1009) has its I166 *implementation prerequisite* satisfied by this publication. LIB027's pipeline/composition public contract, failure precedence and related observable API decisions are not approved by D229 and remain its separate design gate; no LIB027 library implementation is included or implicitly authorized.
 
 ## Revision-bound compact evidence
 

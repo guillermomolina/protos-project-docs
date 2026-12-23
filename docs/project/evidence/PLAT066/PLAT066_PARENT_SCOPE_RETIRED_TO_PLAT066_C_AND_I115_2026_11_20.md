@@ -4,11 +4,11 @@
 
 ## Owner direction and live work disposition
 
-On 2026-11-20, after the I115 0.4.186 publication and a new Bubble Sort physical graph capture, the owner asks whether [PLAT066 / #924](https://github.com/guillermomolina/protos/issues/924) can now be closed. The correct closure classification is **`closed / not_planned` for further standalone parent work**, because the continuing work has existing independently owned Issues:
+On 2026-11-20, after the I115 0.4.186 publication and a new Bubble Sort physical graph capture, the owner asks whether [PLAT066 / #924](https://github.com/protoslang/protos/issues/924) can now be closed. The correct closure classification is **`closed / not_planned` for further standalone parent work**, because the continuing work has existing independently owned Issues:
 
-- [PLAT066-C / #930](https://github.com/guillermomolina/protos/issues/930) remains **OPEN** for the residual, source-to-graph `run → identity` / `InvokeClosureOneTail` physical-convergence investigation, fallback/ABI/Context/Task/ReturnHome proofs, and any further research gates. Historical native parent-link reconciliation is not asserted repaired.
-- [I115 / #931](https://github.com/guillermomolina/protos/issues/931) remains **OPEN** for implementation and subsequent cross-workload/physical validation as independently specified.
-- Independent numerical/mixed-family work, e.g. [PERF040 / #862](https://github.com/guillermomolina/protos/issues/862), is unaffected.
+- [PLAT066-C / #930](https://github.com/protoslang/protos/issues/930) remains **OPEN** for the residual, source-to-graph `run → identity` / `InvokeClosureOneTail` physical-convergence investigation, fallback/ABI/Context/Task/ReturnHome proofs, and any further research gates. Historical native parent-link reconciliation is not asserted repaired.
+- [I115 / #931](https://github.com/protoslang/protos/issues/931) remains **OPEN** for implementation and subsequent cross-workload/physical validation as independently specified.
+- Independent numerical/mixed-family work, e.g. [PERF040 / #862](https://github.com/protoslang/protos/issues/862), is unaffected.
 
 The parent PLAT066 **does not close these issues**, waive their independent acceptance gates, ratify a new platform design or change current normative semantics.
 

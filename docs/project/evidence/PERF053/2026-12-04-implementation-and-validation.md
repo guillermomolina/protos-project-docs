@@ -2,9 +2,9 @@
 
 Date: 2026-12-04.
 
-- Owning issue: [PERF053 #1270](https://github.com/guillermomolina/protos/issues/1270).
+- Owning issue: [PERF053 #1270](https://github.com/protoslang/protos/issues/1270).
 - Product publication: [d8314be256e0cc667239ef166c595e4e02fcbc9d](https://github.com/guillermomolina/protos/commit/d8314be256e0cc667239ef166c595e4e02fcbc9d), main, 0.4.274-SNAPSHOT; parent 898b4a8e2b7de0381083d27dca1eea2544ec6588.
-- Independent from [I190 #1249](https://github.com/guillermomolina/protos/issues/1249); preserves the accepted I115 internal execution model. No normative specification or parser changes.
+- Independent from [I190 #1249](https://github.com/protoslang/protos/issues/1249); preserves the accepted I115 internal execution model. No normative specification or parser changes.
 
 ## Motivating diagnostic and implementation
 

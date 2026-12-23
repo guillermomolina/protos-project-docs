@@ -2,8 +2,8 @@
 
 **Status: RATIFIED — candidate B, owner-approved on 2026-10-08.**
 
-- Decision issue: [D195/#843](https://github.com/guillermomolina/protos/issues/843).
-- Consumer: [LM012/#671](https://github.com/guillermomolina/protos/issues/671), implementation slice LM012-C1.
+- Decision issue: [D195/#843](https://github.com/protoslang/protos/issues/843).
+- Consumer: [LM012/#671](https://github.com/protoslang/protos/issues/671), implementation slice LM012-C1.
 - Owner approval provenance: in the active conversation following the completed **LM012-C0** report, the project owner said **"aprobado"**. This was explicit approval of the proposed candidate B and its nine contract points, including `--output json`, `--fail-on-warning`, exit code `3` and host-only static dispatch. The owner also authorized publishing project-docs records and updating GitHub coordination. This does not ratify other rules, code actions, format/check commands or project analysis.
 - Governing decisions: [D194 policy](D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md), LM012-B1 [approved rule scope](../../work/LM012/LM012_B1_INITIAL_LINT_RULES_OWNER_APPROVAL.md), D183/LM011 formatter separation, [D184](D184_CANONICAL_FORMATTER_PUBLIC_CLI_CONTRACT.md), PLAT024 and the selected common toolchain architecture.
 - Comparative and moving-HEAD evidence: [LM012-C0 research](../../evidence/LM012/LM012_C0_PUBLIC_LINT_CLI_CI_RESEARCH_AND_APPROVAL.md).
@@ -125,8 +125,8 @@ Native D195-to-LM012/#671 parent/sub-issue linkage cannot be established with th
 
 The earlier native-link limitation in the historical publication section above has been resolved **without changing the owner-ratified D195 decision**. The current GitHub native endpoints establish both directions:
 
-- `GET /repos/guillermomolina/protos/issues/843/parent` returns [LM012 / #671](https://github.com/guillermomolina/protos/issues/671).
-- `GET /repos/guillermomolina/protos/issues/671/sub_issues` includes [D195 / #843](https://github.com/guillermomolina/protos/issues/843).
+- `GET /repos/guillermomolina/protos/issues/843/parent` returns [LM012 / #671](https://github.com/protoslang/protos/issues/671).
+- `GET /repos/guillermomolina/protos/issues/671/sub_issues` includes [D195 / #843](https://github.com/protoslang/protos/issues/843).
 - D195 is a formally ratified Dxxx child decision, **not** the LM012-C1 implementation. Its CLI/CI public contract is owner-approved, fully documented above and independent of any remaining implementation work in LM012.
 - D194's canonical proof-first rules and formatter/PLAT024 separation remain invariant. No D195 normative spec revision or product implementation is required to complete the design issue.
 - The [LM012-C0 investigation/owner-approval evidence](../../evidence/LM012/LM012_C0_PUBLIC_LINT_CLI_CI_RESEARCH_AND_APPROVAL.md) is already published. The present exact canonical D195 record, already ratified, requires no reapproval, no new research, and no test/build rerun merely for GitHub administrative closure.

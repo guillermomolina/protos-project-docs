@@ -2,7 +2,7 @@
 
 **Status: RATIFIED — 2026-12-12.** Non-normative decision record. Implementation and normative reconciliation belong to I194; no current product behavior change is claimed.
 
-- [D280 #1374](https://github.com/guillermomolina/protos/issues/1374), [I194 #1375](https://github.com/guillermomolina/protos/issues/1375).
+- [D280 #1374](https://github.com/protoslang/protos/issues/1374), [I194 #1375](https://github.com/protoslang/protos/issues/1375).
 - [Exact comparative proposal and migration evidence](https://github.com/guillermomolina/protos-project-docs/blob/d1b77bc97d78d86fca6f4f8780ab8dc1b9673dd2/docs/project/evidence/D280/D280_P2_CLI_DEFAULT_MIGRATION_REVIEW_2026_12_12.md).
 - [Previous P1 ratification](D280_P1_PORTABLE_FILESYSTEM_AUTHORITY_RATIFIED_2026_12_07.md).
 - Inspected product revision: [dca3f309ede4aa12218aa9fedc7cff05b5bcd7e6](https://github.com/guillermomolina/protos/commit/dca3f309ede4aa12218aa9fedc7cff05b5bcd7e6).

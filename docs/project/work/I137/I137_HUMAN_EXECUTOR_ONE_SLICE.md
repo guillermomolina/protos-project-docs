@@ -2,7 +2,7 @@
 
 ## Scope and ownership
 
-**Repository:** ONLY current local `guillermomolina/protos` checkout. **Work:** IMPLEMENTATION, not investigation. No other repository or web needed by the editing agent. **Issue:** https://github.com/guillermomolina/protos/issues/1017. **Exact owner-approved design:** D233-B1, owner statement “Apruebo este contrato” (2026-11-01), durable decision published under `guillermomolina/protos-project-docs:docs/project/decisions/language/D233_FIXED_BITWISE_OPERATOR_SUGAR_B1.md` at `9878c0bea34bcc483b77f74005861f7c18de86fb`. The paired editor prompt is `docs/project/work/I137/I137_AGENT_ONE_SLICE_PROMPT.md` in that docs repository. This handoff supplies the necessary external facts, and the editor must use **only** the local Protos repository.
+**Repository:** ONLY current local `guillermomolina/protos` checkout. **Work:** IMPLEMENTATION, not investigation. No other repository or web needed by the editing agent. **Issue:** https://github.com/protoslang/protos/issues/1017. **Exact owner-approved design:** D233-B1, owner statement “Apruebo este contrato” (2026-11-01), durable decision published under `guillermomolina/protos-project-docs:docs/project/decisions/language/D233_FIXED_BITWISE_OPERATOR_SUGAR_B1.md` at `9878c0bea34bcc483b77f74005861f7c18de86fb`. The paired editor prompt is `docs/project/work/I137/I137_AGENT_ONE_SLICE_PROMPT.md` in that docs repository. This handoff supplies the necessary external facts, and the editor must use **only** the local Protos repository.
 
 **One I137 slice, one final Protos product commit/push.** Do not split lexer, parser, formatter, tests, syntax adoption, JVM and Native into several slices or auxiliary implementation issues; repair/validation loops remain within this slice.
 

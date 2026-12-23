@@ -2,9 +2,9 @@
 
 **State: RATIFIED / OWNER-APPROVED D236-B1 (2026-11-01).** Durable non-normative language-design decision, not a claim that the Protos product has implemented or tested it. Normative authority remains `guillermomolina/protos/spec/`.
 
-- [D236 #1028](https://github.com/guillermomolina/protos/issues/1028): design owner and approval provenance.
-- [Exhaustive GITHUB010/GITHUB021 investigation](https://github.com/guillermomolina/protos/issues/1028#issuecomment-6555685657), including twelve scored dimensions, adversarial matrix, and alternatives A/B/C/D/E.
-- [Follow-up: numeric-normalization rationale](https://github.com/guillermomolina/protos/issues/1028#issuecomment-6555736671).
+- [D236 #1028](https://github.com/protoslang/protos/issues/1028): design owner and approval provenance.
+- [Exhaustive GITHUB010/GITHUB021 investigation](https://github.com/protoslang/protos/issues/1028#issuecomment-6555685657), including twelve scored dimensions, adversarial matrix, and alternatives A/B/C/D/E.
+- [Follow-up: numeric-normalization rationale](https://github.com/protoslang/protos/issues/1028#issuecomment-6555736671).
 - [Approval/invariants evidence](../../evidence/D236/D236_B1_OWNER_APPROVAL_INVARIANTS_2026_11_01.md).
 - Source state evaluated: [`guillermomolina/protos@8af1a70a56ca113a94eea1a5935a74a80fecdfd2`](https://github.com/guillermomolina/protos/commit/8af1a70a56ca113a94eea1a5935a74a80fecdfd2) (2026-11-01). Implement from the executor's **actual local HEAD**, not this historical allocation baseline.
 

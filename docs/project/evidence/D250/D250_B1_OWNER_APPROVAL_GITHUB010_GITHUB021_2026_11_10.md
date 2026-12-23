@@ -2,12 +2,12 @@
 
 **Recorded 2026-11-10.** Evidence supporting the explicit project-owner approval **“Apruebo D250-B1”**, provided after review of the exhaustive D250 recommendation. This document records a *decision*, not implemented behavior, tests, security certification or JVM/Native release evidence.
 
-- Formal decision: [D250 #1080](https://github.com/guillermomolina/protos/issues/1080).
+- Formal decision: [D250 #1080](https://github.com/protoslang/protos/issues/1080).
 - [Ratified B1 contract](../../decisions/language/D250_SESSION_SCOPED_PROCESS_AUTHORITY_B1_RATIFIED_2026_11_10.md).
-- Separate implementation tracking: [I165 #1110](https://github.com/guillermomolina/protos/issues/1110); not implemented or validated by this publication. Native parent/sub-issue state requires independent verification.
+- Separate implementation tracking: [I165 #1110](https://github.com/protoslang/protos/issues/1110); not implemented or validated by this publication. Native parent/sub-issue state requires independent verification.
 - **Inspected product revision:** [`c9da7ff3e6c95f7a88948e875f61d67007fdeaa5`](https://github.com/guillermomolina/protos/commit/c9da7ff3e6c95f7a88948e875f61d67007fdeaa5), dated 2026-11-10. This is a read-only inspection baseline, not a D250 product change.
 - The earlier independent [D248-B source/evidence baseline](../D248/D248_B_OWNER_APPROVAL_RESEARCH_AND_INVARIANT_AUDIT_2026_11_07.md) was `3791394c46aff8ad7508f64e56cde4594e502a56` on 2026-11-07. Do not confuse that older baseline with the current one.
-- Public CLI [D249-A1 Resolver](../../decisions/tooling/D249_EXPLICIT_RESOLVER_CLI_RATIFIED.md) was separately approved on 2026-11-10; [I164 #1109](https://github.com/guillermomolina/protos/issues/1109) is its independent implementation item. D249's previous status as unapproved in the historical D250 intake has been superseded.
+- Public CLI [D249-A1 Resolver](../../decisions/tooling/D249_EXPLICIT_RESOLVER_CLI_RATIFIED.md) was separately approved on 2026-11-10; [I164 #1109](https://github.com/protoslang/protos/issues/1109) is its independent implementation item. D249's previous status as unapproved in the historical D250 intake has been superseded.
 
 ## 1. Exact owner provenance and GITHUB021 protected history
 
@@ -44,7 +44,7 @@ Read under `guillermomolina/protos` at the current source inspection revision ex
 | `src/main/java/com/guillermomolina/protos/cli/ProtosCli.java` | `--allow-filesystem=<directory>` is explicit for an application invocation, independently from network and other grants; no public child Process mechanism. |
 | `src/test/java/com/guillermomolina/protos/execution/integration/{filesystem/ProtosLinuxConfinedFilesystemSecurityTest.java,filesystem/ProtosLinuxConfinedReadWriteTreeFilesystemBackendTest.java,process/ProtosRootActorBootstrapAuthorityTest.java,process/ProtosRootActorServiceAuthorityIntegrationTest.java}` | Security and bootstrap test anchors exist for current host grants. Their presence is **not** proof of D250-derived-grant acceptance. |
 
-Published and owner-approved antecedents: [D248-B](../../decisions/tooling/D248_EXPLICIT_CONFINED_FILESYSTEM_CLI_RATIFIED.md), [PLAT072-E](../../decisions/platform/PLAT072_LINUX_CONFINED_FILESYSTEM_BACKEND_RATIFIED.md), [PLAT073-C FFM amendment](../../decisions/platform/PLAT073_JAVA_25_FFM_AMENDMENT_TO_PLAT072_E.md), [D247-C](../../decisions/tooling/D247_EXPLICIT_NETWORK_ROOTACTOR_SERVICE_CLI_RATIFIED.md), [D243-C](../../decisions/language/D243_SECURE_ENTROPY_EXPLICIT_CAPABILITY_C_RATIFIED.md), [D253-C1](../../decisions/language/D253_EXPLICIT_CORE_WALL_CLOCK_NANOSECONDS_C1_RATIFIED_2026_11_09.md). [D229 #1008](https://github.com/guillermomolina/protos/issues/1008) (external OS executables) and [INC002 #1004](https://github.com/guillermomolina/protos/issues/1004) (future shell) remain **unselected**.
+Published and owner-approved antecedents: [D248-B](../../decisions/tooling/D248_EXPLICIT_CONFINED_FILESYSTEM_CLI_RATIFIED.md), [PLAT072-E](../../decisions/platform/PLAT072_LINUX_CONFINED_FILESYSTEM_BACKEND_RATIFIED.md), [PLAT073-C FFM amendment](../../decisions/platform/PLAT073_JAVA_25_FFM_AMENDMENT_TO_PLAT072_E.md), [D247-C](../../decisions/tooling/D247_EXPLICIT_NETWORK_ROOTACTOR_SERVICE_CLI_RATIFIED.md), [D243-C](../../decisions/language/D243_SECURE_ENTROPY_EXPLICIT_CAPABILITY_C_RATIFIED.md), [D253-C1](../../decisions/language/D253_EXPLICIT_CORE_WALL_CLOCK_NANOSECONDS_C1_RATIFIED_2026_11_09.md). [D229 #1008](https://github.com/protoslang/protos/issues/1008) (external OS executables) and [INC002 #1004](https://github.com/protoslang/protos/issues/1004) (future shell) remain **unselected**.
 
 ## 3. Cross-family external prior art — actual mechanisms and failure lessons
 

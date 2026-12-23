@@ -4,7 +4,7 @@ Date: 2026-12-14 (UTC). This is incremental implementation and diagnostic eviden
 
 ## Authority and integration identity
 
-- Owning issue: [PLAT084 #1366](https://github.com/guillermomolina/protos/issues/1366).
+- Owning issue: [PLAT084 #1366](https://github.com/protoslang/protos/issues/1366).
 - Preserve the [ratified PLAT084-C architecture](../../decisions/platform/PLAT084_C_SHARED_EXECUTABLE_OWNERSHIP_RATIFIED_2026_12_07.md) and [previous incremental publication](2026-12-13-shared-executable-convergence-incremental-publication.md). No new semantic authority or architecture approval is inferred.
 - [PR #1521](https://github.com/guillermomolina/protos/pull/1521), merged into main at 08:55:12 UTC; product revision [72c15ee12a68aafcd237cb15abd7de191305567b](https://github.com/guillermomolina/protos/commit/72c15ee12a68aafcd237cb15abd7de191305567b), 44 changed files.
 - Base: `1a4b4ce2773a3ac12cc239986fc08ced0339fe53`. Substantive head: `1b0cfe62ab6266a1f5a526494a6945715b6e3777`. Finalized head: `16f2e72059adb47c258aae7b7109507dfc0eac2a`.

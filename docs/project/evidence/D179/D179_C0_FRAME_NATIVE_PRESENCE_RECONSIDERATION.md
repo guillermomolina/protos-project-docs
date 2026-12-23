@@ -1,7 +1,7 @@
 # D179 — C0 frame-native presence reconsideration evidence
 
 FORMAL_IDENTIFIER=D179
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/703
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/703
 IMPLEMENTATION_FOLLOWUP=I071/#717
 EVIDENCE_KIND=POST-I068 DECISION RECONSIDERATION
 DATE=2026-09-25

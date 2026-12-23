@@ -1,11 +1,11 @@
 # D211 — Contextual if/else bundle: falsification, scorecard and ratification evidence
 
 **Date:** 2026-10-21  
-**Issue:** [D211/#944](https://github.com/guillermomolina/protos/issues/944)  
+**Issue:** [D211/#944](https://github.com/protoslang/protos/issues/944)  
 **Decision:** [ratified D211 bundle](../../decisions/language/D211_CONTEXTUAL_IF_BUNDLE.md)  
-**Scope correction:** [owner's indivisible A+B+C invariant](https://github.com/guillermomolina/protos/issues/944#issuecomment-6314689951).  
-**Owner approval:** [explicit "apruebo todo A+B+C" checkpoint](https://github.com/guillermomolina/protos/issues/944#issuecomment-6314980398).  
-**Detailed evidence:** [read-only falsification](https://github.com/guillermomolina/protos/issues/944#issuecomment-6314847624) and [scored comparison and source constraints](https://github.com/guillermomolina/protos/issues/944#issuecomment-6314883087).  
+**Scope correction:** [owner's indivisible A+B+C invariant](https://github.com/protoslang/protos/issues/944#issuecomment-6314689951).  
+**Owner approval:** [explicit "apruebo todo A+B+C" checkpoint](https://github.com/protoslang/protos/issues/944#issuecomment-6314980398).  
+**Detailed evidence:** [read-only falsification](https://github.com/protoslang/protos/issues/944#issuecomment-6314847624) and [scored comparison and source constraints](https://github.com/protoslang/protos/issues/944#issuecomment-6314883087).  
 **Product baseline studied:** `7a122cdeeed91ca31690e2d39412dadad3518f72`; **not** an implementation SHA.
 
 ## Evidence provenance and important constraints
@@ -52,6 +52,6 @@ Confidence H/M/L follows each numeric score; qualitative hard gates take precede
 - Project contracts: `AGENTS.md`, `AGENTS.work/DESIGN.md`, `AGENTS.work/REFERENCE.md`, `AGENTS.work/COORDINATION.md`, `spec/AGENTS.md`, `AGENTS.work/IMPLEMENTATION.md`, `src/AGENTS.md`, `protos/AGENTS.md`.
 - Normative: `spec/PROTOS_LANGUAGE_SPEC.md`, `spec/PROTOS_GRAMMAR.md`, `spec/semantics/VALUES_AND_COLLECTIONS.md`, `spec/semantics/CALLABLES.md`, `spec/semantics/EXECUTION_AND_CONTROL.md`, `spec/semantics/OBJECT_MODEL.md`.
 - Product: `ProtosParser.java`, `SurfaceContextualWhile.java`, `SurfaceExpression.java`, `Canonicalizer.java`, `ProtosStandardBooleanProtocol.java`, `ProtosCoreBootstrap.java`, `ProtosStructuredControlCalls.java`; source facts, tooling references, formatter, parser/conformance tests listed above.
-- Prior owner decisions and historical evidence: [D199](https://github.com/guillermomolina/protos/issues/879), [D200](https://github.com/guillermomolina/protos/issues/880), [D210](https://github.com/guillermomolina/protos/issues/941), and their evidence in this docs repository. Those precedents already compare Io, Smalltalk, Groovy, Ruby, Rust, Kotlin and Python, which do **not** determine Protos's independent execution model.
+- Prior owner decisions and historical evidence: [D199](https://github.com/protoslang/protos/issues/879), [D200](https://github.com/protoslang/protos/issues/880), [D210](https://github.com/protoslang/protos/issues/941), and their evidence in this docs repository. Those precedents already compare Io, Smalltalk, Groovy, Ruby, Rust, Kotlin and Python, which do **not** determine Protos's independent execution model.
 
 **GITHUB021 status:** D050 semantics preserved; D051 exact no-contextual-if rule and D200 standard message availability intentionally superseded by explicit owner A+B+C approval; D210 unchanged. **DESIGN_APPROVAL=EXPLICIT / BUNDLE=INDIVISIBLE / D211_PRODUCT_IMPLEMENTATION=NOT_YET_PUBLISHED.**

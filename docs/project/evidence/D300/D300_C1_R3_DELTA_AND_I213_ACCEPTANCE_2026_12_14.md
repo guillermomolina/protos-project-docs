@@ -1,6 +1,6 @@
 # D300-C1-R3 — Invariant delta and I213 acceptance evidence
 
-Date: 2026-12-14 (Europe/Madrid). Durable non-normative evidence. [D300 #1511](https://github.com/guillermomolina/protos/issues/1511), [I213 #1513](https://github.com/guillermomolina/protos/issues/1513), [owner approval provenance](https://github.com/guillermomolina/protos/issues/1511#issuecomment-7695481244).
+Date: 2026-12-14 (Europe/Madrid). Durable non-normative evidence. [D300 #1511](https://github.com/protoslang/protos/issues/1511), [I213 #1513](https://github.com/protoslang/protos/issues/1513), [owner approval provenance](https://github.com/protoslang/protos/issues/1511#issuecomment-7695481244).
 
 ## Authority and revision
 

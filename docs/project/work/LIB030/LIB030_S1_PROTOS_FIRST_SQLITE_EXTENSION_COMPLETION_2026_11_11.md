@@ -1,9 +1,9 @@
 # LIB030-S1 — Protos-first SQLite R1 extension completion
 
 **Date:** 2026-11-11  
-**Formal owner:** [LIB030 #1119](https://github.com/guillermomolina/protos/issues/1119)  
+**Formal owner:** [LIB030 #1119](https://github.com/protoslang/protos/issues/1119)  
 **Architecture:** [D256-C1](../../decisions/language/D256_C1_PROTOS_FIRST_SQLITE_ARCHITECTURE_APPROVED_2026_11_11.md)  
-**R1 predecessor:** [LIB029 #1052](https://github.com/guillermomolina/protos/issues/1052)  
+**R1 predecessor:** [LIB029 #1052](https://github.com/protoslang/protos/issues/1052)  
 **PROTOS_REVISION:** `5e89b6df54ecdbfb71c96f0269d11fc5037ce940`  
 **Product commit:** https://github.com/guillermomolina/protos/commit/5e89b6df54ecdbfb71c96f0269d11fc5037ce940  
 **Implementation version:** `0.3.463-SNAPSHOT` (development source, not a tagged release)  
@@ -22,7 +22,7 @@ LIB030-S1 extends the LIB029 source-backed `std:sqlite` API without adding a pub
 
 ## Scope and boundaries
 
-This is the independently closable in-memory LIB030 portion of D256-C1. It does **not** enable file-backed durable SQLite acquisition, WAL/SHM confinement, a host database authority, transaction contracts, background cancellation, `std:db`, JDBC, ORM, pooling, or RealWorld persistence. [D256 #1118](https://github.com/guillermomolina/protos/issues/1118) remains open for durable-authority and Actor blocking/cancellation decisions; [LIB031 #1120](https://github.com/guillermomolina/protos/issues/1120) remains blocked by those gates, notwithstanding completion of its LIB030 prerequisite.
+This is the independently closable in-memory LIB030 portion of D256-C1. It does **not** enable file-backed durable SQLite acquisition, WAL/SHM confinement, a host database authority, transaction contracts, background cancellation, `std:db`, JDBC, ORM, pooling, or RealWorld persistence. [D256 #1118](https://github.com/protoslang/protos/issues/1118) remains open for durable-authority and Actor blocking/cancellation decisions; [LIB031 #1120](https://github.com/protoslang/protos/issues/1120) remains blocked by those gates, notwithstanding completion of its LIB030 prerequisite.
 
 The 16 MiB input bound is a `std:sqlite` policy, not a generic FFM limit; the provider only enforces its ABI-safe integer range. No `spec/` file was changed by the published revision. Native in-process C remains trusted, without a new sandbox or implied Filesystem authority.
 

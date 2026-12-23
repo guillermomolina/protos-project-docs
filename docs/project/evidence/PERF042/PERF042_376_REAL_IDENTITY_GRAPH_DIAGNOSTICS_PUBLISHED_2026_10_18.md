@@ -1,7 +1,7 @@
 # PERF042 — 0.3.376 real identity graph diagnostics published
 
 Date: 2026-10-18
-Formal owner: [PERF042/#871](https://github.com/guillermomolina/protos/issues/871)
+Formal owner: [PERF042/#871](https://github.com/protoslang/protos/issues/871)
 Classification: **published test-only diagnostic checkpoint**, not a performance optimization, stable cross-language comparison, or closure of PERF042.
 Product revision: [`6ad7ab2864e8e48fc546dce5d4cd61472a026819`](https://github.com/guillermomolina/protos/commit/6ad7ab2864e8e48fc546dce5d4cd61472a026819)
 Product parent: `63a178e3ea19af1caf3e2e43e947130c5bcfc792`
@@ -81,6 +81,6 @@ Next work stays under **PERF042/#871** (OPEN; status:ready; priority unset), wit
 ## 5. Sources and evidence authority
 
 - [Pinned Protos implementation/test-only commit](https://github.com/guillermomolina/protos/commit/6ad7ab2864e8e48fc546dce5d4cd61472a026819) and its exact published `pom.xml`/`CHANGELOG.md`.
-- [PERF042/#871](https://github.com/guillermomolina/protos/issues/871), including prior [PERF042-B evidence](PERF042_B_PUBLISHED_FUSED_DEFINITION_KEYED_CALL0_CALL1_2026_10_11.md) and [PERF042-A3 retained-trace assessment](PERF042_A3_RETAINED_COMPILATION_TRACE_READBACK_AND_IMPLEMENTATION_HANDOFF_2026_10_10.md).
+- [PERF042/#871](https://github.com/protoslang/protos/issues/871), including prior [PERF042-B evidence](PERF042_B_PUBLISHED_FUSED_DEFINITION_KEYED_CALL0_CALL1_2026_10_11.md) and [PERF042-A3 retained-trace assessment](PERF042_A3_RETAINED_COMPILATION_TRACE_READBACK_AND_IMPLEMENTATION_HANDOFF_2026_10_10.md).
 - Human-reported focal and integrated validation in this interaction; user-supplied prepublication Tier-1/Tier-2 logs and BGV archive.
 - [GraalPy 25.4.4 source: `CallUnaryMethodNode`](https://github.com/oracle/graalpython/blob/graal-25.4.4/graalpython/com.oracle.graal.python/src/com/oracle/graal/python/nodes/call/special/CallUnaryMethodNode.java) for **source comparison only**, not matched measurement.

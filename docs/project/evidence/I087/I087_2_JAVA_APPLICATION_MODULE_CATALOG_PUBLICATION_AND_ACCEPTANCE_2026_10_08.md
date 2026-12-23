@@ -1,8 +1,8 @@
 # I087-2 — Java application module catalog: verified publication and acceptance evidence
 
 **Date:** 2026-10-08.  
-**Implementation Issue:** [I087/#841](https://github.com/guillermomolina/protos/issues/841).  
-**Approved architecture:** [PLAT055/#844](https://github.com/guillermomolina/protos/issues/844), closed/completed after exact owner approval “apruebo A1”.  
+**Implementation Issue:** [I087/#841](https://github.com/protoslang/protos/issues/841).  
+**Approved architecture:** [PLAT055/#844](https://github.com/protoslang/protos/issues/844), closed/completed after exact owner approval “apruebo A1”.  
 **Design record:** [PLAT055 approved catalog contract](../../decisions/platform/PLAT055_JAVA_APPLICATION_MODULE_CATALOG.md).  
 **Implementation commit:** [`guillermomolina/protos@011e14353eda636d33c7bbba3910980e9c05bb35`](https://github.com/guillermomolina/protos/commit/011e14353eda636d33c7bbba3910980e9c05bb35).  
 **Implementation version:** `0.3.307-SNAPSHOT`; **normative specification:** `0.1.451` unchanged.  

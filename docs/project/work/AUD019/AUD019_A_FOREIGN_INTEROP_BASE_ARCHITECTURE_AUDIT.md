@@ -1346,9 +1346,9 @@ Later implementation must prove at least:
 ## GitHub project authority
 
 - AUD019 / #818
-  - https://github.com/guillermomolina/protos/issues/818
+  - https://github.com/protoslang/protos/issues/818
 - PLAT013 / #250
-  - https://github.com/guillermomolina/protos/issues/250
+  - https://github.com/protoslang/protos/issues/250
 
 The #818 comments correcting the invalid #659/#660 references and the
 Protos-binding preference are part of the audit input.

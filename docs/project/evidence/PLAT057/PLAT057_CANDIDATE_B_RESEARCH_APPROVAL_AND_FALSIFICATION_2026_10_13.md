@@ -1,7 +1,7 @@
 # PLAT057 — Candidate B comparative research, owner approval and falsification
 
 **Date:** 2026-10-13.
-**Live architecture issue:** [PLAT057/#881](https://github.com/guillermomolina/protos/issues/881).
+**Live architecture issue:** [PLAT057/#881](https://github.com/protoslang/protos/issues/881).
 **Ratified decision:** [PLAT057 Candidate B](../../decisions/platform/PLAT057_PROOF_DRIVEN_GENERIC_CLOSURE_LEXICAL_INLINING.md).
 **Owner approval:** explicit active conversation: “ok apruebo B”. This is approval of the latest **conservative proof-driven B**, rather than earlier investigatory preferences for profile-guided D.
 **Exact inspected Protos checkpoint:** `57a43b6d94697f9a6256e36c7a775dfa4a1218d7` (published I095, `0.3.343-SNAPSHOT`). No product source was changed for this research.

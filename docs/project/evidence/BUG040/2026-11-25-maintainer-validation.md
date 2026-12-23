@@ -2,8 +2,8 @@
 
 Date: 2026-11-25
 
-- Owning issue: [BUG040 #1174](https://github.com/guillermomolina/protos/issues/1174).
-- Dependent work: [I176 #1173](https://github.com/guillermomolina/protos/issues/1173).
+- Owning issue: [BUG040 #1174](https://github.com/protoslang/protos/issues/1174).
+- Dependent work: [I176 #1173](https://github.com/protoslang/protos/issues/1173).
 - Reported product commit subject: `BUG040: Preserve formatter comments and add Protos source-preservation comparison`.
 - Exact product revision: [`efb2dd5dcc56b0d9b3752dde1d739ae672897946`](https://github.com/guillermomolina/protos/commit/efb2dd5dcc56b0d9b3752dde1d739ae672897946). Verified as the remote main head after the initial visibility delay. The published change contains the three formatter Protos files, three Java test files, pom.xml and CHANGELOG.md; no production Java changes.
 
@@ -21,6 +21,6 @@ The maintainer explicitly reports a clean git diff --check, all local tests pass
 
 The last implementation report explicitly states that whole-document acceptance is not connected to preservesSource. Independent candidate reparsing, span-independent canonical equivalence and invocation of the production Protos comparator before success remain unverified/unimplemented on the available evidence. Direct negative production candidate-acceptance tests and the I176 contextual match regressions remain outstanding. Passing guest-policy tests do not establish the production acceptance gate.
 
-At this checkpoint the implementation report still described BUG040 and I176 as blocked. On 2026-11-25 the maintainer explicitly approved closing BUG040 for the corrected defect and transferring the additional general verification gate to independent [I177 #1177](https://github.com/guillermomolina/protos/issues/1177). I176 may resume and must retain and rerun its contextual match formatter/LSP regressions; it does not depend on I177. PERF044 remains independent.
+At this checkpoint the implementation report still described BUG040 and I176 as blocked. On 2026-11-25 the maintainer explicitly approved closing BUG040 for the corrected defect and transferring the additional general verification gate to independent [I177 #1177](https://github.com/protoslang/protos/issues/1177). I176 may resume and must retain and rerun its contextual match formatter/LSP regressions; it does not depend on I177. PERF044 remains independent.
 
 This revision-bound record supports BUG040 closure under the explicitly narrowed scope. The general production acceptance gate and its negative integration tests are not claimed complete; they are owned by I177. Maintainer-reported clean diff and all local tests passing remain the validation provenance.

@@ -1,11 +1,11 @@
 # I107 — compositional non-suspension facts and emission planning: published implementation and acceptance (2026-10-16)
 
-**Formal work:** [I107/#906](https://github.com/guillermomolina/protos/issues/906) (independent top-level implementation, `family:I`).
-**Ratified decisions:** [PLAT061-B/#903](https://github.com/guillermomolina/protos/issues/903) ([decision](../../decisions/platform/PLAT061_COMPOSABLE_COMPILER_FACTS_AND_EMISSION_PLANNING.md)) and [D204-A/#905](https://github.com/guillermomolina/protos/issues/905) ([decision](../../decisions/language/D204_SUSPENSION_CAPABILITY_AND_PROOF_BOUNDARIES.md)).
-**Dependency:** [I106/#904](https://github.com/guillermomolina/protos/issues/904), previously published at `d1697153256dc3952008cb40e507f09aea0f7101`.
+**Formal work:** [I107/#906](https://github.com/protoslang/protos/issues/906) (independent top-level implementation, `family:I`).
+**Ratified decisions:** [PLAT061-B/#903](https://github.com/protoslang/protos/issues/903) ([decision](../../decisions/platform/PLAT061_COMPOSABLE_COMPILER_FACTS_AND_EMISSION_PLANNING.md)) and [D204-A/#905](https://github.com/protoslang/protos/issues/905) ([decision](../../decisions/language/D204_SUSPENSION_CAPABILITY_AND_PROOF_BOUNDARIES.md)).
+**Dependency:** [I106/#904](https://github.com/protoslang/protos/issues/904), previously published at `d1697153256dc3952008cb40e507f09aea0f7101`.
 **Product revision:** [`c00b36c0edaf6678b7d8101de3a405124f179644`](https://github.com/guillermomolina/protos/commit/c00b36c0edaf6678b7d8101de3a405124f179644) — `I107: implement PLAT061-B compositional non-suspension facts and emission planning (0.3.370)`.
 **Version:** `0.3.370-SNAPSHOT` in the published `pom.xml` and `CHANGELOG.md`.
-**Independent performance owner:** [PERF042/#871](https://github.com/guillermomolina/protos/issues/871); I107 does not close or replace its benchmark acceptance.
+**Independent performance owner:** [PERF042/#871](https://github.com/protoslang/protos/issues/871); I107 does not close or replace its benchmark acceptance.
 
 ## Published changes (revision-verified)
 
@@ -36,4 +36,4 @@ The accepted result is a source/physical-topology and correctness publication. I
 
 ## Disposition
 
-This record fixes the published revision and the maintainer's reported validation of I107. GitHub [I107/#906](https://github.com/guillermomolina/protos/issues/906) remains the authoritative live closure state; this historical evidence is not itself a design approval or a scheduling/Issue authority.
+This record fixes the published revision and the maintainer's reported validation of I107. GitHub [I107/#906](https://github.com/protoslang/protos/issues/906) remains the authoritative live closure state; this historical evidence is not itself a design approval or a scheduling/Issue authority.

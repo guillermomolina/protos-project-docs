@@ -4,7 +4,7 @@ Date: 2026-12-08. Historical evidence, not normative specification.
 
 ## Approval and source baseline
 
-- [D286 #1393](https://github.com/guillermomolina/protos/issues/1393), [exact selected contract](../../decisions/language/D286_A1_SCREEN_TEXT_WIDTH_SELECTED_2026_12_08.md).
+- [D286 #1393](https://github.com/protoslang/protos/issues/1393), [exact selected contract](../../decisions/language/D286_A1_SCREEN_TEXT_WIDTH_SELECTED_2026_12_08.md).
 - Owner response in the active conversation: “Apruebo D286-A1”, to the exact Screen-bound textWidth contract and expressly stated deferrals. Separate bounded authorization to commit/push this documentation repository was also given. No owner-authored GitHub comment is asserted.
 - PROTOS_REVISION: [4f340f8d22278587e12f03e24e03367f367e692d](https://github.com/guillermomolina/protos/commit/4f340f8d22278587e12f03e24e03367f367e692d). Main was identified during the investigation; source paths below pin that baseline. This is design/source evidence, not product acceptance.
 - [LIB032 published closure evidence](../LIB032/LIB032_D260_INITIAL_SCREEN_IMPLEMENTATION_AND_CLOSURE_2026_12_07.md), [D260-B1](../../decisions/language/D260_B1_INTERACTIVE_TERMINAL_SCREEN_CONTRACT_SELECTED_2026_11_23.md), [PLAT078-A1](../../decisions/platform/PLAT078_A1_NCURSESW_DIRECT_FFM_R2_RATIFIED_2026_12_07.md). Initial Screen is integrated; prior validation is historical, not rerun.

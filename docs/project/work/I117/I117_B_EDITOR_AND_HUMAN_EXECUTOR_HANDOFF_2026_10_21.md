@@ -1,7 +1,7 @@
 # I117-B — Contextual while syntax: implementation-editor and human-executor handoff
 
 **Date:** 2026-10-21
-**Work:** [I117/#942](https://github.com/guillermomolina/protos/issues/942), phase B; no new formal Issue
+**Work:** [I117/#942](https://github.com/protoslang/protos/issues/942), phase B; no new formal Issue
 **Decision:** [D210](../../decisions/language/D210_CLOSURE_WHILE_SELECTOR_AND_CONTEXTUAL_SYNTAX.md), Q2 RATIFIED
 **Product base observed:** [`5c76e4a633c9aa44067fe0b4fd68cafea365750d`](https://github.com/guillermomolina/protos/commit/5c76e4a633c9aa44067fe0b4fd68cafea365750d)
 **Previous phase:** [I117-A publication evidence](../../evidence/I117/I117_A_D210_Q1_PUBLISHED_SINGLE_LOOP_PROTOCOL_2026_10_21.md) (`0.3.393-SNAPSHOT`, spec `0.1.464`, tests PASS in maintainer's publication record).

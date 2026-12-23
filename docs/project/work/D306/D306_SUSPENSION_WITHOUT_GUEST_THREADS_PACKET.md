@@ -1,6 +1,6 @@
 # D306 — Suspension where no stack-preserving thread exists: decision packet
 
-Durable non-normative decision packet for [D306 #1565](https://github.com/guillermomolina/protos/issues/1565), prepared 2026-12-20 under GITHUB010/GITHUB021. Discovered during [I217 #1564](https://github.com/guillermomolina/protos/issues/1564), the implementation of [PLAT086 #1563](https://github.com/guillermomolina/protos/issues/1563). Product revision investigated: branch `i217-task-threads` at `87415bccb`.
+Durable non-normative decision packet for [D306 #1565](https://github.com/protoslang/protos/issues/1565), prepared 2026-12-20 under GITHUB010/GITHUB021. Discovered during [I217 #1564](https://github.com/protoslang/protos/issues/1564), the implementation of [PLAT086 #1563](https://github.com/protoslang/protos/issues/1563). Product revision investigated: branch `i217-task-threads` at `87415bccb`.
 
 ## 1. Decision
 

@@ -4,7 +4,7 @@ Date: 2026-12-10.
 
 ## Publication identity
 
-- [GITHUB033 #1458](https://github.com/guillermomolina/protos/issues/1458); [PR #1461](https://github.com/guillermomolina/protos/pull/1461), merged 18:28:06 UTC.
+- [GITHUB033 #1458](https://github.com/protoslang/protos/issues/1458); [PR #1461](https://github.com/guillermomolina/protos/pull/1461), merged 18:28:06 UTC.
 - PROTOS_REVISION: [`b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d`](https://github.com/guillermomolina/protos/commit/b95807446e2ae502c6f3dbdb1befb2dc0c9aa33d).
 - PR head: `8ef8fba1b14cf58cdadbf5d4407e1bdbaea900af`; tested merge candidate: `f27f26135d7a92728790ef6f88ef321dd1af28a1`.
 - Tested and integrated Git trees independently verified identical: `4a6efa9f759cbb0e6aae07e3fa7c36ea83d5b473`.

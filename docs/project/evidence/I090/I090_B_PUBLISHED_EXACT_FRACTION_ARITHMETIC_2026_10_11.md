@@ -1,7 +1,7 @@
 # I090-B — Published exact Fraction arithmetic and canonical rational normalization
 
 **Record date:** 2026-10-11  
-**Formal work:** [I090 / #868](https://github.com/guillermomolina/protos/issues/868)  
+**Formal work:** [I090 / #868](https://github.com/protoslang/protos/issues/868)  
 **Decision:** [D197-C](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md), with D196-B1 Float promotion and PLAT056-C primitive-first execution  
 **PROTOS_REVISION:** `e769869d155a999501e96873eb7d26d633b7c2e7`  
 **Published implementation:** https://github.com/guillermomolina/protos/commit/e769869d155a999501e96873eb7d26d633b7c2e7  
@@ -43,4 +43,4 @@ The implemented numeric service has grown beyond the recommended 800-line guidel
 - [Published I090-B product commit](https://github.com/guillermomolina/protos/commit/e769869d155a999501e96873eb7d26d633b7c2e7)
 - [Published I090-A predecessor](I090_A_PUBLISHED_SMALL_AND_BIG_INTEGER_FAMILIES_2026_10_11.md)
 - [Ratified D197-C](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md)
-- [Live implementation issue](https://github.com/guillermomolina/protos/issues/868)
+- [Live implementation issue](https://github.com/protoslang/protos/issues/868)

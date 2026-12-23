@@ -4,7 +4,7 @@ Date: 2026-12-05
 
 ## Exact publication and validation identities
 
-- [GITHUB028 #1293](https://github.com/guillermomolina/protos/issues/1293), [PR #1295](https://github.com/guillermomolina/protos/pull/1295).
+- [GITHUB028 #1293](https://github.com/protoslang/protos/issues/1293), [PR #1295](https://github.com/guillermomolina/protos/pull/1295).
 - [Release-cycle prerequisite](https://github.com/guillermomolina/protos/commit/8e0962968d9e7cb317cbed0db5b343bfda4eafc5); see [previous checkpoint](GITHUB028_RELEASE_CYCLE_CHANGELOG_PUBLICATION_2026_12_05.md).
 - PR head: [`0c2130467b100a8d7543d6602e0a2ceb3d7fa920`](https://github.com/guillermomolina/protos/commit/0c2130467b100a8d7543d6602e0a2ceb3d7fa920), including the independently tracked BUG049 correction.
 - Test merge revision: [`1fe2af9396258e91e233c1364fee7558659bd99d`](https://github.com/guillermomolina/protos/commit/1fe2af9396258e91e233c1364fee7558659bd99d), verified in prepare checkout logs and revision-bound artifact names.

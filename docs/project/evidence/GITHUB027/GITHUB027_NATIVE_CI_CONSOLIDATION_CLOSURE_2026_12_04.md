@@ -4,7 +4,7 @@ Date: 2026-12-04. Non-normative, revision-bound evidence.
 
 ## Scope and publication
 
-- Owning issue: [GITHUB027 #1275](https://github.com/guillermomolina/protos/issues/1275); [investigation](https://github.com/guillermomolina/protos/issues/1275#issuecomment-7400371396).
+- Owning issue: [GITHUB027 #1275](https://github.com/protoslang/protos/issues/1275); [investigation](https://github.com/protoslang/protos/issues/1275#issuecomment-7400371396).
 - Baseline: [d8314be256e0cc667239ef166c595e4e02fcbc9d](https://github.com/guillermomolina/protos/commit/d8314be256e0cc667239ef166c595e4e02fcbc9d), 0.4.274-SNAPSHOT, automatic CI [47260995050](https://github.com/guillermomolina/protos/actions/runs/47260995050). Earlier investigation baseline [47254709249](https://github.com/guillermomolina/protos/actions/runs/47254709249): native lane 17m12s, total approximately 20m06s.
 - Implementation: [ad46930cf5d7d116f6be40d2440c210c33c20398](https://github.com/guillermomolina/protos/commit/ad46930cf5d7d116f6be40d2440c210c33c20398), 0.4.275-SNAPSHOT, same Git tree d4ca211520deb3bbc351d31d6bf134d68037b11e as the initially tested commit [1a3d10720cc1f69a7158a9091f3475c7b92d7dca](https://github.com/guillermomolina/protos/commit/1a3d10720cc1f69a7158a9091f3475c7b92d7dca). Tree identity and changed-file blob identities verified from GitHub.
 - PROTOS_REVISION: [abbb50afec87402ecc7fb361f6506c3fc907cdc0](https://github.com/guillermomolina/protos/commit/abbb50afec87402ecc7fb361f6506c3fc907cdc0), 0.4.276-SNAPSHOT. Its parent is the implementation commit above. The follow-up synchronizes standard Object protocol installation in 39 existing Java test classes on the same shared root monitor used by Core publication. No production Java or guest semantics changed.

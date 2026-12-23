@@ -1,11 +1,11 @@
 # D208 — Runtime metadata without executionMode: Candidate A
 
 **Status:** RATIFIED — 2026-10-19 owner answer **“ratifico ambas decisiones”**, expressly referring to presented **PLAT067-B and D208-A**.
-**Decision Issue:** [D208/#934](https://github.com/guillermomolina/protos/issues/934).
-**Architectural companion:** [PLAT067-B](../platform/PLAT067_UNIFIED_PROOF_OPTIMIZED_BYTECODE_DSL_WITH_LAZY_TOOLING.md), [PLAT067/#933](https://github.com/guillermomolina/protos/issues/933).
-**Implementation:** [I116/#935](https://github.com/guillermomolina/protos/issues/935) (product changes not yet implemented/tested/published).
+**Decision Issue:** [D208/#934](https://github.com/protoslang/protos/issues/934).
+**Architectural companion:** [PLAT067-B](../platform/PLAT067_UNIFIED_PROOF_OPTIMIZED_BYTECODE_DSL_WITH_LAZY_TOOLING.md), [PLAT067/#933](https://github.com/protoslang/protos/issues/933).
+**Implementation:** [I116/#935](https://github.com/protoslang/protos/issues/935) (product changes not yet implemented/tested/published).
 **Product baseline for research:** [guillermomolina/protos@27cb31d20e517d8377e58963ea595e5ec16bfd15](https://github.com/guillermomolina/protos/commit/27cb31d20e517d8377e58963ea595e5ec16bfd15), read-only evidence, not a checkout instruction.
-**Prior authority:** [D205/#922](https://github.com/guillermomolina/protos/issues/922), [D205 B2+ original ratification](D205_LIB022_RUNTIME_INTROSPECTION_B2_PLUS_PUBLIC_CONTRACT.md); normative `spec/semantics/MODULES.md` §73 in the product repository **still contains the pre-D208 five-slot contract until I116 publishes the amendment**.
+**Prior authority:** [D205/#922](https://github.com/protoslang/protos/issues/922), [D205 B2+ original ratification](D205_LIB022_RUNTIME_INTROSPECTION_B2_PLUS_PUBLIC_CONTRACT.md); normative `spec/semantics/MODULES.md` §73 in the product repository **still contains the pre-D208 five-slot contract until I116 publishes the amendment**.
 **Research/evidence:** [PLAT067 original source and peer research](../../evidence/PLAT067/PLAT067_ONE_STREAM_RESEARCH_2026_10_19.md).
 **Role:** durable non-normative public-contract design record. This record **does not directly change normative `spec/`** and is not evidence that the product already conforms.
 

@@ -3,7 +3,7 @@
 **Evidence date:** 2026-11-03  
 **Classification:** immutable, non-normative cross-repository editor/VSIX acceptance and distribution snapshot.  
 **Primary extension owner:** [CI002 / guillermomolina/protos-vscode-extension#5](https://github.com/guillermomolina/protos-vscode-extension/issues/5).  
-**Protos coordination context:** [LM009 #288](https://github.com/guillermomolina/protos/issues/288), [AUD022 #1035](https://github.com/guillermomolina/protos/issues/1035), [I143 #1039](https://github.com/guillermomolina/protos/issues/1039), [BUG033 #1041](https://github.com/guillermomolina/protos/issues/1041), [BUG034 #1042](https://github.com/guillermomolina/protos/issues/1042) and [DIST021 #1044](https://github.com/guillermomolina/protos/issues/1044).  
+**Protos coordination context:** [LM009 #288](https://github.com/protoslang/protos/issues/288), [AUD022 #1035](https://github.com/protoslang/protos/issues/1035), [I143 #1039](https://github.com/protoslang/protos/issues/1039), [BUG033 #1041](https://github.com/protoslang/protos/issues/1041), [BUG034 #1042](https://github.com/protoslang/protos/issues/1042) and [DIST021 #1044](https://github.com/protoslang/protos/issues/1044).  
 **Authority:** the Protos specification and implementation remain owned by `guillermomolina/protos`; the extension owns its thin VSIX integration and non-normative TextMate grammar.
 
 ## Exact source and official runtime identity
@@ -95,7 +95,7 @@ Under the [ratified LM009-I4 distribution policy](https://github.com/guillermomo
 ## Coordination and non-effects
 
 - [CI002 / extension #5](https://github.com/guillermomolina/protos-vscode-extension/issues/5) is the owning open Issue for the installed-VSIX work and any follow-up release-artifact reconciliation; this snapshot is not a substitute for its live lifecycle state.
-- [AUD022 / Protos #1035](https://github.com/guillermomolina/protos/issues/1035) stays closed; the new end-to-end installed-editor evidence is downstream of the historical source audit rather than a reopened audit.
-- [I143 / Protos #1039](https://github.com/guillermomolina/protos/issues/1039), [BUG033 #1041](https://github.com/guillermomolina/protos/issues/1041) and [BUG034 #1042](https://github.com/guillermomolina/protos/issues/1042) remain completed implementation owners; this record adds independently executed installed-VSIX integration evidence.
-- [DIST021 / Protos #1044](https://github.com/guillermomolina/protos/issues/1044) owns the already released `v0.3.442` Protos runtime; this extension record consumes that official artifact but neither changes its release identity nor its specification.
+- [AUD022 / Protos #1035](https://github.com/protoslang/protos/issues/1035) stays closed; the new end-to-end installed-editor evidence is downstream of the historical source audit rather than a reopened audit.
+- [I143 / Protos #1039](https://github.com/protoslang/protos/issues/1039), [BUG033 #1041](https://github.com/protoslang/protos/issues/1041) and [BUG034 #1042](https://github.com/protoslang/protos/issues/1042) remain completed implementation owners; this record adds independently executed installed-VSIX integration evidence.
+- [DIST021 / Protos #1044](https://github.com/protoslang/protos/issues/1044) owns the already released `v0.3.442` Protos runtime; this extension record consumes that official artifact but neither changes its release identity nor its specification.
 - No Protos language/specification/runtime changes and no new design approval are claimed here. No GitHub Issue is closed or reopened solely by publishing this snapshot.

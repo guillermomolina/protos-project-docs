@@ -2,7 +2,7 @@
 
 Date: 2026-11-24. Non-normative evidence; not a completed ratification or a test result.
 
-- Live owner: [D262 #1163](https://github.com/guillermomolina/protos/issues/1163).
+- Live owner: [D262 #1163](https://github.com/protoslang/protos/issues/1163).
 - Inspected Protos revision: [c98be4618fa5e8dc7a89f5092d3712616803e501](https://github.com/guillermomolina/protos/tree/c98be4618fa5e8dc7a89f5092d3712616803e501).
 - Exact owner response in the active interaction, following presentation of D262-A: **"apruebo A"**. The owner also explicitly authorized bounded publication of project-docs evidence and creation of an implementation issue if required.
 - Selected candidate: A, two ordinary inherited messages, `createSlot(name, value)` and `updateSlot(name, value)`. The proposed spelling was explicit in the recommendation. This is owner selection, not authorization to claim tests or normative publication complete.
@@ -73,7 +73,7 @@ Pay for what you use: no new per-object storage or new static bytecodes; reflect
 
 ## GITHUB021 review and provenance
 
-D179 C0/E approval recorded in [#703](https://github.com/guillermomolina/protos/issues/703) and implemented by closed [I071 #717](https://github.com/guillermomolina/protos/issues/717): creation while open, mutation while writable, removal while open, live lexical fallback, stable static layout and one authoritative binding value. Existing overflow is retained; no reopening approved or needed by the proposed contract. D140 #568 horizontal composition stays unchanged. I031 #242 existing Object reflection/state publication retained. D032 deterministic slotNames, D033 exact removed value, D237 strict argument packet, D239 ordinary invocation, D242 SOURCE/MODULE publication, PLAT035 Bytecode-only, PLAT036 single authority preserved. D261 #1158 remains independently actionable; no magic native properties or new FFM dependency. The only identified new observable surface is two root-local ordinary selectors, with possible inherited-name collisions; this was disclosed before approval. This is a proposal-level consistency review; the full normative and optimized-path audit remains a separate gate.
+D179 C0/E approval recorded in [#703](https://github.com/protoslang/protos/issues/703) and implemented by closed [I071 #717](https://github.com/protoslang/protos/issues/717): creation while open, mutation while writable, removal while open, live lexical fallback, stable static layout and one authoritative binding value. Existing overflow is retained; no reopening approved or needed by the proposed contract. D140 #568 horizontal composition stays unchanged. I031 #242 existing Object reflection/state publication retained. D032 deterministic slotNames, D033 exact removed value, D237 strict argument packet, D239 ordinary invocation, D242 SOURCE/MODULE publication, PLAT035 Bytecode-only, PLAT036 single authority preserved. D261 #1158 remains independently actionable; no magic native properties or new FFM dependency. The only identified new observable surface is two root-local ordinary selectors, with possible inherited-name collisions; this was disclosed before approval. This is a proposal-level consistency review; the full normative and optimized-path audit remains a separate gate.
 
 ## Required conformance and remaining gates
 

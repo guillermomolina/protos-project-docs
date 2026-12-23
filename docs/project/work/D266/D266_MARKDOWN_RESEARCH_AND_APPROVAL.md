@@ -1,7 +1,7 @@
 # D266 — Reusable Protos-first Markdown parsing: research and owner-approved direction
 
 Date: 2026-11-26
-Governing issue: [D266 #1194](https://github.com/guillermomolina/protos/issues/1194)
+Governing issue: [D266 #1194](https://github.com/protoslang/protos/issues/1194)
 Product baseline: [1afc4ceeb4b6df9878fb2d2f168235277f8e7e70](https://github.com/guillermomolina/protos/tree/1afc4ceeb4b6df9878fb2d2f168235277f8e7e70)
 Website baseline: [67d8e311452b98fa997d738cf5852c312e539e01](https://github.com/guillermomolina/protos-website/tree/67d8e311452b98fa997d738cf5852c312e539e01)
 
@@ -17,7 +17,7 @@ The presented recommendation explicitly left the exact API, options, limits, cor
 
 ## Motivation and scope
 
-[WEB016](https://github.com/guillermomolina/protos-website/issues/12) needs substantive initial HTML for canonical GitHub documentation without a production JavaScript rendering dependency. D266 owns Markdown recognition and semantic representation, not the website, source acquisition, cache, HTML safety or URL authorization. [D267](https://github.com/guillermomolina/protos/issues/1195) independently owns safe HTML generation and Markdown projection; [D265](https://github.com/guillermomolina/protos/issues/1193) concerns module identity across Host workers, not parsing.
+[WEB016](https://github.com/guillermomolina/protos-website/issues/12) needs substantive initial HTML for canonical GitHub documentation without a production JavaScript rendering dependency. D266 owns Markdown recognition and semantic representation, not the website, source acquisition, cache, HTML safety or URL authorization. [D267](https://github.com/protoslang/protos/issues/1195) independently owns safe HTML generation and Markdown projection; [D265](https://github.com/protoslang/protos/issues/1193) concerns module identity across Host workers, not parsing.
 
 At the website baseline, [live-docs-markdown.js](https://github.com/guillermomolina/protos-website/blob/67d8e311452b98fa997d738cf5852c312e539e01/src/scripts/live-docs-markdown.js) uses unified 11.0.5, remark-parse 11.0.0, remark-gfm 4.0.1, remark-rehype 11.1.2, rehype-sanitize 6.0.0 and rehype-stringify 10.0.1. It converts raw HTML and images to text, applies catalog-aware link policy, and sanitizes the HTML tree. The six [renderer tests](https://github.com/guillermomolina/protos-website/blob/67d8e311452b98fa997d738cf5852c312e539e01/tests/live-docs-markdown.test.mjs) cover formatting, fences, tables, inert HTML/images, local and external link admission, unsafe references, catalog admission and size. They are parity evidence, not Markdown conformance.
 

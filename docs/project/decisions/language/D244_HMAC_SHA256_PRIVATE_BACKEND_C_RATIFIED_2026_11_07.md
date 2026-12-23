@@ -2,12 +2,12 @@
 
 **Status: RATIFIED DESIGN — exact owner-approved D244-C, 2026-11-07.** This is a durable **non-normative** decision record. It authorizes subsequent implementation; it does not itself change `spec/` or assert that HMAC is implemented.
 
-- Design issue: [D244 #1070](https://github.com/guillermomolina/protos/issues/1070).
-- Originating application: [I153 RealWorld #1068](https://github.com/guillermomolina/protos/issues/1068), but this design is a reusable Standard Library facility.
+- Design issue: [D244 #1070](https://github.com/protoslang/protos/issues/1070).
+- Originating application: [I153 RealWorld #1068](https://github.com/protoslang/protos/issues/1068), but this design is a reusable Standard Library facility.
 - Exact inspected product revision: [`08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe), 0.3.453-SNAPSHOT, Java 25, before any D244 implementation.
 - Comparative research, adversarial matrix, GITHUB021 check and approval evidence: [D244 evidence](../../evidence/D244/D244_C_RESEARCH_OWNER_APPROVAL_AND_INVARIANT_AUDIT_2026_11_07.md).
 - Owner approval provenance: active conversation 2026-11-07, immediately after the complete A/B/C/D decision packet, exact API, key/message limits, native/JCA boundary and explicit question. The owner replied: **“apruebo D244-C”** and authorized Issue/evidence coordination and repository-record publication. This is explicit approval of the presented C contract, not of any excluded D key-handle or future algorithm registry.
-- Separate decisions: [D243-C secure entropy #1069](https://github.com/guillermomolina/protos/issues/1069), [D245 password hashing #1071](https://github.com/guillermomolina/protos/issues/1071), [D246 JWT #1072](https://github.com/guillermomolina/protos/issues/1072).
+- Separate decisions: [D243-C secure entropy #1069](https://github.com/protoslang/protos/issues/1069), [D245 password hashing #1071](https://github.com/protoslang/protos/issues/1071), [D246 JWT #1072](https://github.com/protoslang/protos/issues/1072).
 
 ## 1. Selected public semantics
 

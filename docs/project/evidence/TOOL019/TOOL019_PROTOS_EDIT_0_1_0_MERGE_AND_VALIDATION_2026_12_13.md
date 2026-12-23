@@ -1,6 +1,6 @@
 # TOOL019 — ProtosEdit 0.1.0 implementation integration and Native validation
 
-Date: 2026-12-13. Owning Issue: [TOOL019 #1465](https://github.com/guillermomolina/protos/issues/1465).
+Date: 2026-12-13. Owning Issue: [TOOL019 #1465](https://github.com/protoslang/protos/issues/1465).
 
 ## Publication identity
 

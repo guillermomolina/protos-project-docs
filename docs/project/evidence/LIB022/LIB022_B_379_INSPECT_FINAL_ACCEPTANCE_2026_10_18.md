@@ -1,7 +1,7 @@
 # LIB022-B — `std:inspect` host-authorized diagnostics: implementation and acceptance (2026-10-18)
 
-**Owner:** [LIB022 / #921](https://github.com/guillermomolina/protos/issues/921), second implementation slice **LIB022-B**; the first slice was [LIB022-A / #923](https://github.com/guillermomolina/protos/issues/923).
-**Approved decision:** [D205 / #922](https://github.com/guillermomolina/protos/issues/922), Candidate B / exact B2+ ratified in [D205 durable decision](https://github.com/guillermomolina/protos-project-docs/blob/e76072ee54eb3de6d7d6e7818a134ca58a4caa7c/docs/project/decisions/language/D205_LIB022_RUNTIME_INTROSPECTION_B2_PLUS_PUBLIC_CONTRACT.md).
+**Owner:** [LIB022 / #921](https://github.com/protoslang/protos/issues/921), second implementation slice **LIB022-B**; the first slice was [LIB022-A / #923](https://github.com/protoslang/protos/issues/923).
+**Approved decision:** [D205 / #922](https://github.com/protoslang/protos/issues/922), Candidate B / exact B2+ ratified in [D205 durable decision](https://github.com/guillermomolina/protos-project-docs/blob/e76072ee54eb3de6d7d6e7818a134ca58a4caa7c/docs/project/decisions/language/D205_LIB022_RUNTIME_INTROSPECTION_B2_PLUS_PUBLIC_CONTRACT.md).
 **Product revision:** [`88f7c84e54f424e3e9c5aa0be22109e85d00baf7`](https://github.com/guillermomolina/protos/commit/88f7c84e54f424e3e9c5aa0be22109e85d00baf7) on `main`.
 **Published implementation version:** `0.3.379-SNAPSHOT` (commit message `0.3.379`); **normative specification revision:** `0.1.462`.
 **Status:** LIB022-B published and maintainer-validated. Together with LIB022-A, the entire owner-approved LIB022/D205 B2+ scope is complete. This record is evidence, not a normative language definition or benchmark.

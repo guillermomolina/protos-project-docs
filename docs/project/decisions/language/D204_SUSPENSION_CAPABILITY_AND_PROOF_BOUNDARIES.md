@@ -2,12 +2,12 @@
 
 **Role:** durable, non-normative, owner-ratified language-semantics *no-change* decision.  
 **Status:** RATIFIED — Candidate A, 2026-10-16.  
-**Authority:** [D204/#905](https://github.com/guillermomolina/protos/issues/905).  
+**Authority:** [D204/#905](https://github.com/protoslang/protos/issues/905).  
 **Exact owner approval:** “entonces apruebo A, para este ISSUE, pero quiero implementar esta falencia, y que el lowerer lo utilice, (no solo el PLAT), que sea un caso general.”  
 **Decision token:** `NO_NEW_SEMANTIC_DECISION_REQUIRED`.  
 **Product revision inspected:** [`d1697153256dc3952008cb40e507f09aea0f7101`](https://github.com/guillermomolina/protos/commit/d1697153256dc3952008cb40e507f09aea0f7101).  
 **Investigation and falsification evidence:** [D204 research](../../evidence/D204/D204_A_SUSPENSION_PROOF_FALSIFICATION_2026_10_16.md).  
-**Separate implementation:** [I107/#906](https://github.com/guillermomolina/protos/issues/906), consuming [PLAT061-B/#903](https://github.com/guillermomolina/protos/issues/903).
+**Separate implementation:** [I107/#906](https://github.com/protoslang/protos/issues/906), consuming [PLAT061-B/#903](https://github.com/protoslang/protos/issues/903).
 
 ## Exact ratified selection
 

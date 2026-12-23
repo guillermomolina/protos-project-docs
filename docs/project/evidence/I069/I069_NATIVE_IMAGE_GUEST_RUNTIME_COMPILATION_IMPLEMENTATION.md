@@ -1,7 +1,7 @@
 # I069 — Native Image guest runtime compilation implementation evidence
 
 FORMAL_IDENTIFIER=I069
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/711
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/711
 IMPLEMENTATION_REPOSITORY=guillermomolina/protos
 BASE_PROTOS_REVISION=0c9307240796260882ddca27611c91b7ffa4ce3b
 PROTOS_REVISION=7f033b059e2e25a1a6d1776e7eb1f960f7ab814e

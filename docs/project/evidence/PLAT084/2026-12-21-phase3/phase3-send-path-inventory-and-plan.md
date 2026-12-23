@@ -8,7 +8,7 @@
 
 | Component | Revision / version |
 |---|---|
-| Protos inspected | branch `i218-always-inline`, `b74ce749d` (I218 [#1570](https://github.com/guillermomolina/protos/issues/1570) / [PR #1572](https://github.com/guillermomolina/protos/pull/1572), open) |
+| Protos inspected | branch `i218-always-inline`, `b74ce749d` (I218 [#1570](https://github.com/protoslang/protos/issues/1570) / [PR #1572](https://github.com/guillermomolina/protos/pull/1572), open) |
 | GraalJS, function call | `0d3eadf1b4d495a8860f0cc28a120d6ae694b922` (`graal-25.6.5.1`), `JSFunctionCallNode`, `JSArguments` |
 | GraalJS, Bytecode DSL | `b77c0acb38230d0d220ca205181a30f0ec2cec58` (development; `nodes/bytecode/JSBytecodeRootNode` is not in 25.6.5.1) |
 | GraalPy | `8315e7d6ba8203d81e1c444400f2644b2793e406` (`graal-25.6.5.1`), `CallDispatchers`, `CallNode`, `PArguments`, `ExecutionContext` |

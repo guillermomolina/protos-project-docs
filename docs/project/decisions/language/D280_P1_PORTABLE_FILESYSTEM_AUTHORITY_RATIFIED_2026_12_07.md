@@ -2,9 +2,9 @@
 
 **Status: RATIFIED — D280-P1, 2026-12-07.** Non-normative durable decision record. Normative reconciliation and implementation remain pending in the product repository. No production implementation, runtime validation or new platform availability is asserted by this record.
 
-- Decision: [D280 #1374](https://github.com/guillermomolina/protos/issues/1374).
+- Decision: [D280 #1374](https://github.com/protoslang/protos/issues/1374).
 - Exact owner approval in the active interaction: **“apruebo D280-P1”**, followed by authorization to update Issues in `guillermomolina/protos` and commit/push the bounded evidence in `guillermomolina/protos-project-docs`.
-- Exact [P1 proposal](https://github.com/guillermomolina/protos/issues/1374#issuecomment-7480950940), [comparative completion](https://github.com/guillermomolina/protos/issues/1374#issuecomment-7480987135), and [research and invariant evidence](../../evidence/D280/D280_P1_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md).
+- Exact [P1 proposal](https://github.com/protoslang/protos/issues/1374#issuecomment-7480950940), [comparative completion](https://github.com/protoslang/protos/issues/1374#issuecomment-7480987135), and [research and invariant evidence](../../evidence/D280/D280_P1_RESEARCH_AND_OWNER_APPROVAL_2026_12_07.md).
 - Product research baseline: [52c37d8a8bff0ec602657579ee1e5b43498148e3](https://github.com/guillermomolina/protos/commit/52c37d8a8bff0ec602657579ee1e5b43498148e3); project-record baseline: [70f485771eb9305a5532bfe4e5c7f5e92d1d8400](https://github.com/guillermomolina/protos-project-docs/commit/70f485771eb9305a5532bfe4e5c7f5e92d1d8400).
 
 ## Selected contract
@@ -38,8 +38,8 @@ All explicit deltas above are within the owner-approved P1 proposal. No other ap
 
 ## Publication and work ownership
 
-- [I193 #1372](https://github.com/guillermomolina/protos/issues/1372) owns ordinary live read-only fixture library observations and the corresponding normative reconciliation in one coherent PR, replacing the unpublished reinforced fixture plan. Keep local preparatory evidence and review only obsolete assumptions; no test weakening of retained behavior.
-- [PLAT085 #1373](https://github.com/guillermomolina/protos/issues/1373) remains an independent reinforced-Linux regular-resource acquisition decision. P1 removes its semantic dependency from ordinary fixtures, but does not choose a PLAT085 candidate or assert that existing reinforced acquisition is fully proved.
+- [I193 #1372](https://github.com/protoslang/protos/issues/1372) owns ordinary live read-only fixture library observations and the corresponding normative reconciliation in one coherent PR, replacing the unpublished reinforced fixture plan. Keep local preparatory evidence and review only obsolete assumptions; no test weakening of retained behavior.
+- [PLAT085 #1373](https://github.com/protoslang/protos/issues/1373) remains an independent reinforced-Linux regular-resource acquisition decision. P1 removes its semantic dependency from ordinary fixtures, but does not choose a PLAT085 candidate or assert that existing reinforced acquisition is fully proved.
 - Application portable opt-in and its corresponding normative/CLI implementation are separate actionable work; no unapproved new architecture, new strict fixture switch, or mandatory per-OS native backend. Full Windows project/package preflight and Native distribution availability are not implied by P1.
 - Preserve the 14-Case reproduction and website 24 repository/91 functional acceptance, per-Case mutation refusal and cleanup, real Linux JVM/installed Native and Windows/macOS JVM validation before support claims. Exact Java method/annotation/behavior correspondence in a Truffle implementation remains mandatory for production edits.
 - The owner authorized documentation publication only for this task. No product source/specification commit, build, test, benchmark or CI result is asserted.

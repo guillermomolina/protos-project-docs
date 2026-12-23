@@ -2,8 +2,8 @@
 
 ## Formal ownership and rationale
 
-- **Issue:** [DOC021 #1089](https://github.com/guillermomolina/protos/issues/1089); `family:DOC`, OPEN / READY, assignee and scheduling priority intentionally unset.
-- **Trigger / independent completed research:** [AUD023 #1087](https://github.com/guillermomolina/protos/issues/1087), [maintained analysis](../AUD023/AUD023_COLLECTION_PROTOCOL_COHERENCE_AUDIT.md), [owner-approved Alternative B evidence](../../evidence/AUD023/AUD023_B_OWNER_APPROVAL_AND_CLOSURE_2026_11_07.md).
+- **Issue:** [DOC021 #1089](https://github.com/protoslang/protos/issues/1089); `family:DOC`, OPEN / READY, assignee and scheduling priority intentionally unset.
+- **Trigger / independent completed research:** [AUD023 #1087](https://github.com/protoslang/protos/issues/1087), [maintained analysis](../AUD023/AUD023_COLLECTION_PROTOCOL_COHERENCE_AUDIT.md), [owner-approved Alternative B evidence](../../evidence/AUD023/AUD023_B_OWNER_APPROVAL_AND_CLOSURE_2026_11_07.md).
 - **Reference product baseline:** [`guillermomolina/protos@08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe); the implementation agent must inspect actual current HEAD and document only shipped, normatively supported behavior.
 - **Role:** advance *maintained public documentation* for already-ratified semantics. DOC021 does not itself become a new normative authority or approve capabilities.
 
@@ -26,7 +26,7 @@ DOC021 was allocated because this teaching work is independently schedulable, ne
 - **No new general `Collection`/Iterator/Stream**, universal `add` or `each` law, inserted/resized Array, implicitly iterable Vector/String, matrix bracket syntax, alternate Set runtime type or equality redesign.
 - No claim that `Set` is an independent runtime type; no hidden transfer/snapshot semantics for foreign projections; no treating `closed` as immutable.
 - Preserve direct normative ownership in `spec/semantics/VALUES_AND_COLLECTIONS.md`, `spec/PROTOS_GRAMMAR.md` and `spec/io/PROCESS_IO.md`, with current relevant source/test evidence recorded by AUD023. If an actual contract ambiguity emerges, record and route it; do not invent semantics in documentation.
-- Existing documentation work [DOC016](https://github.com/guillermomolina/protos/issues/1032) and [DOC017](https://github.com/guillermomolina/protos/issues/1036) teach contextual `for` and Array operations; do not duplicate their entire lessons.
+- Existing documentation work [DOC016](https://github.com/protoslang/protos/issues/1032) and [DOC017](https://github.com/protoslang/protos/issues/1036) teach contextual `for` and Array operations; do not duplicate their entire lessons.
 
 ## Publication acceptance
 
@@ -53,7 +53,7 @@ COMPLETION=NOT_CLAIMED
 
 **Historical scope preserved:** The 2026-11-07 AUD023-B approval and this DOC021 allocation were valid when issued. The text above documents the older **pre-C1 product baseline**; do not rewrite that older approval as though C1 were known in advance.
 
-**Subsequent direction:** the owner changed the future AUD023 outcome to **C** on 2026-11-09, then expressly approved **D252-C1** (“perfecto me gusta C1, apruebo”). [D252 #1098](https://github.com/guillermomolina/protos/issues/1098) is durably ratified; its [language decision](../../decisions/language/D252_COLLECTION_TRAVERSAL_STRING_VECTOR_MATRIX_C1_RATIFIED.md) defines standard `each` on String/Vector/Matrix. The implementation is separately tracked in [I162 #1099](https://github.com/guillermomolina/protos/issues/1099).
+**Subsequent direction:** the owner changed the future AUD023 outcome to **C** on 2026-11-09, then expressly approved **D252-C1** (“perfecto me gusta C1, apruebo”). [D252 #1098](https://github.com/protoslang/protos/issues/1098) is durably ratified; its [language decision](../../decisions/language/D252_COLLECTION_TRAVERSAL_STRING_VECTOR_MATRIX_C1_RATIFIED.md) defines standard `each` on String/Vector/Matrix. The implementation is separately tracked in [I162 #1099](https://github.com/protoslang/protos/issues/1099).
 
 **DOC021 remains a separate documentation-only deliverable**, not implementation authority. Interpret the earlier “do not add `each`” as **do not introduce public behavior from a DOC-only edit**, rather than as a permanent ban overriding the later owner-approved D252-C1. Until I162 actually publishes `spec/` + code, current docs must accurately describe the still-unimplemented baseline, distinguishing the **approved future contract** from shipped capabilities. Once I162 publishes, align the broad family capability/contract matrix and examples with the published revision and avoid duplicating I162's directly affected guide edits. If independent DOC021 work precedes I162, do not present `for` on String/Vector/Matrix as currently executable.
 
@@ -71,7 +71,7 @@ No tests, product changes, DOC021 implementation completion, new priority or blo
 - **Hard scope boundary verified:** The product diff contains no `spec/`, `src/`, `protos/lib/`, Java, grammar, runtime, library behavior, or version/changelog change; no new collection hierarchy, method contract or alternate execution path.
 - **Validation:** Following the push, the maintainer explicitly attested that `git diff --check` was clean and **all local tests passed**. Exact test counts and a post-commit command transcript were not supplied; do not claim separately executed validation.
 - **Independent evidence:** [DOC021 receiver-specific collection documentation publication and acceptance](../../evidence/DOC021/DOC021_RECEIVER_SPECIFIC_COLLECTION_CAPABILITIES_PUBLICATION_2026_11_19.md), pinned to the product commit above, recorded as the standalone closure evidence.
-- **Live coordination:** [DOC021 #1089](https://github.com/guillermomolina/protos/issues/1089) owns completed status and the exact project-record publication SHA through its closure note. AUD023's historical motivation, D252's decision, and I162's separate completed implementation remain unmodified.
+- **Live coordination:** [DOC021 #1089](https://github.com/protoslang/protos/issues/1089) owns completed status and the exact project-record publication SHA through its closure note. AUD023's historical motivation, D252's decision, and I162's separate completed implementation remain unmodified.
 
 ```text
 DOC=DOC021

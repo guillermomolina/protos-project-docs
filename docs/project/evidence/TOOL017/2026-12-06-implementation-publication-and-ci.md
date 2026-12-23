@@ -4,8 +4,8 @@ Date: 2026-12-06. Non-normative implementation and closure evidence.
 
 ## Publication identity
 
-- Owning issue: [TOOL017 #1355](https://github.com/guillermomolina/protos/issues/1355), closed as completed by the merge.
-- Design: [D278-C1 #1350](https://github.com/guillermomolina/protos/issues/1350), already closed; [ratification at ee9408f731ddbed2f22fc46f25b6134eb8c8695c](https://github.com/guillermomolina/protos-project-docs/blob/ee9408f731ddbed2f22fc46f25b6134eb8c8695c/docs/project/decisions/tooling/D278_EXTERNAL_PROJECT_TEST_DISCOVERY_EXECUTION.md).
+- Owning issue: [TOOL017 #1355](https://github.com/protoslang/protos/issues/1355), closed as completed by the merge.
+- Design: [D278-C1 #1350](https://github.com/protoslang/protos/issues/1350), already closed; [ratification at ee9408f731ddbed2f22fc46f25b6134eb8c8695c](https://github.com/guillermomolina/protos-project-docs/blob/ee9408f731ddbed2f22fc46f25b6134eb8c8695c/docs/project/decisions/tooling/D278_EXTERNAL_PROJECT_TEST_DISCOVERY_EXECUTION.md).
 - Pull request: [#1361 — TOOL017: Support external project test discovery and execution](https://github.com/guillermomolina/protos/pull/1361), merged into main on 2026-12-06 at 16:52:02 UTC.
 - PROTOS_REVISION: [0ba1c746a229a90b6bbf11eb38cf0ef354c24d2d](https://github.com/guillermomolina/protos/commit/0ba1c746a229a90b6bbf11eb38cf0ef354c24d2d). The GitHub comparison with main was identical at reconciliation.
 - Validated PR head: `90650f0193f23f30d0e8e221b0ee583b1b374f10`.

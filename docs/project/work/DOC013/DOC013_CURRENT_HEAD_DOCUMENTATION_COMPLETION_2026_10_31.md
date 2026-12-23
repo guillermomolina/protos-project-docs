@@ -1,6 +1,6 @@
 # DOC013 — Protos-first documentation catch-up: completion evidence
 
-**Owning work:** [DOC013 #1003](https://github.com/guillermomolina/protos/issues/1003), top-level documentation work in `guillermomolina/protos`.
+**Owning work:** [DOC013 #1003](https://github.com/protoslang/protos/issues/1003), top-level documentation work in `guillermomolina/protos`.
 
 **Record date:** 2026-10-31. **Role:** durable, non-normative documentation-publication and validation evidence. Live Issue status remains in GitHub; normative language and library semantics remain in `guillermomolina/protos/spec/`.
 
@@ -74,7 +74,7 @@ The installed runtime, release artifacts, public site, and external certificate-
 
 ## Closure
 
-DOC013 delivered the one coherent current-HEAD documentation catch-up, preserving prior DOC011/DOC012 work. The first-publication work-record requirement for `DOCxxx` and GITHUB020 make this revision-bound record appropriate. Close [DOC013 #1003](https://github.com/guillermomolina/protos/issues/1003) only after this record is published in `guillermomolina/protos-project-docs`, its exact `PROJECT_RECORD_REVISION` is re-read, and the final Issue comment identifies both immutable revisions and the maintainer's validation evidence.
+DOC013 delivered the one coherent current-HEAD documentation catch-up, preserving prior DOC011/DOC012 work. The first-publication work-record requirement for `DOCxxx` and GITHUB020 make this revision-bound record appropriate. Close [DOC013 #1003](https://github.com/protoslang/protos/issues/1003) only after this record is published in `guillermomolina/protos-project-docs`, its exact `PROJECT_RECORD_REVISION` is re-read, and the final Issue comment identifies both immutable revisions and the maintainer's validation evidence.
 
 This record does not claim a new Protos release, website deployment, design approval, or separate implementation deliverable.
 

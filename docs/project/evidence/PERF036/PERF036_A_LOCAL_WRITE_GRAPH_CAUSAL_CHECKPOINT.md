@@ -2,7 +2,7 @@
 
 **Status: INVESTIGATION CHECKPOINT COMPLETE; NODE-LEVEL CAUSAL ATTRIBUTION PENDING.**  
 **Date:** 2026-10-08  
-**Issue:** [PERF036 / guillermomolina/protos#850](https://github.com/guillermomolina/protos/issues/850)  
+**Issue:** [PERF036 / guillermomolina/protos#850](https://github.com/protoslang/protos/issues/850)  
 **Next slice:** PERF036-B (investigation, without execution or implementation).
 
 This is non-normative, revision-bound evidence. It neither redefines Protos semantics nor authorizes a production change, timing-performance claim, new Dxxx/PLATxxx decision, or PERF036 closure. The human-executor boundary is unchanged.

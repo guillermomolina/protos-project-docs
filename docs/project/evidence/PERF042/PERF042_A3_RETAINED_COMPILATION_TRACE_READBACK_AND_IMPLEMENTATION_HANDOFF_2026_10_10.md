@@ -1,7 +1,7 @@
 # PERF042-A3 — Retained compilation-trace readback and implementation-ready bounded handoff
 
 Date: 2026-10-10
-Formal owner: [PERF042/#871](https://github.com/guillermomolina/protos/issues/871)
+Formal owner: [PERF042/#871](https://github.com/protoslang/protos/issues/871)
 Nature: **read-only compiler-evidence reconciliation and source-backed PERF042-B implementation recommendation**. This is an **A3 supplement**, not another A4/A5 research slice, an implementation publication, or a design ratification.
 Prior evidence: [A3 consolidated report](PERF042_A3_COMPLETE_CAUSAL_INVESTIGATION_AND_RETAINED_EVIDENCE_GATE_2026_10_10.md), [A2](PERF042_A2_CURRENT_HEAD_INVOCATION_ATTRIBUTION_2026_10_10.md), [A1](PERF042_A1_SOURCE_AND_GRAPH_INVESTIGATION_2026_10_10.md).
 

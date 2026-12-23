@@ -1,6 +1,6 @@
 # I145-A — D239-C1 ordinary `Object.construct` implementation, published 0.3.446
 
-**Recorded:** 2026-11-05. **Implementation owner:** [I145 #1056](https://github.com/guillermomolina/protos/issues/1056). **Approved design:** [D239-C1 #1055](https://github.com/guillermomolina/protos/issues/1055) and [ratified decision](../../decisions/language/D239_ORDINARY_CONSTRUCT_HOOK_C1_RATIFIED.md). **Independent later design:** [D240 #1057](https://github.com/guillermomolina/protos/issues/1057), still separately owned; no module/prototype-topology decision is implied by I145.
+**Recorded:** 2026-11-05. **Implementation owner:** [I145 #1056](https://github.com/protoslang/protos/issues/1056). **Approved design:** [D239-C1 #1055](https://github.com/protoslang/protos/issues/1055) and [ratified decision](../../decisions/language/D239_ORDINARY_CONSTRUCT_HOOK_C1_RATIFIED.md). **Independent later design:** [D240 #1057](https://github.com/protoslang/protos/issues/1057), still separately owned; no module/prototype-topology decision is implied by I145.
 
 This is **non-normative, revision-pinned publication and maintainer-validation evidence**, not a new source of Protos semantics. Normative rules are in the published product `spec/` files.
 
@@ -54,9 +54,9 @@ The new Java tests include deterministic **pending-Future** cases for actual Tas
 
 ## Closure and residual boundaries
 
-The D239-C1 implementation is published atomically with code, specification, tests, guides, version metadata and the documented compatibility adjustments. [I145 #1056](https://github.com/guillermomolina/protos/issues/1056) owns live issue closure and status, separately from this snapshot evidence. [D239 #1055](https://github.com/guillermomolina/protos/issues/1055) was already ratified and closed.
+The D239-C1 implementation is published atomically with code, specification, tests, guides, version metadata and the documented compatibility adjustments. [I145 #1056](https://github.com/protoslang/protos/issues/1056) owns live issue closure and status, separately from this snapshot evidence. [D239 #1055](https://github.com/protoslang/protos/issues/1055) was already ratified and closed.
 
-**D240 remains independent**: I145 does not choose between module-instance-as-prototype and exported named prototype topologies; the work on a more self-descriptive module/source design belongs to [D240 #1057](https://github.com/guillermomolina/protos/issues/1057).
+**D240 remains independent**: I145 does not choose between module-instance-as-prototype and exported named prototype topologies; the work on a more self-descriptive module/source design belongs to [D240 #1057](https://github.com/protoslang/protos/issues/1057).
 
 ```text
 FORMAL_IDENTIFIER=I145

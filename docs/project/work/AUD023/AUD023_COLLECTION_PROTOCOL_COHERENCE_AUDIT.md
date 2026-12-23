@@ -1,6 +1,6 @@
 # AUD023 — Cross-family collection protocol coherence audit
 
-- **Issue:** [AUD023 / guillermomolina/protos#1087](https://github.com/guillermomolina/protos/issues/1087).
+- **Issue:** [AUD023 / guillermomolina/protos#1087](https://github.com/protoslang/protos/issues/1087).
 - **Product baseline:** [`guillermomolina/protos@08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe), inspected 2026-11-07.
 - **Evidence:** [AUD023 exact source and test map](../../evidence/AUD023/AUD023_REVISION_BOUND_COLLECTION_PROTOCOL_EVIDENCE_2026_11_07.md).
 - **Status:** **AUD023 owner-approved outcome B (2026-11-07)**: preserve existing semantics, publish an explanatory capability/contract matrix separately under DOC021; **no new semantics selected, no normative edit or implementation, no tests executed as part of this audit**.
@@ -12,7 +12,7 @@ The collection APIs are not a single interface and should not be made one. Exist
 
 There is **no confirmed cross-family contradiction in the normative contracts examined**. There are three real *discoverability/ergonomic boundaries* worth explicit documentation and, only if concrete users require it, a later owner decision: (1) `for` only works on values with `each`, so standard `Vector`/`String` are excluded; (2) `each` is a dispatch point, **not** a promise of a common result, callback arity or snapshot strategy; (3) index grammar handles one expression, so `Matrix.at(row, column)` has no multi-index bracket spelling. A further naming hazard is `add`: it cannot mean generic collection insertion because `Vector.add` and `Matrix.add` already mean algebraic addition.
 
-**Owner-approved disposition (Alternative B, 2026-11-07):** **KEEP** existing public semantics; **DOCUMENT/CLARIFY** the optional capability matrix, especially `for`/`each` and the separate meaning of `add`; **DEFER** any new Core collection hierarchy, iterator/stream, universal mutator, syntax extension or default retroactive `each`. The exact owner approval was “ok apruebo B”; no existing Dxxx is reopened or re-ratified. The independent documentation deliverable is [DOC021 #1089](https://github.com/guillermomolina/protos/issues/1089).
+**Owner-approved disposition (Alternative B, 2026-11-07):** **KEEP** existing public semantics; **DOCUMENT/CLARIFY** the optional capability matrix, especially `for`/`each` and the separate meaning of `add`; **DEFER** any new Core collection hierarchy, iterator/stream, universal mutator, syntax extension or default retroactive `each`. The exact owner approval was “ok apruebo B”; no existing Dxxx is reopened or re-ratified. The independent documentation deliverable is [DOC021 #1089](https://github.com/protoslang/protos/issues/1089).
 
 ## Boundary and definitions
 
@@ -170,7 +170,7 @@ Important consequence: it would be a **breaking change** to require that all `ea
 ## Smallest practical follow-up and non-goals
 
 1. **Owner approval received 2026-11-07:** B selected with the classifications above; no semantic or implementation authority is implied.
-2. **Tracked separately:** [DOC021 #1089](https://github.com/guillermomolina/protos/issues/1089) owns the documentation-only capability matrix, guide examples and navigation; it is not a sub-issue or blocker of this independent completed audit and creates no new API.
+2. **Tracked separately:** [DOC021 #1089](https://github.com/protoslang/protos/issues/1089) owns the documentation-only capability matrix, guide examples and navigation; it is not a sub-issue or blocker of this independent completed audit and creates no new API.
 3. Independently collect real use cases in which `for` on `Vector` or `String` would materially simplify ordinary Protos without surprising Unicode iteration or numeric performance. A **new Dxxx** is required *if and only if* a concrete public protocol is proposed later; AUD023 does not implement one.
 4. No mutable `Array` growth, no generic interface hierarchy, no semantic rewrite of `Set`, no new indexed syntax, no implicit conversion, no hidden iterator, no renaming or deprecating `add`, no modifying or removing prior conformance tests.
 
@@ -184,9 +184,9 @@ The evidence record lists the exact audited source/spec/test paths and links. So
 
 The project owner explicitly selected **Alternative B** with the statement **“ok apruebo B”**, following the presentation of the exact B recommendation. This approval applies **only** to the audit outcome and documentation-oriented follow-up, not to any C/D proposal or to code/specification changes. The formal implementation-independent outcome is **KEEP current behavior + DOCUMENT existing capability/contract boundaries**. Findings F1–F13 above remain the scoped classifications; deliberate absences and the historical Array fixed-size and Vector/Matrix invariants remain intact.
 
-- **Primary issue:** [AUD023 #1087](https://github.com/guillermomolina/protos/issues/1087), to close on completed audit publication/evidence, independently of the later DOC021 deliverable.
+- **Primary issue:** [AUD023 #1087](https://github.com/protoslang/protos/issues/1087), to close on completed audit publication/evidence, independently of the later DOC021 deliverable.
 - **Owner approval snapshot:** [AUD023-B selection and GITHUB021 invariant reconciliation](../../evidence/AUD023/AUD023_B_OWNER_APPROVAL_AND_CLOSURE_2026_11_07.md).
-- **Documentation execution owner:** [DOC021 #1089](https://github.com/guillermomolina/protos/issues/1089), independently OPEN / READY, no unselected public behavior.
+- **Documentation execution owner:** [DOC021 #1089](https://github.com/protoslang/protos/issues/1089), independently OPEN / READY, no unselected public behavior.
 - **Exact Protos code/spec baseline:** [`08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe); this audit made **zero** product repository source/spec changes.
 - **Test result:** NOT_RUN; this is a read-only audit/documentary decision, not a claim of conformance execution.
 
@@ -197,10 +197,10 @@ Audit closure does not assert that DOC021's public programming guide edits are a
 
 ## Post-closure owner correction and separately ratified D252-C1 — 2026-11-09
 
-This section is a **dated successor checkpoint**, not a reinterpretation of the completed 2026-11-07 audit. Historical AUD023-B approval, its 13 findings, baseline and closure evidence remain authentic. On 2026-11-09 the project owner expressly changed the preferred **future** audit disposition to Alternative C ([AUD023 issue correction](https://github.com/guillermomolina/protos/issues/1087#issuecomment-6731237139)), then approved **D252-C1** in the independently tracked [D252 #1098](https://github.com/guillermomolina/protos/issues/1098#issuecomment-6731616772).
+This section is a **dated successor checkpoint**, not a reinterpretation of the completed 2026-11-07 audit. Historical AUD023-B approval, its 13 findings, baseline and closure evidence remain authentic. On 2026-11-09 the project owner expressly changed the preferred **future** audit disposition to Alternative C ([AUD023 issue correction](https://github.com/protoslang/protos/issues/1087#issuecomment-6731237139)), then approved **D252-C1** in the independently tracked [D252 #1098](https://github.com/protoslang/protos/issues/1098#issuecomment-6731616772).
 
 The [durable D252-C1 language decision](../../decisions/language/D252_COLLECTION_TRAVERSAL_STRING_VECTOR_MATRIX_C1_RATIFIED.md) approves ordinary `each(block)` on Core String (Unicode scalar Strings), Standard Library Vector (ascending snapshot) and Matrix (row-major snapshot), each supplying one element, returning its original receiver, and preserving ordinary callback/control semantics. [GITHUB021 invariant/approval evidence](../../evidence/D252/D252_C1_OWNER_APPROVAL_AND_INVARIANT_RECONCILIATION_2026_11_09.md) reconciles D213, D214, D157, D231, Actor/P and the completed AUD023 historical scope. No Iterator/Collection hierarchy, structural resizing, new Matrix indexing, universal mutator or other originally rejected expansion is introduced.
 
-**Implementation remains pending**, under native [I162 #1099](https://github.com/guillermomolina/protos/issues/1099), child of D252. [DOC021 #1089](https://github.com/guillermomolina/protos/issues/1089) remains an independently owned documentation-only task; its [dated scope addendum](../DOC021/DOC021_COLLECTION_PROTOCOL_DOCUMENTATION_SCOPE_2026_11_07.md#later-owner-selected-c-and-d252-c1-ratification--2026-11-09) prevents its original B-era exclusions from being misread as a ban on owner-approved I162 work.
+**Implementation remains pending**, under native [I162 #1099](https://github.com/protoslang/protos/issues/1099), child of D252. [DOC021 #1089](https://github.com/protoslang/protos/issues/1089) remains an independently owned documentation-only task; its [dated scope addendum](../DOC021/DOC021_COLLECTION_PROTOCOL_DOCUMENTATION_SCOPE_2026_11_07.md#later-owner-selected-c-and-d252-c1-ratification--2026-11-09) prevents its original B-era exclusions from being misread as a ban on owner-approved I162 work.
 
 The **product repository** at [`52b6da5da98e7eedb525ab4eb5111258c136193e`](https://github.com/guillermomolina/protos/commit/52b6da5da98e7eedb525ab4eb5111258c136193e) still lacks the newly approved methods: this is decision publication, **not** runtime or normative specification delivery. No tests or benchmarks have been run for this post-closure record.

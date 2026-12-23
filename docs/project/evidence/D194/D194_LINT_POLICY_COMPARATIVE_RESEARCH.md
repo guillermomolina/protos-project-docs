@@ -2,7 +2,7 @@
 
 **Status: COMPLETED INVESTIGATION / OWNER DECISION REQUIRED. No option is ratified.**
 
-Date: 2026-10-08. Formal authority: [D194/#842](https://github.com/guillermomolina/protos/issues/842), triggered by [LM012/#671](https://github.com/guillermomolina/protos/issues/671).
+Date: 2026-10-08. Formal authority: [D194/#842](https://github.com/protoslang/protos/issues/842), triggered by [LM012/#671](https://github.com/protoslang/protos/issues/671).
 
 ```text
 PROTOS_REFERENCE_REVISION=3bb1278d91ee5cea98031462be2a5c4dd3c89019

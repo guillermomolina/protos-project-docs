@@ -4,8 +4,8 @@ This immutable checkpoint records observed candidate evidence, not final product
 
 ## Identity and status
 
-- Owning issue: [LIB035 #1551](https://github.com/guillermomolina/protos/issues/1551).
-- Decision: [D304 #1552](https://github.com/guillermomolina/protos/issues/1552).
+- Owning issue: [LIB035 #1551](https://github.com/protoslang/protos/issues/1551).
+- Decision: [D304 #1552](https://github.com/protoslang/protos/issues/1552).
 - Candidate: [PR #1553](https://github.com/guillermomolina/protos/pull/1553), head [`d000b564735ccdbb1961fa88f88817f7a8d4036c`](https://github.com/guillermomolina/protos/commit/d000b564735ccdbb1961fa88f88817f7a8d4036c).
 - Observed main baseline: [`bb50d23b16c8313b03c461c99e380c202d4afda7`](https://github.com/guillermomolina/protos/commit/bb50d23b16c8313b03c461c99e380c202d4afda7), version 0.4.300 in the consolidated changelog.
 - The owner reported integration into main. At this checkpoint both the GitHub connector and public PR page still returned Open, and the main changelog did not contain LIB035. No exact integrated revision or finalized candidate identity was independently established; the temporary merge SHA is not publication evidence.

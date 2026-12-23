@@ -1,7 +1,7 @@
 # I103 — Directory direct-file limit implementation plan
 
 Status: **I103-A THROUGH I103-H PUBLISHED; FINAL ACCEPTANCE PASS; ISSUE CLOSURE AUTHORIZED** (2026-10-15).
-Live owner: [I103 / guillermomolina/protos#897](https://github.com/guillermomolina/protos/issues/897).
+Live owner: [I103 / guillermomolina/protos#897](https://github.com/protoslang/protos/issues/897).
 Baseline product revision: [`c7004f71cb05621dd5a7f89e46459542bd7d9c87`](https://github.com/guillermomolina/protos/commit/c7004f71cb05621dd5a7f89e46459542bd7d9c87).
 Scope: non-semantic physical organization of tracked first-party files; this is not a new Dxxx/PLATxxx architecture selection.
 
@@ -82,7 +82,7 @@ The maintainer published [product commit `cfe41f56eec4ae9cb2c1b582d8ad05ee6ad0f3
 **Owner direction:** do not create artificial subdirectories to split two otherwise coherent 28-file test folders. The active acceptance ceiling is now **30 directly tracked regular files per maintained directory**, with a guard boundary of **29/30/31** and no accumulation of child counts. This supersedes the original 25-file requirement for future I103 slices without rewriting the baseline inventory or the I103-A publication record, whose counts and test results remain immutable history.
 
 - The 28-file first-party `protos/tests/conformance/library/io` and `protos/tests/conformance/library/toml/official/suite` directories are compliant and stay in place. This is *not* a new upstream exemption: the generated suite is still counted; the exact pinned third-party TOML snapshot alone is excluded.
-- Reuse the closed [TOOL009-F/#694](https://github.com/guillermomolina/protos/issues/694) work, which consolidated 1,234 suite-native test sources to 270 while preserving all 1,263 logical Cases. No renewed source-consolidation campaign for those Cases is justified by I103.
+- Reuse the closed [TOOL009-F/#694](https://github.com/protoslang/protos/issues/694) work, which consolidated 1,234 suite-native test sources to 270 while preserving all 1,263 logical Cases. No renewed source-consolidation campaign for those Cases is justified by I103.
 - The current priority is the 94 direct files in `protos/tests/tooling`, a distinct, largely JUnit-consumed fixture corpus. Relocate by actual fixture consumer/contract family, not by arbitrary size or formal-issue number alone, and reconcile every exact path dependency.
 - Next source publication must change `scripts/directory_file_limit.py` and its selftests to 30 as part of a human-executed product commit. Until then, the published executable still enforces the historical 25 limit when manually invoked. Final `make check` and real CI activation remains I103-H work only after zero 30-file offenders remain.
 

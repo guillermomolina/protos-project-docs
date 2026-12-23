@@ -1,7 +1,7 @@
 # LIB026 — HTTP Router and UrlClient implementation evidence (0.3.423)
 
-**Work item:** [LIB026 #996](https://github.com/guillermomolina/protos/issues/996).  
-**Owner-selected architecture:** [D222-C / D222 #986](https://github.com/guillermomolina/protos/issues/986), approved 2026-10-29.  
+**Work item:** [LIB026 #996](https://github.com/protoslang/protos/issues/996).  
+**Owner-selected architecture:** [D222-C / D222 #986](https://github.com/protoslang/protos/issues/986), approved 2026-10-29.  
 **Exact product revision:** [guillermomolina/protos@`8b4ccbf43a1d3208137296fccb068534d4e14019`](https://github.com/guillermomolina/protos/commit/8b4ccbf43a1d3208137296fccb068534d4e14019), committed 2026-10-30.  
 **Implementation version:** `0.3.423-SNAPSHOT`. **Global specification revision:** `0.1.482`.  
 **Record role:** durable, non-normative, revision-bound completion evidence, not live status or a replacement for the product specification.
@@ -35,7 +35,7 @@ During focused development, the URL fixture's nonexistent `Error.recognizes` was
 
 ## Boundaries and provenance
 
-The approval covers D222-C's optional HTTP composition only; it does not resolve the independent [D225 #992](https://github.com/guillermomolina/protos/issues/992) service-provisioning question or grant access to host Worker capabilities. A live external GitHub request, independently exercised Native Image URL-client behavior, and production-facing internet readiness were **not** claimed by the reported focal tests. The GitHub URL example requires an explicitly authorized embedding; deterministic fixtures underpin automated tests.
+The approval covers D222-C's optional HTTP composition only; it does not resolve the independent [D225 #992](https://github.com/protoslang/protos/issues/992) service-provisioning question or grant access to host Worker capabilities. A live external GitHub request, independently exercised Native Image URL-client behavior, and production-facing internet readiness were **not** claimed by the reported focal tests. The GitHub URL example requires an explicitly authorized embedding; deterministic fixtures underpin automated tests.
 
 **Related D222 ratification evidence:** [D222-C normative publication reconciliation](../D222/D222_C_SPEC_0_1_482_NORMATIVE_PUBLICATION_2026_10_30.md).  
-**Closure coordination:** [LIB026 #996](https://github.com/guillermomolina/protos/issues/996) is the live work log.
+**Closure coordination:** [LIB026 #996](https://github.com/protoslang/protos/issues/996) is the live work log.

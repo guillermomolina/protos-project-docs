@@ -1,8 +1,8 @@
 # I093-B2 — Published TCP listen/accept host boundary and owning-Actor completion
 
 - **Date:** 2026-10-14.
-- **Implementation owner:** [I093 / guillermomolina/protos#873](https://github.com/guillermomolina/protos/issues/873).
-- **Related independent audit:** [AUD020 / #872](https://github.com/guillermomolina/protos/issues/872).
+- **Implementation owner:** [I093 / guillermomolina/protos#873](https://github.com/protoslang/protos/issues/873).
+- **Related independent audit:** [AUD020 / #872](https://github.com/protoslang/protos/issues/872).
 - **PROTOS_REVISION:** `f8e2d4e3dcf9b5e13d4850e14605248cae326125` ([published product commit](https://github.com/guillermomolina/protos/commit/f8e2d4e3dcf9b5e13d4850e14605248cae326125)).
 - **Implementation version:** `0.3.355-SNAPSHOT`.
 - **Predecessor:** [I093-B1 connect-only publication](./I093_B1_TCP_CONNECT_HOST_DESCRIPTOR_ACTOR_COMPLETION_PUBLICATION_2026_10_14.md) at `cf39ddbc0921a2af0f99bcb68a396e40a03a99a5`.

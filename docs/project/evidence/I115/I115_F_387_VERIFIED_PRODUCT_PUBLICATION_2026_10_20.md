@@ -1,6 +1,6 @@
 # I115-F / 0.3.387 — verified product publication and four-graph reconciliation
 
-**Date:** 2026-10-20. **Product:** [`guillermomolina/protos@65541f46cb6dc9488c2f904e39131f5668fbb999`](https://github.com/guillermomolina/protos/commit/65541f46cb6dc9488c2f904e39131f5668fbb999), `0.3.387-SNAPSHOT`. **Work owner:** [I115/#931](https://github.com/guillermomolina/protos/issues/931). **Record purpose:** revision-bound follow-up to the earlier [I115-F local BGV acceptance](I115_F_387_ROOT_LOCAL_FOUR_GRAPH_ACCEPTANCE_2026_10_20.md), whose product-release identity was then unavailable.
+**Date:** 2026-10-20. **Product:** [`guillermomolina/protos@65541f46cb6dc9488c2f904e39131f5668fbb999`](https://github.com/guillermomolina/protos/commit/65541f46cb6dc9488c2f904e39131f5668fbb999), `0.3.387-SNAPSHOT`. **Work owner:** [I115/#931](https://github.com/protoslang/protos/issues/931). **Record purpose:** revision-bound follow-up to the earlier [I115-F local BGV acceptance](I115_F_387_ROOT_LOCAL_FOUR_GRAPH_ACCEPTANCE_2026_10_20.md), whose product-release identity was then unavailable.
 
 ## Exact published revision
 
@@ -39,7 +39,7 @@ This verified source release does not upgrade the BGV source-provenance limitati
 
 ## Live coordination and follow-up
 
-[I115/#931](https://github.com/guillermomolina/protos/issues/931) is **OPEN / `status:ready`**, by express maintainer instruction, for a further optimization slice not yet selected. The prior C/D, E and F publication checkpoints remain historically accepted, but none closes the continuing I115 workstream. No new `I` issue is needed solely for this bounded slice. [PLAT066-C/#930](https://github.com/guillermomolina/protos/issues/930) and [PERF042/#871](https://github.com/guillermomolina/protos/issues/871) retain their separate, still-open physical research/benchmark objectives; PERF042's next accepted scenario is `run → identity`.
+[I115/#931](https://github.com/protoslang/protos/issues/931) is **OPEN / `status:ready`**, by express maintainer instruction, for a further optimization slice not yet selected. The prior C/D, E and F publication checkpoints remain historically accepted, but none closes the continuing I115 workstream. No new `I` issue is needed solely for this bounded slice. [PLAT066-C/#930](https://github.com/protoslang/protos/issues/930) and [PERF042/#871](https://github.com/protoslang/protos/issues/871) retain their separate, still-open physical research/benchmark objectives; PERF042's next accepted scenario is `run → identity`.
 
 **PROTOS_REVISION(I115-F)=65541f46cb6dc9488c2f904e39131f5668fbb999**
 

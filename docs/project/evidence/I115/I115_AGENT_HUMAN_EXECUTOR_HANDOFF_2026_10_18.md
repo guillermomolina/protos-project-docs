@@ -1,6 +1,6 @@
 # I115 — Agent and Human Executor: implementation handoff
 
-**Type:** IMPLEMENTATION. **Implement in:** `guillermomolina/protos`. **Issue:** [I115/#931](https://github.com/guillermomolina/protos/issues/931). **Approval record:** [PLAT066-C](../../decisions/platform/PLAT066_C_GRAALPY_SHAPED_TERMINAL_CLOSURE_CALL_CONVERGENCE.md). **Source baseline for explanations only:** `fcc5c405413d70df546c5a9e5fa2c57b78c8ec91` / `0.3.380-SNAPSHOT`. **The local product checkout is already at its real HEAD**: do not reset/fetch/check out the historical baseline. Preserve any concurrent edits, particularly I113 work.
+**Type:** IMPLEMENTATION. **Implement in:** `guillermomolina/protos`. **Issue:** [I115/#931](https://github.com/protoslang/protos/issues/931). **Approval record:** [PLAT066-C](../../decisions/platform/PLAT066_C_GRAALPY_SHAPED_TERMINAL_CLOSURE_CALL_CONVERGENCE.md). **Source baseline for explanations only:** `fcc5c405413d70df546c5a9e5fa2c57b78c8ec91` / `0.3.380-SNAPSHOT`. **The local product checkout is already at its real HEAD**: do not reset/fetch/check out the historical baseline. Preserve any concurrent edits, particularly I113 work.
 
 ## Agent / Human Executor contract
 

@@ -1,7 +1,7 @@
 # I118 — Published single-slice contextual while migration
 
 **Date:** 2026-10-21  
-**Formal work:** [I118 / #943](https://github.com/guillermomolina/protos/issues/943), family I, **one implementation slice**  
+**Formal work:** [I118 / #943](https://github.com/protoslang/protos/issues/943), family I, **one implementation slice**  
 **Product repository:** `guillermomolina/protos`  
 **Exact published product revision:** [`2a86c48c403b7992f424a42e6f53123898de6cb8`](https://github.com/guillermomolina/protos/commit/2a86c48c403b7992f424a42e6f53123898de6cb8)  
 **Commit message:** `I118: adopt contextual while in first-party Protos sources`  
@@ -57,6 +57,6 @@ Read-only GitHub verification established that commit `2a86c48c403b7992f424a42e6
 - **Source migration:** PASS as published — 311 equivalent cases across 53 first-party Protos files; deliberate protocol/benchmark/non-equivalent exceptions documented.
 - **Semantic authority:** unchanged D210-Q2 and standard `whileTrue` protocol.
 - **Validation:** maintainer-reported PASS; no independently executed tests.
-- **Durable publication:** this record is the revision-coupled evidence for closing [I118 / #943](https://github.com/guillermomolina/protos/issues/943).
+- **Durable publication:** this record is the revision-coupled evidence for closing [I118 / #943](https://github.com/protoslang/protos/issues/943).
 
 No follow-up slice is required to complete I118. Any future unrelated style issues or actual semantic regressions are separate work.

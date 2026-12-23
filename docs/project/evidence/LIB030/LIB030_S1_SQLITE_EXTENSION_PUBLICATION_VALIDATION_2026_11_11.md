@@ -1,7 +1,7 @@
 # LIB030-S1 — Revision-bound SQLite extension publication and validation
 
 **Date:** 2026-11-11  
-**Owning issue:** [LIB030 #1119](https://github.com/guillermomolina/protos/issues/1119)  
+**Owning issue:** [LIB030 #1119](https://github.com/protoslang/protos/issues/1119)  
 **PROTOS_REVISION:** `5e89b6df54ecdbfb71c96f0269d11fc5037ce940`  
 **Product commit:** https://github.com/guillermomolina/protos/commit/5e89b6df54ecdbfb71c96f0269d11fc5037ce940  
 **Maintained work record:** [LIB030 completion](../../work/LIB030/LIB030_S1_PROTOS_FIRST_SQLITE_EXTENSION_COMPLETION_2026_11_11.md)
@@ -68,10 +68,10 @@ Deterministic ABI doubles and C fixtures are coverage for error/ownership orderi
 
 ## Coordination boundaries
 
-- [LIB030 #1119](https://github.com/guillermomolina/protos/issues/1119) is independently complete at this revision and can close.
-- [D256 #1118](https://github.com/guillermomolina/protos/issues/1118) remains OPEN pending exact durable authority and native blocking/cancellation decisions.
-- [LIB031 #1120](https://github.com/guillermomolina/protos/issues/1120) remains BLOCKED by D256 despite LIB030 completion.
-- [D255 #1107](https://github.com/guillermomolina/protos/issues/1107) and [I153 #1068](https://github.com/guillermomolina/protos/issues/1068) remain separately owned RealWorld work.
+- [LIB030 #1119](https://github.com/protoslang/protos/issues/1119) is independently complete at this revision and can close.
+- [D256 #1118](https://github.com/protoslang/protos/issues/1118) remains OPEN pending exact durable authority and native blocking/cancellation decisions.
+- [LIB031 #1120](https://github.com/protoslang/protos/issues/1120) remains BLOCKED by D256 despite LIB030 completion.
+- [D255 #1107](https://github.com/protoslang/protos/issues/1107) and [I153 #1068](https://github.com/protoslang/protos/issues/1068) remain separately owned RealWorld work.
 
 ```text
 FORMAL_IDENTIFIER=LIB030

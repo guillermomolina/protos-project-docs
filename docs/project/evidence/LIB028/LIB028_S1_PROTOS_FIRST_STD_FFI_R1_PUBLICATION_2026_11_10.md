@@ -1,14 +1,14 @@
 # LIB028-S1 — Protos-first `std:ffi` R1 implementation, publication and validation
 
 **Date:** 2026-11-10
-**Formal owner:** [LIB028 #1051](https://github.com/guillermomolina/protos/issues/1051)
-**Approved design:** [D238 #1047](https://github.com/guillermomolina/protos/issues/1047), [ratified D238-B1-SQL-R1](../../decisions/language/D238_PROTOS_FIRST_NATIVE_FFI_B1_SQL_R1_RATIFIED.md)
-**Provider prerequisite:** [I144 #1050](https://github.com/guillermomolina/protos/issues/1050), [I144 evidence](../I144/I144_EXTERNAL_FFM_PROVIDER_IMPLEMENTATION_PUBLICATION_2026_11_10.md)
+**Formal owner:** [LIB028 #1051](https://github.com/protoslang/protos/issues/1051)
+**Approved design:** [D238 #1047](https://github.com/protoslang/protos/issues/1047), [ratified D238-B1-SQL-R1](../../decisions/language/D238_PROTOS_FIRST_NATIVE_FFI_B1_SQL_R1_RATIFIED.md)
+**Provider prerequisite:** [I144 #1050](https://github.com/protoslang/protos/issues/1050), [I144 evidence](../I144/I144_EXTERNAL_FFM_PROVIDER_IMPLEMENTATION_PUBLICATION_2026_11_10.md)
 **PROTOS_REVISION:** `4cfec564959db9be86486e332234b5c27ec9aad6`
 **Published source:** https://github.com/guillermomolina/protos/commit/4cfec564959db9be86486e332234b5c27ec9aad6
 **Implementation version:** `0.3.461-SNAPSHOT`
 **Normative specification revision:** `0.1.502`
-**Next independent consumer:** [LIB029 #1052](https://github.com/guillermomolina/protos/issues/1052)
+**Next independent consumer:** [LIB029 #1052](https://github.com/protoslang/protos/issues/1052)
 
 ## Published scope — verified against GitHub
 
@@ -44,7 +44,7 @@ The user/maintainer supplied the focal Maven and distribution logs and later rep
 
 R1 remains Protos-first: the optional Java 25 FFM provider is generic I144 machinery; the public declaration layer and final Arrays are implemented in Protos. No new runtime callable family, Core type, implicit native authority, C callbacks, arbitrary native addresses, arbitrary shared-library paths, or Native Image plugin loading is introduced. `FFI.copy`, `FFI.borrowed` and `FFI.preserving` are not public R1 operations. Borrowed-memory copying remains provider-private.
 
-SQLite connections, statements, numeric bindings, borrowed text/blob copying, high-level `Closable` lifecycle and full SQLite integration remain owned by independent [LIB029 #1052](https://github.com/guillermomolina/protos/issues/1052). Its implementation or tests are not claimed by this evidence.
+SQLite connections, statements, numeric bindings, borrowed text/blob copying, high-level `Closable` lifecycle and full SQLite integration remain owned by independent [LIB029 #1052](https://github.com/protoslang/protos/issues/1052). Its implementation or tests are not claimed by this evidence.
 
 ```text
 FORMAL_IDENTIFIER=LIB028

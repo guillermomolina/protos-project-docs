@@ -1,7 +1,7 @@
 # I090-A — Published SmallInteger and BigInteger family implementation
 
 **Record date:** 2026-10-11
-**Formal implementation owner:** [I090 / #868](https://github.com/guillermomolina/protos/issues/868)
+**Formal implementation owner:** [I090 / #868](https://github.com/protoslang/protos/issues/868)
 **Ratified numeric decision:** [D197-C](../D197/D197_C_HIERARCHY_RATIFICATION_AND_IMPLEMENTATION_COST_2026_10_11.md) and [canonical decision](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md)
 **Platform constraint:** PLAT056-C, primitive-first and pay-as-you-grow
 **PROTOS_REVISION:** `888c2b4f2390b96de5990533fdb1b306587e0002`
@@ -44,5 +44,5 @@ The exact product SHA and published changed-path inventory were independently in
 ## Provenance and references
 
 - [Published implementation at exact revision](https://github.com/guillermomolina/protos/commit/888c2b4f2390b96de5990533fdb1b306587e0002)
-- [I090 implementation issue](https://github.com/guillermomolina/protos/issues/868)
+- [I090 implementation issue](https://github.com/protoslang/protos/issues/868)
 - [D197 ratified architecture](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md)

@@ -1,7 +1,7 @@
 # DOC022 — Revision-bound FFM tutorials and examples publication evidence
 
 **Date:** 2026-11-10  
-**Issue:** [DOC022 #1112](https://github.com/guillermomolina/protos/issues/1112)  
+**Issue:** [DOC022 #1112](https://github.com/protoslang/protos/issues/1112)  
 **PROTOS_REVISION:** `053e55ffb0cdee56d71ec38876410e6740d80783`  
 **Product commit:** https://github.com/guillermomolina/protos/commit/053e55ffb0cdee56d71ec38876410e6740d80783  
 **Prior I144 implementation revision:** `a7d9666aeb29a18905232907b83450fc82d034ec`  

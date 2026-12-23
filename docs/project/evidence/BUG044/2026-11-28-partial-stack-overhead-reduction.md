@@ -2,8 +2,8 @@
 
 Date: 2026-11-28. Non-normative, revision-bound investigation and publication evidence.
 
-- Owning issue: [BUG044 #1225](https://github.com/guillermomolina/protos/issues/1225), **OPEN — partial improvement, not a correctness fix**.
-- Related evaluation: [PERF049 #1230](https://github.com/guillermomolina/protos/issues/1230), [UPSTREAM007 #1229](https://github.com/guillermomolina/protos/issues/1229).
+- Owning issue: [BUG044 #1225](https://github.com/protoslang/protos/issues/1225), **OPEN — partial improvement, not a correctness fix**.
+- Related evaluation: [PERF049 #1230](https://github.com/protoslang/protos/issues/1230), [UPSTREAM007 #1229](https://github.com/protoslang/protos/issues/1229).
 - Investigation baseline: [348a2bdd55b7e4c82b4a7572914030f0c8104d4b](https://github.com/guillermomolina/protos/commit/348a2bdd55b7e4c82b4a7572914030f0c8104d4b).
 - Published product revision: [0d108637668d7e8e4284970c996f98ec412dabe8](https://github.com/guillermomolina/protos/commit/0d108637668d7e8e4284970c996f98ec412dabe8), `BUG044: Reduce interpreter call stack overhead via typed direct calls`, implementation version 0.4.258-SNAPSHOT (verified from published POM/changelog delta).
 - Runtime: GraalVM CE 25.6.5.1+2.1, JDK 25.0.5.1, Truffle 25.6.5.1; requested 16 MiB guest-carrier stack. No budget or workload changes.

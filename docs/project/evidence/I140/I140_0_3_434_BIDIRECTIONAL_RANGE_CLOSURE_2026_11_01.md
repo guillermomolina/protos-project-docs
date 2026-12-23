@@ -1,6 +1,6 @@
 # I140 — Protos-first bidirectional Range factories, published 0.3.434 and closure evidence
 
-**Date:** 2026-11-01. **Implementation:** [I140 #1029](https://github.com/guillermomolina/protos/issues/1029), successor to owner-approved [D236-B1 #1028](https://github.com/guillermomolina/protos/issues/1028). **Scope:** one atomic Protos-first implementation slice, with human-executed product validation and commit/push. **Authority:** durable non-normative publication and verification evidence. The product `spec/` remains the normative language authority; GitHub Issues own live status.
+**Date:** 2026-11-01. **Implementation:** [I140 #1029](https://github.com/protoslang/protos/issues/1029), successor to owner-approved [D236-B1 #1028](https://github.com/protoslang/protos/issues/1028). **Scope:** one atomic Protos-first implementation slice, with human-executed product validation and commit/push. **Authority:** durable non-normative publication and verification evidence. The product `spec/` remains the normative language authority; GitHub Issues own live status.
 
 ## Exact published product
 

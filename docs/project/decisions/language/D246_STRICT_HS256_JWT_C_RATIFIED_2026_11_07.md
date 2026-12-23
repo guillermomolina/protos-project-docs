@@ -2,9 +2,9 @@
 
 **Status: RATIFIED DESIGN — exact owner-approved D246-C on 2026-11-07.** This durable record is **non-normative**: it records the approved design, but does not claim that the corresponding Protos specification or library is implemented or that the native distribution has passed tests.
 
-- Design issue: [D246 #1072](https://github.com/guillermomolina/protos/issues/1072).
-- Implementation issue: [I161 #1094](https://github.com/guillermomolina/protos/issues/1094). This is the surviving identifier after a concurrent I160 allocation by D245-C [#1093](https://github.com/guillermomolina/protos/issues/1093).
-- Motivating application: [I153 RealWorld #1068](https://github.com/guillermomolina/protos/issues/1068), but the JWT module is reusable and does not implement HTTP or user-account semantics.
+- Design issue: [D246 #1072](https://github.com/protoslang/protos/issues/1072).
+- Implementation issue: [I161 #1094](https://github.com/protoslang/protos/issues/1094). This is the surviving identifier after a concurrent I160 allocation by D245-C [#1093](https://github.com/protoslang/protos/issues/1093).
+- Motivating application: [I153 RealWorld #1068](https://github.com/protoslang/protos/issues/1068), but the JWT module is reusable and does not implement HTTP or user-account semantics.
 - Inspected Protos source baseline: [`08c27760eb3f85105277e5b1b1b159abbca67ebe`](https://github.com/guillermomolina/protos/commit/08c27760eb3f85105277e5b1b1b159abbca67ebe), Java 25 / 0.3.453-SNAPSHOT, before JWT/HMAC implementation.
 - External RealWorld reference: [`realworld-apps/realworld@25588846c314b15a5e427ffe816e6b4af7be68c7`](https://github.com/realworld-apps/realworld/commit/25588846c314b15a5e427ffe816e6b4af7be68c7), particularly `specs/api/openapi.yml` and `specs/api/hurl/auth.hurl`.
 - Detailed research, adversarial matrix, GITHUB010 comparative scoring, exact owner approval and GITHUB021 consistency review: [D246 evidence](../../evidence/D246/D246_C_COMPARATIVE_SECURITY_OWNER_APPROVAL_2026_11_07.md).

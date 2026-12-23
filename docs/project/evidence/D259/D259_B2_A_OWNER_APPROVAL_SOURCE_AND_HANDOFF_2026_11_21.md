@@ -1,6 +1,6 @@
 # D259 — B2+A approval provenance, revision-bound source audit and implementation handoff
 
-**Evidence date:** 2026-11-21. **Live design:** [D259 #1139](https://github.com/guillermomolina/protos/issues/1139). **New independent implementation:** [I169 #1140](https://github.com/guillermomolina/protos/issues/1140).
+**Evidence date:** 2026-11-21. **Live design:** [D259 #1139](https://github.com/protoslang/protos/issues/1139). **New independent implementation:** [I169 #1140](https://github.com/protoslang/protos/issues/1140).
 **Published design record:** [D259 B2+A at `649c0dfbc596fb43875ef3d102a20ddf6df08549`](https://github.com/guillermomolina/protos-project-docs/blob/649c0dfbc596fb43875ef3d102a20ddf6df08549/docs/project/decisions/language/D259_TRUSTED_NATIVE_FFM_ALLOWLIST_B2_A_RATIFIED_2026_11_21.md).
 **Inspected Protos product revision:** [`2df251847ead94012f8d5a87c2b81d2d981882c7`](https://github.com/guillermomolina/protos/commit/2df251847ead94012f8d5a87c2b81d2d981882c7).
 **Classification:** non-normative snapshot and reproducible investigation record. This is **not** evidence of a D259 code patch, a new product specification revision, or a successful D259 test run.
@@ -56,7 +56,7 @@ The user reported **“el git diff check esta limpio. todos los tests pasan en l
 
 The design record is published at `649c0dfbc596fb43875ef3d102a20ddf6df08549` in the project docs repository. This evidence record has its own publication commit and must be referenced by **its exact SHA** in the live D259/I169 coordination update after publication and verification.
 
-The next **independently tracked implementation** is [I169 #1140](https://github.com/guillermomolina/protos/issues/1140) (family:I, status:blocked pending normative publication). Mandatory first gate: publish `FFI.md`, `ACTORS.md` §24K and any truly affected `PROCESS_IO.md` cross-reference, with a new `spec/PROTOS_SPEC_CHANGELOG.md` entry; confirm new Protos commit. Then execute the scoped Java/CLI/embedding and tests under the human-executor and precise GraalPy-equivalence requirements. D259 design closure **does not** imply I169 completion.
+The next **independently tracked implementation** is [I169 #1140](https://github.com/protoslang/protos/issues/1140) (family:I, status:blocked pending normative publication). Mandatory first gate: publish `FFI.md`, `ACTORS.md` §24K and any truly affected `PROCESS_IO.md` cross-reference, with a new `spec/PROTOS_SPEC_CHANGELOG.md` entry; confirm new Protos commit. Then execute the scoped Java/CLI/embedding and tests under the human-executor and precise GraalPy-equivalence requirements. D259 design closure **does not** imply I169 completion.
 
 ```text
 EVIDENCE_OWNER=D259

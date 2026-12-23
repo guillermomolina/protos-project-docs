@@ -1,7 +1,7 @@
 # D220–S12 — Approval provenance, GITHUB010 comparison and acceptance evidence
 
 **Date:** 2026-10-28. **Kind:** non-normative approval and planned-conformance evidence, **not** a validation report.
-**Live decision:** [D220 #975](https://github.com/guillermomolina/protos/issues/975).
+**Live decision:** [D220 #975](https://github.com/protoslang/protos/issues/975).
 **Product HEAD inspected:** [7f3113ad5c29a15584053c6440640bff6911e60a](https://github.com/guillermomolina/protos/commit/7f3113ad5c29a15584053c6440640bff6911e60a).
 **Earlier evidence:** [D220 research and owner-scope](D220_TLS_RESEARCH_AND_OWNER_SCOPE_2026_10_28.md).
 **Ratified exact contract:** [D220–S12 decision](../../decisions/language/D220_PORTABLE_TLS_HTTPS_CLIENT_S12_2026_10_28.md).

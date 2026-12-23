@@ -1,6 +1,6 @@
 # PERF038-A — Method-call graph evidence checkpoint
 
-Status: investigation; causal attribution incomplete. Date: 2026-10-08. Owner: [PERF038 / guillermomolina/protos#852](https://github.com/guillermomolina/protos/issues/852).
+Status: investigation; causal attribution incomplete. Date: 2026-10-08. Owner: [PERF038 / guillermomolina/protos#852](https://github.com/protoslang/protos/issues/852).
 
 ## Authoritative evidence identity
 

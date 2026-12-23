@@ -2,8 +2,8 @@
 
 **Status: RATIFIED — modified Candidate B selected by the project owner on 2026-10-08.**
 
-- Decision issue: [D194/#842](https://github.com/guillermomolina/protos/issues/842).
-- Consumer: [LM012/#671](https://github.com/guillermomolina/protos/issues/671).
+- Decision issue: [D194/#842](https://github.com/protoslang/protos/issues/842).
+- Consumer: [LM012/#671](https://github.com/protoslang/protos/issues/671).
 - Owner approval provenance: the project owner replied **"aprobado"** to the immediately preceding, explicit six-part proposal entitled **"modificar D194 antes de aprobarlo"** on 2026-10-08. This was approval of **modified B**, not of the earlier research B unchanged.
 - Decision research: [D194 comparative research](../../evidence/D194/D194_LINT_POLICY_COMPARATIVE_RESEARCH.md), first published at `d376d00168c87b6b9456a03281361457bb2e07e2`.
 - Source authority audit: [LM012-A0](../../evidence/LM012/LM012_A0_DIAGNOSTICS_LINT_AUTHORITY_AUDIT.md), first published at `739ece903a64bcd01d32229f61153d449510c207`.
@@ -130,13 +130,13 @@ SPECIFICATION_CHANGE=NO
 
 The earlier *native hierarchy pending* statements above are historical snapshots. GitHub's current native issue endpoints now independently verify both directions:
 
-- `GET /repos/guillermomolina/protos/issues/842/parent` identifies [LM012/#671](https://github.com/guillermomolina/protos/issues/671).
-- `GET /repos/guillermomolina/protos/issues/671/sub_issues` includes [D194/#842](https://github.com/guillermomolina/protos/issues/842).
+- `GET /repos/guillermomolina/protos/issues/842/parent` identifies [LM012/#671](https://github.com/protoslang/protos/issues/671).
+- `GET /repos/guillermomolina/protos/issues/671/sub_issues` includes [D194/#842](https://github.com/protoslang/protos/issues/842).
 - These actual native relations satisfy GITHUB015; the previous inability to mutate the relation using a connector is no longer a closure blocker.
 
 **Decision complete:** Modified Candidate B's owner approval, GITHUB010 comparative record, GITHUB021 invariant checks and exact durable ratification have already been published. The general source-local, proof-first correctness/style/fix/snapshot/PLAT024 policy is settled. A new owner decision, normative language spec revision, or product edit is not required.
 
-**Separate downstream work:** The owner separately approved two default-on Warning rules under [LM012-B1's exact rule admission](../../work/LM012/LM012_B1_INITIAL_LINT_RULES_OWNER_APPROVAL.md), and the initial source and LSP diagnostics were published as [Protos `a8027f6a78fac057f409103d8a79500faead72e2`](https://github.com/guillermomolina/protos/commit/a8027f6a78fac057f409103d8a79500faead72e2). That publication is not the D194 policy itself. [D195/#843](https://github.com/guillermomolina/protos/issues/843) separately ratified the public CLI/CI policy and is now closed. LM012/#671 remains the open, separately validated implementation owner, including LM012-C1; **closing D194 does not declare LM012 implemented, tested or complete.**
+**Separate downstream work:** The owner separately approved two default-on Warning rules under [LM012-B1's exact rule admission](../../work/LM012/LM012_B1_INITIAL_LINT_RULES_OWNER_APPROVAL.md), and the initial source and LSP diagnostics were published as [Protos `a8027f6a78fac057f409103d8a79500faead72e2`](https://github.com/guillermomolina/protos/commit/a8027f6a78fac057f409103d8a79500faead72e2). That publication is not the D194 policy itself. [D195/#843](https://github.com/protoslang/protos/issues/843) separately ratified the public CLI/CI policy and is now closed. LM012/#671 remains the open, separately validated implementation owner, including LM012-C1; **closing D194 does not declare LM012 implemented, tested or complete.**
 
 **Evidence provenance:** Existing D194 owner approval and ratification, published D194 comparison, the B1 rule selection, and the live native GitHub hierarchy were inspected. No agent-run builds, tests, benchmarks or product Git operations are asserted, nor is a new PASS inferred for B1 tests.
 

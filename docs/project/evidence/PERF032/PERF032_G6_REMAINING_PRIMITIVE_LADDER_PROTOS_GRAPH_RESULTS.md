@@ -5,7 +5,7 @@ Date: 2026-10-08
 ## Scope and provenance
 
 This is a **non-normative, partial cross-workload measurement checkpoint** under
-[PERF032/#831](https://github.com/guillermomolina/protos/issues/831), following
+[PERF032/#831](https://github.com/protoslang/protos/issues/831), following
 [G6's 47-node return-literal convergence](PERF032_G6_ZERO_PARAMETER_CLOSURE_GRAPH_CONVERGENCE_AND_VALIDATION.md).
 It does not supersede the historical
 [PERF032-F three-language matrix](PERF032_F_CROSS_TRUFFLE_GRAPH_PARITY_MATRIX.md).

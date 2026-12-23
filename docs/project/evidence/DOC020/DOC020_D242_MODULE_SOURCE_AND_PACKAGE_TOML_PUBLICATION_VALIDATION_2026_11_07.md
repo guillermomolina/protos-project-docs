@@ -1,6 +1,6 @@
 # DOC020 — D242 MODULE/SOURCE and package.toml publication/validation evidence
 
-**Date:** 2026-11-07. **Evidence owner:** [DOC020 #1077](https://github.com/guillermomolina/protos/issues/1077). **Evidence type:** exact GitHub product publication plus attributed human validation. This is non-normative and does not amend [D242](https://github.com/guillermomolina/protos/issues/1060).
+**Date:** 2026-11-07. **Evidence owner:** [DOC020 #1077](https://github.com/protoslang/protos/issues/1077). **Evidence type:** exact GitHub product publication plus attributed human validation. This is non-normative and does not amend [D242](https://github.com/protoslang/protos/issues/1060).
 
 ## Immutable product identity
 
@@ -39,10 +39,10 @@ The required package manifests map names to MODULE directories containing `modul
 ## Closure and related-work boundaries
 
 - [Maintained DOC020 work record](../../work/DOC020/DOC020_D242_MODULE_SOURCE_AND_PACKAGE_TOML_LEARNING_COMPLETION_2026_11_07.md).
-- [DOC020 live Issue](https://github.com/guillermomolina/protos/issues/1077).
+- [DOC020 live Issue](https://github.com/protoslang/protos/issues/1077).
 - [D242 ratified language decision](../../decisions/language/D242_MODULE_SOURCE_PUBLIC_EXPORTS_AND_PACKAGE_MANIFEST_RATIFIED.md).
-- [I151 completed implementation](https://github.com/guillermomolina/protos/issues/1066); [I152 completed implementation](https://github.com/guillermomolina/protos/issues/1067).
-- [INC004 broader incubator](https://github.com/guillermomolina/protos/issues/1010) remains open but its Module access declarations/export candidate is implemented and documented.
+- [I151 completed implementation](https://github.com/protoslang/protos/issues/1066); [I152 completed implementation](https://github.com/protoslang/protos/issues/1067).
+- [INC004 broader incubator](https://github.com/protoslang/protos/issues/1010) remains open but its Module access declarations/export candidate is implemented and documented.
 - Live Issue closure should cite both the immutable product revision and the separately committed project-record revision. This record itself does not claim that GitHub's Issue state has already transitioned.
 
 ```text

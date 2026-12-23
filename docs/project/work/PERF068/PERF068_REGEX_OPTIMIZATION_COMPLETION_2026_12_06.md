@@ -2,12 +2,12 @@
 
 ## Publication and scope
 
-- [PERF068 #1333](https://github.com/guillermomolina/protos/issues/1333)
+- [PERF068 #1333](https://github.com/protoslang/protos/issues/1333)
 - [Merged PR #1334](https://github.com/guillermomolina/protos/pull/1334), 2026-12-06 07:58:43 UTC.
 - PROTOS_REVISION: [94450516494fa911808898687c4c71f9740be781](https://github.com/guillermomolina/protos/commit/94450516494fa911808898687c4c71f9740be781).
 - Initial submitted commit: `b81aba7c551a1615618327bc7eac095e24efdbca`; final PR head: `39960018e9699625cc6a1dfa4b2c58689293c5ea`.
 - 24 paths: 11 production Protos files, 12 Regex test files and one independent [pending changelog fragment](https://github.com/guillermomolina/protos/blob/94450516494fa911808898687c4c71f9740be781/changelog/pending/PERF068.md).
-- Related investigation: [PERF062 #1313](https://github.com/guillermomolina/protos/issues/1313). This publication does not close its broader scope.
+- Related investigation: [PERF062 #1313](https://github.com/protoslang/protos/issues/1313). This publication does not close its broader scope.
 
 ## Implementation
 

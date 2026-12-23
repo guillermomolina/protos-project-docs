@@ -2,11 +2,11 @@
 
 ## Identity and authority
 
-- **Formal work:** [I153 #1068](https://github.com/guillermomolina/protos/issues/1068); application implementation, not a Protos language or Standard Library change.
+- **Formal work:** [I153 #1068](https://github.com/protoslang/protos/issues/1068); application implementation, not a Protos language or Standard Library change.
 - **Exact published application:** [`guillermomolina/protos-realworld-example-app@9ee38c0930c912cd6ceef598231dc77e28ae7df0`](https://github.com/guillermomolina/protos-realworld-example-app/commit/9ee38c0930c912cd6ceef598231dc77e28ae7df0), published to `main` by the maintainer. GitHub connector independently re-read the exact commit and changed-path list: **21 files**, including SQLite repositories, RootActor integration, authentication updates, new tests and runners, Makefile, README, TODO, and Hurl patch.
 - **Native FFM prerequisite:** [I170 / `guillermomolina/protos@9c56aba2c8b84a9c44440cb361db85b53fcf30b4`](https://github.com/guillermomolina/protos/commit/9c56aba2c8b84a9c44440cb361db85b53fcf30b4), Protos `0.4.192-SNAPSHOT`. The user-tested executable was invoked as `protos`; the terminal transcript did not independently identify its exact binary SHA or prove a fresh installed distribution artifact.
 - **Design authority:** [D255-SQL1](../../decisions/language/D255_SQL1_REALWORLD_SQLITE_SINGLE_AUTHORITY_RATIFIED_2026_11_22.md) — SQLite is the sole persistent authority; one Connection in RootActor; older H1 journal is historical only.
-- **Evidence source:** maintainer-supplied command output on 2026-11-22, [publication Issue comment](https://github.com/guillermomolina/protos/issues/1068#issuecomment-7079767804), and independently fetched committed application files. No build, test or Hurl run was performed by the coordinating agent.
+- **Evidence source:** maintainer-supplied command output on 2026-11-22, [publication Issue comment](https://github.com/protoslang/protos/issues/1068#issuecomment-7079767804), and independently fetched committed application files. No build, test or Hurl run was performed by the coordinating agent.
 
 ## Published implementation (revision-bound)
 

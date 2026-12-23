@@ -1,8 +1,8 @@
 # D198 — Owner approval of three final normative clarifications
 
 **Date:** 2026-10-12
-**Decision:** [D198 #876](https://github.com/guillermomolina/protos/issues/876) — selected design, normative publication and closure still pending.
-**Implementation consumer:** [I090 #868](https://github.com/guillermomolina/protos/issues/868).
+**Decision:** [D198 #876](https://github.com/protoslang/protos/issues/876) — selected design, normative publication and closure still pending.
+**Implementation consumer:** [I090 #868](https://github.com/protoslang/protos/issues/868).
 **Prior selection:** [G1/G2-B owner approval](D198_G1_G2_B_OWNER_APPROVAL_AND_GITHUB021_2026_10_12.md).
 **Source/implementation revision:** `guillermomolina/protos` HEAD `18f71b2a664c56ac808e2f508b6369984de02280` when this coordination was prepared; no Protos product or spec changes made here.
 

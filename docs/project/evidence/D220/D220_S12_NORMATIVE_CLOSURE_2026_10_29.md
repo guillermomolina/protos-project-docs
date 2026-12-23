@@ -1,7 +1,7 @@
 # D220–S12 — normative TLS decision reconciliation and closure evidence (2026-10-29)
 
-**Formal design owner:** [D220 #975](https://github.com/guillermomolina/protos/issues/975).
-**Implementation owner:** [I130 #977](https://github.com/guillermomolina/protos/issues/977).
+**Formal design owner:** [D220 #975](https://github.com/protoslang/protos/issues/975).
+**Implementation owner:** [I130 #977](https://github.com/protoslang/protos/issues/977).
 **Exact owner approval:** Guillermo approved the full S12 TLS client public/security/Trust/identity/ALPN/Future/Byte I/O/cancellation/close/error/deferred-scope candidate on **2026-10-28**, documented in [D220 exact S12 ratification](../../decisions/language/D220_PORTABLE_TLS_HTTPS_CLIENT_S12_2026_10_28.md) and the [GITHUB010/GITHUB021 acceptance packet](D220_S12_APPROVAL_AND_ACCEPTANCE_2026_10_28.md). The additional owner-approved `trustUnavailable` versus `backendUnavailable` clarification remains recorded in the ratification addendum; no further design selection is being inferred from tests.
 
 **Normative product revision:** [guillermomolina/protos@5232e971ad5a85fdbfc9235c0f3273fb1912038c](https://github.com/guillermomolina/protos/commit/5232e971ad5a85fdbfc9235c0f3273fb1912038c), version `0.3.420-SNAPSHOT`, global specification revision `0.1.479`. **Normative owners:** `spec/io/TLS.md`, `spec/PROTOS_SPEC_CHANGELOG.md` and the pre-existing adjacent I/O, concurrency, errors, modules, HTTP and network specifications.

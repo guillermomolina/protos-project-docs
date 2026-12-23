@@ -2,10 +2,10 @@
 
 **Date:** 2026-10-18
 **Type:** INVESTIGATION ONLY; **no local code edits, builds, tests, execution or Git mutations in `guillermomolina/protos`**.
-**Work issue:** [PLAT064-E/#917](https://github.com/guillermomolina/protos/issues/917)
-**Parent:** [PLAT064/#911](https://github.com/guillermomolina/protos/issues/911)
+**Work issue:** [PLAT064-E/#917](https://github.com/protoslang/protos/issues/917)
+**Parent:** [PLAT064/#911](https://github.com/protoslang/protos/issues/911)
 **Current product baseline:** [`edcb758fadb0e749cd45711cd664044d0b6db6bd`](https://github.com/guillermomolina/protos/commit/edcb758fadb0e749cd45711cd664044d0b6db6bd), 0.3.377-SNAPSHOT
-**Completed prerequisite:** [I111/#919](https://github.com/guillermomolina/protos/issues/919), PLAT065-A unified Bytecode DSL interpreter.
+**Completed prerequisite:** [I111/#919](https://github.com/protoslang/protos/issues/919), PLAT065-A unified Bytecode DSL interpreter.
 
 ## Agent mission
 

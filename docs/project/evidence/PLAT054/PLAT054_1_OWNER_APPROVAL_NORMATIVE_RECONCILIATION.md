@@ -2,8 +2,8 @@
 
 Date: 2026-10-08
 Status: **OWNER-APPROVED RESEARCH AND PLATFORM RATIFICATION EVIDENCE; PRODUCT NORMATIVE REVISION PENDING**
-Decision: https://github.com/guillermomolina/protos/issues/838
-Parent: https://github.com/guillermomolina/protos/issues/831
+Decision: https://github.com/protoslang/protos/issues/838
+Parent: https://github.com/protoslang/protos/issues/831
 Durable decision: [PLAT054](../../decisions/platform/PLAT054_STANDARD_POLYGLOT_EMBEDDING_CONTRACT.md)
 Earlier harness evidence: [PLAT054-0](PLAT054_0_STANDARD_POLYGLOT_BINDINGS_HARNESS_RECONCILIATION.md)
 

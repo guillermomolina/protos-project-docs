@@ -1,6 +1,6 @@
 # AUD026 — Agent instruction audit and publication
 
-[Issue #1556](https://github.com/guillermomolina/protos/issues/1556) and
+[Issue #1556](https://github.com/protoslang/protos/issues/1556) and
 [PR #1557](https://github.com/guillermomolina/protos/pull/1557) cover the
 governance changes integrated on 2026-12-18 in
 [Protos 0.4.303](https://github.com/guillermomolina/protos/commit/ec0254486fd0e532151c0fff67ef6da273a9ae09).

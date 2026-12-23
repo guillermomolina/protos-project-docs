@@ -1,7 +1,7 @@
 # I090-D — Final numeric integration and human-validated closure
 
 **Evidence date:** 2026-10-14
-**Owning formal implementation:** [I090 / #868](https://github.com/guillermomolina/protos/issues/868)
+**Owning formal implementation:** [I090 / #868](https://github.com/protoslang/protos/issues/868)
 **Governing semantic authority:** D197 exact numeric tower and D198 public Complex/sqrt; specification baseline `0.1.457`
 **PROTOS_REVISION:** `5a57c2edb5d62fc89d96386da69eb88370955632`
 **Product commit:** https://github.com/guillermomolina/protos/commit/5a57c2edb5d62fc89d96386da69eb88370955632
@@ -52,11 +52,11 @@ The closure rests on published, exact-revision implementation checkpoints rather
 
 I090 implements D197/D198 specified numeric semantics and API. Closing I090 **does not** establish a performance claim for Complex arithmetic, compiled Graal graph acceptance, Native Image validation beyond previously published evidence, or a cross-language benchmark result.
 
-[PERF040 / #862](https://github.com/guillermomolina/protos/issues/862) retains separate compiled-graph/timing acceptance for primitive numeric arithmetic. [PERF046 / #890](https://github.com/guillermomolina/protos/issues/890) retains distinct numeric comparison performance work. Completed [I091 / #869](https://github.com/guillermomolina/protos/issues/869) and [PLAT056 / #866](https://github.com/guillermomolina/protos/issues/866) remain separate architecture/representation history.
+[PERF040 / #862](https://github.com/protoslang/protos/issues/862) retains separate compiled-graph/timing acceptance for primitive numeric arithmetic. [PERF046 / #890](https://github.com/protoslang/protos/issues/890) retains distinct numeric comparison performance work. Completed [I091 / #869](https://github.com/protoslang/protos/issues/869) and [PLAT056 / #866](https://github.com/protoslang/protos/issues/866) remain separate architecture/representation history.
 
 ## Links
 
 - [Exact final Protos commit](https://github.com/guillermomolina/protos/commit/5a57c2edb5d62fc89d96386da69eb88370955632)
-- [I090 live issue and closure](https://github.com/guillermomolina/protos/issues/868)
+- [I090 live issue and closure](https://github.com/protoslang/protos/issues/868)
 - [D197 decision](../../decisions/language/D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md)
 - [D198 decision](../../decisions/language/D198_PUBLIC_COMPLEX_CONSTRUCTION_ARITHMETIC_AND_SQRT.md)

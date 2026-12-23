@@ -1,6 +1,6 @@
 # D233-B1 — Research, approval and falsification (2026-11-01)
 
-**Approved by owner:** “Apruebo este contrato” after the exact B1 packet. **Issue:** https://github.com/guillermomolina/protos/issues/1016. **Product baseline:** `guillermomolina/protos@fba47c40c4b79b6e580df1c1f78a3fcecbd067e2`, version `0.3.429-SNAPSHOT`, spec `0.1.484`. **Selected language decision:** [D233-B1](../../decisions/language/D233_FIXED_BITWISE_OPERATOR_SUGAR_B1.md). No production edit or test is claimed.
+**Approved by owner:** “Apruebo este contrato” after the exact B1 packet. **Issue:** https://github.com/protoslang/protos/issues/1016. **Product baseline:** `guillermomolina/protos@fba47c40c4b79b6e580df1c1f78a3fcecbd067e2`, version `0.3.429-SNAPSHOT`, spec `0.1.484`. **Selected language decision:** [D233-B1](../../decisions/language/D233_FIXED_BITWISE_OPERATOR_SUGAR_B1.md). No production edit or test is claimed.
 
 ## Verified source facts
 

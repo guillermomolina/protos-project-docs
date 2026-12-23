@@ -1,8 +1,8 @@
 # I157 — D243-C secure Entropy implementation: publication and validation evidence
 
 **Evidence date:** 2026-11-08  
-**Formal owner:** [I157 #1090](https://github.com/guillermomolina/protos/issues/1090)  
-**Design authority:** [D243-C #1069](https://github.com/guillermomolina/protos/issues/1069), explicitly approved by the maintainer on 2026-11-07.  
+**Formal owner:** [I157 #1090](https://github.com/protoslang/protos/issues/1090)  
+**Design authority:** [D243-C #1069](https://github.com/protoslang/protos/issues/1069), explicitly approved by the maintainer on 2026-11-07.  
 **PROTOS_REVISION:** `20843008ba2abe5103b06c11b12f12cd08ca5d29`  
 **Implementation version:** `0.3.454-SNAPSHOT`  
 **Source publication:** [guillermomolina/protos@20843008](https://github.com/guillermomolina/protos/commit/20843008ba2abe5103b06c11b12f12cd08ca5d29), pushed to `main` by the maintainer on 2026-11-08.  
@@ -43,4 +43,4 @@ This record establishes the **published implementation and owner-reported test e
 
 **Unchanged boundaries:** D244 HMAC, D245 password hashing, D246 JWT, secret-storage/zeroization, and an independently delegable entropy grant remain separate decisions; I157 neither approves nor implements them.
 
-**Evidence pointers:** [I157/#1090](https://github.com/guillermomolina/protos/issues/1090) · [D243/#1069](https://github.com/guillermomolina/protos/issues/1069) · [exact Protos commit](https://github.com/guillermomolina/protos/commit/20843008ba2abe5103b06c11b12f12cd08ca5d29) · [normative Entropy owner](https://github.com/guillermomolina/protos/blob/20843008ba2abe5103b06c11b12f12cd08ca5d29/spec/io/ENTROPY.md).
+**Evidence pointers:** [I157/#1090](https://github.com/protoslang/protos/issues/1090) · [D243/#1069](https://github.com/protoslang/protos/issues/1069) · [exact Protos commit](https://github.com/guillermomolina/protos/commit/20843008ba2abe5103b06c11b12f12cd08ca5d29) · [normative Entropy owner](https://github.com/guillermomolina/protos/blob/20843008ba2abe5103b06c11b12f12cd08ca5d29/spec/io/ENTROPY.md).

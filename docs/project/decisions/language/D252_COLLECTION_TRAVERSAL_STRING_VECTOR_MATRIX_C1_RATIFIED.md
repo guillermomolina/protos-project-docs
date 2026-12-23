@@ -1,9 +1,9 @@
 # D252 — Standard `each` for String, Vector and Matrix (C1)
 
 **Decision:** **D252-C1 explicitly approved by owner 2026-11-09; durably ratified as a design choice, implementation pending.**
-**Governing issue:** [D252 #1098](https://github.com/guillermomolina/protos/issues/1098).
-**Exact owner approval:** [D252 approval-provenance comment](https://github.com/guillermomolina/protos/issues/1098#issuecomment-6731616772); owner's exact statement: **“perfecto me gusta C1, apruebo”**.
-**Motivation:** [AUD023 #1087, historical B → preferred C correction](https://github.com/guillermomolina/protos/issues/1087#issuecomment-6731237139).
+**Governing issue:** [D252 #1098](https://github.com/protoslang/protos/issues/1098).
+**Exact owner approval:** [D252 approval-provenance comment](https://github.com/protoslang/protos/issues/1098#issuecomment-6731616772); owner's exact statement: **“perfecto me gusta C1, apruebo”**.
+**Motivation:** [AUD023 #1087, historical B → preferred C correction](https://github.com/protoslang/protos/issues/1087#issuecomment-6731237139).
 **Approval and invariant evidence:** [D252 C1 evidence](../../evidence/D252/D252_C1_OWNER_APPROVAL_AND_INVARIANT_RECONCILIATION_2026_11_09.md).
 **Product specification/source baseline:** [guillermomolina/protos@52b6da5da98e7eedb525ab4eb5111258c136193e](https://github.com/guillermomolina/protos/commit/52b6da5da98e7eedb525ab4eb5111258c136193e). At this baseline, String, Vector and Matrix have **no standard `each`**. This record changes no product `spec/`, sources, tests or version.
 

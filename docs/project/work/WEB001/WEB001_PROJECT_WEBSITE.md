@@ -1,6 +1,6 @@
 # WEB001 — Protos project website
 
-GitHub coordination: Issue [#278](https://github.com/guillermomolina/protos/issues/278), labelled `family:WEB`.
+GitHub coordination: Issue [#278](https://github.com/protoslang/protos/issues/278), labelled `family:WEB`.
 
 ## Purpose
 
@@ -104,7 +104,7 @@ project identity under the repository governance rules.
 <!-- WEB001-A-PUBLIC-INFORMATION-ARCHITECTURE-AUDIT -->
 ## WEB001-A — public information architecture and source-authority audit
 
-GitHub Issue [#280](https://github.com/guillermomolina/protos/issues/280) owns
+GitHub Issue [#280](https://github.com/protoslang/protos/issues/280) owns
 the independently reviewable WEB001-A audit.
 
 `WEB001_A_INFORMATION_ARCHITECTURE_AUDIT.md` compares repository-shaped,
@@ -124,7 +124,7 @@ questions.
 <!-- WEB001-B-WEBSITE-ARCHITECTURE-AUDIT -->
 ## WEB001-B — website repository, stack and deployment architecture audit
 
-GitHub Issue [#282](https://github.com/guillermomolina/protos/issues/282) owns
+GitHub Issue [#282](https://github.com/protoslang/protos/issues/282) owns
 the independently reviewable WEB001-B architecture audit.
 
 `WEB001_B_WEBSITE_ARCHITECTURE_AUDIT.md` evaluates repository topology,
@@ -155,7 +155,7 @@ WEB001-B ratification.
 <!-- D066-DOCUMENTATION-AUTHORITY-WIKI-WEBSITE-TOPOLOGY -->
 ## D066 — documentation authority, project Wiki, and public website topology
 
-GitHub Issue [#325](https://github.com/guillermomolina/protos/issues/325) owns the
+GitHub Issue [#325](https://github.com/protoslang/protos/issues/325) owns the
 durable topology refinement triggered while re-auditing WEB001-J7B / TOOL003.
 
 The project owner explicitly approved Candidate D on 2026-09-11. D066 keeps the
@@ -189,7 +189,7 @@ included in this governance publication.
 <!-- D068-EXACT-SHA-DOC-EXTRACTOR-EXECUTION-BOUNDARY -->
 ## D068 — Exact-SHA documentation extractor execution boundary
 
-GitHub Issue [#330](https://github.com/guillermomolina/protos/issues/330)
+GitHub Issue [#330](https://github.com/protoslang/protos/issues/330)
 ratifies Candidate **A-prime** after explicit project-owner approval.
 
 WEB001-J7B must execute the Protos-owned documentation producer from the same
@@ -223,7 +223,7 @@ D068 releases WEB001-J7B for implementation.
 <!-- D067-STDLIB-DOCUMENTATION-COVERAGE-POLICY -->
 ## D067 — Standard Library documentation coverage and API-reference publication policy
 
-GitHub Issue [#326](https://github.com/guillermomolina/protos/issues/326) owns
+GitHub Issue [#326](https://github.com/protoslang/protos/issues/326) owns
 the remaining coverage/publication checkpoint exposed while re-deriving the
 minimum WEB001-J7B extraction path after D066.
 
@@ -249,7 +249,7 @@ deployment or runtime change is included in this governance publication.
 <!-- WEB001-F-PRODUCTION-HOSTING-ARCHITECTURE -->
 ## WEB001-F — production hosting architecture
 
-GitHub Issue [#294](https://github.com/guillermomolina/protos/issues/294) owns
+GitHub Issue [#294](https://github.com/protoslang/protos/issues/294) owns
 the production-hosting architecture checkpoint.
 
 After the initial website was bootstrapped and reviewed, the project owner

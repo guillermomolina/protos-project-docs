@@ -1,8 +1,8 @@
 # D198 — Public Complex construction, arithmetic and mathematical sqrt
 
 **Decision:** RATIFIED — all owner-approved bounded proposals and refinements published normatively on 2026-10-12.
-**Live design owner:** [D198 / guillermomolina/protos#876](https://github.com/guillermomolina/protos/issues/876)
-**Implementation consumer:** [I090 / guillermomolina/protos#868](https://github.com/guillermomolina/protos/issues/868)
+**Live design owner:** [D198 / guillermomolina/protos#876](https://github.com/protoslang/protos/issues/876)
+**Implementation consumer:** [I090 / guillermomolina/protos#868](https://github.com/protoslang/protos/issues/868)
 **Independent governing hierarchy:** [D197 — Exact numeric tower and canonical normalization](D197_EXACT_NUMERIC_TOWER_AND_NORMALIZATION.md), closed.
 **Normative authority:** `guillermomolina/protos/spec/semantics/VALUES_AND_COLLECTIONS.md`
 **Normative specification revision:** `0.1.457`, `spec/PROTOS_SPEC_CHANGELOG.md`

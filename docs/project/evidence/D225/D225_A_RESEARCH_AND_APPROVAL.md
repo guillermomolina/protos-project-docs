@@ -1,6 +1,6 @@
 # D225-A — Research evidence, alternatives and approval checkpoint
 
-**Evidence class:** decision-stage research snapshot, 2026-10-30. **Status:** A owner-approved; B (authorization/provisioning of an outbound service Actor) remains unselected. **Owner:** [D225 #992](https://github.com/guillermomolina/protos/issues/992).
+**Evidence class:** decision-stage research snapshot, 2026-10-30. **Status:** A owner-approved; B (authorization/provisioning of an outbound service Actor) remains unselected. **Owner:** [D225 #992](https://github.com/protoslang/protos/issues/992).
 
 ## Repository observations
 

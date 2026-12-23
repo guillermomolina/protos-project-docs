@@ -1,8 +1,8 @@
 # I136 — Final publication, local validation and closure evidence (0.3.430)
 
 **Date:** 2026-11-01  
-**Work item:** [I136 #1015](https://github.com/guillermomolina/protos/issues/1015), one atomic implementation slice in **`guillermomolina/protos`**.  
-**Design authority:** [D232 #1014](https://github.com/guillermomolina/protos/issues/1014), already owner-approved and closed; [exact approved language decision](../../decisions/language/D232_DIRECTIONAL_RANGE_DUAL_INVERSION_SELECTED.md).  
+**Work item:** [I136 #1015](https://github.com/protoslang/protos/issues/1015), one atomic implementation slice in **`guillermomolina/protos`**.  
+**Design authority:** [D232 #1014](https://github.com/protoslang/protos/issues/1014), already owner-approved and closed; [exact approved language decision](../../decisions/language/D232_DIRECTIONAL_RANGE_DUAL_INVERSION_SELECTED.md).  
 **Evidence class:** revision-bound GitHub publication verification plus separately attributed local maintainer validation report. This is not an independent test log and is not a new normative decision.
 
 ## Immutable publication identity

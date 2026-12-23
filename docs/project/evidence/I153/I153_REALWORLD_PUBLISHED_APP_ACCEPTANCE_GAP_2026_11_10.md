@@ -7,7 +7,7 @@
 - [TODO](https://github.com/guillermomolina/protos-realworld-example-app/blob/56b4cb202bfd66a2c24ce327ab6eb89347a2bd3c/TODO.md) — durable persistence and restart tests outstanding, deploy hardening separately optional.
 - [Makefile](https://github.com/guillermomolina/protos-realworld-example-app/blob/56b4cb202bfd66a2c24ce327ab6eb89347a2bd3c/Makefile) — explicit `make test`, `make serve`, `make test-http`, `make test-http-lifecycle`, `make test-hurl` recipe; temp copy of upstream Hurl with patch.
 - [Application source tree](https://github.com/guillermomolina/protos-realworld-example-app/tree/56b4cb202bfd66a2c24ce327ab6eb89347a2bd3c/src/app) — module names for API, HTTP Worker, authentication and MemoryStore.
-- [I153 original acceptance](https://github.com/guillermomolina/protos/issues/1068): published code, complete official backend contract, unmodified official green Hurl conformance, meaningful tests, durable restart persistence, and reproducible clean checkout.
+- [I153 original acceptance](https://github.com/protoslang/protos/issues/1068): published code, complete official backend contract, unmodified official green Hurl conformance, meaningful tests, durable restart persistence, and reproducible clean checkout.
 
 ## Reported validation; not independently re-executed
 

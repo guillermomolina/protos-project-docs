@@ -1,6 +1,6 @@
 # D198 — Closing investigation: exhaustive Complex nonfinite rule generator and sqrt conformance
 
-**Date:** 2026-10-12. **Type:** RESEARCH ONLY / UNAPPROVED REFINEMENT. **Owner:** [D198/#876](https://github.com/guillermomolina/protos/issues/876). **Consumer:** [I090/#868](https://github.com/guillermomolina/protos/issues/868). **Product reference:** \`18f71b2a664c56ac808e2f508b6369984de02280\`. **Docs base before publication:** \`4544ac12f968213ae50239583d6025247628954e\`. No Protos code, normative spec, conformance tests or benchmarks executed or modified.
+**Date:** 2026-10-12. **Type:** RESEARCH ONLY / UNAPPROVED REFINEMENT. **Owner:** [D198/#876](https://github.com/protoslang/protos/issues/876). **Consumer:** [I090/#868](https://github.com/protoslang/protos/issues/868). **Product reference:** \`18f71b2a664c56ac808e2f508b6369984de02280\`. **Docs base before publication:** \`4544ac12f968213ae50239583d6025247628954e\`. No Protos code, normative spec, conformance tests or benchmarks executed or modified.
 
 **Approval boundary:** Previously explicitly approved D197, D198-C/B/E2, P2/N2/R/N4/N5 and F1/F2-A/F2-B/F3/F4 remain binding. This document *proposes* only an exhaustive deterministic generator (G1) and inexact sqrt tolerance (G2); do NOT treat the suggestions as approved or close/unblock issues. The decision's role-first work record is at \`docs/project/work/D198/D198_PUBLIC_COMPLEX_API_DESIGN_GATE_AND_I090_RECONCILIATION_2026_10_11.md\`.
 

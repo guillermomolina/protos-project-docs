@@ -1,6 +1,6 @@
 # I141 — Contextual generic/numeric for published as ordinary iteration sugar (0.3.435)
 
-**Date:** 2026-11-01. **Work owner:** [I141 #1030](https://github.com/guillermomolina/protos/issues/1030). **Decision authority:** [D231-F2-PURE #1013](https://github.com/guillermomolina/protos/issues/1013), RATIFIED/CLOSED; its selected contract is [published in project-docs@043cab67](https://github.com/guillermomolina/protos-project-docs/blob/043cab67a915da912d3cd82910c6dd0373b9b817/docs/project/decisions/language/D231_CONTEXTUAL_FOR_F2_PURE_SELECTED.md). **Record role:** durable non-normative publication and verification evidence. The product spec is the language authority, not this record.
+**Date:** 2026-11-01. **Work owner:** [I141 #1030](https://github.com/protoslang/protos/issues/1030). **Decision authority:** [D231-F2-PURE #1013](https://github.com/protoslang/protos/issues/1013), RATIFIED/CLOSED; its selected contract is [published in project-docs@043cab67](https://github.com/guillermomolina/protos-project-docs/blob/043cab67a915da912d3cd82910c6dd0373b9b817/docs/project/decisions/language/D231_CONTEXTUAL_FOR_F2_PURE_SELECTED.md). **Record role:** durable non-normative publication and verification evidence. The product spec is the language authority, not this record.
 
 ## Exact published source
 
@@ -82,8 +82,8 @@ for(i, start, stop, step) { body }        // Range(start, stop).eachStep(step, i
 
 Previous editing-agent/human executor handoff: [`protos-project-docs@f614233a`](https://github.com/guillermomolina/protos-project-docs/commit/f614233ac8d642bef8ac3c705bc1bef974419ca3). I141 product source is now published; any remaining education/migration is **independently allocated**, not a missing I141 requirement:
 
-- [DOC016 #1032](https://github.com/guillermomolina/protos/issues/1032): guides, progressive standalone tutorials, cookbook examples, navigation; documentation content only.
-- [I142 #1033](https://github.com/guillermomolina/protos/issues/1033): semantically safe idiomatic `for` adoption in first-party `protos/lib/**`, `protos/tools/**` and eligible ordinary tests; explicit `each` protocol and benchmark cases excluded. No overlap with DOC016 `docs/guide/**`, `protos/tutorials/**` or `protos/examples/**`.
+- [DOC016 #1032](https://github.com/protoslang/protos/issues/1032): guides, progressive standalone tutorials, cookbook examples, navigation; documentation content only.
+- [I142 #1033](https://github.com/protoslang/protos/issues/1033): semantically safe idiomatic `for` adoption in first-party `protos/lib/**`, `protos/tools/**` and eligible ordinary tests; explicit `each` protocol and benchmark cases excluded. No overlap with DOC016 `docs/guide/**`, `protos/tutorials/**` or `protos/examples/**`.
 
 I141 can close as **implementation completed** once this durable project-docs record is committed/pushed and read back at its immutable revision. These two successor issues remain OPEN/`status:ready`; neither is falsely claimed as implemented. No priority/assignee/milestone or native parent is invented.
 

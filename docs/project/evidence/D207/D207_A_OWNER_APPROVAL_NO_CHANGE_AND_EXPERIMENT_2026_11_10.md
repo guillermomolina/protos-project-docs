@@ -10,11 +10,11 @@ This is explicit approval of **A — retain D013 without change**, not of experi
 
 | Source / observation | What it proves | What it does not prove |
 | --- | --- | --- |
-| [D207 issue #932](https://github.com/guillermomolina/protos/issues/932) | Original candidate set, semantic risks, research scope, experimental checkpoint | Full GITHUB010 research packet is complete |
-| [D013 issue #171](https://github.com/guillermomolina/protos/issues/171) and `spec/semantics/CALLABLES.md` | Existing normative ordinary `call` lookup semantics remain ratified | That every implementation incurs zero lookup cost |
+| [D207 issue #932](https://github.com/protoslang/protos/issues/932) | Original candidate set, semantic risks, research scope, experimental checkpoint | Full GITHUB010 research packet is complete |
+| [D013 issue #171](https://github.com/protoslang/protos/issues/171) and `spec/semantics/CALLABLES.md` | Existing normative ordinary `call` lookup semantics remain ratified | That every implementation incurs zero lookup cost |
 | [Experimental commit `61006b57c9434e4a4a904ee971ae77c846c68497`](https://github.com/guillermomolina/protos/commit/61006b57c9434e4a4a904ee971ae77c846c68497) | Human-reported isolated direct-Closure experiment was available and not merged | Any normative change or speedup is authorized |
 | [I115-C/D publication evidence](../I115/I115_CD_385_FINAL_PUBLICATION_AND_PLAT066_C_RESEARCH_HANDOFF_2026_10_19.md) | Reported comparison: TOP_LEVEL Tier 1 `After TruffleTier` **645→645**, `InvokeClosureOneTail` ancestry **55→55**, and D013-preserving mainline I115-C/D | Universal lack of D013 cost, Tier 2 parity or end-to-end speed equivalence |
-| [PERF042 #871](https://github.com/guillermomolina/protos/issues/871), [PLAT066-C #930](https://github.com/guillermomolina/protos/issues/930) | Independent investigations of lowerer/admission/fallback and graph costs | Approval to bypass late call-slot lookup |
+| [PERF042 #871](https://github.com/protoslang/protos/issues/871), [PLAT066-C #930](https://github.com/protoslang/protos/issues/930) | Independent investigations of lowerer/admission/fallback and graph costs | Approval to bypass late call-slot lookup |
 
 ## No-change delta/consistency audit (GITHUB021)
 
@@ -30,4 +30,4 @@ This is explicit approval of **A — retain D013 without change**, not of experi
 
 ## Durable outcome
 
-The ratified language decision is [D207-A — retain D013](../../decisions/language/D207_A_KEEP_D013_ORDINARY_CALL_DISPATCH_RATIFIED_2026_11_10.md). [D207 #932](https://github.com/guillermomolina/protos/issues/932) is to be closed **completed** on the explicit approval and existing evidence; [D013 #171](https://github.com/guillermomolina/protos/issues/171) remains ratified. No new tests, product edits or version changes were executed as part of this record.
+The ratified language decision is [D207-A — retain D013](../../decisions/language/D207_A_KEEP_D013_ORDINARY_CALL_DISPATCH_RATIFIED_2026_11_10.md). [D207 #932](https://github.com/protoslang/protos/issues/932) is to be closed **completed** on the explicit approval and existing evidence; [D013 #171](https://github.com/protoslang/protos/issues/171) remains ratified. No new tests, product edits or version changes were executed as part of this record.

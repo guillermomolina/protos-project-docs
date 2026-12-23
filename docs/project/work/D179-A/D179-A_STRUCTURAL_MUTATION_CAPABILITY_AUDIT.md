@@ -1,8 +1,8 @@
 # D179-A — Execution-context structural mutation capability audit
 
 FORMAL_IDENTIFIER=D179-A
-GITHUB_ISSUE=https://github.com/guillermomolina/protos/issues/704
-PARENT=D179 / https://github.com/guillermomolina/protos/issues/703
+GITHUB_ISSUE=https://github.com/protoslang/protos/issues/704
+PARENT=D179 / https://github.com/protoslang/protos/issues/703
 WORK_STATE=COMPLETE / EVIDENCE PUBLISHED
 WORK_KIND=INVESTIGATION / DESIGN EVIDENCE ONLY
 PROTOS_REVISION=3e8e6b565c95eb5098c2168d241536ba13ad19e9

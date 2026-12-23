@@ -3,8 +3,8 @@
 **Recorded:** 2026-10-20.
 **Product repository:** `guillermomolina/protos`.
 **Current product main independently read:** [0bceacdfc0127453729f346382152bd9908f3de1](https://github.com/guillermomolina/protos/commit/0bceacdfc0127453729f346382152bd9908f3de1) (`BUG022: fix TOOL010 document-boundary comments`), following initial research revision [d32524bd1dec045966dc33f3a3f58abc4dcf0278](https://github.com/guillermomolina/protos/commit/d32524bd1dec045966dc33f3a3f58abc4dcf0278).
-**Issue owner:** [LM013/#861](https://github.com/guillermomolina/protos/issues/861); decision [D209/#936](https://github.com/guillermomolina/protos/issues/936).
-**Decision:** C, exact project-owner response `Apruebo C`, 2026-10-20, after the presented D209 comparison. [Recorded approval and GITHUB021 check](https://github.com/guillermomolina/protos/issues/936#issuecomment-6289579502).
+**Issue owner:** [LM013/#861](https://github.com/protoslang/protos/issues/861); decision [D209/#936](https://github.com/protoslang/protos/issues/936).
+**Decision:** C, exact project-owner response `Apruebo C`, 2026-10-20, after the presented D209 comparison. [Recorded approval and GITHUB021 check](https://github.com/protoslang/protos/issues/936#issuecomment-6289579502).
 **Canonical decision:** [D209 record](../../decisions/tooling/D209_UNBOUND_DOCUMENT_LOCAL_LSP_INTELLIGENCE_AUTHORITY.md).
 **Evidence class:** source-/Issue-backed design and approval; **NOT** an implementation, build, automated test, Native release or observed VS Code result.
 

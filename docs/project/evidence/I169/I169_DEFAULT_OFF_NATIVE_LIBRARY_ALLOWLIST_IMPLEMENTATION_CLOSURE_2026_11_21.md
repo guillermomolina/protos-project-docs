@@ -2,8 +2,8 @@
 
 **Date:** 2026-11-21  
 **Evidence kind:** immutable product-implementation publication, maintainer-reported validation and formal I169 closure handoff.  
-**Implementation issue:** [I169 #1140](https://github.com/guillermomolina/protos/issues/1140), family I.  
-**Design authority:** [D259-B2+A #1139](https://github.com/guillermomolina/protos/issues/1139), ratified and already closed.  
+**Implementation issue:** [I169 #1140](https://github.com/protoslang/protos/issues/1140), family I.  
+**Design authority:** [D259-B2+A #1139](https://github.com/protoslang/protos/issues/1139), ratified and already closed.  
 **Normative authority:** [specification 0.1.506 at Protos `ee8be92c482cc2451e888d444d74b382b319f4f1`](https://github.com/guillermomolina/protos/commit/ee8be92c482cc2451e888d444d74b382b319f4f1); `FFI.md`, `ACTORS.md` §24K.1 and `PROCESS_IO.md`.  
 **Exact published executable revision:** [Protos `c808de27b35137c064b8166ed7cca20e34a6db59`](https://github.com/guillermomolina/protos/commit/c808de27b35137c064b8166ed7cca20e34a6db59), on `main`, commit message `I169: implement default-off host-authorized native library allowlist for the external FFM provider`, committed 2026-11-21 06:32:40 UTC.  
 **Implementation version:** `0.4.187-SNAPSHOT`, with matching `pom.xml` and root `CHANGELOG.md` in the same published product commit.
@@ -61,7 +61,7 @@ Two different types of evidence are available and must not be conflated.
 
 The completed outcome is the explicit library allowlist and its supported entry modes. It is **not** a retroactive proof of general SQLite confinement, the separate durable-storage design, or host-wide prevention of native effects. Previously retired Landlock proposals remain retired. Do not reopen D259 or create a second implementation Issue for the same work.
 
-The remaining coordination transaction is to **re-read this published record by its exact docs commit**, add a compact final comment to [I169 #1140](https://github.com/guillermomolina/protos/issues/1140) identifying both the product and project-record revision plus the evidence provenance, then close I169 as `completed`, with `family:I` preserved and `status:completed`. This is a record of a published outcome, not a request for new implementation.
+The remaining coordination transaction is to **re-read this published record by its exact docs commit**, add a compact final comment to [I169 #1140](https://github.com/protoslang/protos/issues/1140) identifying both the product and project-record revision plus the evidence provenance, then close I169 as `completed`, with `family:I` preserved and `status:completed`. This is a record of a published outcome, not a request for new implementation.
 
 ```text
 FORMAL_IDENTIFIER=I169

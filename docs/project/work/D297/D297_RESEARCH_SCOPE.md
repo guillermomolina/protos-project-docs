@@ -1,9 +1,9 @@
 # D297 — General standalone cooperative interruption
 
-Issue: [D297 #1488](https://github.com/guillermomolina/protos/issues/1488).
+Issue: [D297 #1488](https://github.com/protoslang/protos/issues/1488).
 **Historical research scope; exact decision selected on 2026-12-13.** See the
 [owner-selected decision](../../decisions/tooling/D297_C1_R1_STANDALONE_COOPERATIVE_INTERRUPTION_SELECTED_2026_12_13.md) and
-[implementation I211 #1493](https://github.com/guillermomolina/protos/issues/1493).
+[implementation I211 #1493](https://github.com/protoslang/protos/issues/1493).
 The original unresolved research questions below are preserved as history.
 Established by the approved
 [D294-C1-R5/R5-R1 amendment](../../decisions/tooling/D294_C1_R5_R1_STANDALONE_EDITOR_DISTRIBUTION_SELECTED_2026_12_12.md).

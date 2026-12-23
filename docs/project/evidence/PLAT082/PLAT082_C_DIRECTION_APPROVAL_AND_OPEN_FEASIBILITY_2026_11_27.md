@@ -1,8 +1,8 @@
 # PLAT082 — Candidate C direction approval and open feasibility
 
 Date: 2026-11-27
-Issue: [PLAT082/#1214](https://github.com/guillermomolina/protos/issues/1214)
-Parent: [AUD025/#1209](https://github.com/guillermomolina/protos/issues/1209)
+Issue: [PLAT082/#1214](https://github.com/protoslang/protos/issues/1214)
+Parent: [AUD025/#1209](https://github.com/protoslang/protos/issues/1209)
 Research source checkpoint: [509221a9d28b79e9da9accf721fad2358d81ec49](https://github.com/guillermomolina/protos/tree/509221a9d28b79e9da9accf721fad2358d81ec49); original census baseline 52591e7ce5c7e068f98101db94e77e68a64320da.
 
 ## Approval provenance

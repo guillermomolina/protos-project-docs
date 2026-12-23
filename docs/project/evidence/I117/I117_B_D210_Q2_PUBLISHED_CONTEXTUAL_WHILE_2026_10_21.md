@@ -1,8 +1,8 @@
 # I117-B — Published contextual while syntax (D210-Q2)
 
 **Date:** 2026-10-21  
-**Formal work:** [I117 / #942](https://github.com/guillermomolina/protos/issues/942), phase B  
-**Ratified authority:** [D210 / #941](https://github.com/guillermomolina/protos/issues/941)  
+**Formal work:** [I117 / #942](https://github.com/protoslang/protos/issues/942), phase B  
+**Ratified authority:** [D210 / #941](https://github.com/protoslang/protos/issues/941)  
 **Product repository:** `guillermomolina/protos`  
 **Exact publication:** [`7a122cdeeed91ca31690e2d39412dadad3518f72`](https://github.com/guillermomolina/protos/commit/7a122cdeeed91ca31690e2d39412dadad3518f72)  
 **Product version:** `0.3.394-SNAPSHOT`  
@@ -26,5 +26,5 @@ The maintainer explicitly reported `git diff --check` clean, all local tests gre
 ## Boundaries and follow-on
 
 - I117-A is independently published at [`5c76e4a633c9aa44067fe0b4fd68cafea365750d`](https://github.com/guillermomolina/protos/commit/5c76e4a633c9aa44067fe0b4fd68cafea365750d), version `0.3.393-SNAPSHOT`, spec `0.1.464`.
-- I117-A plus I117-B complete the ratified D210 Q1/Q2 implementation scope of [#942](https://github.com/guillermomolina/protos/issues/942).
+- I117-A plus I117-B complete the ratified D210 Q1/Q2 implementation scope of [#942](https://github.com/protoslang/protos/issues/942).
 - Widespread first-party adoption of idiomatic contextual `while` is a **separate follow-on implementation task**, not part of the I117-B publication. Explicit protocol tests and non-equivalent `.whileTrue` calls must remain.

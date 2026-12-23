@@ -1,6 +1,6 @@
 # D203 — Argument-binding adversarial evidence and implementation seams (2026-10-15)
 
-**Role:** non-normative, source-pinned investigation and falsification for [D203/#901](https://github.com/guillermomolina/protos/issues/901); approved owner decision in [D203 ratification](../../decisions/language/D203_FLEXIBLE_CLOSURE_ARGUMENT_BINDING.md); implementation tracked at [I105/#902](https://github.com/guillermomolina/protos/issues/902).
+**Role:** non-normative, source-pinned investigation and falsification for [D203/#901](https://github.com/protoslang/protos/issues/901); approved owner decision in [D203 ratification](../../decisions/language/D203_FLEXIBLE_CLOSURE_ARGUMENT_BINDING.md); implementation tracked at [I105/#902](https://github.com/protoslang/protos/issues/902).
 **Source inspected:** [Protos `0c617058487be96ea05b26c04df417eda6985cbe`](https://github.com/guillermomolina/protos/commit/0c617058487be96ea05b26c04df417eda6985cbe), read through GitHub connector, not from assumed pre-reorganization paths. Owner-reported pre-I105 local tests and `git diff --check` PASS; agent performed no product build, test, or benchmark. The code snippets below are **prospective D203 oracles**, not observed test outputs.
 
 ## Approved design and non-compensating adversarial findings
@@ -68,5 +68,5 @@ Scores 1–5 = relative decision suitability; H/M/L = confidence in score. Colum
 ## Approval, remaining work and evidence boundary
 
 - Owner approval on **2026-10-15** expressly covered `:` initializer notation acknowledging its conditional use, flexible missing/null/excess behavior and free interleaving; `:=` rejected. The adversarial exact-count and standards objections were presented before approval.
-- **No source/spec implementation of D203 is claimed.** D203 design approval is distinct from I105 product implementation. [D003/#161](https://github.com/guillermomolina/protos/issues/161) historical ratification is superseded only on named D203 rules, not rewritten. [D202/#898](https://github.com/guillermomolina/protos/issues/898), [I104/#899](https://github.com/guillermomolina/protos/issues/899), PLAT060 and PERF042 remain otherwise independently authoritative.
+- **No source/spec implementation of D203 is claimed.** D203 design approval is distinct from I105 product implementation. [D003/#161](https://github.com/protoslang/protos/issues/161) historical ratification is superseded only on named D203 rules, not rewritten. [D202/#898](https://github.com/protoslang/protos/issues/898), [I104/#899](https://github.com/protoslang/protos/issues/899), PLAT060 and PERF042 remain otherwise independently authoritative.
 - I105's human-executor validation must cover ordinary missing/excess behavior, Context effects, B5/DEBUG/host, source-backed standard exact contracts and all affected grammar/tooling/tests. No new implicit arity intrinsic or `:=` may be silently invented when a problem is found. No agent-run product tests or Git publication occurred.

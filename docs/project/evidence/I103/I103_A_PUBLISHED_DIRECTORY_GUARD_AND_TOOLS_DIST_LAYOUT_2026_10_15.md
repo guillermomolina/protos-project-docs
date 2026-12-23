@@ -1,7 +1,7 @@
 # I103-A — Published directory guard and tools/dist layout (2026-10-15)
 
 **Record type:** revision-pinned intermediate implementation and maintainer validation evidence, **not** I103 parent closure.
-**Live owner:** [I103 / guillermomolina/protos#897](https://github.com/guillermomolina/protos/issues/897).
+**Live owner:** [I103 / guillermomolina/protos#897](https://github.com/protoslang/protos/issues/897).
 **Published product revision:** [`cfe41f56eec4ae9cb2c1b582d8ad05ee6ad0f36d`](https://github.com/guillermomolina/protos/commit/cfe41f56eec4ae9cb2c1b582d8ad05ee6ad0f36d).
 **Baseline inventory revision:** [`c7004f71cb05621dd5a7f89e46459542bd7d9c87`](https://github.com/guillermomolina/protos/commit/c7004f71cb05621dd5a7f89e46459542bd7d9c87).
 **Scope:** I103-A only. Project version and root implementation changelog were not changed.

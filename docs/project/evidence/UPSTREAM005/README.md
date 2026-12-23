@@ -1,6 +1,6 @@
 # UPSTREAM005 — Bytecode DSL instruction-tracing-disabled generator failure
 
-**Issue:** [UPSTREAM005 / #893](https://github.com/guillermomolina/protos/issues/893) (live tracking remains open).
+**Issue:** [UPSTREAM005 / #893](https://github.com/protoslang/protos/issues/893) (live tracking remains open).
 
 **External report, submitted by the human project owner:** [oracle/graal#14682](https://github.com/oracle/graal/issues/14682).
 

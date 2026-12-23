@@ -7,7 +7,7 @@ Previous exact design records:
 
 - [D294 #1462 selected editor contract R3 plus R4](https://github.com/guillermomolina/protos-project-docs/blob/493f947e89747c0d997ec0fdffbaca9b791d198b/docs/project/decisions/language/D294_C1_R3_EDITOR_CONTRACT_SELECTED_2026_12_10.md) and [concluding audit](https://github.com/guillermomolina/protos-project-docs/blob/493f947e89747c0d997ec0fdffbaca9b791d198b/docs/project/evidence/D294/D294_C1_R4_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_10.md).
 - [D295 #1466 selected R1](https://github.com/guillermomolina/protos-project-docs/blob/2b71e7f28614fdbdceb50565276f64dafc22d161/docs/project/decisions/language/D295_C1_R1_MODERN_TERMINAL_APPEARANCE_SELECTED_2026_12_11.md) and [exact contract and concluding audit](https://github.com/guillermomolina/protos-project-docs/blob/2b71e7f28614fdbdceb50565276f64dafc22d161/docs/project/evidence/D295/D295_C1_R1_FINAL_NORMATIVE_AND_INVARIANT_AUDIT_2026_12_11.md).
-- [I206 #1460](https://github.com/guillermomolina/protos/issues/1460) is closed; [PR #1467](https://github.com/guillermomolina/protos/pull/1467) integrated at 3f1cf091d9534c67edda5e8a92a9dcc01caf2241; [publication and validation record](https://github.com/guillermomolina/protos-project-docs/blob/02a129e8fc7f09a6cd5d6fdda01b07ec575ef5d6/docs/project/evidence/D293/D293_I206_RICH_TEST_TOOL_TUI_PUBLICATION_AND_VALIDATION_2026_12_10.md). The changes since D294 research baseline concern I206's already-approved WIDGETS/PROCESS_IO reconciliation and subsequent CI infrastructure. No new design approval or missing independent technical prerequisite identified for I207 or I208.
+- [I206 #1460](https://github.com/protoslang/protos/issues/1460) is closed; [PR #1467](https://github.com/guillermomolina/protos/pull/1467) integrated at 3f1cf091d9534c67edda5e8a92a9dcc01caf2241; [publication and validation record](https://github.com/guillermomolina/protos-project-docs/blob/02a129e8fc7f09a6cd5d6fdda01b07ec575ef5d6/docs/project/evidence/D293/D293_I206_RICH_TEST_TOOL_TUI_PUBLICATION_AND_VALIDATION_2026_12_10.md). The changes since D294 research baseline concern I206's already-approved WIDGETS/PROCESS_IO reconciliation and subsequent CI infrastructure. No new design approval or missing independent technical prerequisite identified for I207 or I208.
 
 ## Owner-directed correction
 
@@ -19,12 +19,12 @@ Both decisions already have exact owner approval, GITHUB021 consistency reviews,
 
 | Work | Corrected disposition | Reason |
 | --- | --- | --- |
-| [D294 #1462](https://github.com/guillermomolina/protos/issues/1462) | Close completed | Exact R3/R4 design and durable audit complete. |
-| [D295 #1466](https://github.com/guillermomolina/protos/issues/1466) | Close completed | Exact R1 design and durable audit complete. |
-| [I207 #1463](https://github.com/guillermomolina/protos/issues/1463) | Ready | D294 design settled. Existing selected R2 host assurance and implementation/validation gates unchanged. |
-| [I208 #1464](https://github.com/guillermomolina/protos/issues/1464) | Ready | D294 design settled; I206 integrated. Owns R4, no dependency on I207 or I209. |
-| [TOOL019 #1465](https://github.com/guillermomolina/protos/issues/1465) | Blocked | Direct unfinished I207 and I208 implementation prerequisites. |
-| [I209 #1471](https://github.com/guillermomolina/protos/issues/1471) | Blocked | Direct unfinished I208 prerequisite for integrated R4. |
+| [D294 #1462](https://github.com/protoslang/protos/issues/1462) | Close completed | Exact R3/R4 design and durable audit complete. |
+| [D295 #1466](https://github.com/protoslang/protos/issues/1466) | Close completed | Exact R1 design and durable audit complete. |
+| [I207 #1463](https://github.com/protoslang/protos/issues/1463) | Ready | D294 design settled. Existing selected R2 host assurance and implementation/validation gates unchanged. |
+| [I208 #1464](https://github.com/protoslang/protos/issues/1464) | Ready | D294 design settled; I206 integrated. Owns R4, no dependency on I207 or I209. |
+| [TOOL019 #1465](https://github.com/protoslang/protos/issues/1465) | Blocked | Direct unfinished I207 and I208 implementation prerequisites. |
+| [I209 #1471](https://github.com/protoslang/protos/issues/1471) | Blocked | Direct unfinished I208 prerequisite for integrated R4. |
 
 All six are independent top-level Issues; native parent readback confirms no parent; no priority or assignee inferred. Native blocked_by readbacks for all six were empty. Remaining active edges to reconcile through a mutation-capable interface: 1465 blocked by 1463 and 1464, and 1471 blocked by 1464. Previously proposed edges to completed design/foundation Issues are historical satisfied prerequisites, not active blockers. No transitive/reverse edges or extra work items. Textual references and Blocked status are not native graph reconciliation. Native mutation remains unperformed and must not be reported PASS.
 

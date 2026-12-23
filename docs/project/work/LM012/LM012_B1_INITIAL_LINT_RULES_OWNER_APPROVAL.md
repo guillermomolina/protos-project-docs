@@ -4,8 +4,8 @@
 
 **Decision date:** 2026-10-08. **Owner approval provenance:** in the active conversation, immediately after the explicit proposed package *“reglas 1 y 2, con severidad Warning, activadas por defecto y sin autofix, como primer slice de implementación”*, the project owner replied **“aprobado”**. This approval selects the **exact two narrow rules** below; it does not select more rules, new language semantics, CLI/CI outcomes or automatic edits.
 
-- Live work: [LM012/#671](https://github.com/guillermomolina/protos/issues/671).
-- Governing public tooling policy: [D194/#842](https://github.com/guillermomolina/protos/issues/842), [ratified modified-B record](../../decisions/tooling/D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md); exact first publication revision `2b12b4a59cbc6bce49356911ff1bb9e46f176bd9`.
+- Live work: [LM012/#671](https://github.com/protoslang/protos/issues/671).
+- Governing public tooling policy: [D194/#842](https://github.com/protoslang/protos/issues/842), [ratified modified-B record](../../decisions/tooling/D194_CANONICAL_LINT_DIAGNOSTICS_RULE_AND_FIX_POLICY.md); exact first publication revision `2b12b4a59cbc6bce49356911ff1bb9e46f176bd9`.
 - Comparative evidence: [LM012-B0 higher-value search](../../evidence/LM012/LM012_B0_HIGH_VALUE_RULE_SEARCH.md), first published in docs at `650639857656dcb0fbb8bf2a54929f6c8f107681`, index revision `ad9fea5c5ba36517405fb9c70a3ddfa4a308a9b3`.
 - Earlier baseline: `guillermomolina/protos@3bb1278d91ee5cea98031462be2a5c4dd3c89019`. **Implementation starts from the human's actual current local HEAD**, so re-audit relevant changed source if baseline drifted.
 - **Nature:** durable non-normative LM012 owner selection and implementation handoff. This document does not define Protos language semantics and does not supersede `spec/`.

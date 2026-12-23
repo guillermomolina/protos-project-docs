@@ -1,6 +1,6 @@
 # LM009 / external CI002 — VS Code extension acceptance against Protos v0.4.158 (2026-11-18)
 
-**Evidence date:** 2026-11-18. **Core cross-reference:** [LM009 #288](https://github.com/guillermomolina/protos/issues/288), previously completed; the independently owning extension work item is [CI002 #5](https://github.com/guillermomolina/protos-vscode-extension/issues/5). **Related core work:** [I151 #1066](https://github.com/guillermomolina/protos/issues/1066) (D242 module/SOURCE migration) and [DIST024 #1129](https://github.com/guillermomolina/protos/issues/1129) (published release). This is **non-normative, revision-bound acceptance evidence**, not a new language decision or an alteration to closed work.
+**Evidence date:** 2026-11-18. **Core cross-reference:** [LM009 #288](https://github.com/protoslang/protos/issues/288), previously completed; the independently owning extension work item is [CI002 #5](https://github.com/guillermomolina/protos-vscode-extension/issues/5). **Related core work:** [I151 #1066](https://github.com/protoslang/protos/issues/1066) (D242 module/SOURCE migration) and [DIST024 #1129](https://github.com/protoslang/protos/issues/1129) (published release). This is **non-normative, revision-bound acceptance evidence**, not a new language decision or an alteration to closed work.
 
 ## Exact published identities
 

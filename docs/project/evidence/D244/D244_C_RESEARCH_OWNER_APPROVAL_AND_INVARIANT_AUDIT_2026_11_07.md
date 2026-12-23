@@ -2,7 +2,7 @@
 
 **Recorded: 2026-11-07. Evidence for a design decision only, not implementation, a JVM security audit, a native-image run or a cryptographic certification.**
 
-- [D244 #1070](https://github.com/guillermomolina/protos/issues/1070); [exact ratified C contract](../../decisions/language/D244_HMAC_SHA256_PRIVATE_BACKEND_C_RATIFIED_2026_11_07.md).
+- [D244 #1070](https://github.com/protoslang/protos/issues/1070); [exact ratified C contract](../../decisions/language/D244_HMAC_SHA256_PRIVATE_BACKEND_C_RATIFIED_2026_11_07.md).
 - **PROTOS_REVISION=08c27760eb3f85105277e5b1b1b159abbca67ebe**, Java 25, 0.3.453-SNAPSHOT.
 - **OWNER_APPROVAL=EXPLICIT_D244_C**: immediately after the full D244 investigation and a direct question whether to approve `D244-C` **including** its `4096`-byte key and `16 MiB` message limits, the owner answered **“apruebo D244-C”** and requested issue coordination, durable evidence, and a future concrete file-editing Claude prompt. This is user approval, **not** a fabricated GitHub approval comment or the agent's unilateral choice.
 - **Reported baseline checks (human)**: `git diff --check` clean; `make test` and `make check` PASS locally before the new D244 implementation. No assumption of a clean diff for future changes or proof that HMAC/Native Image passes.

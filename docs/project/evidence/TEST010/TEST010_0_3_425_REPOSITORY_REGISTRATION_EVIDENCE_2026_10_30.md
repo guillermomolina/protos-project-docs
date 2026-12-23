@@ -1,6 +1,6 @@
 # TEST010 — Repository corpus registration integrity (0.3.425)
 
-**Date:** 2026-10-30. **Role:** immutable, non-normative product-publication, source-enrollment and maintainer-validation evidence for [TEST010 #991](https://github.com/guillermomolina/protos/issues/991).
+**Date:** 2026-10-30. **Role:** immutable, non-normative product-publication, source-enrollment and maintainer-validation evidence for [TEST010 #991](https://github.com/protoslang/protos/issues/991).
 
 ## Exact publication
 
@@ -53,6 +53,6 @@ All tests above ran **before** final `pom.xml` / `CHANGELOG.md` materialization,
 
 ## Remaining closure boundary
 
-The product implementation and prevention guard are published, but [TEST010 #991](https://github.com/guillermomolina/protos/issues/991) remains the live authority over acceptance and closure. The exact global Logical Case totals and fully independent revision-bound physical-inventory report have **not** been established here. The Java corpus-root/loader table is an audit adapter mirroring CLI bindings; tests fail closed for a missing or surplus suite leaf, but do not fully prove equivalence against arbitrary future independent changes to the CLI's physical roots. These limitations should be reviewed against the Issue's acceptance contract before closing it; they are not reasons to modify the ratified D122 explicit-membership design implicitly.
+The product implementation and prevention guard are published, but [TEST010 #991](https://github.com/protoslang/protos/issues/991) remains the live authority over acceptance and closure. The exact global Logical Case totals and fully independent revision-bound physical-inventory report have **not** been established here. The Java corpus-root/loader table is an audit adapter mirroring CLI bindings; tests fail closed for a missing or surplus suite leaf, but do not fully prove equivalence against arbitrary future independent changes to the CLI's physical roots. These limitations should be reviewed against the Issue's acceptance contract before closing it; they are not reasons to modify the ratified D122 explicit-membership design implicitly.
 
 This record identifies the exact Protos revision, not a floating `main`, and does not change normative semantics, tests, source, or live project scheduling.

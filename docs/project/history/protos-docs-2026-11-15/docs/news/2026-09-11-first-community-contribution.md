@@ -8,7 +8,7 @@ Protos crossed an important community milestone today: the project merged its
 [`jabrailkhalil`](https://github.com/jabrailkhalil) contributed
 [PR #315](https://github.com/guillermomolina/protos/pull/315),
 **“Examples: add isolated parallel execution cookbook program (#12)”**, which
-closed [issue #12](https://github.com/guillermomolina/protos/issues/12).
+closed [issue #12](https://github.com/protoslang/protos/issues/12).
 
 The contribution added:
 
@@ -98,5 +98,5 @@ needs a Discussion. Major project milestones can have both.
 ## References
 
 - [PR #315 — Examples: add isolated parallel execution cookbook program (#12)](https://github.com/guillermomolina/protos/pull/315)
-- [Issue #12 — Examples: add an isolated parallel execution cookbook program](https://github.com/guillermomolina/protos/issues/12)
+- [Issue #12 — Examples: add an isolated parallel execution cookbook program](https://github.com/protoslang/protos/issues/12)
 - [GitHub Discussions](https://github.com/guillermomolina/protos/discussions)

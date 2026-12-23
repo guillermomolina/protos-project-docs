@@ -1,6 +1,6 @@
 # DIST027 — Protos v0.4.252 public JVM + Native prerelease verification (2026-11-27)
 
-Formal owner: [DIST027 #1219](https://github.com/guillermomolina/protos/issues/1219). Public release: [v0.4.252](https://github.com/guillermomolina/protos/releases/tag/v0.4.252). This is immutable evidence, not live issue state.
+Formal owner: [DIST027 #1219](https://github.com/protoslang/protos/issues/1219). Public release: [v0.4.252](https://github.com/guillermomolina/protos/releases/tag/v0.4.252). This is immutable evidence, not live issue state.
 
 ## Exact identity
 
@@ -49,7 +49,7 @@ DISTRIBUTION_PRODUCT_TEST_EXECUTION=NONE
 PROJECT_RECORD_REVISION=SEE_PUBLISHING_COMMIT_AND_LIVE_ISSUE
 ```
 
-Actual GitHub Discussion, Reddit and X publication URLs are pending owner publication. See [formal issue](https://github.com/guillermomolina/protos/issues/1219) for the exact record revision and closure.
+Actual GitHub Discussion, Reddit and X publication URLs are pending owner publication. See [formal issue](https://github.com/protoslang/protos/issues/1219) for the exact record revision and closure.
 
 ## Supplemental maintainer validation report (2026-11-27)
 

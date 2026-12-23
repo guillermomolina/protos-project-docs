@@ -1,8 +1,8 @@
 # D261-R2-P3-M3 — Bounded native memory with explicit trusted pointer assertions
 
 **Decision status:** OWNER-SELECTED on 2026-11-24; the exact API and some error/lifetime policy refinements remain pending.
-**Project owner issue:** [D261 #1158](https://github.com/guillermomolina/protos/issues/1158).
-**Owner selection provenance:** [D261 P3-M3 explicit approval record](https://github.com/guillermomolina/protos/issues/1158#issuecomment-7128530842). After presentation of the exhaustive M0–M4 research and recommendation, the owner replied **“ok apruebo M3”**.
+**Project owner issue:** [D261 #1158](https://github.com/protoslang/protos/issues/1158).
+**Owner selection provenance:** [D261 P3-M3 explicit approval record](https://github.com/protoslang/protos/issues/1158#issuecomment-7128530842). After presentation of the exhaustive M0–M4 research and recommendation, the owner replied **“ok apruebo M3”**.
 **Research:** [P3-M exhaustive GITHUB010/GITHUB021 evidence](../../evidence/D261/D261_R2_P3_M_GITHUB010_GITHUB021_NATIVE_MEMORY_POINTER_RESEARCH_2026_11_24.md); revision inspected [`8c3be22391db29bd4ff1abd102884d07d3b2a50e`](https://github.com/guillermomolina/protos/commit/8c3be22391db29bd4ff1abd102884d07d3b2a50e).
 **Prior architecture and public model:** [G2 RootActor-native entry](D261_R2_G2_GENERAL_JAVA_FFM_ROOT_ACTOR_ARCHITECTURE_SELECTED_2026_11_23.md), [P2 native regions versus Protos values](D261_R2_P2_PROTOS_VALUE_AND_NATIVE_REGION_INTERFACE_SELECTED_2026_11_24.md), [P3-C1 layouts separate from prototypes](D261_R2_P3_C1_SEPARATE_ABI_LAYOUT_AND_PROTOS_PROTOTYPE_SELECTED_2026_11_24.md).
 **Authority:** Non-normative selected design record; canonical normative publication remains in `guillermomolina/protos/spec/`. This record neither changes `spec/` nor authorizes unreviewed Java infrastructure.

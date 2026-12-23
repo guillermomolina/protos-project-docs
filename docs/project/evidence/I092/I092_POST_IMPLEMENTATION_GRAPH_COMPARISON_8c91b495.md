@@ -1,6 +1,6 @@
 # I092 — Published post-implementation Boolean graph comparison
 
-**Owner:** [I092 / guillermomolina/protos#870](https://github.com/guillermomolina/protos/issues/870).  
+**Owner:** [I092 / guillermomolina/protos#870](https://github.com/protoslang/protos/issues/870).  
 **Causal reference:** [PERF041-A2](../PERF041/PERF041_A2_PRIMITIVE_IF_TRUE_BGV_TOPOLOGY.md), based on product [`0db24f00ff2d92d642351d7f7535517fe01a55ce`](https://github.com/guillermomolina/protos/commit/0db24f00ff2d92d642351d7f7535517fe01a55ce).  
 **Implemented product:** [`7b609c4ad0e146d6f02a7a3d036c6ff938ccad08`](https://github.com/guillermomolina/protos/commit/7b609c4ad0e146d6f02a7a3d036c6ff938ccad08), `0.3.326-SNAPSHOT`.  
 **Exact published benchmark-result revision:** [`8c91b495ac82ebe4a345ef02aa0db43fa5afe8c1`](https://github.com/guillermomolina/protos-benchmarks/commit/8c91b495ac82ebe4a345ef02aa0db43fa5afe8c1).  

@@ -2,7 +2,7 @@
 
 # PLAT065 — Research-only agent and human-executor handoff
 
-**Issue:** [PLAT065/#918](https://github.com/guillermomolina/protos/issues/918).
+**Issue:** [PLAT065/#918](https://github.com/protoslang/protos/issues/918).
 **Status:** NEXT SLICE = INVESTIGACIÓN, without tests, builds, patches, or commands.
 **Working sources:** public `guillermomolina/protos` current HEAD and pinned upstream web/GitHub; evidence in `guillermomolina/protos-project-docs`.
 **Input dossier:** [PLAT065 baseline](PLAT065_INTERPRETER_UNIFICATION_BASELINE_2026_10_17.md).
