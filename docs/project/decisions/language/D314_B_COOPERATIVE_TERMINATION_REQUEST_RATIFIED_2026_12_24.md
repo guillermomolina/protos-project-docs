@@ -43,7 +43,7 @@ The candidates, the scores and the exact contract below were presented to the pr
 
 ## Pending publication
 
-The normative text, launcher, tests and documentation need a separately allocated implementation Issue.
+[I226 #1702](https://github.com/protoslang/protos/issues/1702) owns the normative text, launcher, tests and documentation.
 
 ## Deferred
 

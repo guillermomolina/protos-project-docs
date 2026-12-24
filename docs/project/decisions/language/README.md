@@ -1,6 +1,6 @@
 # Language decision records
 
-- [D314-B — ratified cooperative cleanup on a host termination request (2026-12-24)](D314_B_COOPERATIVE_TERMINATION_REQUEST_RATIFIED_2026_12_24.md) — [decision packet](../../work/D314/D314_COOPERATIVE_TERMINATION_REQUEST_PACKET.md); [D314 #1675](https://github.com/protoslang/protos/issues/1675). Ratified; normative text and implementation pending.
+- [D314-B — ratified cooperative cleanup on a host termination request (2026-12-24)](D314_B_COOPERATIVE_TERMINATION_REQUEST_RATIFIED_2026_12_24.md) — [decision packet](../../work/D314/D314_COOPERATIVE_TERMINATION_REQUEST_PACKET.md); [D314 #1675](https://github.com/protoslang/protos/issues/1675), [I226 #1702](https://github.com/protoslang/protos/issues/1702). Ratified; normative text and implementation pending in I226.
 
 - [D317-A — ratified: no pseudoterminal support for external processes (2026-12-24)](D317_A_NO_PSEUDOTERMINAL_SUPPORT_RATIFIED_2026_12_24.md) — [decision packet](../../work/D317/D317_PSEUDOTERMINAL_SUPPORT_PACKET.md); [D317 #1678](https://github.com/protoslang/protos/issues/1678). Ratified; no normative change or implementation.
 
