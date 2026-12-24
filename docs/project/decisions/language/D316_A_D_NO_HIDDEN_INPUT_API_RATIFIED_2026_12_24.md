@@ -1,6 +1,6 @@
 # D316-A+D — No hidden-input API; documented recipe
 
-Owner-selected design, 2026-12-24. Durable non-normative decision record. **One part of the approval condition is still unverified:** terminal restoration after Ctrl+C. Until it is verified, D316 stays open and the recipe must not be published in the guide.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The guide work is pending; there is no normative text to publish.
 
 - Owning decision: [D316 #1677](https://github.com/protoslang/protos/issues/1677).
 - Comparison and evidence: [decision packet](../../work/D316/D316_HIDDEN_TERMINAL_INPUT_PACKET.md), candidates A and D.
@@ -11,7 +11,7 @@ Owner-selected design, 2026-12-24. Durable non-normative decision record. **One 
 
 The candidates, the scores and the contract below were presented to the project owner in the active interaction of 2026-12-24. The owner was asked to approve D316-A+D on condition that the check in a real terminal succeeded, and answered "apruebo D316-A+D", with the output of that check. This is agent-recorded approval provenance, not an owner-authored comment.
 
-The output shows a hidden read and `echo` enabled after a normal read. It does not show the Ctrl+C check, which was part of the condition.
+That output showed a hidden read and `echo` enabled after a normal read. The owner then ran the Ctrl+C check, which also left `echo` enabled, so the condition is met. The [packet](../../work/D316/D316_HIDDEN_TERMINAL_INPUT_PACKET.md) lists the results and their limits.
 
 ## Selected contract
 
@@ -26,8 +26,6 @@ The output shows a hidden read and `echo` enabled after a normal read. It does n
    - No `Screen` may be open, and nothing else may be reading the terminal.
    - Windows is not covered.
    - SIGKILL does not guarantee restoration.
-
-If the Ctrl+C check leaves the terminal without echo, the recipe is not suitable as it stands and returns to the owner.
 
 ## GITHUB021 invariant and delta audit
 
@@ -44,7 +42,7 @@ D316 had no earlier owner-approved candidate. The contract was checked against t
 
 ## Pending
 
-[D316 #1677](https://github.com/protoslang/protos/issues/1677) tracks the Ctrl+C check. The guide work follows it.
+[DOC032 #1700](https://github.com/protoslang/protos/issues/1700) owns the guide, the example and the remaining terminal checks.
 
 ## Deferred
 

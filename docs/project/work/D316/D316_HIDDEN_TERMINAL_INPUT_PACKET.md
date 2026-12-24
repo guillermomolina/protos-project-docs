@@ -1,6 +1,6 @@
 # D316 — Hidden terminal input for secrets: decision packet
 
-Durable non-normative decision packet for [D316 #1677](https://github.com/protoslang/protos/issues/1677), prepared 2026-12-24 under GITHUB010/GITHUB021. **The owner approved candidates A and D together on 2026-12-24**, on a condition that is only partly verified; see the [decision record](../../decisions/language/D316_A_D_NO_HIDDEN_INPUT_API_SELECTED_2026_12_24.md). The packet was presented in the active interaction before approval and is published here afterwards. Source revision: [`9c532f2ec`](https://github.com/protoslang/protos/commit/9c532f2ecd97888d7f7b6fa711f47482a7bdcc7d). Except for section 9, findings about Protos come from reading.
+Durable non-normative decision packet for [D316 #1677](https://github.com/protoslang/protos/issues/1677), prepared 2026-12-24 under GITHUB010/GITHUB021. **The owner approved candidates A and D together on 2026-12-24**, on a condition that was then met; see the [ratification record](../../decisions/language/D316_A_D_NO_HIDDEN_INPUT_API_RATIFIED_2026_12_24.md). The packet was presented in the active interaction before approval and is published here afterwards. Source revision: [`9c532f2ec`](https://github.com/protoslang/protos/commit/9c532f2ecd97888d7f7b6fa711f47482a7bdcc7d). Except for section 9, findings about Protos come from reading.
 
 ## 1. Decision
 
@@ -85,7 +85,7 @@ Asking for a secret is a basic need of a command-line program, and a shell recip
 
 ## 9. Terminal check
 
-The owner ran this program on 2026-12-24 with `bin/protos`, on the default grants. The checkout was at `1ec8723e7`, a local I221 commit; the revision of the built binary was not recorded.
+The owner ran this program twice on 2026-12-24 with `bin/protos`, on the default grants. The checkout was at `1ec8723e7`, a local I221 commit; the revision of the built binary was not recorded.
 
 ```protos
 script: "IFS= read -r -s -p \"$1\" s </dev/tty 2>/dev/tty || exit 1; printf '\\n' >/dev/tty; printf %s \"$s\""
@@ -109,5 +109,7 @@ if(status.exited() && (status.exitCode() == 0)) {
 | Typed text is not shown | PASS |
 | The program receives the text | PASS: it printed `3` |
 | Echo is on after a normal read | PASS: `stty -a` reported `echo` |
-| Echo is on after Ctrl+C during the prompt | **Not reported** |
-| SIGTERM, no terminal, Native executable | Not run |
+| Echo is on after Ctrl+C during the prompt | PASS: `stty -a` reported `echo` |
+| SIGTERM, no terminal, Native executable | Not run; left to DOC032 |
+
+The Ctrl+C state was read from the interactive Bash that started the program. That shell can restore terminal settings itself in some cases, so DOC032 should also check it without an interactive shell.

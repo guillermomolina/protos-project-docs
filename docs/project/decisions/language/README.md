@@ -8,7 +8,7 @@
 
 - [D315-A — ratified: no API for allowed CPUs or child resource usage (2026-12-24)](D315_A_NO_CPU_OR_CHILD_USAGE_API_RATIFIED_2026_12_24.md) — [decision packet](../../work/D315/D315_ALLOWED_CPUS_AND_CHILD_RESOURCE_USAGE_PACKET.md); [D315 #1676](https://github.com/protoslang/protos/issues/1676). Ratified; no normative change and no implementation needed.
 
-- [D316-A+D — selected: no hidden-input API, documented recipe (2026-12-24)](D316_A_D_NO_HIDDEN_INPUT_API_SELECTED_2026_12_24.md) — [decision packet](../../work/D316/D316_HIDDEN_TERMINAL_INPUT_PACKET.md); [D316 #1677](https://github.com/protoslang/protos/issues/1677). Owner-selected; terminal restoration after Ctrl+C still to be verified. No normative change.
+- [D316-A+D — ratified: no hidden-input API, documented recipe (2026-12-24)](D316_A_D_NO_HIDDEN_INPUT_API_RATIFIED_2026_12_24.md) — [decision packet](../../work/D316/D316_HIDDEN_TERMINAL_INPUT_PACKET.md); [D316 #1677](https://github.com/protoslang/protos/issues/1677), [DOC032 #1700](https://github.com/protoslang/protos/issues/1700). Ratified; no normative change; guide pending in DOC032.
 
 - [D313-C — ratified owned process group for external processes (2026-12-24)](D313_C_OWNED_PROCESS_GROUP_RATIFIED_2026_12_24.md) — [decision packet](../../work/D313/D313_PROCESS_GROUP_TERMINATION_PACKET.md); [D313 #1674](https://github.com/protoslang/protos/issues/1674), [I224 #1699](https://github.com/protoslang/protos/issues/1699). Ratified; normative text and implementation pending in I224.
 
