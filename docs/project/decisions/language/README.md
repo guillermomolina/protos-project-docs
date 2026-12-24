@@ -1,5 +1,7 @@
 # Language decision records
 
+- [D309-B — ratified initial interpreter line in Protos source text (2026-12-24)](D309_B_INITIAL_INTERPRETER_LINE_RATIFIED_2026_12_24.md) — [decision packet](../../work/D309/D309_INITIAL_INTERPRETER_LINE_PACKET.md); [D309 #1659](https://github.com/protoslang/protos/issues/1659). Ratified; normative text and implementation pending.
+
 - [D311-A+P — ratified behavior of Tasks started by an embedding host entry (2026-12-24)](D311_A_P_HOST_ENTRY_LEFTOVER_TASKS_RATIFIED_2026_12_24.md) — [decision packet](../../work/D311/D311_HOST_ENTRY_LEFTOVER_TASKS_PACKET.md); [D311 #1664](https://github.com/protoslang/protos/issues/1664). Ratified; normative text and implementation pending.
 
 - [D299-C — ratified cooperative suspension of standard embedding host entries (2026-12-24)](D299_C_COOPERATIVE_HOST_ENTRY_SUSPENSION_RATIFIED_2026_12_24.md) — [decision packet](../../work/D299/D299_EMBEDDING_HOST_ENTRY_SUSPENSION_PACKET.md); [D299 #1501](https://github.com/protoslang/protos/issues/1501). Ratified and published; normative text in `FUTURES_AND_TASKS.md` §29 and `ACTORS.md` §24C (specification 0.1.537).
