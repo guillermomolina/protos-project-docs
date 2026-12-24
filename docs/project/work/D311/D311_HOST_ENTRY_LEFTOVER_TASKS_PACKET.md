@@ -1,6 +1,6 @@
 # D311 — Tasks started by an embedding host entry: decision packet
 
-Durable non-normative decision packet for [D311 #1664](https://github.com/protoslang/protos/issues/1664), prepared 2026-12-24 under GITHUB010/GITHUB021. **No candidate is approved.** Source revision: [`da0b27dd5`](https://github.com/protoslang/protos/commit/da0b27dd5fcf1f54041c48bbb65d8affd722e1a0). The owner ran two temporary probes against the 0.4.354-SNAPSHOT JAR, built shortly before that revision, on the JVM only.
+Durable non-normative decision packet for [D311 #1664](https://github.com/protoslang/protos/issues/1664), prepared 2026-12-24 under GITHUB010/GITHUB021. **The owner approved A + P on 2026-12-24**; see the [ratification record](../../decisions/language/D311_A_P_HOST_ENTRY_LEFTOVER_TASKS_RATIFIED_2026_12_24.md). The rest of this packet is kept as presented for that decision. Source revision: [`da0b27dd5`](https://github.com/protoslang/protos/commit/da0b27dd5fcf1f54041c48bbb65d8affd722e1a0). The owner ran two temporary probes against the 0.4.354-SNAPSHOT JAR, built shortly before that revision, on the JVM only.
 
 ## 1. Decision
 
