@@ -1,5 +1,7 @@
 # Language decision records
 
+- [D299-C — ratified cooperative suspension of standard embedding host entries (2026-12-24)](D299_C_COOPERATIVE_HOST_ENTRY_SUSPENSION_RATIFIED_2026_12_24.md) — [decision packet](../../work/D299/D299_EMBEDDING_HOST_ENTRY_SUSPENSION_PACKET.md); [D299 #1501](https://github.com/protoslang/protos/issues/1501). Ratified; normative text in `FUTURES_AND_TASKS.md` §29 and `ACTORS.md` §24C pending.
+
 - [D308-B2 — ratified `Closure.parallel` without guest thread creation (2026-12-24)](D308_B2_PARALLEL_WITHOUT_GUEST_THREADS_RATIFIED_2026_12_24.md) — [decision packet](../../work/D308/D308_PARALLEL_WITHOUT_GUEST_THREADS_PACKET.md); [D308 #1645](https://github.com/protoslang/protos/issues/1645), [BUG063 #1642](https://github.com/protoslang/protos/issues/1642). Ratified; normative text in `PARALLEL_EXECUTION.md` §71.7D (specification 0.1.536); implementation pending in BUG063.
 
 - [D306-A — ratified suspension in a Process without guest thread creation (2026-12-20)](D306_A_SUSPENSION_WITHOUT_GUEST_THREADS_RATIFIED_2026_12_20.md) — [decision packet](../../work/D306/D306_SUSPENSION_WITHOUT_GUEST_THREADS_PACKET.md); [D306 #1565](https://github.com/protoslang/protos/issues/1565), [I217 #1564](https://github.com/protoslang/protos/issues/1564). Ratified; normative text in `FUTURES_AND_TASKS.md` §29; implementation in I217-C.
