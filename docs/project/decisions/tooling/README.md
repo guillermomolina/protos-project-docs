@@ -80,3 +80,5 @@ DOC002-F0 ratified this role by explicit project-owner approval on 2026-09-10.\n
 - [D282-B1 — Explicit external project Case Network and Resolver grants](D282_B1_EXPLICIT_EXTERNAL_PROJECT_TEST_NETWORK_RESOLVER.md) — owner-selected 2026-12-07; independent ordinary opt-in grants, no new fixture infrastructure; implementation pending.
 
 - [D297-C1-R1 — Standalone cooperative interruption](D297_C1_R1_STANDALONE_COOPERATIVE_INTERRUPTION_SELECTED_2026_12_13.md) — owner-selected 2026-12-13; default-off executable-only host policy, existing RootTask cooperative cancellation, no new guest API. Implementation: [I211 #1493](https://github.com/protoslang/protos/issues/1493).
+
+- [D307-C — Common host capabilities by default for local programs](D307_C_TRUSTED_LOCAL_CLI_DEFAULT_RATIFIED_2026_12_24.md) — owner-ratified 2026-12-24; `--restricted` or any capability option replaces the default; services, Tools and embedding are unchanged. [Decision packet](../../work/D307/D307_TRUSTED_LOCAL_CLI_DEFAULT_PACKET.md); [D307 #1643](https://github.com/protoslang/protos/issues/1643). Specification and implementation pending.
