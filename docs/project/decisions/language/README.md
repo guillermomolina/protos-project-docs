@@ -2,6 +2,8 @@
 
 - [D317-A — ratified: no pseudoterminal support for external processes (2026-12-24)](D317_A_NO_PSEUDOTERMINAL_SUPPORT_RATIFIED_2026_12_24.md) — [decision packet](../../work/D317/D317_PSEUDOTERMINAL_SUPPORT_PACKET.md); [D317 #1678](https://github.com/protoslang/protos/issues/1678). Ratified; no normative change or implementation.
 
+- [D315-A — ratified: no API for allowed CPUs or child resource usage (2026-12-24)](D315_A_NO_CPU_OR_CHILD_USAGE_API_RATIFIED_2026_12_24.md) — [decision packet](../../work/D315/D315_ALLOWED_CPUS_AND_CHILD_RESOURCE_USAGE_PACKET.md); [D315 #1676](https://github.com/protoslang/protos/issues/1676). Ratified; no normative change and no implementation needed.
+
 - [D316-A+D — selected: no hidden-input API, documented recipe (2026-12-24)](D316_A_D_NO_HIDDEN_INPUT_API_SELECTED_2026_12_24.md) — [decision packet](../../work/D316/D316_HIDDEN_TERMINAL_INPUT_PACKET.md); [D316 #1677](https://github.com/protoslang/protos/issues/1677). Owner-selected; terminal restoration after Ctrl+C still to be verified. No normative change.
 
 - [D313-C — ratified owned process group for external processes (2026-12-24)](D313_C_OWNED_PROCESS_GROUP_RATIFIED_2026_12_24.md) — [decision packet](../../work/D313/D313_PROCESS_GROUP_TERMINATION_PACKET.md); [D313 #1674](https://github.com/protoslang/protos/issues/1674), [I224 #1699](https://github.com/protoslang/protos/issues/1699). Ratified; normative text and implementation pending in I224.
@@ -74,16 +76,13 @@
 
 - [D260-B1 — owner-approved interactive terminal Screen public contract (2026-11-23)](D260_B1_INTERACTIVE_TERMINAL_SCREEN_CONTRACT_SELECTED_2026_11_23.md) — Protos-first logical cells, explicit present, Unicode clipping, single-owned Screen, synchronous events and Closable; [GITHUB010/GITHUB021 evidence](../../evidence/D260/D260_B1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_23.md) and [D260 #1154](https://github.com/protoslang/protos/issues/1154). **Normative product spec and PLAT078 feasibility remain pending.**
 
-
 - [D255-SQL1 — owner-ratified RealWorld SQLite as the single authoritative store (2026-11-22)](D255_SQL1_REALWORLD_SQLITE_SINGLE_AUTHORITY_RATIFIED_2026_11_22.md) — RootActor-owned SQLite Connection, ordinary Protos domain repositories, atomic credential/JWT generation and relationship state, explicit WAL/FULL/FK, versioned schema, no dual memory mirror and no custom journal; [owner approval/GITHUB010/GITHUB021 evidence](../../evidence/D255/D255_SQL1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_22.md). [D255 #1107](https://github.com/protoslang/protos/issues/1107) is the design owner; I153 implementation remains open.
 
 - [D250 — owner-ratified B1 host-derived attenuated Filesystem authority for new Protos Processes](D250_SESSION_SCOPED_PROCESS_AUTHORITY_B1_RATIFIED_2026_11_10.md) — no implicit inheritance or public launcher; independent host-authorized Process grant, secure same/descendant root, scope/lifetime and no amplification; [GITHUB010/GITHUB021 evidence](../../evidence/D250/D250_B1_OWNER_APPROVAL_GITHUB010_GITHUB021_2026_11_10.md), [D250 #1080](https://github.com/protoslang/protos/issues/1080), [I165 #1110](https://github.com/protoslang/protos/issues/1110). Product implementation pending.
 
 - [D207 — owner-ratified A: retain D013 ordinary `call` dispatch unchanged](D207_A_KEEP_D013_ORDINARY_CALL_DISPATCH_RATIFIED_2026_11_10.md) — isolated direct-call experiment did not reduce Tier-1 graph nodes; no normative/product changes; [approval and invariant evidence](../../evidence/D207/D207_A_OWNER_APPROVAL_NO_CHANGE_AND_EXPERIMENT_2026_11_10.md), [D207 #932](https://github.com/protoslang/protos/issues/932).
 
-
 - [D254 — owner-ratified A: preserve mandatory `InvalidReturn` for unreachable return homes](D254_ESCAPED_NON_LOCAL_RETURN_A_NO_CHANGE_RATIFIED_2026_11_10.md) — no new Smalltalk-style recovery selector, no normative or implementation changes; [approval and no-change evidence](../../evidence/D254/D254_A_OWNER_APPROVAL_AND_NO_CHANGE_RECONCILIATION_2026_11_10.md), [D254 #1103](https://github.com/protoslang/protos/issues/1103).
-
 
 This role contains durable non-normative decision records whose primary
 domain is observable language or specification semantics. These files record
