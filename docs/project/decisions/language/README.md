@@ -1,5 +1,7 @@
 # Language decision records
 
+- [D308-B2 — ratified `Closure.parallel` without guest thread creation (2026-12-24)](D308_B2_PARALLEL_WITHOUT_GUEST_THREADS_RATIFIED_2026_12_24.md) — [decision packet](../../work/D308/D308_PARALLEL_WITHOUT_GUEST_THREADS_PACKET.md); [D308 #1645](https://github.com/protoslang/protos/issues/1645), [BUG063 #1642](https://github.com/protoslang/protos/issues/1642). Ratified; normative text in `PARALLEL_EXECUTION.md` §71.7D (specification 0.1.536); implementation pending in BUG063.
+
 - [D306-A — ratified suspension in a Process without guest thread creation (2026-12-20)](D306_A_SUSPENSION_WITHOUT_GUEST_THREADS_RATIFIED_2026_12_20.md) — [decision packet](../../work/D306/D306_SUSPENSION_WITHOUT_GUEST_THREADS_PACKET.md); [D306 #1565](https://github.com/protoslang/protos/issues/1565), [I217 #1564](https://github.com/protoslang/protos/issues/1564). Ratified; normative text in `FUTURES_AND_TASKS.md` §29; implementation in I217-C.
 
 - [D304-B — ratified Label diagnostic severity (2026-12-17)](D304_B_LABEL_DIAGNOSTIC_SEVERITY_RATIFIED_2026_12_17.md) — [decision packet](../../work/D304/D304_B_LABEL_DIAGNOSTIC_SEVERITY_PACKET.md); [D304 #1552](https://github.com/protoslang/protos/issues/1552), [LIB035 #1551](https://github.com/protoslang/protos/issues/1551). Part B ratified; normative reconciliation and implementation pending in LIB035.
