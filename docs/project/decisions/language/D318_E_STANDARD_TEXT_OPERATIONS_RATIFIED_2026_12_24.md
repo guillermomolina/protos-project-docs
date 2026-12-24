@@ -70,7 +70,7 @@ Text: import("std:text")
 
 ## Pending publication
 
-The normative text, module, tests and documentation need their own implementation Issue.
+[I227 #1703](https://github.com/protoslang/protos/issues/1703) owns the normative text, module, tests and documentation.
 
 ## Deferred
 
