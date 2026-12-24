@@ -2,6 +2,9 @@
 
 - [D314-B — ratified cooperative cleanup on a host termination request (2026-12-24)](D314_B_COOPERATIVE_TERMINATION_REQUEST_RATIFIED_2026_12_24.md) — [decision packet](../../work/D314/D314_COOPERATIVE_TERMINATION_REQUEST_PACKET.md); [D314 #1675](https://github.com/protoslang/protos/issues/1675), [I226 #1702](https://github.com/protoslang/protos/issues/1702). Ratified; normative text and implementation pending in I226.
 
+- [D314-B — ratified cooperative cleanup on a host termination request (2026-12-24)](D314_B_COOPERATIVE_TERMINATION_REQUEST_RATIFIED_2026_12_24.md) — [decision packet](../../work/D314/D314_COOPERATIVE_TERMINATION_REQUEST_PACKET.md); [D314 #1675](https://github.com/protoslang/protos/issues/1675). Ratified; normative text and implementation pending.
+- [D318-E — ratified Standard Library text operations (2026-12-24)](D318_E_STANDARD_TEXT_OPERATIONS_RATIFIED_2026_12_24.md) — [decision packet](../../work/D318/D318_STANDARD_TEXT_OPERATIONS_PACKET.md); [D318 #1679](https://github.com/protoslang/protos/issues/1679). Ratified; normative text and implementation pending.
+
 - [D317-A — ratified: no pseudoterminal support for external processes (2026-12-24)](D317_A_NO_PSEUDOTERMINAL_SUPPORT_RATIFIED_2026_12_24.md) — [decision packet](../../work/D317/D317_PSEUDOTERMINAL_SUPPORT_PACKET.md); [D317 #1678](https://github.com/protoslang/protos/issues/1678). Ratified; no normative change or implementation.
 
 - [D315-A — ratified: no API for allowed CPUs or child resource usage (2026-12-24)](D315_A_NO_CPU_OR_CHILD_USAGE_API_RATIFIED_2026_12_24.md) — [decision packet](../../work/D315/D315_ALLOWED_CPUS_AND_CHILD_RESOURCE_USAGE_PACKET.md); [D315 #1676](https://github.com/protoslang/protos/issues/1676). Ratified; no normative change and no implementation needed.
