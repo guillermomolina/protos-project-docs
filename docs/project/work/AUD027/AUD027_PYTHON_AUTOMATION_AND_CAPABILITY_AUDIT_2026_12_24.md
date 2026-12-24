@@ -2,7 +2,7 @@
 
 **Work item:** [AUD027 / #1644](https://github.com/protoslang/protos/issues/1644).
 **Date:** 2026-12-24.
-**Status:** published for owner review. AUD027 remains open: measurements and owner decisions are pending (section 8).
+**Status:** final. On 2026-12-24 the project owner accepted deferring the JVM/Native measurements to the first migration pilot and closing AUD027 (section 8).
 **Method:** static reading of the pinned revisions below. No Protos program, build or test was run.
 **Private repository:** `protos-adoption` is private. Its 16 files are included in every total but appear only as aggregates; the CSV files omit them.
 **Authority:** non-normative. Nothing here approves an API, a migration or a bootstrap design.
@@ -298,7 +298,9 @@ The strategy depends on the kind of script:
 - No JVM or Native comparison of startup, memory or speed was made. The Issue requires representative measurements, and project rules reserve running programs for the maintainer.
 - Existing work was searched by Issue title, plus the bodies of the Issues linked here. A matching proposal inside another body could have been missed.
 
-AUD027 should stay open until the measurements are completed and the final record is published.
+The project owner accepted this last omission on 2026-12-24: the JVM and Native measurements move to the first migration pilot, where the Python and Protos versions of the same script can be compared. They have not been made, and no pilot is allocated or authorized yet.
+
+The capability gaps continue as separate design decisions, all unresolved: D312 [#1673](https://github.com/protoslang/protos/issues/1673) (exit status), D313 [#1674](https://github.com/protoslang/protos/issues/1674) (process trees), D314 [#1675](https://github.com/protoslang/protos/issues/1675) (termination requests), D315 [#1676](https://github.com/protoslang/protos/issues/1676) (CPU affinity and usage), D316 [#1677](https://github.com/protoslang/protos/issues/1677) (hidden input), D317 [#1678](https://github.com/protoslang/protos/issues/1678) (pseudoterminals) and D318 [#1679](https://github.com/protoslang/protos/issues/1679) (text operations).
 
 ## Appendix A. Per-script readiness
 
