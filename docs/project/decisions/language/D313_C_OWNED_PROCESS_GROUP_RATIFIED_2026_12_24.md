@@ -53,7 +53,7 @@ The program chooses the deadline and the escalation, for example with `child.ter
 
 ## Pending publication
 
-The normative text, runtime, tests and documentation need a separately allocated implementation Issue.
+[I224 #1699](https://github.com/protoslang/protos/issues/1699) owns the normative text, runtime, tests and documentation.
 
 ## Deferred
 

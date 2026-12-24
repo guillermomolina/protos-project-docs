@@ -1,6 +1,6 @@
 # Language decision records
 
-- [D313-C — ratified owned process group for external processes (2026-12-24)](D313_C_OWNED_PROCESS_GROUP_RATIFIED_2026_12_24.md) — [decision packet](../../work/D313/D313_PROCESS_GROUP_TERMINATION_PACKET.md); [D313 #1674](https://github.com/protoslang/protos/issues/1674). Ratified; normative text and implementation pending.
+- [D313-C — ratified owned process group for external processes (2026-12-24)](D313_C_OWNED_PROCESS_GROUP_RATIFIED_2026_12_24.md) — [decision packet](../../work/D313/D313_PROCESS_GROUP_TERMINATION_PACKET.md); [D313 #1674](https://github.com/protoslang/protos/issues/1674), [I224 #1699](https://github.com/protoslang/protos/issues/1699). Ratified; normative text and implementation pending in I224.
 
 - [D312-B — ratified program-selected exit status (2026-12-24)](D312_B_PROGRAM_SELECTED_EXIT_STATUS_RATIFIED_2026_12_24.md) — [decision packet](../../work/D312/D312_PROGRAM_SELECTED_EXIT_STATUS_PACKET.md); [D312 #1673](https://github.com/protoslang/protos/issues/1673), [I223 #1695](https://github.com/protoslang/protos/issues/1695). Ratified; normative text and implementation pending in I223.
 
