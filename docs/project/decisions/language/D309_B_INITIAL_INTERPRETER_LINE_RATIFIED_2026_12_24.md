@@ -44,7 +44,7 @@ D309 had no owner-approved invariant recorded before this approval. The candidat
 
 ## Pending publication
 
-A separate implementation item, linked from [D309 #1659](https://github.com/protoslang/protos/issues/1659), owns the normative text, both lexers, tests, documentation and the VS Code grammar.
+[I221 #1691](https://github.com/protoslang/protos/issues/1691) owns the normative text, both lexers, tests, documentation and the VS Code grammar.
 
 ## Deferred
 
