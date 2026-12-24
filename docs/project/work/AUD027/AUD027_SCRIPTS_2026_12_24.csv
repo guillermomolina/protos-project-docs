@@ -1,0 +1,236 @@
+repository_branch,path,lines,is_test,readiness,direct_blockers,all_blockers,external_command_capabilities,other_capabilities,local_dependencies,trust_boundary,retention_reason
+protos-benchmarks@main,benchmark.py,1000,False,BLOCKED,EXIT,EXIT,,ARG2 EXEC JSON RE XML,,released,
+protos-benchmarks@main,cases/array-iteration-callback/array-iteration-callback.py,37,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/array-iteration-for/array-iteration-for.py,34,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/array-iteration-sum/array-iteration-sum.py,36,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/bubble-sort/bubble-sort.py,50,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/factorial/factorial.py,15,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/fibonacci/fibonacci.py,15,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/integer-loop/integer-loop.py,27,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/integer-mixing-closure/integer-mixing-closure.py,48,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/integer-mixing-loop-staged/integer-mixing-loop-staged.py,58,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/integer-mixing-loop/integer-mixing-loop.py,44,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/integer-switch/integer-switch.py,39,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/loop-branch-stack-uniform/loop-branch-stack-uniform.py,48,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/loop-branch-stack-varied/loop-branch-stack-varied.py,48,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/method-call/method-call.py,35,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-closure-call/primitive-closure-call.py,23,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-if-false/primitive-if-false.py,22,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-if-true/primitive-if-true.py,23,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-integer-add/primitive-integer-add.py,22,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-local-read/primitive-local-read.py,21,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-local-write/primitive-local-write.py,22,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-method-call/primitive-method-call.py,28,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-object-slot-read/primitive-object-slot-read.py,28,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-object-slot-write/primitive-object-slot-write.py,29,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-return-literal/primitive-return-literal.py,20,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-switch-default/primitive-switch-default.py,32,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-switch-first/primitive-switch-first.py,32,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-switch-last/primitive-switch-last.py,32,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-switch-middle/primitive-switch-middle.py,32,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-while-counted/primitive-while-counted.py,23,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-while-once/primitive-while-once.py,23,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,cases/primitive-while-zero/primitive-while-zero.py,22,False,RETAIN,,,,,,released,cross-language benchmark peer: the Python program is the measured subject
+protos-benchmarks@main,harness/bytecode_size_runtime.py,344,False,BLOCKED,,AFF,,ARG2 EXEC JSON RE SHA2 SHABIG TMO TMP XML,harness/measure_protos.py,released,
+protos-benchmarks@main,harness/case_index.py,202,False,ADAPT,,,GZIP,ARG2 EXEC JSON RE RXLA SHA2,harness/retained_results.py,released,
+protos-benchmarks@main,harness/compiler_trace.py,319,False,ADAPT,,,,RE LIBMOD,,released,
+protos-benchmarks@main,harness/graph_evidence.py,2053,False,ADAPT,,,,RE RXLA,harness/compiler_trace.py,released,
+protos-benchmarks@main,harness/jit_timeline.py,325,False,ADAPT,,,,EXEC JSON RE SHA2 TMO,,released,
+protos-benchmarks@main,harness/measure_diagnostics.py,382,False,ADAPT,,,,ARG2 JSON RE SHA2,,released,
+protos-benchmarks@main,harness/measure_graphs.py,4446,False,BLOCKED,EXIT,AFF EXIT,GZIP,ARG2 EXEC JSON RE RXLA SHA2 SHABIG TMO TMP XML,harness/bytecode_size_runtime.py harness/graph_evidence.py harness/measure_protos.py harness/workload_catalog.py,released,
+protos-benchmarks@main,harness/measure_protos.py,2462,False,BLOCKED,AFF EXIT,AFF EXIT,,ARG2 EXEC JSON RE SHA2 SHABIG TMO TMP XML,harness/jit_timeline.py harness/measure_diagnostics.py harness/measurement_support.py harness/workload_catalog.py,released,
+protos-benchmarks@main,harness/measurement_support.py,317,False,ADAPT,,,,JSON RE SHA2 XML LIBMOD,,released,
+protos-benchmarks@main,harness/retained_results.py,565,False,ADAPT,,,GZIP,ARG2 EXEC JSON RE RXLA SHA2,harness/graph_evidence.py,released,
+protos-benchmarks@main,harness/workload_catalog.py,192,False,ADAPT,,,,JSON LIBMOD,,released,
+protos-benchmarks@main,results/experiments/cold-first-call-2026-12-21/analyze_cold_samples.py,83,False,RETAIN,,,,JSON,,released,retained one-off evidence for a finished experiment
+protos-benchmarks@main,tests/test_case_index.py,115,True,ADAPT,,,GZIP,ARG2 EXEC JSON RE RXLA SHA2 TEST TMP,harness/case_index.py,released,
+protos-benchmarks@main,tests/test_graph_evidence.py,700,True,ADAPT,,,,JSON RE RXLA TEST,harness/graph_evidence.py,released,
+protos-benchmarks@main,tests/test_harness.py,1026,True,BLOCKED,,EXIT,,ARG2 EXEC JSON RE TEST TMP XML,benchmark.py,released,
+protos-benchmarks@main,tests/test_igv_analyzer.py,344,True,ADAPT,,,MODE,EXEC RE TEST TMP,,released,
+protos-benchmarks@main,tests/test_jit_timeline.py,181,True,ADAPT,,,,EXEC JSON RE SHA2 TEST TMO TMP,harness/jit_timeline.py,released,
+protos-benchmarks@main,tests/test_measure_diagnostics.py,158,True,ADAPT,,,,ARG2 JSON RE SHA2 TEST TMP,harness/measure_diagnostics.py,released,
+protos-benchmarks@main,tests/test_measure_graphs.py,3504,True,BLOCKED,,AFF,GZIP MODE,ARG2 EXEC JSON RE RXLA SHA2 SHABIG TEST TMO TMP XML,harness/bytecode_size_runtime.py harness/graph_evidence.py harness/measure_graphs.py harness/measure_protos.py harness/workload_catalog.py,released,
+protos-benchmarks@main,tests/test_measure_protos.py,2144,True,BLOCKED,,AFF,,ARG2 EXEC JSON RE SHA2 SHABIG TEST TMO TMP XML,harness/measure_protos.py,released,
+protos-benchmarks@main,tests/test_retained_results.py,295,True,ADAPT,,,GZIP,ARG2 EXEC JSON RE RXLA SHA2 TEST TMP,harness/retained_results.py,released,
+protos-benchmarks@main,tests/test_ruby_image_selection.py,133,True,BLOCKED,,EXIT,,ARG2 EXEC JSON RE SHA2 TEST XML,benchmark.py harness/measurement_support.py,released,
+protos-benchmarks@main,tests/test_ruby_integration.py,236,True,BLOCKED,,AFF,GZIP,ARG2 EXEC JSON RE RXLA SHA2 SHABIG TEST TMO TMP XML,harness/graph_evidence.py harness/measure_graphs.py harness/measure_protos.py harness/workload_catalog.py,released,
+protos-benchmarks@main,tests/test_ruby_peer_graph_isolation.py,71,True,BLOCKED,,AFF EXIT,GZIP,ARG2 EXEC JSON RE RXLA SHA2 SHABIG TEST TMO TMP XML,benchmark.py harness/measure_graphs.py,released,
+protos-realworld-example-app@archive_i153-h1-protos-journal,src/tests/restart-integration.py,393,False,BLOCKED,KILL,KILL,,EXEC HTTP JSON THR TMO TMP,,released,
+protos-tools@main,applications/editor/acceptance/editor_pty.py,4886,False,RETAIN,KILL PTY,FFI KILL PTY,LINK,ARG2 BIN EXEC JSON RE RXLA TMO,applications/editor/acceptance/terminal_observation.py,released,independent PTY/Wayland observer of Protos terminal or clipboard behaviour
+protos-tools@main,applications/editor/acceptance/replay_terminal_evidence.py,192,False,RETAIN,,FFI,,ARG2 RE,applications/editor/acceptance/terminal_observation.py,released,independent PTY/Wayland observer of Protos terminal or clipboard behaviour
+protos-tools@main,applications/editor/acceptance/terminal_observation.py,297,False,RETAIN,FFI,FFI,,RE,,released,independent PTY/Wayland observer of Protos terminal or clipboard behaviour
+protos-tools@main,applications/editor/acceptance/test_terminal_observation.py,1047,True,RETAIN,,FFI KILL PTY,LINK,ARG2 BIN EXEC JSON RE RXLA TEST TMO,applications/editor/acceptance/editor_pty.py applications/editor/acceptance/replay_terminal_evidence.py applications/editor/acceptance/terminal_observation.py,released,independent PTY/Wayland observer of Protos terminal or clipboard behaviour
+protos-vscode-extension@main,scripts/install_locked_protos_runtime.py,274,False,ADAPT,,,MODE ZIP-R,HTTP JSON RE SHA2 SHABIG,,released,
+protos-vscode-extension@main,test/ci002_diagnostics_validate.py,110,False,ADAPT,,,,JSON HOSTPATH,,released,
+protos-vscode-extension@main,test/ci002_named_format_validate.py,53,False,ADAPT,,,,JSON HOSTPATH,,released,
+protos-vscode-extension@main,test/ci002_named_signature_validate.py,76,False,ADAPT,,,,JSON HOSTPATH,,released,
+protos-vscode-extension@main,test/ci002_run_validate.py,38,False,ADAPT,,,,JSON HOSTPATH,,released,
+protos-vscode-extension@main,test/clean_install_make_vsix.py,48,False,ADAPT,,,ZIP-W,,,released,
+protos-vscode-extension@main,test/clean_install_validate.py,34,False,ADAPT,,,,JSON HOSTPATH,,released,
+protos-vscode-extension@main,test/clean_run_make_vsix.py,44,False,ADAPT,,,ZIP-W,,,released,
+protos-vscode-extension@main,test/clean_run_validate.py,35,False,ADAPT,,,,JSON HOSTPATH,,released,
+protos-vscode-extension@main,test/debug_harness_make_vsix.py,41,False,ADAPT,,,ZIP-W,,,released,
+protos-vscode-extension@main,test/debug_harness_validate.py,50,False,ADAPT,,,,JSON HOSTPATH,,released,
+protos-vscode-extension@main,test/formatting_fake_server.py,245,False,BLOCKED,EXIT,EXIT,,JSON,,released,
+protos-vscode-extension@main,test/formatting_harness_make_vsix.py,66,False,ADAPT,,,ZIP-W,,,released,
+protos-vscode-extension@main,test/formatting_harness_validate.py,96,False,ADAPT,,,,JSON HOSTPATH,,released,
+protos-vscode-extension@main,test/formatting_real_harness_validate.py,83,False,ADAPT,,,,JSON HOSTPATH,,released,
+protos-vscode-extension@main,test/released_formatter_acceptance.py,364,False,ADAPT,,,,EXEC JSON TMP,,released,
+protos-vscode-extension@main,test/validate_extension.py,550,False,BLOCKED,EXIT,EXIT,,JSON RE RXLA,,released,
+protos-vscode-extension@main,test/validate_grammar.py,262,False,BLOCKED,EXIT,EXIT,,JSON RE RXLA,,released,
+protos-vscode-extension@main,test/validate_packaging.py,193,False,BLOCKED,EXIT,EXIT,,JSON RE,,released,
+protos-vscode-extension@main,test/validate_release_version.py,134,False,BLOCKED,EXIT,EXIT,,EXEC JSON RE,,released,
+protos-vscode-extension@main,test/validate_reproducibility.py,111,False,BLOCKED,EXIT,EXIT,ZIP-R,EXEC SHA2 SHABIG TMP,,released,
+protos-vscode-extension@main,test/validate_vsix.py,122,False,BLOCKED,EXIT,EXIT,ZIP-R,JSON,,released,
+protos-website@main,scripts/smoke-production.py,564,False,ADAPT,,,,ARG2 HTTP JSON RE THR XML,,released,
+protos@main,dist/build_artifact_set.py,509,False,ADAPT,,,ZIP-R,ARG2 EXEC JSON RE SHA2 SHABIG XML,dist/release_identity.py,pre-runtime,
+protos@main,dist/build_ffm_provider.py,229,False,ADAPT,,,ZIP-R ZIP-W,ARG2 EXEC RE TMO TMP,,pre-runtime,
+protos@main,dist/build_native.py,815,False,ADAPT,,,MODE ZIP-R ZIP-W,ARG2 EXEC JSON RE SHA2 SHABIG XML,dist/native_elf.py dist/release_identity.py,pre-runtime,
+protos@main,dist/build_portable.py,547,False,ADAPT,,,MODE ZIP-R ZIP-W,ARG2 EXEC JSON RE SHA2 SHABIG XML,dist/release_identity.py,pre-runtime,
+protos@main,dist/clipboard_tests/__init__.py,16,False,RETAIN,,,,,,none,"package marker, no behaviour"
+protos@main,dist/clipboard_tests/clipboard_wayland.py,1083,False,RETAIN,UNIX,KILL PTY UNIX,,ARG2 BIN EXEC RE RXLA SHA2 THR TMO TMP,dist/terminal_screen_pty.py,none,independent PTY/Wayland observer of Protos terminal or clipboard behaviour
+protos@main,dist/clipboard_tests/clipboard_wayland_compositor.py,181,False,RETAIN,,KILL PTY UNIX,MODE,ARG2 BIN EXEC RE RXLA SHA2 THR TMO TMP,dist/clipboard_tests/clipboard_wayland.py,none,independent PTY/Wayland observer of Protos terminal or clipboard behaviour
+protos@main,dist/commit_release_candidate.py,307,False,ADAPT,,,,ARG2 EXEC RE XML,dist/prepare_release_candidate_worktree.py dist/transition_release_candidate_version.py,none,
+protos@main,dist/consolidate_changelog.py,253,False,ADAPT,,,MODE,ARG2 EXEC RE TMP XML,dist/release_identity.py,none,
+protos@main,dist/materialize_release_candidate.py,296,False,ADAPT,,,,ARG2 EXEC RE XML,dist/commit_release_candidate.py dist/prepare_release_candidate_worktree.py dist/transition_release_candidate_version.py,none,
+protos@main,dist/native_elf.py,351,False,ADAPT,,,,EXEC RE,,pre-runtime,
+protos@main,dist/prepare_release.py,343,False,ADAPT,,,ZIP-R,ARG2 EXEC RE SHA2 SHABIG XML,dist/materialize_release_candidate.py dist/prepare_release_candidate_worktree.py dist/release_asset_envelope.py dist/validate_release_candidate.py,none,
+protos@main,dist/prepare_release_candidate_worktree.py,349,False,ADAPT,,,,ARG2 EXEC RE XML,,none,
+protos@main,dist/prepare_release_metadata.py,367,False,ADAPT,,,ZIP-R,ARG2 EXEC RE SHA2 SHABIG,dist/release_asset_envelope.py,none,
+protos@main,dist/publish_d064_oci.py,580,False,BLOCKED,EXIT,EXIT,LOCK ZIP-R,ARG2 EXEC HTTP JSON RE SHA2 SHABIG XML,dist/build_artifact_set.py,none,
+protos@main,dist/publish_release.py,1035,False,ADAPT,,,ZIP-R,ARG2 EXEC JSON RE SHA2 SHABIG,dist/validate_release_candidate.py,none,
+protos@main,dist/release_asset_envelope.py,1016,False,ADAPT,,,ZIP-R,ARG2 EXEC RE SHA2 SHABIG,dist/native_elf.py dist/prepare_release_metadata.py,none,
+protos@main,dist/release_identity.py,215,False,ADAPT,,,,EXEC RE XML,,none,
+protos@main,dist/terminal_screen_pty.py,4442,False,RETAIN,KILL PTY,KILL PTY,,ARG2 BIN EXEC RE RXLA SHA2 THR TMO TMP,,none,independent PTY/Wayland observer of Protos terminal or clipboard behaviour
+protos@main,dist/test_external_foreign_providers.py,1903,False,BLOCKED,FFI KILL,FFI KILL PTY,MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON RE RXLA SHA2 SHABIG THR TMO TMP,dist/build_ffm_provider.py dist/clipboard_tests/__init__.py dist/terminal_screen_pty.py,candidate,
+protos@main,dist/tests/__init__.py,16,False,RETAIN,,,,,,none,"package marker, no behaviour"
+protos@main,dist/tests/release/__init__.py,16,False,RETAIN,,,,,,none,"package marker, no behaviour"
+protos@main,dist/tests/release/test_build_artifact_set.py,279,True,ADAPT,,,ZIP-R ZIP-W,ARG2 EXEC JSON RE SHA2 SHABIG TEST TMP XML,dist/build_artifact_set.py,none,
+protos@main,dist/tests/release/test_commit_release_candidate.py,239,True,ADAPT,,,,EXEC TEST TMP,,none,
+protos@main,dist/tests/release/test_consolidate_changelog.py,285,True,ADAPT,,,MODE,ARG2 EXEC RE TEST TMP XML,dist/consolidate_changelog.py,none,
+protos@main,dist/tests/release/test_distribution_checksum_coverage.py,101,True,ADAPT,,,MODE ZIP-R ZIP-W,ARG2 EXEC JSON RE SHA2 SHABIG TEST TMP XML,dist/build_native.py dist/build_portable.py,none,
+protos@main,dist/tests/release/test_install_local_snapshot.py,871,True,ADAPT,,,LINK LOCK MODE ZIP-R ZIP-W,EXEC JSON SHA2 SHABIG TEST TMO TMP,dist/tests/release/test_install_release_selection.py,none,
+protos@main,dist/tests/release/test_install_portable.py,600,True,ADAPT,,,MODE ZIP-W,EXEC JSON SHA2 SHABIG TEST TMO TMP,,none,
+protos@main,dist/tests/release/test_install_release_fallback.py,470,True,ADAPT,,,LINK MODE ZIP-W,EXEC JSON SHA2 SHABIG TEST TMO TMP,dist/tests/release/test_install_release_selection.py,none,
+protos@main,dist/tests/release/test_install_release_selection.py,2323,True,ADAPT,,,LINK MODE ZIP-W,EXEC JSON SHA2 SHABIG TEST TMO TMP,,none,
+protos@main,dist/tests/release/test_materialize_release_candidate.py,293,True,ADAPT,,,,EXEC TEST TMP,,none,
+protos@main,dist/tests/release/test_multi_asset_release_metadata.py,714,True,ADAPT,,,ZIP-R ZIP-W,ARG2 EXEC RE SHA2 SHABIG TEST TMP,dist/release_asset_envelope.py,none,
+protos@main,dist/tests/release/test_prepare_release.py,319,True,ADAPT,,,ZIP-R,ARG2 EXEC RE SHA2 SHABIG TEST TMP XML,dist/prepare_release.py,none,
+protos@main,dist/tests/release/test_prepare_release_candidate_worktree.py,220,True,ADAPT,,,,EXEC TEST TMP,,none,
+protos@main,dist/tests/release/test_prepare_release_metadata.py,197,True,ADAPT,,,ZIP-R ZIP-W,ARG2 EXEC RE SHA2 SHABIG TEST TMP,dist/prepare_release_metadata.py,none,
+protos@main,dist/tests/release/test_publish_d064_oci.py,463,True,BLOCKED,,EXIT,LOCK ZIP-R ZIP-W,ARG2 EXEC HTTP JSON RE SHA2 SHABIG TEST TMP XML,dist/build_artifact_set.py dist/publish_d064_oci.py dist/tests/release/test_build_artifact_set.py,none,
+protos@main,dist/tests/release/test_publish_release.py,1123,True,ADAPT,,,ZIP-R,ARG2 EXEC JSON RE SHA2 SHABIG TEST TMP,dist/publish_release.py,none,
+protos@main,dist/tests/release/test_release_identity.py,241,True,ADAPT,,,,EXEC RE TEST TMP XML,dist/release_identity.py,none,
+protos@main,dist/tests/release/test_transition_release_candidate_version.py,221,True,ADAPT,,,,EXEC TEST TMP,,none,
+protos@main,dist/tests/release/test_validate_release_candidate.py,460,True,ADAPT,,,MODE ZIP-R ZIP-W,ARG2 EXEC PYLOAD RE SHA2 SHABIG TEST TMP,dist/prepare_release_metadata.py dist/validate_release_candidate.py dist/verify_release_metadata.py,none,
+protos@main,dist/tests/release/test_verify_candidate_archive_identity.py,345,True,ADAPT,,,ZIP-W,EXEC SHA2 SHABIG TEST TMP,,none,
+protos@main,dist/tests/release/test_verify_portable_release_mode.py,194,True,ADAPT,,,ZIP-W,EXEC SHA2 SHABIG TEST TMP,,none,
+protos@main,dist/tests/release/test_verify_release_candidate_lineage.py,242,True,ADAPT,,,,EXEC TEST TMP,,none,
+protos@main,dist/tests/release/test_verify_release_metadata.py,141,True,ADAPT,,,ZIP-R ZIP-W,ARG2 EXEC RE SHA2 SHABIG TEST TMP,dist/prepare_release_metadata.py dist/verify_release_metadata.py,none,
+protos@main,dist/tests/runtime/__init__.py,16,False,RETAIN,,,,,,none,"package marker, no behaviour"
+protos@main,dist/tests/runtime/test_build_ffm_provider.py,170,True,ADAPT,,,MODE ZIP-R ZIP-W,ARG2 EXEC JSON RE TEST TMO TMP,dist/build_ffm_provider.py,none,
+protos@main,dist/tests/runtime/test_native_build_environment.py,69,True,ADAPT,,,MODE ZIP-R ZIP-W,ARG2 EXEC JSON RE SHA2 SHABIG TEST XML,dist/build_native.py,none,
+protos@main,dist/tests/runtime/test_native_elf.py,156,True,ADAPT,,,,EXEC RE TEST,dist/native_elf.py,none,
+protos@main,dist/tests/runtime/test_native_launcher.py,222,True,ADAPT,,,MODE,EXEC TEST TMP,,none,
+protos@main,dist/tests/runtime/test_native_public_release_mode.py,217,True,ADAPT,,,MODE ZIP-R ZIP-W,ARG2 EXEC JSON RE SHA2 SHABIG TEST TMP XML,dist/build_native.py,none,
+protos@main,dist/tests/runtime/test_native_test_tool_progress_contract.py,81,True,ADAPT,,,,TEST,,none,
+protos@main,dist/tests/runtime/test_smoke_test_tool_jobs.py,103,True,ADAPT,,,,RE TEST,,none,
+protos@main,dist/tests/runtime/test_terminal_screen_pty.py,2428,True,RETAIN,,AFF FFI KILL PTY,LINK MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON RE RXLA SHA2 SHABIG TEST THR TMO TMP XCHK,dist/test_external_foreign_providers.py dist/validate_native.py,none,independent PTY/Wayland observer of Protos terminal or clipboard behaviour
+protos@main,dist/tests/runtime/test_validate_native_ffm.py,1016,True,BLOCKED,,AFF FFI KILL PTY,LINK MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON RE RXLA SHA2 SHABIG TEST THR TMO TMP XCHK,dist/validate_native.py,none,
+protos@main,dist/tests/runtime/test_validate_native_guest_jit.py,363,True,BLOCKED,,AFF FFI KILL PTY,LINK MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON RE RXLA SHA2 SHABIG TEST THR TMO TMP XCHK,dist/validate_native.py,none,
+protos@main,dist/tests/runtime/test_validate_native_supervision.py,280,True,BLOCKED,KILL,AFF FFI KILL PTY,LINK MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON RE RXLA SHA2 SHABIG TEST THR TMO TMP XCHK,dist/validate_native.py,none,
+protos@main,dist/transition_release_candidate_version.py,279,False,ADAPT,,,,ARG2 EXEC RE XML,dist/prepare_release_candidate_worktree.py,none,
+protos@main,dist/validate_native.py,2970,False,BLOCKED,AFF PTY,AFF FFI KILL PTY,LINK MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON RE RXLA SHA2 SHABIG THR TMO TMP XCHK,dist/clipboard_tests/__init__.py dist/native_elf.py dist/terminal_screen_pty.py dist/test_external_foreign_providers.py,candidate,
+protos@main,dist/validate_release_candidate.py,329,False,ADAPT,,,ZIP-R,ARG2 EXEC RE SHA2 SHABIG,dist/prepare_release_metadata.py dist/verify_release_metadata.py,candidate,
+protos@main,dist/verify_candidate_archive_identity.py,498,False,ADAPT,,,ZIP-R,ARG2 EXEC RE SHA2 SHABIG,,candidate,
+protos@main,dist/verify_portable.py,298,False,ADAPT,,,ZIP-R,ARG2 EXEC RE SHA2 SHABIG XML,dist/release_identity.py,candidate,
+protos@main,dist/verify_release_candidate_lineage.py,400,False,ADAPT,,,,ARG2 EXEC RE XML,,candidate,
+protos@main,dist/verify_release_metadata.py,243,False,ADAPT,,,ZIP-R,ARG2 EXEC RE SHA2 SHABIG,dist/prepare_release_metadata.py dist/release_asset_envelope.py,candidate,
+protos@main,scripts/directory_file_limit.py,334,False,BLOCKED,EXIT,EXIT,,ARG2 EXEC JSON RE,,none,
+protos@main,scripts/i154-cli-service-http-smoke.py,157,False,ADAPT,,,,EXEC TMO TMP XCHK,,candidate,
+protos@main,scripts/i157-entropy-smoke.py,263,False,ADAPT,,,,ARG2 EXEC TMO TMP XCHK,,candidate,
+protos@main,scripts/i163-clock-smoke.py,110,False,ADAPT,,,,ARG2 EXEC TMO TMP XCHK,,candidate,
+protos@main,scripts/i180-cli-module-reference-http-smoke.py,148,False,ADAPT,,,,EXEC TMO TMP XCHK,,candidate,
+protos@main,scripts/i185-source-lexer-conformance.py,571,False,ADAPT,,,ZIP-R,ARG2 BIN EXEC HTTP PYLOAD RE TMO TMP XCHK,tools/generate_unicode17_data.py,candidate,
+protos@main,scripts/i185-source-lexer-native-smoke.py,178,False,ADAPT,,,,ARG2 EXEC RE TMO TMP XCHK,,candidate,
+protos@main,scripts/i189-source-parser-native-smoke.py,145,False,ADAPT,,,,ARG2 PYLOAD TMP XCHK,,candidate,
+protos@main,scripts/i190-a.py,668,False,BLOCKED,KILL,KILL,,ARG2 EXEC RE SHA2 TMO XCHK XML,,candidate,
+protos@main,scripts/issue_intake.py,1296,False,BLOCKED,EXIT,EXIT,,ARG2 HTTP JSON RE RXLA,,none,
+protos@main,scripts/legacy_execution_guard.py,434,False,BLOCKED,EXIT,EXIT,,ARG2 EXEC RE,,none,
+protos@main,scripts/maven_local_repository_harness.py,339,False,BLOCKED,EXIT,EXIT KILL SIGH,SHA1,ARG2 EXEC JSON PYLOAD RE RXLA SHA2 SRV THR TMO TMP XML,scripts/publication_validation.py,none,
+protos@main,scripts/native-test-dap-stacktrace.py,264,False,ADAPT,,,,EXEC JSON THR TMO TMP,,candidate,
+protos@main,scripts/native-test-lsp-workspace-symbols.py,378,False,ADAPT,,,,EXEC JSON SHA2 THR TMO TMP XCHK,,candidate,
+protos@main,scripts/project_status_sync.py,1964,False,BLOCKED,EXIT,EXIT,,ARG2 HTTP JSON,,none,
+protos@main,scripts/publication_race_harness.py,449,False,BLOCKED,EXIT KILL SIGH,EXIT KILL SIGH,,EXEC JSON TMO,,none,
+protos@main,scripts/publication_validation.py,541,False,BLOCKED,EXIT KILL SIGH,EXIT KILL SIGH,,ARG2 EXEC JSON PYLOAD RE RXLA TMO TMP XML,scripts/legacy_execution_guard.py scripts/source_style_guard.py scripts/validation_impact.py,gate,
+protos@main,scripts/source_style_guard.py,392,False,BLOCKED,EXIT,EXIT,,ARG2 EXEC JSON RE RXLA,,none,
+protos@main,scripts/test_directory_file_limit.py,826,True,BLOCKED,,EXIT,LINK MODE,ARG2 EXEC JSON RE TEST TMP,scripts/directory_file_limit.py,none,
+protos@main,scripts/test_legacy_execution_guard.py,347,True,BLOCKED,,EXIT,,ARG2 EXEC PYLOAD RE TEST TMP,scripts/legacy_execution_guard.py,none,
+protos@main,scripts/test_maven_local_repository_harness.py,79,True,BLOCKED,,EXIT KILL SIGH,SHA1,ARG2 EXEC JSON PYLOAD RE RXLA SHA2 SRV TEST THR TMO TMP XML,scripts/maven_local_repository_harness.py,none,
+protos@main,scripts/test_publication_race_harness.py,356,True,BLOCKED,KILL,EXIT KILL SIGH,,EXEC JSON PYLOAD TEST THR TMO TMP,scripts/publication_race_harness.py,none,
+protos@main,scripts/test_publication_validation.py,621,True,BLOCKED,,EXIT KILL SIGH,MODE,ARG2 EXEC JSON PYLOAD RE RXLA TEST TMO TMP XML,scripts/legacy_execution_guard.py scripts/publication_validation.py scripts/source_style_guard.py scripts/validation_impact.py,none,
+protos@main,scripts/test_source_style_guard.py,413,True,BLOCKED,,EXIT,,ARG2 EXEC JSON PYLOAD RE RXLA TEST TMP,scripts/source_style_guard.py,none,
+protos@main,scripts/test_validation_impact.py,699,True,ADAPT,,,,ARG2 EXEC JSON PYLOAD TEST TMP,scripts/validation_impact.py,none,
+protos@main,scripts/validation_impact.py,541,False,ADAPT,,,,ARG2 EXEC JSON,,gate,
+protos@main,tools/ci_interop/artifacts.py,993,False,BLOCKED,,AFF FFI KILL PTY,LINK MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON RE RXLA SHA2 SHABIG THR TMO TMP XCHK XML,dist/build_artifact_set.py dist/build_ffm_provider.py dist/build_native.py dist/build_portable.py dist/native_elf.py dist/release_identity.py dist/test_external_foreign_providers.py dist/validate_native.py dist/verify_portable.py,gate,
+protos@main,tools/ci_interop/java_build.py,382,False,ADAPT,,,MODE ZIP-R ZIP-W,ARG2 TMP,,gate,
+protos@main,tools/ci_interop/wayland.py,196,False,RETAIN,,AFF FFI KILL PTY,LINK MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON RE RXLA SHA2 SHABIG THR TMO TMP XCHK,dist/clipboard_tests/__init__.py dist/validate_native.py,none,independent PTY/Wayland observer of Protos terminal or clipboard behaviour
+protos@main,tools/ci_java_test_shards.py,265,False,ADAPT,,,,ARG2 JSON RE SHA2 XML,,gate,
+protos@main,tools/ci_protos_test_shards.py,251,False,ADAPT,,,,ARG2 JSON PYLOAD RE SHA2 XML,tools/ci_java_test_shards.py,gate,
+protos@main,tools/ci_validation_aggregate.py,716,False,ADAPT,,,MODE,ARG2 EXEC JSON PYLOAD RE SHA2 TMP XML,tools/ci_java_test_shards.py tools/ci_protos_test_shards.py tools/merge_metadata/finalize.py,gate,
+protos@main,tools/diagnostics/__init__.py,16,False,RETAIN,,,,,,none,"package marker, no behaviour"
+protos@main,tools/diagnostics/i091_boundary_review.py,504,False,ADAPT,,,,EXEC JSON RE RXLA SHA2,tools/diagnostics/numeric_dependency_census.py,none,
+protos@main,tools/diagnostics/numeric_dependency_census.py,286,False,ADAPT,,,,EXEC JSON RE RXLA SHA2,,none,
+protos@main,tools/generate_unicode17_data.py,401,False,ADAPT,,,ZIP-R,ARG2 BIN HTTP,,none,
+protos@main,tools/i101_literal_one_compilation.py,202,False,ADAPT,,,,ARG2 EXEC JSON RE THR TMO TMP,tools/truffle_jvm_launch.py tools/truffle_root_diagnostic.py,pre-runtime,
+protos@main,tools/i101_literal_one_compilation_tiers.py,257,False,ADAPT,,,,ARG2 EXEC JSON RE THR TMO TMP,tools/truffle_jvm_launch.py tools/truffle_root_diagnostic.py,pre-runtime,
+protos@main,tools/i101_local_binding_graph.py,251,False,ADAPT,,,,ARG2 EXEC JSON RE THR TMO TMP,tools/truffle_root_diagnostic.py,pre-runtime,
+protos@main,tools/i18n/cldr_data_projection.py,722,False,RETAIN,DTD,DTD,SHA1,ARG2 RE XML,,none,reference oracle: needs an independent DTD-capable parser that std:xml excludes by contract
+protos@main,tools/java_bytecode_api_pe_guard.py,958,False,BLOCKED,EXIT,EXIT,,ARG2 JSON RE RXLA,tools/java_local_range_operand_pe_guard.py tools/java_local_range_pe_guard.py,pre-runtime,
+protos@main,tools/java_generated_bytecode_bci_compilation_check.py,227,False,ADAPT,,,,ARG2 EXEC JSON TMO TMP,tools/truffle_jvm_launch.py,pre-runtime,
+protos@main,tools/java_generated_bytecode_bci_pe_guard.py,1080,False,BLOCKED,EXIT,EXIT,,ARG2 JSON RE RXLA,,pre-runtime,
+protos@main,tools/java_local_accessor_pe_guard.py,838,False,BLOCKED,EXIT,EXIT,,ARG2 JSON RE RXLA,tools/java_local_range_operand_pe_guard.py tools/java_local_range_pe_guard.py,pre-runtime,
+protos@main,tools/java_local_range_operand_pe_guard.py,790,False,BLOCKED,EXIT,EXIT,,ARG2 JSON RE RXLA,tools/java_local_range_pe_guard.py,pre-runtime,
+protos@main,tools/java_local_range_pe_guard.py,2935,False,BLOCKED,EXIT,EXIT,,ARG2 JSON RE RXLA,,pre-runtime,
+protos@main,tools/java_slow_test_guard.py,539,False,BLOCKED,EXIT,EXIT,,ARG2 EXEC JSON RE SHA2 TEST THR TMP XML,tools/java_slow_test_guard_selftest.py tools/java_slow_test_policy.py,pre-runtime,
+protos@main,tools/java_slow_test_guard_selftest.py,457,True,BLOCKED,,EXIT,,ARG2 EXEC JSON RE SHA2 TEST THR TMP XML,tools/java_slow_test_guard.py tools/java_slow_test_policy.py,pre-runtime,
+protos@main,tools/java_slow_test_policy.py,358,False,ADAPT,,,,LIBMOD,,pre-runtime,
+protos@main,tools/markdown_data_projection.py,488,False,ADAPT,,,SHA1,ARG2 JSON RE SHA2,,none,
+protos@main,tools/merge_metadata/coordinate.py,531,False,ADAPT,,,MODE ZIP-R,ARG2 EXEC JSON PYLOAD RE SHA2 SHABIG TMP XML,tools/merge_metadata/evidence.py tools/merge_metadata/finalize.py,gate,
+protos@main,tools/merge_metadata/evidence.py,702,False,ADAPT,,,MODE ZIP-R,ARG2 EXEC JSON PYLOAD RE SHA2 SHABIG TMP XML,tools/ci_protos_test_shards.py tools/ci_validation_aggregate.py tools/merge_metadata/finalize.py,gate,
+protos@main,tools/merge_metadata/finalize.py,862,False,ADAPT,,,MODE,ARG2 EXEC JSON RE TMP XML,dist/consolidate_changelog.py dist/release_identity.py dist/transition_release_candidate_version.py,gate,
+protos@main,tools/native_runtime_compilation_gate.py,1777,False,BLOCKED,EXIT,EXIT,,ARG2 EXEC JSON RE SHA2 THR TMO XCHK,,pre-runtime,
+protos@main,tools/tests/__init__.py,16,False,RETAIN,,,,,,none,"package marker, no behaviour"
+protos@main,tools/tests/test_build_reuse.py,214,True,ADAPT,,,,EXEC RE TEST TMO,,none,
+protos@main,tools/tests/test_ci_interop.py,2361,True,BLOCKED,,FFI KILL PTY,LINK MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON RE RXLA SHA2 SHABIG TEST THR TMO TMP XCHK,dist/clipboard_tests/__init__.py dist/test_external_foreign_providers.py,none,
+protos@main,tools/tests/test_ci_java_test_shards.py,232,True,ADAPT,,,,ARG2 JSON RE SHA2 TEST TMP XML,tools/ci_java_test_shards.py,none,
+protos@main,tools/tests/test_ci_protos_test_shards.py,215,True,ADAPT,,,,ARG2 JSON PYLOAD RE SHA2 TEST TMP XML,tools/ci_protos_test_shards.py,none,
+protos@main,tools/tests/test_ci_validation_aggregate.py,1271,True,BLOCKED,,FFI KILL PTY,LINK MODE ZIP-R ZIP-W,ARG2 BIN EXEC JSON PYLOAD RE RXLA SHA2 SHABIG TEST THR TMO TMP XCHK XML,tools/ci_java_test_shards.py tools/ci_protos_test_shards.py tools/ci_validation_aggregate.py tools/merge_metadata/finalize.py tools/tests/test_ci_interop.py tools/tests/test_merge_metadata.py,none,
+protos@main,tools/tests/test_core_resource_packaging.py,246,True,ADAPT,,,,EXEC RE TEST TMO,,none,
+protos@main,tools/tests/test_i101_local_binding_graph.py,108,True,ADAPT,,,,ARG2 EXEC JSON RE TEST THR TMO TMP,tools/i101_local_binding_graph.py,pre-runtime,
+protos@main,tools/tests/test_java_bytecode_api_pe_guard.py,519,True,BLOCKED,,EXIT,,ARG2 JSON RE RXLA TEST TMP,tools/java_bytecode_api_pe_guard.py,none,
+protos@main,tools/tests/test_java_generated_bytecode_bci_compilation_check.py,151,True,ADAPT,,,,ARG2 EXEC JSON TEST TMO TMP,tools/java_generated_bytecode_bci_compilation_check.py,pre-runtime,
+protos@main,tools/tests/test_java_generated_bytecode_bci_pe_guard.py,555,True,BLOCKED,,EXIT,,ARG2 JSON RE RXLA TEST TMP,tools/java_generated_bytecode_bci_pe_guard.py,none,
+protos@main,tools/tests/test_java_local_accessor_pe_guard.py,392,True,BLOCKED,,EXIT,,ARG2 JSON RE RXLA TEST TMP,tools/java_local_accessor_pe_guard.py,none,
+protos@main,tools/tests/test_java_local_range_operand_pe_guard.py,381,True,BLOCKED,,EXIT,,ARG2 JSON RE RXLA TEST TMP,tools/java_local_range_operand_pe_guard.py,none,
+protos@main,tools/tests/test_java_local_range_pe_guard.py,796,True,BLOCKED,,EXIT,,ARG2 JSON RE RXLA TEST TMP,tools/java_local_range_pe_guard.py,none,
+protos@main,tools/tests/test_merge_coordination.py,573,True,ADAPT,,,LINK MODE ZIP-R,ARG2 EXEC JSON PYLOAD RE SHA2 SHABIG TEST TMP XML,tools/merge_metadata/coordinate.py tools/merge_metadata/evidence.py tools/merge_metadata/finalize.py tools/tests/test_merge_metadata.py,none,
+protos@main,tools/tests/test_merge_evidence.py,703,True,ADAPT,,,LINK MODE ZIP-R ZIP-W,ARG2 EXEC JSON PYLOAD RE SHA2 SHABIG TEST TMP XML,tools/merge_metadata/evidence.py tools/merge_metadata/finalize.py tools/tests/test_merge_metadata.py,none,
+protos@main,tools/tests/test_merge_metadata.py,606,True,ADAPT,,,LINK MODE,ARG2 EXEC JSON RE TEST TMP XML,tools/merge_metadata/finalize.py,none,
+protos@main,tools/tests/test_native_runtime_compilation_gate.py,1933,True,BLOCKED,,EXIT,MODE,ARG2 EXEC JSON RE SHA2 TEST THR TMO TMP XCHK XML,tools/native_runtime_compilation_gate.py,pre-runtime,
+protos@main,tools/tests/test_toml_test_projection.py,222,True,ADAPT,,,SHA1,ARG2 JSON RE SHA2 TEST TMP,tools/toml_test_projection.py,none,
+protos@main,tools/tests/test_truffle_compilation_gate.py,575,True,ADAPT,,,,ARG2 EXEC JSON RE TEST THR TMO TMP,tools/java_generated_bytecode_bci_compilation_check.py tools/truffle_compilation_gate.py tools/truffle_jvm_launch.py,pre-runtime,
+protos@main,tools/tests/test_truffle_jvm_launch.py,146,True,ADAPT,,,,EXEC TEST TMO TMP,tools/truffle_jvm_launch.py,pre-runtime,
+protos@main,tools/tests/test_truffle_root_diagnostic.py,530,True,ADAPT,,,,ARG2 EXEC JSON RE TEST THR TMO TMP,tools/tests/test_truffle_compilation_gate.py tools/truffle_compilation_gate.py tools/truffle_root_diagnostic.py,pre-runtime,
+protos@main,tools/tests/test_verify_toolchain.py,2645,True,RETAIN,,EXIT,MODE ZIP-R ZIP-W,ARG2 EXEC JSON PYLOAD RE RXLA SHA2 SHABIG TMP XML,dist/build_portable.py tools/verify_toolchain.py,pre-runtime,runs before any Protos runtime is built or installed
+protos@main,tools/tests/test_xml_test_projection.py,928,True,RETAIN,,DTD,LINK ZIP-R ZIP-W,ARG2 JSON RE SHA2 SHABIG TEST TMP,tools/xml/xml_projection_programs.py tools/xml/xml_test_projection.py,none,reference oracle: needs an independent DTD-capable parser that std:xml excludes by contract
+protos@main,tools/toml_test_projection.py,669,False,ADAPT,,,SHA1,ARG2 JSON SHA2,,none,
+protos@main,tools/truffle_compilation_gate.py,530,False,ADAPT,,,,ARG2 EXEC JSON RE THR TMO TMP,tools/truffle_jvm_launch.py,pre-runtime,
+protos@main,tools/truffle_jvm_launch.py,160,False,ADAPT,,,,EXEC TMO TMP,,pre-runtime,
+protos@main,tools/truffle_root_diagnostic.py,800,False,ADAPT,,,,ARG2 EXEC JSON RE THR TMO TMP,tools/java_generated_bytecode_bci_compilation_check.py tools/truffle_compilation_gate.py tools/truffle_jvm_launch.py,pre-runtime,
+protos@main,tools/unicode/generate_grapheme_unicode17_data.py,170,False,READY,,,,SHA2,,none,
+protos@main,tools/verify_toolchain.py,2342,False,RETAIN,EXIT,EXIT,,ARG2 EXEC JSON RE RXLA XML,,pre-runtime,runs before any Protos runtime is built or installed
+protos@main,tools/xml/xml_projection_programs.py,348,False,ADAPT,,,,JSON RE SHA2 LIBMOD,,none,
+protos@main,tools/xml/xml_test_projection.py,632,False,RETAIN,DTD,DTD,ZIP-R,ARG2 JSON RE SHA2 SHABIG,tools/xml/xml_projection_programs.py,none,reference oracle: needs an independent DTD-capable parser that std:xml excludes by contract
+protos@plat084-phase1-evidence,src/test/fixtures/plat084-phase1/materialize.py,144,False,RETAIN,,,,SHA2,,none,branch-only experiment evidence
+protos@plat084-phase1-evidence,src/test/fixtures/plat084-phase1/run.py,349,False,RETAIN,,,,EXEC JSON RE SHA2 XML,src/test/fixtures/plat084-phase1/materialize.py,none,branch-only experiment evidence
