@@ -1,6 +1,6 @@
 # Language decision records
 
-- [D310-G — ratified host path locator for trusted local programs (2026-12-24)](D310_G_HOST_PATH_LOCATOR_RATIFIED_2026_12_24.md) — [decision packet](../../work/D310/D310_HOST_PATH_ACCESS_PACKET.md); [D310 #1660](https://github.com/protoslang/protos/issues/1660). Ratified; normative text and implementation pending.
+- [D310-G — ratified host path locator for trusted local programs (2026-12-24)](D310_G_HOST_PATH_LOCATOR_RATIFIED_2026_12_24.md) — [decision packet](../../work/D310/D310_HOST_PATH_ACCESS_PACKET.md); [D310 #1660](https://github.com/protoslang/protos/issues/1660), [I222 #1693](https://github.com/protoslang/protos/issues/1693). Ratified; normative text and implementation pending in I222.
 
 - [D309-B — ratified initial interpreter line in Protos source text (2026-12-24)](D309_B_INITIAL_INTERPRETER_LINE_RATIFIED_2026_12_24.md) — [decision packet](../../work/D309/D309_INITIAL_INTERPRETER_LINE_PACKET.md); [D309 #1659](https://github.com/protoslang/protos/issues/1659), [I221 #1691](https://github.com/protoslang/protos/issues/1691). Ratified; normative text and implementation pending in I221.
 

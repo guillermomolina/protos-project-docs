@@ -56,7 +56,7 @@ Both reopened points were identified as such in the proposal that the owner appr
 
 ## Pending publication
 
-The implementation Issue owns the normative text, runtime, launcher, tests and documentation. The approved points do not say how to treat empty text or a trailing separator (`/etc/`). The normative text must settle both, and any substantive choice returns to the owner.
+[I222 #1693](https://github.com/protoslang/protos/issues/1693) owns the normative text, runtime, launcher, tests and documentation. The approved points do not say how to treat empty text or a trailing separator (`/etc/`). The normative text must settle both, and any substantive choice returns to the owner.
 
 ## Deferred
 
