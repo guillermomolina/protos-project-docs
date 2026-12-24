@@ -1,11 +1,11 @@
 # D311-A+P — Tasks started by an embedding host entry
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are pending.** Until they are published, `Context.eval` still runs a root Task and waits for its Tasks.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are published** in specification 0.1.539 and Protos 0.4.362-SNAPSHOT, by product revision [`a9af2c79c`](https://github.com/protoslang/protos/commit/a9af2c79c21f945f46827878bad854654184e16c).
 
-- Owning decision: [D311 #1664](https://github.com/protoslang/protos/issues/1664).
+- Owning decision: [D311 #1664](https://github.com/protoslang/protos/issues/1664). Implementation: [I220 #1687](https://github.com/protoslang/protos/issues/1687).
 - Exact selection target: [decision packet](../../work/D311/D311_HOST_ENTRY_LEFTOVER_TASKS_PACKET.md), candidate A + P, as published at [`3905fe5f4`](https://github.com/protoslang/protos-project-docs/blob/3905fe5f4045080d211ff804818ce9b565a25f6c/docs/project/work/D311/D311_HOST_ENTRY_LEFTOVER_TASKS_PACKET.md).
 - Product baseline of the decision: [`da0b27dd5`](https://github.com/protoslang/protos/commit/da0b27dd5fcf1f54041c48bbb65d8affd722e1a0).
-- Normative owners to reconcile: `FUTURES_AND_TASKS.md` §29, `MODULES.md` (Host-initiated evaluations in an embedded RootActor) and `PROCESS_IO.md` (Standard Polyglot embedding bootstrap and authority).
+- Normative owner: [`FUTURES_AND_TASKS.md` §29, HOST-FUT-1, including new rule 10](https://github.com/protoslang/protos/blob/a9af2c79c21f945f46827878bad854654184e16c/spec/concurrency/FUTURES_AND_TASKS.md#L406). [`MODULES.md`](https://github.com/protoslang/protos/blob/a9af2c79c21f945f46827878bad854654184e16c/spec/semantics/MODULES.md#L695) and [`PROCESS_IO.md`](https://github.com/protoslang/protos/blob/a9af2c79c21f945f46827878bad854654184e16c/spec/io/PROCESS_IO.md#L149) refer to it.
 
 ## Approval
 
@@ -42,19 +42,17 @@ Program files, `-e`, the CLI REPL, service sessions and spawned Actors do not ch
 
 No recorded invariant is reopened. The approval of HOST-FUT-1 had named only `Value.execute()`; this decision extends it to `eval` explicitly.
 
-## Pending publication
+## Publication
 
-In `protoslang/protos`, before D311 closes:
+[PR #1688](https://github.com/protoslang/protos/pull/1688) was integrated on 2026-12-24. `PROTOS_REVISION=a9af2c79c21f945f46827878bad854654184e16c`. It contains the normative text, the runtime change with its tests, and the embedding and futures guides. As expected, it adds no class, thread, queue or API.
 
-- the normative text in the three owners above;
-- `eval` using the host entry that `execute` already uses, with tests. No new class, thread, queue or API is expected. The Truffle precedent for the change must be verified first;
-- the embedding and futures guides.
+The [I220 evidence record](../../evidence/I220/I220_D311_A_P_PUBLICATION_AND_VALIDATION_2026_12_24.md) has the revisions, validation and limits.
 
 ## Related defects
 
 Both were found during this investigation and are independent of the decision:
 
-- [BUG065 #1681](https://github.com/protoslang/protos/issues/1681): `Context.close(true)` does not stop an `eval` that waits for Tasks that never finish. The selected contract stops `eval` from reaching that wait, but not its other callers.
+- [BUG065 #1681](https://github.com/protoslang/protos/issues/1681): `Context.close(true)` does not stop an `eval` that waits for Tasks that never finish. Fixed separately by [PR #1685](https://github.com/protoslang/protos/pull/1685).
 - [BUG066 #1682](https://github.com/protoslang/protos/issues/1682): `Context.close()` hangs when a leftover Task has pending TCP work.
 
 ## Deferred
