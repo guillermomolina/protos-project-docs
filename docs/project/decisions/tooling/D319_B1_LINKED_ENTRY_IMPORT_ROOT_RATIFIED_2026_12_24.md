@@ -48,7 +48,7 @@ DECISION_INVARIANT_CONSISTENCY=PASS
 
 ## Pending publication
 
-The normative text, implementation, tests and guide need a separately allocated implementation item.
+[I225 #1701](https://github.com/protoslang/protos/issues/1701) owns the normative text, implementation, tests and guide.
 
 ## Deferred
 
