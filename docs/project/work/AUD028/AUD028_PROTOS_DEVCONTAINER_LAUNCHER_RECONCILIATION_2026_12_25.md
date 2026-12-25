@@ -20,7 +20,8 @@ The publication synchronizes the example snapshot with Protos 0.4.317, plus `io/
 | `examples/README.md`, network and `filesystem` default passages | Documentation of the default | Corrected for the pinned runtime |
 | Example commands with `--allow-...`, in READMEs and source comments | Explicit least privilege | None; required on 0.4.317, and the same grants replace the defaults from 0.4.357 |
 | `entropy/actor-broker.protos` with `--service=service` | Service | None; services receive no defaults |
-| `protos test` commands in `modules/public-module-pricing/` | Bundled Tool | None; receives no defaults |
+| `protos test` commands in `modules/public-module-pricing/` and `test-tool-tui/` | Bundled Tool | None; receives no defaults |
+| `protos run` commands in `modules/public-module-pricing/` and `modules/package-invoice/` | Trusted local | None; outcomes do not depend on absent capabilities |
 | `ffi/` commands with `--allow-library` | Independent native-library trust | None |
 | `.devcontainer/Dockerfile` smoke checks; root `README.md` commands | Trusted local; `--version` or print only | None |
 | `.devcontainer/devcontainer.json` | Not a launch command; sets the runtime path | None; extension Run/Debug belongs to the `protos-vscode-extension` part of the audit |
@@ -43,7 +44,7 @@ Run by the agent on the working tree before the commit, on the Linux x86_64 host
 
 `io/hidden-secret.protos` was run only without a terminal, where it reported that no token was available.
 
-**Not run:** container build; interactive `terminal/`, `ui/` and `clipboard/` examples; `ffi/` examples; examples that contact external hosts; Run/Debug from VS Code; any runtime from 0.4.357 onwards.
+**Not run:** container build; `protos run` package commands and `test-tool-tui/`; interactive `terminal/`, `ui/` and `clipboard/` examples; `ffi/` examples; examples that contact external hosts; Run/Debug from VS Code; any runtime from 0.4.357 onwards.
 
 ## Follow-up
 
