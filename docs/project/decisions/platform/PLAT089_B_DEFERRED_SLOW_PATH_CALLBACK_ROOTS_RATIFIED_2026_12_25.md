@@ -1,6 +1,6 @@
 # PLAT089 — Slow-path callback roots created on first use (RATIFIED — candidate B, 2026-12-25)
 
-Issue: [PLAT089 #1726](https://github.com/protoslang/protos/issues/1726). Status: RATIFIED — candidate B, explicitly approved by the owner on 2026-12-25 ([approval record](https://github.com/protoslang/protos/issues/1726#issuecomment-8060706172)) after a bounded experiment. Implementation: [I228 #1730](https://github.com/protoslang/protos/issues/1730), not yet integrated.
+Issue: [PLAT089 #1726](https://github.com/protoslang/protos/issues/1726). Status: RATIFIED — candidate B, explicitly approved by the owner on 2026-12-25 ([approval record](https://github.com/protoslang/protos/issues/1726#issuecomment-8060706172)) after a bounded experiment. Implementation: [I228 #1730](https://github.com/protoslang/protos/issues/1730), integrated by [PR #1733](https://github.com/protoslang/protos/pull/1733) as [`4695bee2`](https://github.com/protoslang/protos/commit/4695bee2b5d05d98753f4ab158719824c3e97d10); see the [publication evidence](../../evidence/I228/I228_PLAT089_B_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 
 ## 1. Decision
 
