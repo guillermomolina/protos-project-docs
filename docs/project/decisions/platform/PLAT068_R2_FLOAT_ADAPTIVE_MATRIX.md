@@ -1,4 +1,36 @@
-## CURRENT AMENDMENT — PLAT068-R3: private numeric storage alignment (owner-approved, 2026-11-23)
+## FINAL DISPOSITION — hardware acceleration rejected, PLAT068 complete (owner-approved, 2026-12-25)
+
+**Decision.** Protos adds no explicit hardware acceleration for the D214 `Vector` and `Matrix`:
+
+- no explicit SIMD, including the incubating Java Vector API, and no direct use of CPU matrix instructions;
+- no BLAS or other native numeric library;
+- no GPU backend.
+
+This replaces the SIMD deferral C of 2026-10-25 and answers the CPU matrix ISA, native and GPU questions that the sections below describe as open. Everything else stays as ratified: R3 private storage (`long[]`/`double[]`/`Object[]`), the lazy R2-Float packing and the strict Float `matmul`. [PLAT080](PLAT080_D_SELECTIVE_PROTOS_FIRST_LINEAR_ALGEBRA.md) also stays in force: the fundamental operations remain native, without Array intermediates.
+
+**Approval provenance.** In the active interaction on 2026-12-25 the owner answered «mantén PLAT080 y cierra PLAT068 rechazando SIMD, BLAS y GPU». An earlier approval that day to move the algebra to Protos was not acted on: the proposal had not disclosed that it contradicted PLAT080. Once the conflict was shown, the owner chose to keep PLAT080.
+
+**Reasons.**
+
+| Option | Why it is rejected |
+| --- | --- |
+| Explicit SIMD | No current workload requires it and no guest speedup has been shown. On the JVM the Vector API needs `--add-modules=jdk.incubator.vector` and prints an incubator warning. Vectorizing the inner reduction would break D214-F1; only independent result cells are eligible. |
+| BLAS | Generic kernels may reassociate or fuse sums, which D214-F1 forbids. They also add a native dependency per platform. |
+| GPU | A strict D214-F1 kernel is unproven. Drivers, transfers, cancellation and isolation would add cost that no current requirement justifies. |
+
+**Precedent.** GraalWasm uses the Vector API to implement the SIMD instructions that WebAssembly itself defines ([`oracle/graal@0cad82b8`](https://github.com/oracle/graal/tree/0cad82b8e40663ff80f958936ab4dc569b28dd03/wasm)); Protos has no such instructions. TruffleRuby ships matrix arithmetic without a hardware kernel, as the plain Ruby `matrix` 0.4.3 gem ([`truffleruby@3fd2a83e`](https://github.com/truffleruby/truffleruby/tree/3fd2a83eed9932bbf8a187950c7160260f754016/lib/gems/gems/matrix-0.4.3)). The [2026-10-24 research](../../evidence/PLAT068/PLAT068_PREDECISION_CPU_SIMD_GPU_RESEARCH_2026_10_24.md) holds the wider survey and the twelve-dimension comparison.
+
+**What this does not restrict.** The Graal compiler may still vectorize ordinary loops by itself; whether it does so for `matmul` remains unproven. The rejection rests on missing need and on the numerical contract, not on a measurement showing that hardware would not help.
+
+**Reopening.** A real workload limited by `Vector` or `Matrix` arithmetic would justify a new decision. Nothing public would need to change, because any such path would be internal and must still satisfy D214-F1.
+
+**Invariant check (GITHUB021): PASS.** D214, PLAT068-R2-Float, PLAT068-R3 and PLAT080 are unchanged. Only the SIMD deferral is replaced, by explicit owner choice. No product code, specification or test changes. Inspected product revision: [`protos@2e0401f4`](https://github.com/protoslang/protos/commit/2e0401f4fe6bcc5eb5f6ea7a8c71249c1036bc17).
+
+[I123 #960](https://github.com/protoslang/protos/issues/960) is a separate diagnostic item and is not closed by this decision.
+
+---
+
+## EARLIER AMENDMENT — PLAT068-R3: private numeric storage alignment (owner-approved, 2026-11-23)
 
 **Owner-selected architecture extension:** [exact source comparison, GITHUB010 alternatives, GITHUB021 invariant reconciliation and approval record](../../evidence/PLAT068/PLAT068_R3_OWNER_APPROVED_NUMERIC_STORAGE_INVARIANTS_2026_11_23.md). The owner directed the standard Array/Vector/Matrix numeric storage specializations and, after the agent stated the precise PLAT068 replacement, explicitly replied **«ok actualiza PLAT068»**. This is a bounded ratification of the *private storage scope extension*, not authorization of any new semantics, numeric kernel, performance target or hardware backend.
 
