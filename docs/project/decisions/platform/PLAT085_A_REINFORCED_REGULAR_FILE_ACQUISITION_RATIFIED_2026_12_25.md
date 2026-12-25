@@ -4,6 +4,7 @@
 - Selection: **A. Retain the existing acquisition with no production Java change, and complete its regression tests.**
 - Approval: 2026-12-25. The project owner answered "si lo apruebo" in the active interaction to the exact PLAT085-A question. That question named the retained acquisition, the accepted brief open of a FIFO or device already present in the granted directory, this record and the tests.
 - Inspected product revision: [`2e0401f4`](https://github.com/protoslang/protos/tree/2e0401f4fe6bcc5eb5f6ea7a8c71249c1036bc17).
+- Regression tests: published by [TEST014 #1736](https://github.com/protoslang/protos/issues/1736) in [main `a7b1b0f2`](https://github.com/protoslang/protos/commit/a7b1b0f2d0b3d0b35fd3e1b0b6731e859177251c); see the [evidence record](../../evidence/TEST014/TEST014_PLAT085_A_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 - Non-normative platform record. `spec/` is unchanged.
 
 ## 1. Decision
