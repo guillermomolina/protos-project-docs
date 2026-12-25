@@ -23,7 +23,7 @@ The separate root lowered its own nested callbacks both inline and as further se
 | PLAT087-C section 4, point 3: `LoadLocalMaterialized`/`StoreLocalMaterialized` | Replaced for these callbacks; those instructions work only within one `BytecodeRootNodes` group |
 | PLAT084-C: roots shared by compatible Contexts | Preserved: one root per plan cell, created under a lock |
 | PLAT035: Bytecode DSL is the only backend | Preserved |
-| PLAT083: prepared code keeps no canonical AST | Prepared code must keep emitting these roots eagerly |
+| PLAT083: prepared code keeps no canonical AST | Prepared code must keep emitting these roots eagerly. Replaced later on 2026-12-25: [they are created by compiling the source again](PLAT083_STAGED_PREPARED_CODE_RATIFIED_2026_12_25.md) |
 | Normative semantics in `spec/` | Unchanged |
 
 ## 4. Prior art
