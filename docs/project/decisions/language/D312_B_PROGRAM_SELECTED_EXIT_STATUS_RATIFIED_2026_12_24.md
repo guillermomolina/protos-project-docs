@@ -1,11 +1,11 @@
 # D312-B — Program-selected exit status
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are pending.** Until they are published, `process.setExitCode` does not exist.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The normative text and the implementation were published on 2026-12-25 in [main `96350d44`](https://github.com/protoslang/protos/commit/96350d44403d9f85c53fb77cb7f4a2470bee68ec); see the [evidence record](../../evidence/I223/I223_D312_B_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 
 - Owning decision: [D312 #1673](https://github.com/protoslang/protos/issues/1673).
 - Comparison and evidence: [decision packet](../../work/D312/D312_PROGRAM_SELECTED_EXIT_STATUS_PACKET.md), candidate B.
 - Product baseline of the decision: [`0eec12f03`](https://github.com/protoslang/protos/commit/0eec12f0355c042f9e41501452efc30e04ae91d7).
-- Normative owner to update: `spec/io/PROCESS_IO.md` §§22, 26, 28 and 28.1.
+- Normative owner: `spec/io/PROCESS_IO.md` §§22, 26, 28, 28.1 and 28.2.
 
 ## Approval
 
@@ -23,7 +23,7 @@ process.setExitCode(main(process.args()))
 4. **Repetition.** The last valid call wins. 0 restores success.
 5. **Authority.** Only the RootActor. An imported module must receive `process`. Another Actor fails even if it holds a Process proxy.
 6. **Extent.** Until the RootTask is terminal, including its children and `ensure` cleanup.
-7. **Precedence.** Internal failure (70); then guest failure or unrelated cancellation (1); then accepted interruption (130); then the selected status; then 0.
+7. **Precedence.** Internal failure (70); then guest failure or unrelated cancellation (1); then accepted interruption (130); then the selected status; then 0. [D314-B](D314_B_COOPERATIVE_TERMINATION_REQUEST_RATIFIED_2026_12_24.md) later extended "130" to "130 or 143", in the same position.
 8. **Output.** Output already written is kept. The program must wait for its writes. If one fails and its Error escapes, the status is 1.
 9. **Other Actors.** They are stopped as today. They can delay the exit but cannot change the status.
 10. **Scope.** Direct SOURCE, `-e`, `run` and `debug`. In the REPL, services, embedding, bundled Tools and Test Tool Cases the call fails.
@@ -44,9 +44,9 @@ process.setExitCode(main(process.args()))
 | D229-B1: no signal number and no `128 + signal` inference | Preserved. |
 | D307-C: closed set of default grants | Unchanged. No new bootstrap slot or grant. |
 
-## Pending publication
+## Publication
 
-[I223 #1695](https://github.com/protoslang/protos/issues/1695) owns the normative text, launcher, tests and documentation.
+[I223 #1695](https://github.com/protoslang/protos/issues/1695) published the normative text, launcher, tests and documentation (specification 0.1.547).
 
 ## Deferred
 

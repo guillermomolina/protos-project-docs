@@ -43,7 +43,7 @@ The candidates, the scores and the exact contract below were presented to the pr
 
 ## Publication
 
-[I226 #1702](https://github.com/protoslang/protos/issues/1702) published the normative text, launcher, tests and documentation. The precedence of 143 over a status selected through D312-B is pending in [I223 #1695](https://github.com/protoslang/protos/issues/1695).
+[I226 #1702](https://github.com/protoslang/protos/issues/1702) published the normative text, launcher, tests and documentation. [I223 #1695](https://github.com/protoslang/protos/issues/1695) published the precedence of 143 over a status selected through D312-B ([evidence](../../evidence/I223/I223_D312_B_PUBLICATION_AND_VALIDATION_2026_12_25.md)).
 
 ## Deferred
 
