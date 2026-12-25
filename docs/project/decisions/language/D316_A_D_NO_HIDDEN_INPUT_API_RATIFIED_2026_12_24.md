@@ -1,6 +1,6 @@
 # D316-A+D — No hidden-input API; documented recipe
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The guide work is pending; there is no normative text to publish.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The guide was published on 2026-12-25; there is no normative text to publish.
 
 - Owning decision: [D316 #1677](https://github.com/protoslang/protos/issues/1677).
 - Comparison and evidence: [decision packet](../../work/D316/D316_HIDDEN_TERMINAL_INPUT_PACKET.md), candidates A and D.
@@ -40,9 +40,9 @@ D316 had no earlier owner-approved candidate. The contract was checked against t
 | D307-C: closed set of default grants | Unchanged. The recipe uses the existing `execution` grant. |
 | D313-C: `start` does not change | Compatible. The recipe uses `start`, never `startGroup`. |
 
-## Pending
+## Follow-up
 
-[DOC032 #1700](https://github.com/protoslang/protos/issues/1700) owns the guide, the example and the remaining terminal checks.
+[DOC032 #1700](https://github.com/protoslang/protos/issues/1700) published the guide and the example, and completed the remaining terminal checks. See its [evidence](../../evidence/DOC032/DOC032_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 
 ## Deferred
 
