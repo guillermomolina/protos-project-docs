@@ -1,6 +1,6 @@
 # D320-A — Deferred native provider of the default execution capability
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are pending.** Until they are published, the provider is loaded before every local program starts.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The normative text and the implementation were published on the same day in [`6ffd5106b`](https://github.com/protoslang/protos/commit/6ffd5106b22d19d5460541f73b43fbfd27c2e4a7); see the [evidence](../../evidence/PERF087/2026-12-24-deferred-execution-provider.md).
 
 - Owning decision: [D320 #1709](https://github.com/protoslang/protos/issues/1709).
 - Comparison and evidence: [decision packet](../../work/D320/D320_DEFAULT_EXECUTION_PROVIDER_PACKET.md), candidate A.
@@ -42,6 +42,6 @@ DECISION_APPROVAL_PROVENANCE=PASS
 DECISION_INVARIANT_CONSISTENCY=PASS
 ```
 
-## Pending publication
+## Publication
 
-[PERF087 #1706](https://github.com/protoslang/protos/issues/1706) owns the normative text, implementation, tests and measurements.
+[PERF087 #1706](https://github.com/protoslang/protos/issues/1706) published the normative text, implementation, tests and measurements.
