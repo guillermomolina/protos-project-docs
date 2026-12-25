@@ -1,5 +1,7 @@
 # Work-item records
 
+- [AUD028 — protos-devcontainer launcher reconciliation with D307-C (2026-12-25)](AUD028/AUD028_PROTOS_DEVCONTAINER_LAUNCHER_RECONCILIATION_2026_12_25.md) — partial, `protos-devcontainer` only: the pinned Protos 0.4.317 predates the defaults, so explicit grants stay and the examples README now says so. Agent-run Native checks PASS; container build not run. Other repositories remain open in [AUD028 #1751](https://github.com/protoslang/protos/issues/1751).
+
 - [AUD028 — protos-tools launcher reconciliation with D307-C (2026-12-25)](AUD028/AUD028_PROTOS_TOOLS_LAUNCHER_RECONCILIATION_2026_12_25.md) — partial, `protos-tools` only: acceptance harness and in-memory commands now pass `--restricted`; `bin/pedit` unchanged. Maintainer-run Native validation 290/290 tests and 67/67 PTY. Other repositories remain open in [AUD028 #1751](https://github.com/protoslang/protos/issues/1751).
 
 - [AUD027 — Python automation inventory and native Protos capability gaps (2026-12-24)](AUD027/AUD027_PYTHON_AUTOMATION_AND_CAPABILITY_AUDIT_2026_12_24.md) — final; 251 Python files in nine repositories, 118 migration candidates, 36 blocked. Static reading of pinned revisions; no Protos program, build or test was run. [Script inventory](AUD027/AUD027_SCRIPTS_2026_12_24.csv) and [contracts](AUD027/AUD027_CONTRACTS_2026_12_24.csv); JVM/Native measurements deferred by the owner to the first migration pilot; gaps continue in D312–D318. [AUD027 #1644](https://github.com/protoslang/protos/issues/1644).
