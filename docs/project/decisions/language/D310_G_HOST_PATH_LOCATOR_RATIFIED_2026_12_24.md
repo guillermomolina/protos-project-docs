@@ -56,7 +56,14 @@ Both reopened points were identified as such in the proposal that the owner appr
 
 ## Pending publication
 
-[I222 #1693](https://github.com/protoslang/protos/issues/1693) owns the normative text, runtime, launcher, tests and documentation. The approved points do not say how to treat empty text or a trailing separator (`/etc/`). The normative text must settle both, and any substantive choice returns to the owner.
+[I222 #1693](https://github.com/protoslang/protos/issues/1693) owns the normative text, runtime, launcher, tests and documentation. The approved points did not say how to treat empty text or a trailing separator (`/etc/`). Both choices returned to the owner; see the next section.
+
+## Owner clarifications for I222
+
+The project owner selected both answers in the active I222 interaction. This is agent-recorded approval provenance.
+
+- **Trailing separator:** it behaves as in the operating system. `/etc/` means the same as `/etc/.`: the Filesystem is that directory and `path` is `Path.relative()`. A missing directory or a regular file fails with `IOError`.
+- **Empty text:** `locate("")` fails with `InvalidIOArgument`.
 
 ## Deferred
 
