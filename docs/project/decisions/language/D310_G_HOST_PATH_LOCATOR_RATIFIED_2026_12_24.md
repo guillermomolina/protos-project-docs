@@ -1,11 +1,11 @@
 # D310-G — Host path locator for trusted local programs
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are pending.** Until they are published, `hostPaths` does not exist.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The normative text and the implementation were published on 2026-12-25 in [main `bff0bc9a`](https://github.com/protoslang/protos/commit/bff0bc9a165eb41620c27578376b0a7d8ce2dbf4); see the [evidence record](../../evidence/I222/I222_D310_G_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 
 - Owning decision: [D310 #1660](https://github.com/protoslang/protos/issues/1660).
 - Comparison and evidence: [decision packet](../../work/D310/D310_HOST_PATH_ACCESS_PACKET.md), candidate G.
 - Product baseline of the decision: [`fb25b17c4`](https://github.com/protoslang/protos/commit/fb25b17c479b2c8c660796ad63ba4769735eef88).
-- Normative owners to update: `FILESYSTEM.md` §§20, 20.1 and 20.2, `PROCESS_IO.md` §22 and `MODULES.md`.
+- Normative owners: `FILESYSTEM.md` §§20, 20.1, 20.2 and 20.6, `PROCESS_IO.md` §22 and `MODULES.md`.
 
 ## Approval
 
@@ -54,9 +54,9 @@ Files.readAllText(source.filesystem, source.path, Encoding.UTF8).value()
 
 Both reopened points were identified as such in the proposal that the owner approved.
 
-## Pending publication
+## Publication
 
-[I222 #1693](https://github.com/protoslang/protos/issues/1693) owns the normative text, runtime, launcher, tests and documentation. The approved points did not say how to treat empty text or a trailing separator (`/etc/`). Both choices returned to the owner; see the next section.
+[I222 #1693](https://github.com/protoslang/protos/issues/1693) published the normative text, runtime, launcher, tests and documentation. The approved points did not say how to treat empty text or a trailing separator (`/etc/`). Both choices returned to the owner; see the next section.
 
 ## Owner clarifications for I222
 
