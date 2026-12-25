@@ -57,4 +57,9 @@ The local runs were made by the maintainer on `6ffd5106b`. The commit was then r
 - A reader that closes early, as in `protos program | head`, can now end the program with an `IOError` and status 1.
 - An uncaught `IOError` is shown as `Error: Object {}`. This is how the CLI already showed Errors without slots; it was not changed here.
 
-The CLI and I/O guides are updated in a separate documentation change, not included in PR #1721.
+## Documentation follow-up
+
+- [PR #1749](https://github.com/protoslang/protos/pull/1749): merged 2026-12-25 16:06:33 UTC as [`9caed8bd83f22995110239322411eab35cd28759`](https://github.com/protoslang/protos/commit/9caed8bd83f22995110239322411eab35cd28759), 0.4.381-SNAPSHOT. Its tree, `d8b29cb6b92feb2568da6f2c78eabbf8e082ec4d`, is identical to the finalized head's tree.
+- The I/O guide explains when a write to a standard stream fails and how to handle the `IOError`. The CLI guide gives the resulting status, including for a pipe whose reader closes early.
+- [FULL CI 51810011326](https://github.com/protoslang/protos/actions/runs/51810011326), attempt 1: success, 34 of 34 jobs. [Acceptance 51811762494](https://github.com/protoslang/protos/actions/runs/51811762494), attempt 1: success.
+- The example in the I/O guide was not run as written. It uses the same `IOError.handle` form as the regression test.
