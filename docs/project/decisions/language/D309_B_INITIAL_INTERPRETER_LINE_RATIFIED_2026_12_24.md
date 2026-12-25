@@ -1,11 +1,11 @@
 # D309-B — Initial interpreter line in Protos source text
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are pending.** Until they are published, `#!` is still a lexical error.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The normative text and both lexers were published on 2026-12-25 in [main `0473f36a`](https://github.com/protoslang/protos/commit/0473f36af530694dba0dbe338d1db6eb5d705fbc); see the [evidence record](../../evidence/I221/I221_D309_B_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 
 - Owning decision: [D309 #1659](https://github.com/protoslang/protos/issues/1659).
 - Comparison and evidence: [decision packet](../../work/D309/D309_INITIAL_INTERPRETER_LINE_PACKET.md), candidate B.
 - Product baseline of the decision: [`0eec12f03`](https://github.com/protoslang/protos/commit/0eec12f0355c042f9e41501452efc30e04ae91d7).
-- Normative owners to update: `PROTOS_GRAMMAR.md` §38 and the Lexer section of `SOURCE_ANALYSIS.md`.
+- Normative owners: `PROTOS_GRAMMAR.md` §38 and the Lexer section of `SOURCE_ANALYSIS.md`.
 
 ## Approval
 
@@ -42,9 +42,9 @@ D309 had no owner-approved invariant recorded before this approval. The candidat
 | `#` is not a comment delimiter | Replaced by the selected text. `#` remains an error everywhere else. |
 | D307-C default grants | Unchanged. The content of the line grants nothing. |
 
-## Pending publication
+## Publication
 
-[I221 #1691](https://github.com/protoslang/protos/issues/1691) owns the normative text, both lexers, tests, documentation and the VS Code grammar.
+[I221 #1691](https://github.com/protoslang/protos/issues/1691) published the normative text, both lexers, tests and documentation. The VS Code grammar and a Native check are pending there.
 
 ## Deferred
 
