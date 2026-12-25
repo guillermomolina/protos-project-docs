@@ -1,4 +1,4 @@
-# BUG072 — Mouse reporting kept enabled across drag presentations: publication and validation
+# BUG072 — Mouse reporting kept enabled across drag presentations: publication and closure
 
 Historical, non-normative implementation evidence for [BUG072 #1753](https://github.com/protoslang/protos/issues/1753).
 
@@ -43,10 +43,10 @@ Two unit tests cover this check. Existing expected sequences were updated.
 | No presentation disables mouse reporting between acquisition and close | Met |
 | A regression test fails if reporting is disabled between a press and its release | Met |
 | Drag, press, release and wheel events, and restoration on close, still work after a refresh, a forced redraw and a resize | Met on a pseudoterminal |
-| Manual check of `bin/pedit` in the VS Code terminal and in Konsole | Pending |
+| Manual check of `bin/pedit` in the VS Code terminal and in Konsole | Met: the maintainer reported that it works, without separate results per terminal |
 | Focal tests and `make check-all` pass | Met |
 
 ## Limits
 
-- The repair has not been confirmed in a real terminal emulator. The lost release was inferred from the xterm.js source and from the reported difference between `--mouse=drag` and `--mouse=buttons`; it was not captured.
-- BUG072 stays open only for that manual check.
+- The lost release was inferred from the xterm.js source and from the reported difference between `--mouse=drag` and `--mouse=buttons`; it was not captured.
+- The manual check has no recorded log, terminal versions or executable version.
