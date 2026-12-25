@@ -1,11 +1,11 @@
 # D318-E — Standard Library text operations
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are pending.** Until they are published, `std:text` does not exist as a module.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The normative text and the implementation were published on 2026-12-25 in [main `a2e05755`](https://github.com/protoslang/protos/commit/a2e0575589a1e40a713bcb8f71a5708f608f4220); see the [evidence record](../../evidence/I227/I227_D318_E_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 
 - Owning decision: [D318 #1679](https://github.com/protoslang/protos/issues/1679).
 - Comparison and evidence: [decision packet](../../work/D318/D318_STANDARD_TEXT_OPERATIONS_PACKET.md), candidate E.
 - Product baseline of the decision: [`0eec12f03`](https://github.com/protoslang/protos/commit/0eec12f0355c042f9e41501452efc30e04ae91d7).
-- Normative owner to update: `spec/semantics/VALUES_AND_COLLECTIONS.md`, next to **Standard Library grapheme boundaries**.
+- Normative owner: `spec/semantics/VALUES_AND_COLLECTIONS.md`, next to **Standard Library grapheme boundaries**.
 
 ## Approval
 
@@ -68,9 +68,9 @@ Text: import("std:text")
 | `String` immutability and exact scalar identity | Preserved. |
 | TEXT_IO §16: line framing | Preserved and reused. |
 
-## Pending publication
+## Publication
 
-[I227 #1703](https://github.com/protoslang/protos/issues/1703) owns the normative text, module, tests and documentation.
+[I227 #1703](https://github.com/protoslang/protos/issues/1703) published the normative text, module, tests and documentation.
 
 ## Deferred
 
