@@ -1,12 +1,12 @@
 # D319-B1 — Import root of a linked direct entry file
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are pending.** Until they are published, the import root is still the directory of the link.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The normative text and the implementation were published on 2026-12-25 in [main `fc1449e8`](https://github.com/protoslang/protos/commit/fc1449e8dd0685a00e954ee57120248ded196c7f); see the [evidence record](../../evidence/I225/I225_D319_B1_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 
 - Owning decision: [D319 #1696](https://github.com/protoslang/protos/issues/1696).
 - Comparison and evidence: [decision packet](../../work/D319/D319_LINKED_ENTRY_IMPORT_ROOT_PACKET.md), candidate B1.
 - Product baseline of the decision: [`9c532f2ec`](https://github.com/protoslang/protos/commit/9c532f2ecd97888d7f7b6fa711f47482a7bdcc7d).
 - Completes [D137-B′](D137_DIRECT_ENTRY_LOCAL_SOURCE_RESOLUTION.md) and preserves [D065-B](D065_FILE_BACKED_TOOLING_SOURCE_PATH_IDENTITY.md).
-- Normative owner to update: `spec/semantics/MODULES.md`.
+- Normative owner: `spec/semantics/MODULES.md`.
 
 ## Approval
 
@@ -46,9 +46,9 @@ DECISION_APPROVAL_PROVENANCE=PASS
 DECISION_INVARIANT_CONSISTENCY=PASS
 ```
 
-## Pending publication
+## Publication
 
-[I225 #1701](https://github.com/protoslang/protos/issues/1701) owns the normative text, implementation, tests and guide.
+[I225 #1701](https://github.com/protoslang/protos/issues/1701) published the normative text, the implementation, tests and the guide.
 
 ## Deferred
 
