@@ -1,10 +1,8 @@
 # Historical and immutable evidence
 
-<<<<<<< HEAD
 - [I228 / PLAT089-B — Slow-path callback roots created on first use (2026-12-25)](I228/I228_PLAT089_B_PUBLICATION_AND_VALIDATION_2026_12_25.md) — [PR #1733](https://github.com/protoslang/protos/pull/1733), [main `4695bee2`](https://github.com/protoslang/protos/commit/4695bee2b5d05d98753f4ab158719824c3e97d10), 0.4.376-SNAPSHOT; [FULL CI 34/34](https://github.com/protoslang/protos/actions/runs/51799461113) and [acceptance](https://github.com/protoslang/protos/actions/runs/51801446847) success. Importing the Protos parser went from 711 ms to 352 ms on the JVM. The first use of a custom `each` is about 27 ms slower. Closes [I228 #1730](https://github.com/protoslang/protos/issues/1730).
-=======
+
 - [I227 / D318-E — Standard Library text operations (2026-12-25)](I227/I227_D318_E_PUBLICATION_AND_VALIDATION_2026_12_25.md) — [PR #1735](https://github.com/protoslang/protos/pull/1735), [main `a2e05755`](https://github.com/protoslang/protos/commit/a2e0575589a1e40a713bcb8f71a5708f608f4220), 0.4.377-SNAPSHOT; [FULL CI 34/34](https://github.com/protoslang/protos/actions/runs/51801615109) and [acceptance](https://github.com/protoslang/protos/actions/runs/51803481903) success. `std:text` adds nine text functions, written in Protos and tested on the JVM and Native. Performance was not measured. Closes [I227 #1703](https://github.com/protoslang/protos/issues/1703).
->>>>>>> 7763217e (I227: Record std:text publication and closure)
 
 - [I225 / D319-B1 — Imports of a linked entry (2026-12-25)](I225/I225_D319_B1_PUBLICATION_AND_VALIDATION_2026_12_25.md) — [PR #1731](https://github.com/protoslang/protos/pull/1731), [main `fc1449e8`](https://github.com/protoslang/protos/commit/fc1449e8dd0685a00e954ee57120248ded196c7f), 0.4.372-SNAPSHOT; [FULL CI 33/33](https://github.com/protoslang/protos/actions/runs/51780238991) and [acceptance](https://github.com/protoslang/protos/actions/runs/51785312445) success. An entry started through a symbolic link imports from the directory of its real file. `debug` with a linked entry was tested on the JVM, not on Native. Closes [I225 #1701](https://github.com/protoslang/protos/issues/1701).
 
