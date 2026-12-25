@@ -10,7 +10,7 @@
 
 - [D316-A+D — ratified: no hidden-input API, documented recipe (2026-12-24)](D316_A_D_NO_HIDDEN_INPUT_API_RATIFIED_2026_12_24.md) — [decision packet](../../work/D316/D316_HIDDEN_TERMINAL_INPUT_PACKET.md); [D316 #1677](https://github.com/protoslang/protos/issues/1677), [DOC032 #1700](https://github.com/protoslang/protos/issues/1700). Ratified; no normative change; guide published by DOC032 ([evidence](../../evidence/DOC032/DOC032_PUBLICATION_AND_VALIDATION_2026_12_25.md)).
 
-- [D313-C — ratified owned process group for external processes (2026-12-24)](D313_C_OWNED_PROCESS_GROUP_RATIFIED_2026_12_24.md) — [decision packet](../../work/D313/D313_PROCESS_GROUP_TERMINATION_PACKET.md); [D313 #1674](https://github.com/protoslang/protos/issues/1674), [I224 #1699](https://github.com/protoslang/protos/issues/1699). Ratified; normative text and implementation pending in I224.
+- [D313-C — ratified owned process group for external processes (2026-12-24)](D313_C_OWNED_PROCESS_GROUP_RATIFIED_2026_12_24.md) — [decision packet](../../work/D313/D313_PROCESS_GROUP_TERMINATION_PACKET.md); [D313 #1674](https://github.com/protoslang/protos/issues/1674), [I224 #1699](https://github.com/protoslang/protos/issues/1699). Ratified; published by I224 in [main `a0ad7f63`](https://github.com/protoslang/protos/commit/a0ad7f63e2911bcd88090ac540d8159923c27373).
 
 - [D312-B — ratified program-selected exit status (2026-12-24)](D312_B_PROGRAM_SELECTED_EXIT_STATUS_RATIFIED_2026_12_24.md) — [decision packet](../../work/D312/D312_PROGRAM_SELECTED_EXIT_STATUS_PACKET.md); [D312 #1673](https://github.com/protoslang/protos/issues/1673), [I223 #1695](https://github.com/protoslang/protos/issues/1695). Ratified; normative text and implementation pending in I223.
 

@@ -1,11 +1,11 @@
 # D313-C — Owned process group for external processes
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are pending.** Until they are published, `execution.startGroup` and `child.endGroup` do not exist.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The normative text and the implementation were published on 2026-12-25 in [main `a0ad7f63`](https://github.com/protoslang/protos/commit/a0ad7f63e2911bcd88090ac540d8159923c27373); see the [evidence record](../../evidence/I224/I224_D313_C_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 
 - Owning decision: [D313 #1674](https://github.com/protoslang/protos/issues/1674).
 - Comparison and evidence: [decision packet](../../work/D313/D313_PROCESS_GROUP_TERMINATION_PACKET.md), candidate C.
 - Product baseline of the decision: [`9c532f2ec`](https://github.com/protoslang/protos/commit/9c532f2ecd97888d7f7b6fa711f47482a7bdcc7d).
-- Normative owners to update: `spec/io/EXTERNAL_PROCESS.md` §§2, 4, 6–8 and 10, and `spec/io/PROCESS_IO.md` §28. `spec/io/COMMANDS.md` needs at most a reference.
+- Normative owners: `spec/io/EXTERNAL_PROCESS.md` §§2, 4, 6–8 and 10, and `spec/io/PROCESS_IO.md` §28. `spec/io/COMMANDS.md` §1 has a reference.
 
 ## Approval
 
@@ -51,9 +51,9 @@ The program chooses the deadline and the escalation, for example with `child.ter
 | D274-C1: `std:io/commands` adds no timeout or descendant termination | Preserved. The library does not change. |
 | D307-C: closed set of default grants | Unchanged. No new grant. |
 
-## Pending publication
+## Publication
 
-[I224 #1699](https://github.com/protoslang/protos/issues/1699) owns the normative text, runtime, tests and documentation.
+[I224 #1699](https://github.com/protoslang/protos/issues/1699) published the normative text, runtime, tests and documentation (specification 0.1.546).
 
 ## Deferred
 
