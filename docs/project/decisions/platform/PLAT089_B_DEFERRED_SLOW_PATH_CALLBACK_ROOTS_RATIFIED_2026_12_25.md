@@ -8,7 +8,7 @@ A literal callback of a standard construct runs as an inline region of its root 
 
 Lowering no longer emits that root. It records the callback's definition, its binding analysis and the location of each outer local. The first slow-path use lowers the root once, under a lock, in a bytecode group of its own. Callbacks nested in that root follow the same rule.
 
-The root reads and writes the locals of its declaring frames through `LocalAccessor`, using the `BytecodeNode` of the root that owns each frame.
+The root reads and writes the locals of its declaring frames through the public `getLocalValue` and `setLocalValue` of the `BytecodeNode` that owns each frame, as the approved proposal described. When the kind recorded by that node disagrees with the frame, the read settles on the frame's own kind.
 
 ## 2. Problem
 
@@ -52,7 +52,7 @@ The separate root lowered its own nested callbacks both inline and as further se
 | Hot custom `each`, warm mean of each of 3 processes, ms | 1.47, 1.51, 1.62 | 1.17, 0.94, 1.44 |
 | Same `each`, first round of each process, ms | 335, 316, 313 | 361, 337, 359 |
 
-The "before" revision is the first PERF089 change. The machine was not idle, so the custom `each` numbers show no warm slowdown but do not show a speedup. Its first round was about 31 ms slower; the cause was not investigated. [Full results](https://github.com/protoslang/protos/issues/1726#issuecomment-8060669858).
+The experiment read outer locals through `LocalAccessor`; the implementation (I228) replaced it, because the partial-evaluation guard could not prove that access and it could deoptimize repeatedly on mixed kinds. The "before" revision is the first PERF089 change. The machine was not idle, so the custom `each` numbers show no warm slowdown but do not show a speedup. Its first round was about 31 ms slower; the cause was not investigated. [Full results](https://github.com/protoslang/protos/issues/1726#issuecomment-8060669858).
 
 ## 7. Consequences and limits
 
