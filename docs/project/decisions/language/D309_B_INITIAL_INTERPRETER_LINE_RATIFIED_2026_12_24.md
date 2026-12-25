@@ -44,7 +44,7 @@ D309 had no owner-approved invariant recorded before this approval. The candidat
 
 ## Publication
 
-[I221 #1691](https://github.com/protoslang/protos/issues/1691) published the normative text, both lexers, tests and documentation. The VS Code grammar and a Native check are pending there.
+[I221 #1691](https://github.com/protoslang/protos/issues/1691) published the normative text, both lexers, tests and documentation. The [Native check](../../evidence/I221/I221_NATIVE_INTERPRETER_LINE_CHECK_2026_12_25.md) and the [VS Code grammar](../../evidence/I221/I221_VSCODE_GRAMMAR_AND_CLOSURE_2026_12_25.md) followed on 2026-12-25.
 
 ## Deferred
 
