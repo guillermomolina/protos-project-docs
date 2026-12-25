@@ -1,11 +1,11 @@
 # D314-B — Cooperative cleanup on a host termination request
 
-Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. **The normative text and the implementation are pending.** Until they are published, `--cooperative-interrupt` handles SIGINT only.
+Owner-selected and ratified design, 2026-12-24. Durable non-normative decision record. The normative text and the implementation were published on 2026-12-25 in [main `04ef0198`](https://github.com/protoslang/protos/commit/04ef0198221769d330a93c76a25230141e2ca89e); see the [evidence record](../../evidence/I226/I226_D314_B_PUBLICATION_AND_VALIDATION_2026_12_25.md).
 
 - Owning decision: [D314 #1675](https://github.com/protoslang/protos/issues/1675).
 - Comparison and evidence: [decision packet](../../work/D314/D314_COOPERATIVE_TERMINATION_REQUEST_PACKET.md), candidate B.
 - Product baseline of the decision: [`fb25b17c4`](https://github.com/protoslang/protos/commit/fb25b17c479b2c8c660796ad63ba4769735eef88).
-- Normative owner to update: `spec/io/PROCESS_IO.md` §28.1.
+- Normative owner: `spec/io/PROCESS_IO.md` §28.1.
 
 ## Approval
 
@@ -41,9 +41,9 @@ The candidates, the scores and the exact contract below were presented to the pr
 | D313-C: custody of children and owned groups | Preserved. It was ratified while D314 was under investigation, and rule 8 defers to it. |
 | D307-C: closed set of default grants | Unchanged. No new grant. |
 
-## Pending publication
+## Publication
 
-[I226 #1702](https://github.com/protoslang/protos/issues/1702) owns the normative text, launcher, tests and documentation.
+[I226 #1702](https://github.com/protoslang/protos/issues/1702) published the normative text, launcher, tests and documentation. The precedence of 143 over a status selected through D312-B is pending in [I223 #1695](https://github.com/protoslang/protos/issues/1695).
 
 ## Deferred
 
