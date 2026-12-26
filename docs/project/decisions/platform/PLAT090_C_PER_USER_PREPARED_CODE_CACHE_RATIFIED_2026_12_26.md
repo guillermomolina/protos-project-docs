@@ -1,6 +1,8 @@
 # PLAT090 — Per-user disk cache of prepared code (RATIFIED — candidate C, 2026-12-26)
 
-Issue: [PLAT090 #1795](https://github.com/protoslang/protos/issues/1795). Status: explicitly approved by the project owner on 2026-12-26 ([approval record](https://github.com/protoslang/protos/issues/1795#issuecomment-8098921639)). Implementation: [I231 #1801](https://github.com/protoslang/protos/issues/1801), not started. PLAT090 stays open for the comparison with the auxiliary engine cache of GraalVM.
+Issue: [PLAT090 #1795](https://github.com/protoslang/protos/issues/1795). Status: explicitly approved by the project owner on 2026-12-26 ([approval record](https://github.com/protoslang/protos/issues/1795#issuecomment-8098921639)). Implementation: [I231 #1801](https://github.com/protoslang/protos/issues/1801), published in [PR #1804](https://github.com/protoslang/protos/pull/1804) ([evidence](../../evidence/I231/I231_PUBLICATION_AND_VALIDATION_2026_12_26.md)). PLAT090 stays open: the base engine image is deferred until it is measured together with this cache.
+
+**Implementation note.** The build identity of point 2 also covers the library sources. The parser is written in Protos, so a change only to it would otherwise keep old code in use.
 
 ## 1. Decision
 
@@ -70,6 +72,6 @@ Against the same executable with the cache off:
 - The first launch, and the first one after each edit, still pay for the parser. A faster parser would help those too.
 - A forged entry could run Protos code with the authority of a later program. The checksum detects damage, not forgery; protection is ownership and permissions.
 - Constants written in a source are copied to the cache and may outlive the source.
-- Real hit and write costs, and memory use, have not been measured.
+- Hit and write costs and memory use were not measured before approval. The [implementation evidence](../../evidence/I231/I231_PUBLICATION_AND_VALIDATION_2026_12_26.md) has them.
 
 [Full packet with prior art, scores and failure analysis](../../evidence/PLAT090/2026-12-26-startup-measurement-and-decision-packet.md).
