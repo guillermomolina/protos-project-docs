@@ -47,4 +47,5 @@ Two changes recovered the time. The bundled tools now have prepared code; before
 
 - `ProtosParallelPolyglotContextRoutingTest` failed once during development and never again. Its cause is unknown. It now reports the exact error.
 - Tests that create many Engines and parse unprepared sources remain slower: `ProtosI115IndexedOperationTest` went from 12 to 49 s in the parallel phase.
+- CI takes as long from start to end as before (14:57, against a median of 15:17 in the six previous FULL runs) but uses about 17% more machine time. The library shards written in Protos took 46% longer in total, and the Core shards 64%. The cause is not confirmed; [PERF093 #1789](https://github.com/protoslang/protos/issues/1789) owns that work.
 - The advisory slow-test guard reports `FAIL` locally. It does not fail the run.
