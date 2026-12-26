@@ -1,6 +1,6 @@
 # PLAT083 — Staged delivery and slow-path roots of prepared code (RATIFIED, 2026-12-25)
 
-Issue: [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241). Implementation: [I190 #1249](https://github.com/protoslang/protos/issues/1249). Status: both points were explicitly approved by the project owner on 2026-12-25. No production code implements them yet.
+Issue: [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241). Implementation: [I190 #1249](https://github.com/protoslang/protos/issues/1249). Status: both points were explicitly approved by the project owner on 2026-12-25. Implemented in [`60fcc47c`](https://github.com/protoslang/protos/commit/60fcc47c2713dfa457c0e6bc68cb5852a1a37230) ([evidence](../../evidence/I190/I190_PUBLICATION_AND_VALIDATION_2026_12_26.md)).
 
 ## 1. Decisions
 

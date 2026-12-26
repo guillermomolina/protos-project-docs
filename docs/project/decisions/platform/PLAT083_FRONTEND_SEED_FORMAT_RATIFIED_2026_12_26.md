@@ -1,6 +1,6 @@
 # PLAT083 — The frontend seed is a data file with its own sources (RATIFIED, 2026-12-26)
 
-Issue: [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241). Implementation: [I190 #1249](https://github.com/protoslang/protos/issues/1249). Status: explicitly approved by the project owner on 2026-12-26. Not implemented yet.
+Issue: [PLAT083 #1241](https://github.com/protoslang/protos/issues/1241). Implementation: [I190 #1249](https://github.com/protoslang/protos/issues/1249). Status: explicitly approved by the project owner on 2026-12-26. Implemented in [`60fcc47c`](https://github.com/protoslang/protos/commit/60fcc47c2713dfa457c0e6bc68cb5852a1a37230) ([evidence](../../evidence/I190/I190_PUBLICATION_AND_VALIDATION_2026_12_26.md)).
 
 ## Decision
 
