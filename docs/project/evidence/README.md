@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [PERF093 — Faster `protos test` on the JVM (2026-12-26)](PERF093/PERF093_TEST_HOST_COMPILER_PUBLICATION_AND_MEASUREMENTS_2026_12_26.md) — [PR #1800](https://github.com/protoslang/protos/pull/1800), [main `ef69ec7a`](https://github.com/protoslang/protos/commit/ef69ec7af57fe088b6304c6464a7eb54f20540e4), 0.5.4-SNAPSHOT; [FULL CI 34/34](https://github.com/protoslang/protos/actions/runs/51981734060) and [acceptance](https://github.com/protoslang/protos/actions/runs/51983674989). C2 compiles the host code of `protos test`; the library shards fell from a median of 39:54 to 22:41. [PERF093 #1789](https://github.com/protoslang/protos/issues/1789) stays open.
+
 - [I229 — Java package root and Maven groupId renamed to `com.protoslang` (2026-12-26)](I229/I229_PUBLICATION_AND_VALIDATION_2026_12_26.md) — [PR #1798](https://github.com/protoslang/protos/pull/1798), [main `9acd9099`](https://github.com/protoslang/protos/commit/9acd9099cecca5a637896c7c164912a7b8c7ee2e), 0.5.3-SNAPSHOT; [FULL CI 34/34](https://github.com/protoslang/protos/actions/runs/51978238545) and [acceptance](https://github.com/protoslang/protos/actions/runs/51980226935) success. Closes [I229 #1775](https://github.com/protoslang/protos/issues/1775).
 
 - [PLAT090 — Startup measurement and decision packet (2026-12-26)](PLAT090/2026-12-26-startup-measurement-and-decision-packet.md) — Native startup split into Core, parser and program, and the comparison behind the per-user prepared code cache.
