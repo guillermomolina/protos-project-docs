@@ -1,5 +1,7 @@
 # Historical and immutable evidence
 
+- [PLAT090 — Startup measurement and decision packet (2026-12-26)](PLAT090/2026-12-26-startup-measurement-and-decision-packet.md) — Native startup split into Core, parser and program, and the comparison behind the per-user prepared code cache.
+
 - [I190 — Protos runs with its own lexer and parser (2026-12-26)](I190/I190_PUBLICATION_AND_VALIDATION_2026_12_26.md) — [PR #1788](https://github.com/protoslang/protos/pull/1788), [main `60fcc47c`](https://github.com/protoslang/protos/commit/60fcc47c2713dfa457c0e6bc68cb5852a1a37230), 0.5.0-SNAPSHOT; [FULL CI 34/34](https://github.com/protoslang/protos/actions/runs/51960038613) and [acceptance](https://github.com/protoslang/protos/actions/runs/51961867791) success. The Java lexer and parser are removed. Closes [I190 #1249](https://github.com/protoslang/protos/issues/1249).
 
 - [PERF091 — Faster Regex searches (2026-12-26)](PERF091/PERF091_REGEX_SEARCH_PUBLICATION_AND_MEASUREMENTS_2026_12_26.md) — [PR #1784](https://github.com/protoslang/protos/pull/1784), [main `8cf2f0c0`](https://github.com/protoslang/protos/commit/8cf2f0c0a9893a71490fa158d403a4fd60c05cd5), 0.4.391-SNAPSHOT; [FULL CI 34/34](https://github.com/protoslang/protos/actions/runs/51922656933) and [acceptance](https://github.com/protoslang/protos/actions/runs/51924446545) success. The search in the issue went from 5,729 to 1,069 ms in its first Native round. Patterns that keep a thread active at almost every position are about twice as fast. Closes [PERF091 #1781](https://github.com/protoslang/protos/issues/1781).
