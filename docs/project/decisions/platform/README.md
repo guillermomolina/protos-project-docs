@@ -38,6 +38,7 @@ separate platform decision registry to
 
 - [`PLAT083_SELF_HOSTED_FRONTEND_RATIFIED_2026_12_03.md`](PLAT083_SELF_HOSTED_FRONTEND_RATIFIED_2026_12_03.md) — 2026-12-03 owner-ratified candidate B: generated Surface AST seed, process-free private frontend, distribution-defined Object and complete Java lexer/parser removal through I190-B.
 - [`PLAT083_STAGED_PREPARED_CODE_RATIFIED_2026_12_25.md`](PLAT083_STAGED_PREPARED_CODE_RATIFIED_2026_12_25.md) — owner-ratified: prepared code first with the Java frontend, then the switch to the Protos parser; slow-path callback roots are created by compiling the source again.
+- [`PLAT083_FRONTEND_PACKAGED_SOURCES_RATIFIED_2026_12_26.md`](PLAT083_FRONTEND_PACKAGED_SOURCES_RATIFIED_2026_12_26.md) — owner-ratified: the Protos frontend reads its sources from inside the JAR or Native executable, without unpacking them.
 
 - [`PLAT084_HYBRID_LEXICAL_STORAGE_RATIFIED_2026_12_15.md`](PLAT084_HYBRID_LEXICAL_STORAGE_RATIFIED_2026_12_15.md) — owner-ratified hybrid lexical storage and selective materialization; preserves the original 0–10 phase sequence and existing PLAT084-C shared executable ownership. [Phase 1 evidence](../../evidence/PLAT084/2026-12-15-phase1/phase1-viability-and-closure.md).
 
