@@ -1,6 +1,6 @@
 # PLAT090 — Per-user disk cache of prepared code (RATIFIED — candidate C, 2026-12-26)
 
-Issue: [PLAT090 #1795](https://github.com/protoslang/protos/issues/1795). Status: explicitly approved by the project owner on 2026-12-26 ([approval record](https://github.com/protoslang/protos/issues/1795#issuecomment-8098921639)). Implementation: [I231 #1801](https://github.com/protoslang/protos/issues/1801), published in [PR #1804](https://github.com/protoslang/protos/pull/1804) ([evidence](../../evidence/I231/I231_PUBLICATION_AND_VALIDATION_2026_12_26.md)). PLAT090 stays open: the base engine image is deferred until it is measured together with this cache.
+Issue: [PLAT090 #1795](https://github.com/protoslang/protos/issues/1795). Status: explicitly approved by the project owner on 2026-12-26 ([approval record](https://github.com/protoslang/protos/issues/1795#issuecomment-8098921639)). Implementation: [I231 #1801](https://github.com/protoslang/protos/issues/1801), published in [PR #1804](https://github.com/protoslang/protos/pull/1804) ([evidence](../../evidence/I231/I231_PUBLICATION_AND_VALIDATION_2026_12_26.md)). The auxiliary engine cache of GraalVM was measured and [rejected](../../evidence/PLAT090/2026-12-26-engine-cache-measurement-and-rejection.md) by the project owner on the same day ([approval record](https://github.com/protoslang/protos/issues/1795#issuecomment-8100388242)).
 
 **Implementation note.** The build identity of point 2 also covers the library sources. The parser is written in Protos, so a change only to it would otherwise keep old code in use.
 
@@ -62,7 +62,7 @@ Against the same executable with the cache off:
 ## 6. Alternatives
 
 - **Do nothing.** Every launch pays for the parser.
-- **Auxiliary engine cache.** Not tested yet. Native only, one image per application, and two technical obstacles found in the code.
+- **Auxiliary engine cache.** Not tested when candidate C was approved. Later measured, alone and on top of this cache, and [rejected](../../evidence/PLAT090/2026-12-26-engine-cache-measurement-and-rejection.md).
 - **The same cache, opt-in.** Most users would keep the slow start.
 - **Preinitialize Core in the executable.** At most about 9 ms. Independent, left for later.
 - **Cache beside the source.** Rejected: a cloned repository could carry a forged file.
